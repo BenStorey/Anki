@@ -11,6 +11,8 @@
 
 ## Method
 - Lessons reference HIS released Anki words (no new vocab burden early)
+- Style anchored to Tae Kim's Japanese grammar guide (Ben's own
+  starting point): function-first explanations, examples before rules
 - Japanese parallels highlighted: 친구=友達, 학교=学校 (Sino words are free),
   particle logic ≈ Japanese particles (은/는≈は, 이/가≈が, 을/를≈を)
 - Each lesson: 1 grammar point + conjugation drill using HIS verbs
@@ -48,8 +50,8 @@ levels (해요 vs 합니다 vs 반말), and 주다/드리다 giving verbs.
 ## Progress
 - [x] Lesson 1: polite -요 (하다 verbs, ㅂ/ㄷ/ㅡ irregular preview) — live on benstorey.com/korean/
 - [x] Lesson 2: past -았/었어요 — live
-- [ ] Lesson 3: negation
-- [ ] Lesson 4: questions + his wh-words
-- [ ] Lesson 5: particles 은/는/이/가/을/를
+- [x] Lesson 3: negation
+- [x] Lesson 4: questions + his wh-words
+- [x] Lesson 5: particles 은/는/이/가/을/를
 - [ ] Lesson 6: 에/에서 + 있다/없다
 - [ ] Lesson 7-20: as listed above
