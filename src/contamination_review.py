@@ -140,14 +140,14 @@ def verify_flagged():
                 answer = m.group(1) if m else ''
                 break
             except Exception as e:
-                time.sleep(min(15 * (2 ** attempt), 120))
+                time.sleep(min(60 * (2 ** attempt), 600))
         if answer == 'WRONG':
             kept.append(f)      # confirmed contaminated
         elif answer == 'CORRECT':
             dropped.append(f)   # verified correct
         else:
             api_fails.append(f)  # API error — retry later, NOT a verdict
-        time.sleep(0.2)
+        time.sleep(4.0)  # pace: sustained >0.2/s triggers 429 storms
     con.close()
     print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} false '
           f'positives, {len(api_fails)} API-failed (retry)', flush=True)
