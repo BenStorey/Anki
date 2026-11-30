@@ -1,0 +1,40 @@
+===sentence: この曲を聞くと気持ちが和らぎます。===
+Translation: Listening to this song soothes my feelings.
+===sentence: 彼女はわざと聞こえないふりをした===
+Translation: She deliberately pretended not to hear.
+===sentence: トムは私に石を投げるふりをした===
+Translation: Tom pretended to throw a stone at me.
+===sentence: 目をつぶってください。===
+Translation: Please close your eyes.
+===sentence: 友達に励まされて勇気がわいたよ。===
+Translation: Encouraged by my friend, I gained courage.
+===sentence: 彼女は泣き顔になったの。===
+Translation: Her face became tearful.
+===sentence: この木の根はとても太いな。===
+Translation: The roots of this tree are very thick.
+===sentence: この服の縮み具合はひどい。===
+Translation: The shrinkage of this clothing is terrible.
+===sentence: うっかり寝過ごしてしまったんだ。===
+Translation: I accidentally overslept.
+===sentence: 参加者の人数を教えてください。===
+Translation: Please tell me the number of participants.
+===sentence: これは児童図書です。===
+Translation: This is a children's book.
+===sentence: 彼は地面に唾を吐いたよ。===
+Translation: He spat on the ground.
+===sentence: penは単数でpensは複数です。===
+Translation: "pen" is singular and "pens" is plural.
+===sentence: １－６と大敗した===
+Translation: They lost 1-6.
+===sentence: 彼女は町外れの工場で働いているよ。===
+Translation: She works at a factory on the outskirts of town.
+===sentence: 日本では夫婦同姓が一般的よ。===
+Translation: In Japan, it is common for married couples to have the same surname.
+===sentence: 今日の日付けは6月19日です。===
+Translation: Today's date is June 19th.
+===sentence: 今日の日の入りは午後6時でした。===
+Translation: Today's sunset was at 6 PM.
+===sentence: 彼女は肌色のシャツを着ています。===
+Translation: She is wearing a skin-colored shirt.
+===sentence: 彼は違法駐車で罰せられたんだ。===
+Translation: He was punished for illegal parking.

@@ -1,0 +1,127 @@
+===word:分量===
+Example1: このレシピでは、砂糖の分量を正確に計ってください。
+Example1_EN: Please measure the amount of sugar accurately in this recipe.
+Example2: 料理の分量を間違えると、味が大きく変わります。
+Example2_EN: If you make a mistake with the ingredient amounts, the taste changes significantly.
+Example3: 分量が多すぎたので、半分にして作り直しました。
+Example3_EN: The amount was too large, so I remade it with half the quantity.
+
+===word:雑===
+Example1: 彼の仕事は雑で、何度もやり直しが必要でした。
+Example1_EN: His work was sloppy, and it needed to be redone many times.
+Example2: 雑な扱いをすると、商品がすぐに壊れてしまいます。
+Example2_EN: If you handle it carelessly, the product will break quickly.
+Example3: この書類は雑に書かれているので、もう一度確認してください。
+Example3_EN: This document is written carelessly, so please check it again.
+
+===word:白熱===
+Example1: 試合が白熱して、観客は大いに盛り上がりました。
+Example1_EN: The game became intense, and the spectators got very excited.
+Example2: 議論が白熱して、誰も譲ろうとしませんでした。
+Example2_EN: The discussion heated up, and no one was willing to give in.
+Example3: 白熱した戦いの末、彼が優勝しました。
+Example3_EN: After a heated battle, he won the championship.
+
+===word:夏至===
+Example1: 夏至は一年で最も昼の時間が長い日です。
+Example1_EN: The summer solstice is the day with the longest daylight of the year.
+Example2: 夏至の日には、特別な行事を行う地域もあります。
+Example2_EN: In some regions, special events are held on the summer solstice.
+Example3: 夏至を過ぎると、少しずつ日が短くなっていきます。
+Example3_EN: After the summer solstice, the days gradually become shorter.
+
+===word:付着===
+Example1: このシールは水に濡れると、表面にしっかり付着します。
+Example1_EN: This sticker adheres firmly to the surface when it gets wet.
+Example2: 油が服に付着して、なかなか落ちませんでした。
+Example2_EN: Oil adhered to my clothes and wouldn't come off easily.
+Example3: ほこりが画面に付着しないように、カバーをかけてください。
+Example3_EN: Please cover it to prevent dust from sticking to the screen.
+
+===word:紙面===
+Example1: この記事は紙面の都合で、一部省略されました。
+Example1_EN: This article was partially omitted due to space limitations on the page.
+Example2: 紙面に写真を大きく載せると、印象が変わります。
+Example2_EN: Placing a large photo on the page changes the impression.
+Example3: 紙面のレイアウトを工夫して、読みやすくしました。
+Example3_EN: I improved the layout of the page to make it easier to read.
+
+===word:見分け===
+Example1: 本物と偽物の見分けがつかなくて、困っています。
+Example1_EN: I'm having trouble telling the difference between the real and the fake.
+Example2: 彼は双子の見分けが得意です。
+Example2_EN: He is good at telling the twins apart.
+Example3: この二つの品種は、花の色で見分けられます。
+Example3_EN: These two varieties can be distinguished by the color of their flowers.
+
+===word:直列===
+Example1: これらの電池を直列に接続すると、電圧が上がります。
+Example1_EN: Connecting these batteries in series increases the voltage.
+Example2: 直列回路では、電流が一定になります。
+Example2_EN: In a series circuit, the current is constant.
+Example3: 直列に並べたランプは、一つが切れると全部消えます。
+Example3_EN: If one lamp in a series goes out, all of them turn off.
+
+===word:便乗===
+Example1: 人気のブームに便乗して、新しい商品を発売しました。
+Example1_EN: They launched a new product by riding on the wave of a popular trend.
+Example2: 彼は他人のアイデアに便乗して、自分が得をしようとしました。
+Example2_EN: He tried to profit by jumping on someone else's idea.
+Example3: 便乗値上げは、消費者から批判を受けました。
+Example3_EN: Price hikes riding on a trend were criticized by consumers.
+
+===word:貨車===
+Example1: 貨車にたくさんの荷物が積まれていました。
+Example1_EN: A lot of cargo was loaded onto the freight car.
+Example2: この貨車は石炭を運ぶために使われています。
+Example2_EN: This freight car is used to transport coal.
+Example3: 貨車が連結されて、長い列車になりました。
+Example3_EN: The freight cars were coupled together to form a long train.
+
+===word:掲載===
+Example1: この本は新聞に掲載された随筆をまとめたものです。
+Example1_EN: This book is a collection of essays that were published in the newspaper.
+Example2: 彼の写真が雑誌の表紙に掲載されました。
+Example2_EN: His photo was featured on the cover of a magazine.
+Example3: 掲載された記事の内容に誤りがあったので、訂正しました。
+Example3_EN: There was an error in the published article, so I corrected it.
+
+===word:卸売り===
+Example1: この店では卸売り価格で商品を購入できます。
+Example1_EN: You can purchase products at wholesale prices at this store.
+Example2: 卸売り市場には、早朝から多くの業者が集まります。
+Example2_EN: Many traders gather at the wholesale market from early morning.
+Example3: 卸売りで仕入れた商品を、小売店で販売しています。
+Example3_EN: We sell products purchased wholesale at retail stores.
+
+===word:自棄===
+Example1: 彼は失敗続きで自棄になり、何もかも投げ出しました。
+Example1_EN: He became desperate after repeated failures and gave up on everything.
+Example2: 自棄になって食べ過ぎてしまい、後悔しました。
+Example2_EN: I ate too much out of desperation and regretted it.
+Example3: 自棄を起こさないように、周りの人が支えてあげてください。
+Example3_EN: Please support him so he doesn't become desperate.
+
+===word:光熱費===
+Example1: 今月は光熱費が高くて、家計が厳しいです。
+Example1_EN: The utility bills were high this month, so our household budget is tight.
+Example2: 光熱費を節約するために、こまめに電気を消しています。
+Example2_EN: I turn off lights frequently to save on utility costs.
+Example3: 冬は暖房を使うので、光熱費が増えます。
+Example3_EN: In winter, utility bills increase because we use heating.
+
+===word:一昔前===
+Example1: 一昔前は、この辺りは何もない空き地でした。
+Example1_EN: A decade or so ago, this area was just an empty lot with nothing.
+Example2: 一昔前に比べて、技術の進歩は目覚ましいです。
+Example2_EN: Compared to a decade ago, technological progress is remarkable.
+Example3: 一昔前の流行が、また再び注目されています。
+Example3_EN: Trends from a decade ago are gaining attention again.
+
+===word:くるりと===
+Example1: 猫はくるりと体を丸めて、気持ちよさそうに寝ました。
+Example1_EN: The cat curled its body around and slept comfortably.
+Example2: 彼はくるりと振り返って、私に微笑みました。
+Example2_EN: He turned around swiftly and smiled at me.
+Example3: くるりと回って、ダンスの最後のポーズを決めました。
+Example3_EN: She spun around and struck the final pose of the dance.

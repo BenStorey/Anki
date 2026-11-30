@@ -1,0 +1,99 @@
+===word: 口頭===
+Meaning: oral, verbal
+Nuance_EN: Used to describe something done or communicated verbally rather than in writing, often in formal contexts like exams or instructions.
+Nuance_JP: 書面ではなく、話し言葉で行うことを指す。試験や指示など、フォーマルな場面でよく使われる。
+
+===word: 口ずさむ===
+Meaning: hum, murmur
+Nuance_EN: To softly sing or hum a tune to oneself, often absentmindedly or while doing something else.
+Nuance_JP: 自分に聞こえる程度に小声で歌ったり、鼻歌を歌ったりすること。無意識に口に出してしまうニュアンス。
+
+===word: 人真似===
+Meaning: imitation, mimicry
+Nuance_EN: Copying someone else's behavior, speech, or mannerisms, often with a negative connotation of lacking originality.
+Nuance_JP: 他人の言動や癖を真似ること。独創性がなく、軽蔑的なニュアンスを含むことが多い。
+
+===word: 一戸建ての家===
+Meaning: detached house
+Nuance_EN: A standalone house, not part of an apartment or row house, common in suburban areas.
+Nuance_JP: マンションやアパートではなく、独立した一軒家を指す。日本の住宅地で一般的な形態。
+
+===word: 土地によって===
+Meaning: depending on the region
+Nuance_EN: Indicates variation based on location or area, often used for customs, climate, or prices.
+Nuance_JP: 地域や場所によって異なることを表す。習慣、気候、価格などに使われる。
+
+===word: 人権擁護===
+Meaning: human rights protection
+Nuance_EN: The act or principle of safeguarding fundamental human rights, often in legal or social contexts.
+Nuance_JP: 基本的人権を守るための活動や理念。法律や社会運動の文脈で使われる。
+
+===word: 表題===
+Meaning: title, heading
+Nuance_EN: The name or heading of a document, book, or article, indicating its content.
+Nuance_JP: 文書や書籍、記事の名前や見出し。内容を簡潔に示すもの。
+
+===word: 血筋===
+Meaning: bloodline, lineage
+Nuance_EN: Refers to family ancestry or hereditary traits, often used in discussions of family background.
+Nuance_JP: 家系や血統を指す。家族の背景や遺伝的な特徴を語る際に使われる。
+
+===word: 血統書つきの===
+Meaning: with pedigree papers
+Nuance_EN: Describes a pet, especially a dog or cat, that comes with official documentation of its purebred lineage.
+Nuance_JP: 犬や猫などが、純血種であることを証明する公式書類付きであること。ペットの品質を示す。
+
+===word: その場逃れ===
+Meaning: temporary evasion
+Nuance_EN: A quick, superficial excuse or action to avoid immediate trouble, without solving the underlying issue.
+Nuance_JP: その場だけをやり過ごすための一時的な言い訳や行動。根本的な解決にはならない。
+
+===word: 表計算===
+Meaning: spreadsheet
+Nuance_EN: Software or method for organizing data in rows and columns, used for calculations and analysis.
+Nuance_JP: データを行と列で整理し、計算や分析を行うソフトウェアや手法。Excelなどが代表的。
+
+===word: 無理強い===
+Meaning: forcing, coercion
+Nuance_EN: Pressuring someone to do something against their will, often with a sense of imposition.
+Nuance_JP: 相手の意思に反して無理に何かをさせること。押し付けがましいニュアンス。
+
+===word: 人類学===
+Meaning: anthropology
+Nuance_EN: The academic study of human societies, cultures, and their development.
+Nuance_JP: 人間の社会や文化、その発展を研究する学問分野。
+
+===word: 句読点===
+Meaning: punctuation marks
+Nuance_EN: Symbols like commas and periods used in writing to clarify meaning and structure.
+Nuance_JP: 文章の意味や構造を明確にするための記号（読点や句点など）。
+
+===word: 只事===
+Meaning: trivial matter
+Nuance_EN: Something ordinary or insignificant, often used in negative phrases like "not a trivial matter."
+Nuance_JP: 普通のこと、取るに足らないこと。否定形で「ただごとではない」と使われることが多い。
+
+===word: 首を横に降る===
+Meaning: shake one's head
+Nuance_EN: To move one's head from side to side to indicate disagreement, refusal, or disbelief.
+Nuance_JP: 否定や拒否、信じられない気持ちを表すために首を左右に振る動作。
+
+===word: 叩き付ける===
+Meaning: slam, hurl
+Nuance_EN: To throw or hit something forcefully against a surface, often out of anger or frustration.
+Nuance_JP: 怒りや苛立ちから、物を力強く投げつけたり叩きつけたりすること。
+
+===word: 口笛を吹く===
+Meaning: whistle
+Nuance_EN: To produce a musical sound by blowing through pursed lips, often as a signal or casually.
+Nuance_JP: 唇をすぼめて息を吹き出し、音を出すこと。合図や気軽な気分で行う。
+
+===word: 表立って===
+Meaning: openly, publicly
+Nuance_EN: In a visible or explicit manner, without hiding or being secretive.
+Nuance_JP: 隠さずに、はっきりと表に出して行うこと。公然とした態度を指す。
+
+===word: 人揃え===
+Meaning: gathering people, staffing
+Nuance_EN: The act of assembling a group of people for a task or event, often implying careful selection.
+Nuance_JP: 特定の目的のために人を集めること。適切な人選を含むことが多い。

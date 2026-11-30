@@ -1,0 +1,59 @@
+===sentence: この質問に関して、３つの問題がある。===
+Translation: Regarding this question, there are three problems.
+
+===sentence: そのことに加えて、彼は試験に失敗した。===
+Translation: In addition to that, he failed the exam.
+
+===sentence: 豪邸に加えて、彼はベントレーを持っているのです。===
+Translation: In addition to a mansion, he owns a Bentley.
+
+===sentence: わが社は消費者のニーズに応えて新製品を開発しました。===
+Translation: Our company developed a new product in response to consumer needs.
+
+===sentence: 川に沿って歩きなさい、そうすれば学校が見えるでしょう。===
+Translation: Walk along the river, and you will see the school.
+
+===sentence: 横目で見ながら===
+Translation: While looking out of the corner of one's eye
+
+===sentence: 神の意向に反して、人間は自然を破壊している===
+Translation: Contrary to God's will, humans are destroying nature.
+
+===sentence: その結果は私の期待に反していた。===
+Translation: The result was contrary to my expectations.
+
+===sentence: ひらがな、かたかなの形は漢字に基づいている===
+Translation: The shapes of hiragana and katakana are based on kanji.
+
+===sentence: "Lord of the Rings" は、小説にもとづいて作られた映画です。===
+Translation: "Lord of the Rings" is a movie based on a novel.
+
+===sentence: この報告書は字が汚いばかりか間違いがたくさんある===
+Translation: This report is not only messy in handwriting but also full of mistakes.
+
+===sentence: 彼はサッカーばかりでなく、水泳もダンスも上手なんです===
+Translation: He is good not only at soccer but also at swimming and dancing.
+
+===sentence: 人の迷惑もかまわず、電車の中で携帯電話で話している人がいる===
+Translation: There are people who talk on their cell phones on the train without caring about bothering others.
+
+===sentence: 子供は服がぬれるのもかまわず、川の中に入って遊んでいる===
+Translation: Children are playing in the river without caring that their clothes get wet.
+
+===sentence: 彼女は心をこめて歌ったので、聴衆は深い感動をうけた。===
+Translation: She sang with all her heart, so the audience was deeply moved.
+
+===sentence: 愛をこめて、セーターを編みました。===
+Translation: I knitted a sweater with love.
+
+===sentence: 彼女は、愛情と優しさを込めてお祈りをした。===
+Translation: She prayed with affection and tenderness.
+
+===sentence: 仕事を通じて会いました===
+Translation: I met him through work.
+
+===sentence: 友達を通じて、聞きました===
+Translation: I heard it through a friend.
+
+===sentence: 会話を通じて日本語覚えてます===
+Translation: I am learning Japanese through conversation.

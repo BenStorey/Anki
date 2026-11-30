@@ -1,0 +1,159 @@
+===word: 論文のまとめを書いています===
+Example1: 論文のまとめを書いていますが、まだ完成していません。
+Example1_EN: I am writing a summary of the thesis, but it is not yet complete.
+Example2: この論文のまとめを書いていますので、後で確認してください。
+Example2_EN: I am writing a summary of this paper, so please check it later.
+Example3: 論文のまとめを書いていますが、内容に自信がありません。
+Example3_EN: I am writing a summary of the thesis, but I am not confident about the content.
+
+===word: 彼が仕事を休むのは稀です===
+Example1: 彼が仕事を休むのは稀ですから、今日は本当に具合が悪いのでしょう。
+Example1_EN: It is rare for him to take a day off from work, so he must really be feeling unwell today.
+Example2: 彼が仕事を休むのは稀ですので、驚きました。
+Example2_EN: It is rare for him to miss work, so I was surprised.
+Example3: 彼が仕事を休むのは稀ですが、たまには休養も必要です。
+Example3_EN: It is rare for him to take a day off, but rest is necessary sometimes.
+
+===word: 彼はフェンスに寄り掛かった===
+Example1: 彼はフェンスに寄り掛かって、遠くを見つめていました。
+Example1_EN: He leaned against the fence and stared into the distance.
+Example2: 彼はフェンスに寄り掛かったまま、話を続けました。
+Example2_EN: He continued talking while leaning against the fence.
+Example3: 彼はフェンスに寄り掛かって、休憩していました。
+Example3_EN: He was resting by leaning against the fence.
+
+===word: 道順===
+Example1: この道順を覚えておけば、迷わずに着けますよ。
+Example1_EN: If you remember this route, you can arrive without getting lost.
+Example2: 道順を地図に書いてもらいました。
+Example2_EN: I had someone draw the route on a map.
+Example3: 道順を教えていただけますか。
+Example3_EN: Could you please tell me the directions?
+
+===word: 家から学校までの道順を教えてください===
+Example1: 家から学校までの道順を教えてください。初めてなので不安です。
+Example1_EN: Please tell me the route from home to school. It's my first time, so I'm nervous.
+Example2: 家から学校までの道順を教えてください。徒歩で行きたいんです。
+Example2_EN: Please tell me the route from home to school. I want to go on foot.
+Example3: 家から学校までの道順を教えてください。バスを使う予定です。
+Example3_EN: Please tell me the route from home to school. I plan to take the bus.
+
+===word: 帰ろうとする友達を引き止めたんだ===
+Example1: 帰ろうとする友達を引き止めたんだ。もう少し話したかったからです。
+Example1_EN: I stopped my friend who was about to go home, because I wanted to talk a little more.
+Example2: 帰ろうとする友達を引き止めたんだ。一緒に夕食を食べようと思って。
+Example2_EN: I stopped my friend who was about to leave, thinking we could have dinner together.
+Example3: 帰ろうとする友達を引き止めたんだ。でも、彼は急いでいたようです。
+Example3_EN: I stopped my friend who was about to go home, but he seemed to be in a hurry.
+
+===word: 複写===
+Example1: この書類を複写しておいてください。
+Example1_EN: Please make a copy of this document.
+Example2: 複写機の調子が悪いので、修理を頼みました。
+Example2_EN: The copier is not working well, so I asked for repairs.
+Example3: 原本は大事なので、複写を使いましょう。
+Example3_EN: The original is important, so let's use a copy.
+
+===word: 韻を踏む===
+Example1: この詩は韻を踏んでいるので、リズムが良いです。
+Example1_EN: This poem rhymes, so it has a good rhythm.
+Example2: 彼のラップは韻を踏む技術が素晴らしいです。
+Example2_EN: His rap has excellent rhyming technique.
+Example3: 韻を踏むのは難しいですが、面白いです。
+Example3_EN: Rhyming is difficult, but it's interesting.
+
+===word: 注力===
+Example1: 新製品の開発に注力しています。
+Example1_EN: We are focusing on the development of new products.
+Example2: 来年度は海外市場に注力する予定です。
+Example2_EN: Next year, we plan to focus on overseas markets.
+Example3: 健康管理に注力した結果、体調が良くなりました。
+Example3_EN: As a result of focusing on health management, I feel better.
+
+===word: 業績不振===
+Example1: 業績不振のため、会社はリストラを検討しています。
+Example1_EN: Due to poor performance, the company is considering restructuring.
+Example2: 業績不振から回復するには、新しい戦略が必要です。
+Example2_EN: To recover from poor performance, a new strategy is necessary.
+Example3: 業績不振が続くと、株価にも影響が出ます。
+Example3_EN: If poor performance continues, it will also affect the stock price.
+
+===word: 去就===
+Example1: 彼の去就がまだ決まっていないようです。
+Example1_EN: It seems his future course of action has not been decided yet.
+Example2: 社長の去就について、取締役会で話し合いました。
+Example2_EN: We discussed the president's future at the board meeting.
+Example3: 去就が注目される中、彼は沈黙を守っています。
+Example3_EN: As his future is being watched, he remains silent.
+
+===word: 未練がある===
+Example1: 彼女にまだ未練があるので、新しい恋ができません。
+Example1_EN: I still have lingering feelings for her, so I can't start a new romance.
+Example2: 古い仕事に未練があるわけではありませんが、慣れ親しんだ環境を離れるのは寂しいです。
+Example2_EN: It's not that I have regrets about my old job, but leaving a familiar environment is sad.
+Example3: 未練があるなら、もう一度チャレンジしてみてはいかがですか。
+Example3_EN: If you still have attachments, why not try again?
+
+===word: 隔月の===
+Example1: この雑誌は隔月の発行です。
+Example1_EN: This magazine is published bimonthly.
+Example2: 隔月の会議に出席しています。
+Example2_EN: I attend a bimonthly meeting.
+Example3: 隔月のペースで報告書を提出してください。
+Example3_EN: Please submit reports on a bimonthly basis.
+
+===word: その部屋に入るやいなや彼らは話をやめた===
+Example1: その部屋に入るやいなや彼らは話をやめたので、何か秘密の話をしていたのでしょう。
+Example1_EN: As soon as I entered the room, they stopped talking, so they must have been discussing something secret.
+Example2: その部屋に入るやいなや彼らは話をやめて、私を見ました。
+Example2_EN: As soon as I entered the room, they stopped talking and looked at me.
+Example3: その部屋に入るやいなや彼らは話をやめたので、気まずい雰囲気になりました。
+Example3_EN: As soon as I entered the room, they stopped talking, so it became awkward.
+
+===word: その女の子は母親を見るやいなやわっと泣き出した===
+Example1: その女の子は母親を見るやいなやわっと泣き出した。とても寂しかったのでしょう。
+Example1_EN: As soon as the girl saw her mother, she burst into tears. She must have been very lonely.
+Example2: その女の子は母親を見るやいなやわっと泣き出したので、母親は抱きしめて慰めました。
+Example2_EN: As soon as the girl saw her mother, she burst into tears, so her mother hugged and comforted her.
+Example3: その女の子は母親を見るやいなやわっと泣き出した。嬉しさのあまりだったようです。
+Example3_EN: As soon as the girl saw her mother, she burst into tears. It seemed to be from overwhelming joy.
+
+===word: となる===
+Example1: 彼は来年、部長となる予定です。
+Example1_EN: He is scheduled to become a department manager next year.
+Example2: この計画が実現すれば、大きな成果となるでしょう。
+Example2_EN: If this plan is realized, it will lead to great results.
+Example3: 長年の努力が実を結び、成功となることを願っています。
+Example3_EN: I hope that years of effort will bear fruit and lead to success.
+
+===word: 因みに===
+Example1: 因みに、このデータは去年のものです。
+Example1_EN: By the way, this data is from last year.
+Example2: 因みに、私はその件について何も聞いていません。
+Example2_EN: Incidentally, I haven't heard anything about that matter.
+Example3: 因みに、彼はもう退職しました。
+Example3_EN: By the way, he has already retired.
+
+===word: 私が小学生だと思って説明できますか？===
+Example1: 私が小学生だと思って説明できますか？専門用語は避けてください。
+Example1_EN: Can you explain it as if I were an elementary school student? Please avoid technical terms.
+Example2: 私が小学生だと思って説明できますか？簡単な例を使ってください。
+Example2_EN: Can you explain it as if I were an elementary school student? Please use simple examples.
+Example3: 私が小学生だと思って説明できますか？ゆっくり話していただけると助かります。
+Example3_EN: Can you explain it as if I were an elementary school student? I would appreciate it if you could speak slowly.
+
+===word: ならでは（文法ポイント）===
+Example1: この料理は、この店ならではの味わいです。
+Example1_EN: This dish has a flavor unique to this restaurant.
+Example2: 彼女のプレゼンは、彼女ならではの視点が光っていました。
+Example2_EN: Her presentation shone with a perspective unique to her.
+Example3: 京都ならではの風情を楽しんでください。
+Example3_EN: Please enjoy the atmosphere unique to Kyoto.
+
+===word: 採血する===
+Example1: 健康診断で採血しました。
+Example1_EN: I had blood drawn during my health checkup.
+Example2: 看護師が採血する際、とても丁寧でした。
+Example2_EN: The nurse was very gentle when drawing blood.
+Example3: 採血する前に、十分に水分を摂ってください。
+Example3_EN: Please drink enough water before having blood drawn.

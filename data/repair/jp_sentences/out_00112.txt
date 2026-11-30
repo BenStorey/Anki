@@ -1,0 +1,59 @@
+===sentence: <span style=" font-style: normal; font-weight: normal;">我が社は新製品を開発する一方で、多岐にわたる現在のモデルを少数に統合する計画だ。</span>===
+Translation: While our company is developing new products, we are planning to consolidate the wide variety of current models into a smaller number.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">彼の考えていることはおよそ想像がつく。</span>===
+Translation: I can roughly imagine what he is thinking.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">日本の法律によるとおおむね12歳未満の者は逮捕の対象にならない。</span>===
+Translation: According to Japanese law, generally those under 12 years of age are not subject to arrest.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">機動隊が学生に襲いかかった。</span>===
+Translation: The riot police attacked the students.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">非母国語話者の間のコミュニケーションにおいて一番広範囲に用いられている言語は英語だ。</span>===
+Translation: The most widely used language in communication among non-native speakers is English.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">彼はアメリカ生まれの生粋のアメリカ人だが、日本人なのやらアメリカ人なのやら分からないくらい、考え方が日本人的だ。</span>===
+Translation: He is a pure American born in the United States, but his way of thinking is so Japanese that you can't tell whether he is Japanese or American.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">私はパーティーなどの集まりでは、どちらかと言うと、話役ではなく、聞き役の方だ。</span>===
+Translation: At gatherings like parties, I am more of a listener than a talker.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">向寒の折から、どうかお体にお気をつけ下さい。</span>===
+Translation: As the cold weather approaches, please take care of your health.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">刑事は男が横を向いた瞬間に飛びついた。</span>===
+Translation: The detective pounced on the man the moment he turned his head.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">天性の才能を持ち合わせているといえども、絶え間ない努力と訓練なくして今日の彼女はなかった。</span>===
+Translation: Even though she has natural talent, without constant effort and training, she would not be where she is today.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">「車は走る凶器」「飲んだら乗るな」の掛け声も、事故の実態からして死語同然となっている。</span>===
+Translation: Slogans like "Cars are running weapons" and "Don't drink and drive" have become almost dead words given the reality of accidents.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">ゴミを燃やせばダイオキシンや二酸化炭素といった有害物質が排出される。またゴミの埋立地もあとわずかで満杯になる、しかも新たな埋立地がない、といった問題がある。</span>===
+Translation: Burning garbage emits harmful substances like dioxins and carbon dioxide. Additionally, there are problems such as landfills being nearly full and no new ones available.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">外食は手軽な反面、栄養が偏る恐れがある。</span>===
+Translation: Eating out is convenient, but on the other hand, there is a risk of nutritional imbalance.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">あの「自分はさもワインの通ですよ」って感じの戸田の話し方はまったく嫌みだ。</span>===
+Translation: Toda's way of speaking, with that "I'm such a wine connoisseur" attitude, is completely obnoxious.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">当代随一の知性人である彼にしてからが、恋愛にたぶらかされている。</span>===
+Translation: Even he, the foremost intellectual of our time, is being fooled by love.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">社員一同の努力のかいがあって一時低調だった会社も上向きになった。</span>===
+Translation: Thanks to the efforts of all employees, the company, which was once in a slump, has turned around.
+
+===sentence: クラシック音楽を聞く時、私は旋律が美しいか否かよりその音楽が生命を感じさせるか否かに注意を払う。===
+Translation: When I listen to classical music, I pay more attention to whether the music makes me feel life than to whether the melody is beautiful.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">イチローが、84年間続いたジョージ・シスラーの最多安打記録を破るとは想像だにしなかった。</span>===
+Translation: I never even imagined that Ichiro would break George Sisler's record for most hits, which had stood for 84 years.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">ただ一人の肉親に死なれた。</span>===
+Translation: I had my only blood relative die on me.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">電話や電子メールを利用した詐欺は巧妙化する一方だ。</span>===
+Translation: Fraud using phone calls and emails is becoming increasingly sophisticated.

@@ -1,0 +1,59 @@
+===sentence: 玄関に車を着けます。===
+Translation: I will park the car at the entrance.
+
+===sentence: この生地は滑らかな手触りが特長です。===
+Translation: This fabric is characterized by its smooth texture.
+
+===sentence: 秘密を漏らしたのは彼です。===
+Translation: It was him who leaked the secret.
+
+===sentence: 今日は私が掃除の当番です。===
+Translation: Today I am on cleaning duty.
+
+===sentence: 彼はたまに料理をします。===
+Translation: He occasionally cooks.
+
+===sentence: 彼女は人前に出ると緊張します。===
+Translation: She gets nervous when she appears in public.
+
+===sentence: 彼女は内心どきどきしていましたよ。===
+Translation: She was feeling nervous inside, you know.
+
+===sentence: 彼は病気で弱っているんだ。===
+Translation: He is weak from illness.
+
+===sentence: 私の田舎はのどかな所です。===
+Translation: My hometown is a peaceful place.
+
+===sentence: 5月は田植えの季節です。===
+Translation: May is the season for rice planting.
+
+===sentence: この村の人たちは長生きです。===
+Translation: The people in this village live long lives.
+
+===sentence: 彼は欲望が強い人です。===
+Translation: He is a person with strong desires.
+
+===sentence: 友人が慰めてくれました。===
+Translation: A friend comforted me.
+
+===sentence: それは彼女が作り上げた話です。===
+Translation: That is a story she made up.
+
+===sentence: 彼は並みの人間ではありません。===
+Translation: He is not an ordinary person.
+
+===sentence: 今日も遊園地は大変な人出だったよ。===
+Translation: The amusement park was very crowded again today.
+
+===sentence: 彼女は振り向いて俺に微笑んだんだ。===
+Translation: She turned around and smiled at me.
+
+===sentence: 彼は世の中の偏見と戦ったんだ。===
+Translation: He fought against the prejudices of the world.
+
+===sentence: この店は8時に閉店します。===
+Translation: This store closes at 8 o'clock.
+
+===sentence: この曲は単調でつまらないな。===
+Translation: This song is monotonous and boring.

@@ -1,0 +1,59 @@
+===sentence: 彼は来年定年を迎える。
+Translation: He will reach retirement age next year.
+
+===sentence: 犯人は警察に抵抗したの。
+Translation: The culprit resisted the police.
+
+===sentence: 朝は家族全員が揃って食事します。
+Translation: The whole family eats together in the morning.
+
+===sentence: 姉は福祉の勉強をしています。
+Translation: My older sister is studying social welfare.
+
+===sentence: 明日は高校の入試です。
+Translation: Tomorrow is the high school entrance exam.
+
+===sentence: 今日は歴史的な日です。
+Translation: Today is a historic day.
+
+===sentence: 年末のセールはいつも込んでいるね。
+Translation: The year-end sales are always crowded, aren't they?
+
+===sentence: 車を塀に寄せたよ。
+Translation: I pulled the car up against the wall.
+
+===sentence: ここがいちばん面白い場面です。
+Translation: This is the most interesting scene.
+
+===sentence: 漢字は中国から伝わった。
+Translation: Kanji were transmitted from China.
+
+===sentence: 彼は動作が機敏です。
+Translation: He is quick in his movements.
+
+===sentence: 今日は流通の仕組みを勉強しましょう。
+Translation: Let's study the distribution system today.
+
+===sentence: 私と彼は同じ年代です。
+Translation: He and I are the same age.
+
+===sentence: 作業を始める態勢は整っています。
+Translation: The setup to begin the work is ready.
+
+===sentence: 皆で暖かく見守りましょう。
+Translation: Let's all watch over them warmly.
+
+===sentence: 全員の意見を総合してみましょう。
+Translation: Let's synthesize everyone's opinions.
+
+===sentence: 夜は10時までに寝るのが望ましいの。
+Translation: It is desirable to go to bed by 10 p.m.
+
+===sentence: あの都市はオリンピックの有力な候補地です。
+Translation: That city is a strong candidate for the Olympics.
+
+===sentence: 試験で不正が見つかったよ。
+Translation: Cheating was discovered on the exam.
+
+===sentence: 彼は長年の友人です。
+Translation: He is a longtime friend.

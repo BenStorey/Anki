@@ -1,0 +1,59 @@
+===sentence: 私は窓際の席をお願いしました
+Translation: I requested a window seat.
+
+===sentence: あの選手はばねのある体をしている
+Translation: That athlete has a springy body.
+
+===sentence: 関東一円に雪が降った
+Translation: Snow fell across the entire Kanto region.
+
+===sentence: 丸みのある車体がその車の特徴だ
+Translation: The rounded body is a characteristic of that car.
+
+===sentence: 彼は彼女と別れて強い虚無感を感じた
+Translation: He felt a strong sense of emptiness after parting with her.
+
+===sentence: 彼は通俗的な作家と言われている
+Translation: He is said to be a popular writer.
+
+===sentence: 彼女は未来を予知できるそうです
+Translation: I hear she can predict the future.
+
+===sentence: 彼はその出来事を克明に記録した
+Translation: He recorded that event in detail.
+
+===sentence: その子はお化けを見たと言っている
+Translation: That child says they saw a ghost.
+
+===sentence: ここは昔から続く漁村です
+Translation: This is a fishing village that has continued since ancient times.
+
+===sentence: その本の表紙は色が褪せています
+Translation: The cover of that book has faded in color.
+
+===sentence: その写真には空飛ぶ円盤が写っている
+Translation: That photo shows a flying saucer.
+
+===sentence: 彼は仕事に貪欲だ
+Translation: He is greedy for work.
+
+===sentence: うんと頑張ろう
+Translation: Let's do our very best.
+
+===sentence: 彼女は浜辺に佇んだ
+Translation: She stood still on the beach.
+
+===sentence: 私は昼下がりの散歩が好きです
+Translation: I like taking walks in the early afternoon.
+
+===sentence: 引越しの目処がついた
+Translation: I have a plan for moving.
+
+===sentence: 彼女の話には脈絡がない
+Translation: Her story lacks coherence.
+
+===sentence: 今日は立て続けに３本もDVDを見た
+Translation: Today I watched three DVDs in a row.
+
+===sentence: 彼女は大学までずっと優等生でした
+Translation: She was an honors student all the way through university.

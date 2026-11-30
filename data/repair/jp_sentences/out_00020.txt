@@ -1,0 +1,59 @@
+===sentence: 年のわりにはトムはよくやった。===
+Translation: Tom did well for his age.
+
+===sentence: 彼は経験がない割には良くやっている。===
+Translation: He is doing well considering he has no experience.
+
+===sentence: 日本に長く住んでいるわりに日本のことを知らない===
+Translation: For someone who has lived in Japan for a long time, he doesn't know much about Japan.
+
+===sentence: 一緒に勉強しようではないか。===
+Translation: Why don't we study together?
+
+===sentence: この論議はやめようではないか。===
+Translation: Why don't we stop this argument?
+
+===sentence: あの男は裏切りもしかねない。===
+Translation: That man might even betray you.
+
+===sentence: その少年は盗みをしかねない。===
+Translation: That boy is liable to steal.
+
+===sentence: あの男はどんなばかなことでもやりかねない。===
+Translation: That man could do any stupid thing.
+
+===sentence: こんな高価な贈り物、頂きかねます。===
+Translation: I cannot accept such an expensive gift.
+
+===sentence: この花はなんときれいなことか。===
+Translation: How beautiful this flower is!
+
+===sentence: 何度注意したことか。===
+Translation: How many times have I warned you?
+
+===sentence: 風邪気味なら、早く寝ることだ===
+Translation: If you feel like you're catching a cold, you should go to bed early.
+
+===sentence: 上手になるために、繰り返して練習をすることだ。===
+Translation: To become good, you should practice repeatedly.
+
+===sentence: 彼の招待は受けざるをえない。===
+Translation: I cannot help but accept his invitation.
+
+===sentence: 私はそう考えざるをえない。===
+Translation: I cannot help but think so.
+
+===sentence: ものの　＝　Although===
+Translation: ものの = Although
+
+===sentence: 割に　＝　Concerning that/for===
+Translation: 割に = Considering that/for
+
+===sentence: 次第だ　＝　わけだ===
+Translation: 次第だ = That is why
+
+===sentence: その点はまちがいっこない。===
+Translation: There's no way that point is wrong.
+
+===sentence: いくら好きだって、一度にバナナを２０本も食べられっこない。===
+Translation: No matter how much you like them, there's no way you can eat 20 bananas at once.

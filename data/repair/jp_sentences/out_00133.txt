@@ -1,0 +1,59 @@
+===sentence: 彼は貪るように水を飲んだ===
+Translation: He drank water greedily.
+
+===sentence: 彼は仕事が乱雑です===
+Translation: His work is messy.
+
+===sentence: 娘がよちよち歩きを始めた===
+Translation: My daughter started toddling.
+
+===sentence: 日本語は他の言語と比べると抑揚がない===
+Translation: Japanese has less intonation compared to other languages.
+
+===sentence: 人を侮蔑する態度はよくありません===
+Translation: A contemptuous attitude toward others is not good.
+
+===sentence: 話し合いの時間を割いてくれてありがとう===
+Translation: Thank you for making time for the discussion.
+
+===sentence: ここに土足で入らないでください===
+Translation: Please do not enter here with shoes on.
+
+===sentence: 父は横文字が苦手だ===
+Translation: My father is not good with Western letters.
+
+===sentence: ネクタイにスニーカーではちぐはぐだ===
+Translation: A tie with sneakers is mismatched.
+
+===sentence: 彼は国を平和に治めました===
+Translation: He governed the country peacefully.
+
+===sentence: 彼は毒薬を飲まされた===
+Translation: He was made to drink poison.
+
+===sentence: その患者は危篤状態だった===
+Translation: That patient was in critical condition.
+
+===sentence: シャツがズボンから食み出していますよ===
+Translation: Your shirt is sticking out from your pants.
+
+===sentence: 彼は夜更けに一人で散歩に出た===
+Translation: He went out for a walk alone late at night.
+
+===sentence: 彼はいつも尤もらしい話をする===
+Translation: He always tells plausible-sounding stories.
+
+===sentence: 彼は本当に無欲です===
+Translation: He is truly without greed.
+
+===sentence: 彼女は親類の家に間借りしています===
+Translation: She is renting a room at a relative's house.
+
+===sentence: この漢字の筆順は分かりますか？===
+Translation: Do you know the stroke order of this kanji?
+
+===sentence: 彼は他の走者を大きく引き離した===
+Translation: He left the other runners far behind.
+
+===sentence: 足が線から食み出しています===
+Translation: Your foot is sticking out from the line.

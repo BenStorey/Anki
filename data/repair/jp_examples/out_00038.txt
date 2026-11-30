@@ -1,0 +1,159 @@
+===word: もうこうなりゃ破れかぶれだ===
+Example1: もうこうなりゃ破れかぶれだ、思い切って全部話してしまおう。
+Example1_EN: At this point, I'm desperate, so I'll just go ahead and tell everything.
+Example2: 彼はもうこうなりゃ破れかぶれだと、最後の賭けに出た。
+Example2_EN: He was at the point of desperation and took a final gamble.
+Example3: もうこうなりゃ破れかぶれだ、何もかも失う覚悟でやるしかない。
+Example3_EN: Now that I'm at the end of my rope, I have no choice but to act with the resolve to lose everything.
+
+===word: かりそめのことだ===
+Example1: そんなことはかりそめのことだ、本題に戻りましょう。
+Example1_EN: That's just a trivial matter; let's get back to the main topic.
+Example2: 彼の怒りはかりそめのことだ、すぐに収まるでしょう。
+Example2_EN: His anger is only temporary; it will subside soon.
+Example3: 人生はかりそめのことだと悟った時、彼は大きく変わった。
+Example3_EN: When he realized that life is fleeting, he changed dramatically.
+
+===word: べらぼうに寒い===
+Example1: 今日はべらぼうに寒いので、厚手のコートを着て出かけました。
+Example1_EN: It's ridiculously cold today, so I went out wearing a thick coat.
+Example2: この冬はべらぼうに寒くて、水道管が凍ってしまいました。
+Example2_EN: This winter was absurdly cold, and the water pipes froze.
+Example3: べらぼうに寒い夜は、暖かい鍋料理が一番です。
+Example3_EN: On a terribly cold night, a hot pot dish is the best.
+
+===word: 適時===
+Example1: 適時、休憩を取ることが仕事の効率を上げます。
+Example1_EN: Taking breaks at appropriate times improves work efficiency.
+Example2: この薬は適時に服用しないと効果が半減します。
+Example2_EN: If you don't take this medicine at the right time, its effect will be halved.
+Example3: 適時な情報提供がプロジェクト成功の鍵です。
+Example3_EN: Providing information in a timely manner is the key to the project's success.
+
+===word: 隆起===
+Example1: 地震によって地面が隆起し、新しい地形ができました。
+Example1_EN: The ground rose due to the earthquake, creating a new landform.
+Example2: この地域は地殻の隆起が続いており、海岸線が変化しています。
+Example2_EN: In this area, crustal uplift continues, changing the coastline.
+Example3: 手術後、傷口が少し隆起していますが、問題ありません。
+Example3_EN: After the surgery, the wound is slightly raised, but it's not a problem.
+
+===word: 恩着せがましい===
+Example1: 彼の恩着せがましい態度には、いつも嫌な気持ちになります。
+Example1_EN: His condescending, favor-flaunting attitude always makes me uncomfortable.
+Example2: 恩着せがましい言い方をする人は、周りから敬遠されます。
+Example2_EN: People who speak in a way that makes their favors obvious are avoided by others.
+Example3: 助けたことを恩着せがましく言うのは、やめたほうがいいですよ。
+Example3_EN: You'd better stop talking about your help in a way that sounds like you're expecting gratitude.
+
+===word: 丘陵地帯===
+Example1: この丘陵地帯は、ぶどうの栽培に適した気候です。
+Example1_EN: This hilly region has a climate suitable for growing grapes.
+Example2: 丘陵地帯を散歩すると、美しい景色を楽しめます。
+Example2_EN: Taking a walk in the hilly area allows you to enjoy beautiful scenery.
+Example3: その町は丘陵地帯にあり、坂道が多いのが特徴です。
+Example3_EN: That town is located in a hilly area and is characterized by many slopes.
+
+===word: ヘドロ===
+Example1: 川底に溜まったヘドロを定期的に除去する必要があります。
+Example1_EN: It is necessary to regularly remove the sludge that has accumulated at the bottom of the river.
+Example2: 工場の排水が原因で、湖にヘドロが堆積しています。
+Example2_EN: Due to factory wastewater, sludge is accumulating in the lake.
+Example3: ヘドロの臭いが強くて、近くを通るのも嫌になります。
+Example3_EN: The smell of the sludge is so strong that I hate even passing nearby.
+
+===word: 回転儀===
+Example1: 回転儀は、宇宙船の姿勢制御に使われる重要な装置です。
+Example1_EN: A gyroscope is an important device used for attitude control in spacecraft.
+Example2: 実験で回転儀の動きを観察し、その原理を学びました。
+Example2_EN: In the experiment, we observed the movement of the gyroscope and learned its principle.
+Example3: この回転儀は精密に作られており、誤差がほとんどありません。
+Example3_EN: This gyroscope is made with precision and has almost no error.
+
+===word: ツンケン===
+Example1: 彼女はいつもツンケンしていて、話しかけにくいです。
+Example1_EN: She is always standoffish and hard to talk to.
+Example2: あの店員はツンケンした態度で、感じが悪かったです。
+Example2_EN: That store clerk had a curt attitude, and it left a bad impression.
+Example3: 彼はツンケンしているように見えますが、実は優しい人です。
+Example3_EN: He seems aloof, but he's actually a kind person.
+
+===word: 架台===
+Example1: この機械を安定させるために、頑丈な架台を設置しました。
+Example1_EN: We installed a sturdy stand to stabilize this machine.
+Example2: 架台の高さを調整して、作業しやすい位置にしました。
+Example2_EN: We adjusted the height of the stand to a position that makes work easier.
+Example3: 実験器具は専用の架台に固定してください。
+Example3_EN: Please secure the experimental equipment on the dedicated stand.
+
+===word: 後ろ手===
+Example1: 彼は後ろ手にドアを閉めて、静かに部屋を出ました。
+Example1_EN: He closed the door behind him with his hand and quietly left the room.
+Example2: 犯人たちは後ろ手に縛られて、警察に連行されました。
+Example2_EN: The criminals were tied with their hands behind their backs and taken away by the police.
+Example3: 後ろ手に組んで歩くのは、姿勢が悪くなりますよ。
+Example3_EN: Walking with your hands clasped behind your back will give you bad posture.
+
+===word: 毛頭ない===
+Example1: そんなつもりは毛頭ありません、誤解です。
+Example1_EN: I have no such intention at all; it's a misunderstanding.
+Example2: 彼に悪意は毛頭ないと、私は確信しています。
+Example2_EN: I am convinced that he has no malice whatsoever.
+Example3: 成功する自信は毛頭なかったが、挑戦してみました。
+Example3_EN: I had no confidence at all that I would succeed, but I gave it a try.
+
+===word: 元も子もない===
+Example1: そんな無理な計画を実行すれば、元も子もなくなりますよ。
+Example1_EN: If you carry out such an unreasonable plan, you'll lose everything.
+Example2: 彼は投資に失敗して、元も子もなくしてしまいました。
+Example2_EN: He failed in his investment and lost everything, capital and all.
+Example3: 欲張りすぎると、結局元も子もなくなることが多いです。
+Example3_EN: If you get too greedy, you often end up losing everything in the end.
+
+===word: 照覧===
+Example1: 神仏の照覧あれと祈りながら、彼は決断しました。
+Example1_EN: He made his decision while praying for the witness of the gods and buddhas.
+Example2: この作品は、多くの人の照覧に供するために展示されます。
+Example2_EN: This work will be exhibited for the inspection of many people.
+Example3: 天の照覧を信じて、正しい行いを続けましょう。
+Example3_EN: Let us continue to do what is right, trusting in the witness of heaven.
+
+===word: 泊地===
+Example1: 船は安全な泊地に停泊して、嵐が過ぎるのを待ちました。
+Example1_EN: The ship anchored in a safe roadstead and waited for the storm to pass.
+Example2: この湾は天然の良港で、多くの船が泊地として利用します。
+Example2_EN: This bay is a natural good harbor, and many ships use it as an anchorage.
+Example3: 泊地の水深を確認してから、錨を下ろしてください。
+Example3_EN: Please check the depth of the anchorage before dropping anchor.
+
+===word: 造作もなく===
+Example1: 彼はその難しい問題を造作もなく解いてしまいました。
+Example1_EN: He solved that difficult problem with ease.
+Example2: 彼女は造作もなく新しい言語を習得して、皆を驚かせました。
+Example2_EN: She mastered a new language effortlessly, amazing everyone.
+Example3: この料理は造作もなく作れるので、初心者にもおすすめです。
+Example3_EN: This dish can be made without any trouble, so it's recommended for beginners too.
+
+===word: 敗色濃厚===
+Example1: 試合は終盤に入り、我がチームは敗色濃厚です。
+Example1_EN: The game has entered the final stage, and our team's defeat seems certain.
+Example2: 敗色濃厚な状況でも、彼は最後まで諦めませんでした。
+Example2_EN: Even in a situation where defeat was imminent, he never gave up until the end.
+Example3: 選挙戦は敗色濃厚だが、投票日まで全力を尽くします。
+Example3_EN: The election campaign looks like a sure loss, but I will do my best until election day.
+
+===word: とっちめる===
+Example1: 先生は遅刻した生徒を厳しくとっちめました。
+Example1_EN: The teacher severely scolded the student who was late.
+Example2: 父は私の嘘を見抜いて、こっぴどくとっちめました。
+Example2_EN: My father saw through my lie and gave me a thorough dressing-down.
+Example3: あの悪質な業者は、警察にとっちめられるべきです。
+Example3_EN: That malicious contractor should be severely dealt with by the police.
+
+===word: 鎖骨===
+Example1: 転んで鎖骨を骨折してしまい、手術が必要になりました。
+Example1_EN: I fell and broke my collarbone, so I needed surgery.
+Example2: 鎖骨のあたりに痛みを感じたら、早めに医者に診てもらいましょう。
+Example2_EN: If you feel pain around your collarbone, see a doctor early.
+Example3: 彼女は鎖骨のラインが美しく、そのドレスがよく似合っていました。
+Example3_EN: She had a beautiful collarbone line, and that dress suited her well.

@@ -1,0 +1,159 @@
+===word:ここにうつぶせになってください===
+Example1: ここにうつぶせになってください。マッサージを始めます。
+Example1_EN: Please lie face down here. I will begin the massage.
+Example2: 診察の時は、ここにうつぶせになってくださいと医者が言いました。
+Example2_EN: The doctor said to please lie face down here during the examination.
+Example3: ここにうつぶせになってください。背中の治療をします。
+Example3_EN: Please lie face down here. I will treat your back.
+
+===word:間借り===
+Example1: 私は学生の頃、古い家の一部を間借りしていました。
+Example1_EN: I rented a room in an old house when I was a student.
+Example2: 彼女は都会で安い部屋を間借りして生活しています。
+Example2_EN: She lives by renting a cheap room in the city.
+Example3: 間借り先の大家さんはとても親切な方でした。
+Example3_EN: The landlord at the place where I rented a room was a very kind person.
+
+===word:お体をいたわってください===
+Example1: お体をいたわってください。無理をなさらないで。
+Example1_EN: Please take care of yourself. Don't overdo it.
+Example2: 病気の後は、しっかりお体をいたわってください。
+Example2_EN: After being ill, please take good care of your body.
+Example3: 先生はいつも患者さんに「お体をいたわってください」と言います。
+Example3_EN: The doctor always tells patients, "Please take care of yourselves."
+
+===word:水入らず===
+Example1: 今日は家族水入らずでゆっくり過ごしたいと思います。
+Example1_EN: Today I want to spend a relaxing time with just my family.
+Example2: 水入らずの時間を大切にしています。
+Example2_EN: I treasure time spent alone with close ones.
+Example3: 友達水入らずで旅行するのが楽しみです。
+Example3_EN: I look forward to traveling with just my friends.
+
+===word:夫婦水入らずで旅行に行った===
+Example1: 先週、夫婦水入らずで旅行に行ったので、とてもリフレッシュできました。
+Example1_EN: Last week, we went on a trip just the two of us, and it was very refreshing.
+Example2: 結婚記念日に夫婦水入らずで旅行に行ったそうです。
+Example2_EN: I heard they went on a trip just the two of them for their wedding anniversary.
+Example3: 久しぶりに夫婦水入らずで旅行に行ったら、仲が良くなりました。
+Example3_EN: When we went on a trip just the two of us for the first time in a while, our relationship improved.
+
+===word:よそ行き===
+Example1: 彼女はよそ行きの服を着て、パーティーに出かけました。
+Example1_EN: She dressed in her best clothes and went out to the party.
+Example2: このスーツはよそ行き用なので、普段は着ません。
+Example2_EN: This suit is for formal occasions, so I don't wear it normally.
+Example3: よそ行きの態度で接するのは疲れます。
+Example3_EN: It's tiring to act in a formal manner.
+
+===word:警察は川を浚って遺体を捜している===
+Example1: 警察は川を浚って遺体を捜しているそうです。大変な作業ですね。
+Example1_EN: I hear the police are dredging the river to search for the body. It's a difficult task.
+Example2: 事故の後、警察は川を浚って遺体を捜しているとニュースで見ました。
+Example2_EN: I saw on the news that after the accident, the police were dredging the river to search for the body.
+Example3: 警察は川を浚って遺体を捜しているが、まだ見つかっていません。
+Example3_EN: The police are dredging the river to search for the body, but it hasn't been found yet.
+
+===word:仲買===
+Example1: 彼は魚の仲買として市場で働いています。
+Example1_EN: He works in the market as a fish broker.
+Example2: 仲買人は生産者と消費者の間を取り持ちます。
+Example2_EN: A broker mediates between producers and consumers.
+Example3: 不動産の仲買をするには資格が必要です。
+Example3_EN: A license is required to work as a real estate broker.
+
+===word:姉は彼ができて浮かれています===
+Example1: 姉は彼ができて浮かれています。毎日楽しそうです。
+Example1_EN: My sister is elated because she got a boyfriend. She seems happy every day.
+Example2: 姉は彼ができて浮かれていますが、周りは少し心配しています。
+Example2_EN: My sister is giddy with excitement over her new boyfriend, but those around her are a bit worried.
+Example3: 姉は彼ができて浮かれています。でも、長続きするといいですね。
+Example3_EN: My sister is thrilled about her boyfriend. I hope it lasts.
+
+===word:彼は新しい車を友達に見せびらかした===
+Example1: 彼は新しい車を友達に見せびらかして、自慢していました。
+Example1_EN: He showed off his new car to his friends and bragged about it.
+Example2: 彼は新しい車を友達に見せびらかしたが、あまり良い印象を与えませんでした。
+Example2_EN: He flaunted his new car to his friends, but it didn't leave a good impression.
+Example3: 彼は新しい車を友達に見せびらかすのが好きなようです。
+Example3_EN: He seems to like showing off his new car to his friends.
+
+===word:卸す===
+Example1: この商品は小売店に卸す前に、倉庫で保管します。
+Example1_EN: We store this product in the warehouse before wholesaling it to retailers.
+Example2: 新鮮な野菜を市場に卸す仕事をしています。
+Example2_EN: I work in wholesaling fresh vegetables to the market.
+Example3: メーカーから直接卸してもらうと安くなります。
+Example3_EN: It becomes cheaper if you get it wholesaled directly from the manufacturer.
+
+===word:願わくは来週中には帰りたい===
+Example1: 願わくは来週中には帰りたいですが、仕事次第です。
+Example1_EN: I hope to return by next week, but it depends on work.
+Example2: 願わくは来週中には帰りたいと上司に伝えました。
+Example2_EN: I told my boss that I wish to return by next week.
+Example3: 願わくは来週中には帰りたいものです。天気が良ければいいのですが。
+Example3_EN: I hope to be back by next week. I just hope the weather is good.
+
+===word:彼は驚いてぽかんとしている===
+Example1: 彼は驚いてぽかんとしていて、何も言えませんでした。
+Example1_EN: He was so surprised that he stood dumbfounded and couldn't say anything.
+Example2: 突然の知らせに、彼は驚いてぽかんとしていました。
+Example2_EN: He was stunned and gaping at the sudden news.
+Example3: 彼は驚いてぽかんとしている様子が、少し面白かったです。
+Example3_EN: It was a bit amusing to see him looking so stunned.
+
+===word:ネクタイが捻じれています===
+Example1: ネクタイが捻じれていますよ。直しましょうか。
+Example1_EN: Your tie is twisted. Shall I fix it?
+Example2: 会議の前に、ネクタイが捻じれていないか確認してください。
+Example2_EN: Please check that your tie isn't twisted before the meeting.
+Example3: ネクタイが捻じれていると、だらしなく見えます。
+Example3_EN: If your tie is twisted, it looks sloppy.
+
+===word:彼は何も知らないと惚けた===
+Example1: 彼は何も知らないと惚けたふりをしていましたが、本当は知っていました。
+Example1_EN: He pretended to be ignorant, saying he knew nothing, but he actually knew.
+Example2: 彼は何も知らないと惚けたので、みんなを困らせました。
+Example2_EN: He played dumb and said he knew nothing, which troubled everyone.
+Example3: 彼は何も知らないと惚けるのが上手いです。
+Example3_EN: He is good at feigning ignorance.
+
+===word:試合に負けて彼はグランドに跪いた===
+Example1: 試合に負けて彼はグランドに跪き、悔しさを噛みしめていました。
+Example1_EN: After losing the match, he knelt on the field, feeling the bitterness of defeat.
+Example2: 試合に負けて彼はグランドに跪いた姿が、観客の心を打ちました。
+Example2_EN: The sight of him kneeling on the field after losing the match moved the audience.
+Example3: 試合に負けて彼はグランドに跪き、涙を流しました。
+Example3_EN: He lost the match, knelt on the field, and wept.
+
+===word:どうか思いとどまってください===
+Example1: 危険ですから、どうか思いとどまってください。
+Example1_EN: It's dangerous, so please reconsider and stop.
+Example2: 彼女は「どうか思いとどまってください」と涙ながらに訴えました。
+Example2_EN: She pleaded tearfully, "Please, I beg you to reconsider."
+Example3: どうか思いとどまってください。後悔するかもしれません。
+Example3_EN: Please think twice. You might regret it.
+
+===word:祖父は少しだけぼけている===
+Example1: 祖父は少しだけぼけていますが、会話はしっかりできます。
+Example1_EN: My grandfather is a bit senile, but he can still converse well.
+Example2: 祖父は少しだけぼけているので、たまに変なことを言います。
+Example2_EN: My grandfather is a little senile, so he sometimes says strange things.
+Example3: 祖父は少しだけぼけていますが、家族のことは覚えています。
+Example3_EN: My grandfather is slightly senile, but he remembers his family.
+
+===word:彼は先生に歯向かった===
+Example1: 彼は先生に歯向かったので、クラス中が驚きました。
+Example1_EN: He talked back to the teacher, and the whole class was surprised.
+Example2: 彼は先生に歯向かって、厳しく叱られました。
+Example2_EN: He defied the teacher and was severely scolded.
+Example3: 彼は先生に歯向かうような生徒ではありません。
+Example3_EN: He is not the kind of student who would talk back to the teacher.
+
+===word:赤いバラが萎れてしまった===
+Example1: 赤いバラが萎れてしまったので、新しい花を買いました。
+Example1_EN: The red roses wilted, so I bought new flowers.
+Example2: 水をあげなかったら、赤いバラが萎れてしまいました。
+Example2_EN: The red roses wilted because I didn't water them.
+Example3: 赤いバラが萎れてしまったのは、暑さのせいかもしれません。
+Example3_EN: The red roses might have wilted due to the heat.

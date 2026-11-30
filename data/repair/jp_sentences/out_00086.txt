@@ -1,0 +1,59 @@
+===sentence: 公衆の便宜は尊重されねばならない。===
+Translation: Public convenience must be respected.
+
+===sentence: このギターは音色があっている。===
+Translation: This guitar has a good tone.
+
+===sentence: ピアノは調子が狂っていて、ひどい音色だった。===
+Translation: The piano was out of tune and had a terrible tone.
+
+===sentence: 彼は戦災孤児をひきとって養女として育てています。===
+Translation: He took in a war orphan and is raising her as his adopted daughter.
+
+===sentence: リトマス紙で溶液の液性（酸性、中性、塩基性）を調べるときは、リトマス紙をすべて溶液に浸すのではなく、紙の先端の部分だけを浸します===
+Translation: When testing the acidity (acidic, neutral, basic) of a solution with litmus paper, you do not immerse the entire litmus paper in the solution, but only dip the tip of the paper.
+
+===sentence: 彼女は華奢な体格だ。===
+Translation: She has a slender build.
+
+===sentence: このライオンはよく飼い馴らされている。===
+Translation: This lion is well tamed.
+
+===sentence: <div>この上着を何か少し派手な物と組み合わせられませんか。</div>===
+Translation: Can't you combine this jacket with something a bit flashy?
+
+===sentence: 戦場に赴くカメラマンが不発弾の危険性を知らないのは不思議だ、新聞社は教育を怠ってる。===
+Translation: It's strange that a photographer heading to the battlefield doesn't know the danger of unexploded ordnance; the newspaper company is neglecting education.
+
+===sentence: 彼女は疲れて死にそうだと不服をいいながら長椅子に身を投げた。===
+Translation: She threw herself onto the couch, complaining that she was dead tired.
+
+===sentence: 被告は判決に不服でためらわずに控訴した。===
+Translation: The defendant, dissatisfied with the verdict, appealed without hesitation.
+
+===sentence: 彼はその決定に不服を唱えた。===
+Translation: He objected to that decision.
+
+===sentence: 彼は不服そうに口をとがらせた。===
+Translation: He pouted in dissatisfaction.
+
+===sentence: この油田はかつては現在の何十倍もの石油を産出したものだ。===
+Translation: This oil field once produced dozens of times more oil than it does now.
+
+===sentence: この農園は我々の必要を満たすだけの果実を産出する。===
+Translation: This farm produces enough fruit to meet our needs.
+
+===sentence: 原油は精製されて多くの製品を産出する。===
+Translation: Crude oil is refined to produce many products.
+
+===sentence: その油井はたくさんの原油を産出する。===
+Translation: That oil well produces a lot of crude oil.
+
+===sentence: 免許証の有効期間が切れてしまった場合は次の方法で新たな免許証の交付を受けることができる。===
+Translation: If your license has expired, you can receive a new license by the following method.
+
+===sentence: 読書するには趣旨をくみ取ることが必要だ。===
+Translation: When reading, it is necessary to grasp the main point.
+
+===sentence: 彼は自分の生死をかけて、おぼれかけた少年を救った。===
+Translation: He risked his life to save a boy who was drowning.

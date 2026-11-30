@@ -1,0 +1,167 @@
+===word:うっかり===
+Example1: うっかりして、電車に傘を置き忘れてしまいました。
+Example1_EN: I absentmindedly left my umbrella on the train.
+Example2: うっかり彼女の名前を間違えて呼んでしまいました。
+Example2_EN: I accidentally called her by the wrong name.
+Example3: うっかりパスワードを他人に教えないように気をつけてください。
+Example3_EN: Please be careful not to carelessly tell your password to others.
+
+===word:梅===
+Example1: 春になると、梅の花が美しく咲きます。
+Example1_EN: In spring, plum blossoms bloom beautifully.
+Example2: 梅酒は梅の実を漬けて作るお酒です。
+Example2_EN: Umeshu is a liquor made by steeping plum fruits.
+Example3: 梅干しはご飯のお供にぴったりです。
+Example3_EN: Pickled plums are perfect as a side dish for rice.
+
+===word:公害===
+Example1: 工場の排気ガスが公害の原因になることがあります。
+Example1_EN: Factory exhaust fumes can sometimes cause pollution.
+Example2: 公害問題を解決するために、新しい法律が作られました。
+Example2_EN: A new law was enacted to solve the pollution problem.
+Example3: この地域では、公害によって健康被害が出ています。
+Example3_EN: In this area, health damage has occurred due to pollution.
+
+===word:自覚（する）===
+Example1: 自分の間違いを自覚したので、素直に謝りました。
+Example1_EN: I realized my mistake, so I apologized sincerely.
+Example2: 彼は自分の責任を自覚していないようです。
+Example2_EN: He doesn't seem to be aware of his own responsibility.
+Example3: 健康の大切さを自覚して、運動を始めました。
+Example3_EN: I became aware of the importance of health and started exercising.
+
+===word:首府===
+Example1: 日本の首府は東京です。
+Example1_EN: The capital of Japan is Tokyo.
+Example2: その国の首府には多くの観光客が訪れます。
+Example2_EN: Many tourists visit the capital of that country.
+Example3: 首府には政府の重要な機関が集まっています。
+Example3_EN: Important government institutions are concentrated in the capital.
+
+===word:唱える===
+Example1: 彼は新しい理論を唱えて、多くの学者の注目を集めました。
+Example1_EN: He advocated a new theory and attracted the attention of many scholars.
+Example2: 平和を唱える活動家たちがデモを行いました。
+Example2_EN: Activists advocating for peace held a demonstration.
+Example3: 先生は「努力が大事だ」と常に唱えています。
+Example3_EN: The teacher always preaches that effort is important.
+
+===word:寒くなるから、ヒーターをつけておきました===
+Example1: 寒くなるから、ヒーターをつけておきました。
+Example1_EN: It's going to get cold, so I turned on the heater in advance.
+Example2: 寒くなるから、ヒーターをつけておきましたが、まだ効き目がありません。
+Example2_EN: I turned on the heater because it's going to get cold, but it hasn't taken effect yet.
+Example3: 寒くなるから、ヒーターをつけておきましたので、部屋が暖かいはずです。
+Example3_EN: I turned on the heater in advance because it's going to get cold, so the room should be warm.
+
+===word:ホテルを予約しておかなくちゃいけない===
+Example1: 旅行の前に、ホテルを予約しておかなくちゃいけません。
+Example1_EN: Before the trip, I have to make a hotel reservation in advance.
+Example2: 繁忙期はすぐに満室になるので、ホテルを予約しておかなくちゃいけないです。
+Example2_EN: During peak season, rooms fill up quickly, so I have to book a hotel in advance.
+Example3: ホテルを予約しておかなくちゃいけないと思って、今電話しています。
+Example3_EN: I'm calling now because I think I need to reserve a hotel in advance.
+
+===word:やっぱり、王女様か===
+Example1: やっぱり、王女様かと思いましたが、違いました。
+Example1_EN: I thought it was the princess after all, but it wasn't.
+Example2: やっぱり、王女様か。美しい方ですね。
+Example2_EN: So it is the princess after all. She is beautiful, isn't she?
+Example3: やっぱり、王女様かと確信しました。
+Example3_EN: I was convinced that it was indeed the princess.
+
+===word:Grammar : ばかりに is exactly the same as せいで, but stronger feelings===
+Example1: 彼はお金がないばかりに、旅行に行けませんでした。
+Example1_EN: Just because he had no money, he couldn't go on the trip (with stronger regret).
+Example2: 彼女は嘘をついたばかりに、友達を失ってしまいました。
+Example2_EN: Just because she told a lie, she ended up losing her friend (with stronger regret).
+Example3: 電車が遅れたばかりに、大事な会議に遅刻しました。
+Example3_EN: Just because the train was delayed, I was late for an important meeting (with stronger regret).
+
+===word:ということだ ー＞ そうだ===
+Example1: 天気予報によると、明日は雨が降るということです。
+Example1_EN: According to the weather forecast, it is said that it will rain tomorrow.
+Example2: 彼は来月結婚するということだそうです。
+Example2_EN: I heard that he is getting married next month.
+Example3: この店は来週閉店するということです。
+Example3_EN: It is said that this store will close next week.
+
+===word:まい ー＞  NOT===
+Example1: もう二度とあんな失敗はすまいと心に誓いました。
+Example1_EN: I vowed in my heart that I would never make such a mistake again.
+Example2: 彼はたぶん来まいと思います。
+Example2_EN: I think he probably won't come.
+Example3: そんなことはあるまいと信じています。
+Example3_EN: I believe that such a thing cannot happen.
+
+===word:〜ことだから===
+Example1: 真面目な彼のことだから、約束は必ず守るでしょう。
+Example1_EN: Being the serious person he is, he will surely keep his promise.
+Example2: 責任感の強い彼女のことだから、最後までやり遂げると思います。
+Example2_EN: Being a highly responsible person, I think she will see it through to the end.
+Example3: 几帳面なあの人のことだから、書類はきちんと整理してあるはずです。
+Example3_EN: Known for being meticulous, he should have the documents neatly organized.
+
+===word:I good translation I use is
+にかかわらず - Regardless of
+にもかかわらず - In spite of
+
+雨にもかかわらず出かけました。 Similar to なのに
+In spite of the rain, I went out.
+
+曜日にかかわらず入ることができます。 Similar to を問わず
+Regardless of which day it is, you can enter.===
+Example1: 雨にもかかわらず、彼は出かけました。
+Example1_EN: In spite of the rain, he went out.
+Example2: 曜日にかかわらず、このプールに入ることができます。
+Example2_EN: Regardless of the day of the week, you can enter this pool.
+Example3: 年齢にかかわらず、誰でもこのコンテストに参加できます。
+Example3_EN: Regardless of age, anyone can participate in this contest.
+
+===word:Ｖない + ではいられない===
+Example1: 彼の話を聞いて、笑わないではいられませんでした。
+Example1_EN: Hearing his story, I couldn't help but laugh.
+Example2: 困っている人を見ると、助けずにはいられません。
+Example2_EN: When I see someone in trouble, I can't help but help them.
+Example3: その映画は感動的で、泣かずにはいられませんでした。
+Example3_EN: The movie was so moving that I couldn't help but cry.
+
+===word:買い物せずにはいられない。===
+Example1: セールの時期になると、買い物せずにはいられません。
+Example1_EN: When the sale season comes, I can't help but go shopping.
+Example2: 新しい商品を見ると、つい買い物せずにはいられないんです。
+Example2_EN: When I see new products, I can't help but buy them.
+Example3: 彼女は買い物せずにはいられない性格で、いつも荷物がいっぱいです。
+Example3_EN: She has a personality that can't help but shop, so her bags are always full.
+
+===word:あなたにキスをしないでいられません。===
+Example1: あなたにキスをしないではいられません。
+Example1_EN: I can't help but kiss you.
+Example2: あなたにキスをしないではいられないほど、愛しています。
+Example2_EN: I love you so much that I can't help but kiss you.
+Example3: そんなに可愛い顔を見ると、あなたにキスをしないではいられません。
+Example3_EN: Seeing such a cute face, I can't help but kiss you.
+
+===word:傘を持っていない日に限って、雨が降る===
+Example1: 傘を持っていない日に限って、雨が降るものです。
+Example1_EN: It always rains on the days I don't have an umbrella.
+Example2: 傘を持っていない日に限って、急に大雨が降り出しました。
+Example2_EN: It suddenly started pouring rain, especially on the day I didn't have an umbrella.
+Example3: 傘を持っていない日に限って、雨に降られる経験は誰にでもあります。
+Example3_EN: Everyone has experienced getting caught in the rain precisely on the day they didn't bring an umbrella.
+
+===word:捕手===
+Example1: 彼は野球チームで捕手を務めています。
+Example1_EN: He serves as a catcher on the baseball team.
+Example2: 捕手は投手の球を受ける重要な役割です。
+Example2_EN: The catcher plays an important role in receiving the pitcher's throws.
+Example3: あの捕手は強肩で有名です。
+Example3_EN: That catcher is famous for his strong throwing arm.
+
+===word:実施===
+Example1: 新しい規則が来月から実施されます。
+Example1_EN: The new regulations will be implemented from next month.
+Example2: アンケート調査を実施しました。
+Example2_EN: We conducted a questionnaire survey.
+Example3: この計画の実施には、多くの予算が必要です。
+Example3_EN: Implementing this plan requires a large budget.

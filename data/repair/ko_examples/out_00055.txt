@@ -1,0 +1,219 @@
+===word: 쉽게===
+1. 이 문제는 쉽게 풀 수 있어요.
+   <japanese>この問題は簡単に解けますよ。</japanese>
+   <english>This problem can be solved easily.</english>
+2. 그는 쉽게 화를 내는 편이에요.
+   <japanese>彼はすぐに怒る方です。</japanese>
+   <english>He tends to get angry easily.</english>
+3. 약속을 쉽게 바꾸면 상대방이 혼란스러워요.
+   <japanese>約束を簡単に変えると相手が混乱します。</japanese>
+   <english>If you change promises easily, the other person gets confused.</english>
+
+===word: 정답===
+1. 시험에서 정답을 맞히는 게 중요해요.
+   <japanese>試験で正解を当てることが大切です。</japanese>
+   <english>Getting the correct answer on the test is important.</english>
+2. 이 문제의 정답은 무엇인가요?
+   <japanese>この問題の正解は何ですか？</japanese>
+   <english>What is the correct answer to this problem?</english>
+3. 정답을 알려면 먼저 문제를 잘 읽어 봐요.
+   <japanese>正解を知りたければ、まず問題をよく読んでみてください。</japanese>
+   <english>If you want to know the correct answer, first read the problem carefully.</english>
+
+===word: 여학생===
+1. 저 여학생은 반에서 성적이 가장 좋아요.
+   <japanese>あの女子学生はクラスで成績が一番良いです。</japanese>
+   <english>That female student has the best grades in the class.</english>
+2. 여학생들이 도서관에서 함께 공부하고 있어요.
+   <japanese>女子学生たちが図書館で一緒に勉強しています。</japanese>
+   <english>The female students are studying together in the library.</english>
+3. 우리 학교에는 여학생이 남학생보다 많아요.
+   <japanese>私たちの学校には女子学生が男子学生より多いです。</japanese>
+   <english>In our school, there are more female students than male students.</english>
+
+===word: 부끄럽다===
+1. 실수해서 무척 부끄러웠어요.
+   <japanese>ミスをしてとても恥ずかしかったです。</japanese>
+   <english>I was very ashamed because I made a mistake.</english>
+2. 사람들 앞에서 노래하는 게 부끄러워요.
+   <japanese>人の前で歌うのが恥ずかしいです。</japanese>
+   <english>I'm shy about singing in front of people.</english>
+3. 그 일을 아직도 생각하면 부끄러워요.
+   <japanese>そのことを今でも思うと恥ずかしいです。</japanese>
+   <english>I still feel ashamed when I think about that incident.</english>
+
+===word: 아래층===
+1. 아래층에서 시끄러운 소리가 들려요.
+   <japanese>下の階からうるさい音が聞こえます。</japanese>
+   <english>I can hear a loud noise from downstairs.</english>
+2. 아래층에 사는 분이 인사하러 왔어요.
+   <japanese>下の階に住んでいる方が挨拶に来ました。</japanese>
+   <english>The person who lives downstairs came to greet me.</english>
+3. 엘리베이터가 고장나서 아래층까지 걸어 내려갔어요.
+   <japanese>エレベーターが故障して下の階まで歩いて降りました。</japanese>
+   <english>The elevator broke down, so I walked down to the downstairs floor.</english>
+
+===word: 따로===
+1. 이 서류는 따로 보관해 주세요.
+   <japanese>この書類は別に保管してください。</japanese>
+   <english>Please keep these documents separately.</english>
+2. 우리는 따로 점심을 먹기로 했어요.
+   <japanese>私たちは別々に昼食を食べることにしました。</japanese>
+   <english>We decided to have lunch separately.</english>
+3. 그 문제는 따로 이야기합시다.
+   <japanese>その問題は別に話しましょう。</japanese>
+   <english>Let's talk about that issue separately.</english>
+
+===word: 비밀번호===
+1. 비밀번호를 잊어버려서 로그인이 안 돼요.
+   <japanese>パスワードを忘れてログインできません。</japanese>
+   <english>I forgot my password, so I can't log in.</english>
+2. 비밀번호는 정기적으로 바꾸는 게 좋아요.
+   <japanese>パスワードは定期的に変えるのが良いです。</japanese>
+   <english>It's good to change your password regularly.</english>
+3. 다른 사람에게 비밀번호를 알려 주지 마세요.
+   <japanese>他の人にパスワードを教えないでください。</japanese>
+   <english>Don't tell your password to other people.</english>
+
+===word: 집다===
+1. 바닥에 떨어진 동전을 집었어요.
+   <japanese>床に落ちたコインを拾いました。</japanese>
+   <english>I picked up a coin that had fallen on the floor.</english>
+2. 젓가락으로 음식을 집는 연습을 해요.
+   <japanese>箸で食べ物をつまむ練習をします。</japanese>
+   <english>I practice picking up food with chopsticks.</english>
+3. 중요한 부분을 집어서 설명해 주세요.
+   <japanese>重要な部分を指摘して説明してください。</japanese>
+   <english>Please point out and explain the important parts.</english>
+
+===word: 소녀===
+1. 그 소녀는 예쁜 드레스를 입고 있었어요.
+   <japanese>その少女はきれいなドレスを着ていました。</japanese>
+   <english>That young girl was wearing a pretty dress.</english>
+2. 소녀가 공원에서 친구들과 놀고 있어요.
+   <japanese>少女が公園で友達と遊んでいます。</japanese>
+   <english>A young girl is playing with her friends in the park.</english>
+3. 소녀의 꿈은 발레리나가 되는 거예요.
+   <japanese>少女の夢はバレリーナになることです。</japanese>
+   <english>The young girl's dream is to become a ballerina.</english>
+
+===word: 번역===
+1. 이 문서의 번역이 필요해요.
+   <japanese>この書類の翻訳が必要です。</japanese>
+   <english>I need a translation of this document.</english>
+2. 번역을 하면서 원문의 느낌을 살리는 게 중요해요.
+   <japanese>翻訳をする際に原文のニュアンスを生かすことが大切です。</japanese>
+   <english>When translating, it's important to preserve the feel of the original text.</english>
+3. 기계 번역보다 사람 번역이 더 자연스러워요.
+   <japanese>機械翻訳より人間の翻訳の方が自然です。</japanese>
+   <english>Human translation is more natural than machine translation.</english>
+
+===word: 기계===
+1. 이 기계는 사용법이 간단해요.
+   <japanese>この機械は使い方が簡単です。</japanese>
+   <english>This machine is simple to use.</english>
+2. 기계가 고장 나서 수리해야 해요.
+   <japanese>機械が故障して修理しなければなりません。</japanese>
+   <english>The machine broke down and needs to be repaired.</english>
+3. 공장에서 새로운 기계를 도입했어요.
+   <japanese>工場で新しい機械を導入しました。</japanese>
+   <english>They introduced new machines at the factory.</english>
+
+===word: 자연스럽다===
+1. 그녀의 웃음은 정말 자연스러워요.
+   <japanese>彼女の笑顔は本当に自然です。</japanese>
+   <english>Her smile is really natural.</english>
+2. 한국어로 자연스럽게 말하는 게 어려워요.
+   <japanese>韓国語で自然に話すのが難しいです。</japanese>
+   <english>It's difficult to speak naturally in Korean.</english>
+3. 이 사진은 포즈가 자연스럽지 않아요.
+   <japanese>この写真はポーズが自然ではありません。</japanese>
+   <english>The pose in this photo is not natural.</english>
+
+===word: 바닷가===
+1. 주말에 바닷가에 갈 거예요.
+   <japanese>週末に海辺に行く予定です。</japanese>
+   <english>I'm going to the beach this weekend.</english>
+2. 바닷가에서 조개를 많이 찾았어요.
+   <japanese>海辺で貝をたくさん見つけました。</japanese>
+   <english>I found a lot of shells at the beach.</english>
+3. 바닷가 산책은 정말 기분이 좋아요.
+   <japanese>海辺の散歩は本当に気分がいいです。</japanese>
+   <english>A walk along the beach feels really good.</english>
+
+===word: 땀===
+1. 운동을 하고 나면 땀이 많이 나요.
+   <japanese>運動をすると汗がたくさん出ます。</japanese>
+   <english>I sweat a lot after exercising.</english>
+2. 땀을 닦을 수건을 가져오세요.
+   <japanese>汗を拭くタオルを持ってきてください。</japanese>
+   <english>Please bring a towel to wipe off sweat.</english>
+3. 더운 날씨에 밖에 나가면 땀이 흘러요.
+   <japanese>暑い日に外に出ると汗が流れます。</japanese>
+   <english>When I go outside on a hot day, sweat flows.</english>
+
+===word: 수영복===
+1. 수영복을 새로 샀어요.
+   <japanese>水着を新しく買いました。</japanese>
+   <english>I bought a new swimsuit.</english>
+2. 수영복을 입고 수영장에 갔어요.
+   <japanese>水着を着てプールに行きました。</japanese>
+   <english>I put on my swimsuit and went to the pool.</english>
+3. 이 수영복은 디자인이 예뻐요.
+   <japanese>この水着はデザインがきれいです。</japanese>
+   <english>This swimsuit has a pretty design.</english>
+
+===word: 걸어오다===
+1. 학교에서 집까지 걸어왔어요.
+   <japanese>学校から家まで歩いて来ました。</japanese>
+   <english>I walked from school to home.</english>
+2. 친구가 역에서 여기까지 걸어왔어요.
+   <japanese>友達が駅からここまで歩いて来ました。</japanese>
+   <english>My friend walked from the station to here.</english>
+3. 매일 아침 공원을 걸어오면서 운동해요.
+   <japanese>毎朝公園を歩いて来ながら運動します。</japanese>
+   <english>I exercise by walking through the park every morning.</english>
+
+===word: 공짜===
+1. 이 음료는 오늘 공짜로 나눠 줘요.
+   <japanese>この飲み物は今日無料で配っています。</japanese>
+   <english>This drink is being given away for free today.</english>
+2. 공짜로 영화를 볼 수 있는 기회가 있어요.
+   <japanese>無料で映画を見られる機会があります。</japanese>
+   <english>There's a chance to watch a movie for free.</english>
+3. 세상에 공짜는 없다는 말을 들어요.
+   <japanese>世の中にただはないという言葉を聞きます。</japanese>
+   <english>I hear the saying that there's no such thing as a free lunch.</english>
+
+===word: 고개===
+1. 고개를 숙여 인사했어요.
+   <japanese>頭を下げて挨拶しました。</japanese>
+   <english>I bowed my head and greeted.</english>
+2. 고개를 돌려 뒤를 봤어요.
+   <japanese>首を回して後ろを見ました。</japanese>
+   <english>I turned my head and looked back.</english>
+3. 그 언덕을 고개라고 부르는 곳이에요.
+   <japanese>あの丘を峠と呼ぶ場所です。</japanese>
+   <english>That hill is a place called a pass (hill).</english>
+
+===word: 데리고가다===
+1. 아이를 공원에 데리고 갔어요.
+   <japanese>子供を公園に連れて行きました。</japanese>
+   <english>I took the child to the park.</english>
+2. 손님을 식당에 데리고 갈 거예요.
+   <japanese>お客様をレストランに連れて行くつもりです。</japanese>
+   <english>I'm going to take the guest to a restaurant.</english>
+3. 강아지를 산책에 데리고 가면 좋아해요.
+   <japanese>犬を散歩に連れて行くと喜びます。</japanese>
+   <english>If I take the dog for a walk, it likes it.</english>
+
+===word: 해외===
+1. 해외 여행을 가고 싶어요.
+   <japanese>海外旅行に行きたいです。</japanese>
+   <english>I want to go on a trip abroad.</english>
+2. 해외에서 일할 기회가 생겼어요.
+   <japanese>海外で働く機会ができました。</japanese>
+   <english>I got an opportunity to work overseas.</english>
+3. 해외 뉴스도 자주 확인해요.
+   <japanese>海外のニュースもよくチェックします。</japanese>
+   <english>I also frequently check overseas news.</english>

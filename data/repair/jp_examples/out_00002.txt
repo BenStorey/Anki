@@ -1,0 +1,151 @@
+===word: 開会式===
+Example1: 開会式で選手たちが行進しました。
+Example1_EN: The athletes marched in the opening ceremony.
+Example2: 開会式は厳かな雰囲気の中で行われました。
+Example2_EN: The opening ceremony was held in a solemn atmosphere.
+Example3: 開会式のスピーチはとても感動的でした。
+Example3_EN: The speech at the opening ceremony was very moving.
+
+===word: 受け持つ===
+Example1: 私は1年生を受け持っています。
+Example1_EN: I am in charge of the first graders.
+Example2: このプロジェクトは田中さんが受け持っています。
+Example2_EN: Mr. Tanaka is in charge of this project.
+Example3: 彼女は会計の仕事を受け持っています。
+Example3_EN: She is responsible for the accounting work.
+
+===word: 教わる===
+Example1: 私は両親から多くを教わりました。
+Example1_EN: I learned a lot from my parents.
+Example2: 先生からピアノを教わりました。
+Example2_EN: I learned piano from my teacher.
+Example3: 彼から料理の基本を教わりました。
+Example3_EN: I learned the basics of cooking from him.
+
+===word: 吸い込む===
+Example1: ほこりを吸い込んじゃった。
+Example1_EN: I accidentally inhaled dust.
+Example2: 新鮮な空気を深く吸い込みました。
+Example2_EN: I took a deep breath of fresh air.
+Example3: 煙を吸い込まないように気をつけてください。
+Example3_EN: Please be careful not to inhale the smoke.
+
+===word: 区切る===
+Example1: フロアはパーティションで区切られています。
+Example1_EN: The floor is divided by partitions.
+Example2: 文章を段落で区切ると読みやすくなります。
+Example2_EN: Dividing the text into paragraphs makes it easier to read.
+Example3: 会議室はカーテンで区切られていました。
+Example3_EN: The meeting room was partitioned off by curtains.
+
+===word: およす===
+Example1: この料理はおよそ20分でできます。
+Example1_EN: This dish can be made in about 20 minutes.
+Example2: 参加者はおよそ100人でした。
+Example2_EN: The number of participants was approximately 100.
+Example3: およその見積もりを出してください。
+Example3_EN: Please provide an approximate estimate.
+
+===word: 思い込む===
+Example1: 彼は騙されたと思い込んでいるようです。
+Example1_EN: He seems to be convinced that he was deceived.
+Example2: 彼女は自分が正しいと思い込んでいます。
+Example2_EN: She is convinced that she is right.
+Example3: 彼はもう間に合わないと思い込んでいました。
+Example3_EN: He was convinced that he wouldn't make it in time.
+
+===word: 苦しめる===
+Example1: 彼は過去の出来事に苦しめられています。
+Example1_EN: He is tormented by past events.
+Example2: その問題が長い間彼を苦しめました。
+Example2_EN: That problem troubled him for a long time.
+Example3: 他人を苦しめるようなことはしないでください。
+Example3_EN: Please don't do things that cause others suffering.
+
+===word: 在学===
+Example1: 姉は大学に在学しています。
+Example1_EN: My sister is enrolled at university.
+Example2: 彼はまだ高校に在学中です。
+Example2_EN: He is still attending high school.
+Example3: 在学中に多くの友人を作りました。
+Example3_EN: I made many friends during my school years.
+
+===word: 下痢===
+Example1: 古いお寿司を食べて下痢をしてしまったんだ。
+Example1_EN: I got diarrhea from eating old sushi.
+Example2: 下痢の時は水分をしっかり取ってください。
+Example2_EN: Please stay well hydrated when you have diarrhea.
+Example3: 彼は食べ過ぎで下痢になりました。
+Example3_EN: He got diarrhea from overeating.
+
+===word: 機長===
+Example1: 機長の放送があったの。
+Example1_EN: There was an announcement from the captain.
+Example2: 機長が安全な着陸を報告しました。
+Example2_EN: The captain reported a safe landing.
+Example3: 機長は乗客に謝罪の言葉を述べました。
+Example3_EN: The captain offered an apology to the passengers.
+
+===word: 申込書===
+Example1: 月末までに申込書を送ってください。
+Example1_EN: Please send the application form by the end of the month.
+Example2: 申込書に必要事項を記入しました。
+Example2_EN: I filled in the necessary details on the application form.
+Example3: 申込書はこちらからダウンロードできます。
+Example3_EN: You can download the application form from here.
+
+===word: 墨===
+Example1: 墨で書いた文字が美しいです。
+Example1_EN: The characters written in ink are beautiful.
+Example2: 墨の香りが部屋に広がっています。
+Example2_EN: The scent of ink spreads through the room.
+Example3: 墨を使って絵を描くのが趣味です。
+Example3_EN: My hobby is painting using ink.
+
+===word: 発令===
+Example1: 台風警報が発令されました。
+Example1_EN: A typhoon warning was issued.
+Example2: 非常事態が発令されました。
+Example2_EN: A state of emergency was declared.
+Example3: 新しい規則が発令されました。
+Example3_EN: New regulations were issued.
+
+===word: 配当===
+Example1: 今年の配当は昨年より増えました。
+Example1_EN: This year's dividend increased compared to last year.
+Example2: 株主に配当が支払われました。
+Example2_EN: Dividends were paid to shareholders.
+Example3: 配当金は銀行口座に振り込まれます。
+Example3_EN: The dividend will be transferred to your bank account.
+
+===word: ウジ虫===
+Example1: 彼はウジ虫みたいなやつだ。
+Example1_EN: He's a contemptible person like a maggot.
+Example2: 腐った食べ物にウジ虫がわきました。
+Example2_EN: Maggots appeared in the rotten food.
+Example3: ウジ虫を見ると気持ち悪くなります。
+Example3_EN: Seeing maggots makes me feel sick.
+
+===word: 寛大===
+Example1: 彼は寛大な心で私の失敗を許してくれました。
+Example1_EN: He forgave my mistake with a generous heart.
+Example2: 寛大な処置をしていただき感謝しています。
+Example2_EN: I am grateful for your lenient treatment.
+Example3: 上司は寛大な人で、よく相談に乗ってくれます。
+Example3_EN: My boss is a magnanimous person and often listens to my concerns.
+
+===word: 能率===
+Example1: 能率を上げるために新しいシステムを導入しました。
+Example1_EN: We introduced a new system to improve efficiency.
+Example2: この方法は能率が悪いです。
+Example2_EN: This method is inefficient.
+Example3: 能率よく仕事を進める方法を考えましょう。
+Example3_EN: Let's think of a way to work efficiently.
+
+===word: ちっとも===
+Example1: ちっとも疲れていません。
+Example1_EN: I'm not tired at all.
+Example2: 彼の話はちっとも面白くありませんでした。
+Example2_EN: His story wasn't interesting at all.
+Example3: ちっとも気にしないでください。
+Example3_EN: Please don't worry about it at all.

@@ -1,0 +1,59 @@
+===sentence: このナスは畑で取れたばかりです。===
+Translation: These eggplants were just picked from the field.
+
+===sentence: ユーモアは場の雰囲気を和らげるわね。===
+Translation: Humor really lightens the mood of a place, doesn't it.
+
+===sentence: あと1000円値引きしましょう。===
+Translation: I'll give you an additional 1,000 yen discount.
+
+===sentence: 説明書は手元にありますか。===
+Translation: Do you have the instruction manual on hand?
+
+===sentence: この学校では一人一人の生徒を大切にしているの。===
+Translation: At this school, we value each and every student.
+
+===sentence: 彼は抽象的な絵が好きだね。===
+Translation: He likes abstract paintings, doesn't he.
+
+===sentence: ここに斜めに線を引いてください。===
+Translation: Please draw a diagonal line here.
+
+===sentence: 私は相撲部屋に入門しました。===
+Translation: I have joined a sumo stable.
+
+===sentence: この国は文化的な事業に力を入れています。===
+Translation: This country is putting effort into cultural projects.
+
+===sentence: あの店で野菜の安売りをしていましたよ。===
+Translation: They were having a sale on vegetables at that store.
+
+===sentence: この町の人たちには人情があるね。===
+Translation: The people in this town have a sense of human warmth, don't they.
+
+===sentence: その地名は聞いたことがないなあ。===
+Translation: I've never heard of that place name.
+
+===sentence: 今日は頭の回転が鈍いです。===
+Translation: My mind is a bit slow today.
+
+===sentence: 彼女は急いで怪我の手当てをしたよ。===
+Translation: She quickly treated the injury.
+
+===sentence: 私たち夫婦は家事を分担しています。===
+Translation: My spouse and I divide the household chores.
+
+===sentence: これが参加者の名簿です。===
+Translation: This is the list of participants.
+
+===sentence: その噂はすぐに広まったよ。===
+Translation: That rumor spread quickly.
+
+===sentence: 彼は大阪に転勤しました。===
+Translation: He was transferred to Osaka.
+
+===sentence: 風で髪が乱れたね。===
+Translation: The wind messed up your hair, didn't it.
+
+===sentence: その人気アイドルが今月の表紙だよ。===
+Translation: That popular idol is on this month's cover.

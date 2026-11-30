@@ -41,6 +41,7 @@ API_KEY = next((l.split('=', 1)[1].strip().strip('"').strip("'")
 MODEL = 'deepseek/deepseek-v4-flash'
 URL = 'https://openrouter.ai/api/v1/chat/completions'
 CHUNK = 20
+RUN_STAMP = time.strftime('run_%Y%m%d_%H%M%S')
 
 # ─────────────────────────── prompts ───────────────────────────
 PROMPTS = {
@@ -190,10 +191,16 @@ def generate_batch(job, lines, out_path):
 def run_job(job, lines, limit):
     out_dir = OUT_ROOT / job
     out_dir.mkdir(parents=True, exist_ok=True)
+    def _norm(s):
+        return re.sub(r'\s+', '', s)
     done_words = set()
-    for f in sorted(out_dir.glob('out_*.txt')):
-        done_words.update(re.findall(r'===word: (.+?)===', f.read_text(encoding='utf-8')))
-    todo = [l for l in lines if l.split('|')[0].split('===')[0].strip() not in done_words]
+    pattern = '===sentence: ' if job == 'jp_sentences' else '===word: '
+    for f in sorted(out_dir.glob('*.txt')):
+        done_words.update(_norm(w) for w in
+                          re.findall(re.escape(pattern) + r'(.+?)===',
+                                     f.read_text(encoding='utf-8')))
+    todo = [l for l in lines
+            if _norm(l.split('|')[0].split('===')[0].strip()) not in done_words]
     if limit:
         todo = todo[:limit]
     print(f'{job}: {len(lines)} total, {len(done_words)} already done, {len(todo)} to generate',
@@ -202,7 +209,7 @@ def run_job(job, lines, limit):
     t0 = time.time()
     for i in range(0, len(todo), CHUNK):
         chunk = todo[i:i + CHUNK]
-        out_path = out_dir / f'out_{i // CHUNK:05d}.txt'
+        out_path = out_dir / (RUN_STAMP + f'_{i // CHUNK:05d}.txt')
         if generate_batch(job, chunk, out_path):
             ok += len(chunk)
         else:
@@ -222,10 +229,10 @@ def status():
         out_dir = OUT_ROOT / job
         done = 0
         if out_dir.exists():
-            for f in out_dir.glob('out_*.txt'):
+            for f in out_dir.glob('*.txt'):
                 done += len(re.findall(r'===word: ', f.read_text(encoding='utf-8')))
                 if job == 'jp_sentences':
-                    done = sum(1 for f2 in out_dir.glob('out_*.txt')
+                    done = sum(1 for f2 in out_dir.glob('*.txt')
                                for _ in re.findall(r'===sentence: ', f2.read_text(encoding='utf-8')))
                     break
         print(f'{job:15} {len(lines):8} {done:8}')

@@ -1,0 +1,219 @@
+===word: 録音 （する）===
+Meaning: Recording / To record
+Nuance_EN: This is the standard term for audio recording, used in both casual and formal contexts. It can function as a noun or a verb (with する).
+Nuance_JP: 音声を記録する一般的な言葉で、日常会話からビジネスまで幅広く使われます。名詞としても「録音する」という動詞としても使えます。
+Example1: 会議の内容を録音してもいいですか。
+Example1_EN: May I record the content of the meeting?
+Example2: このテープには昔のラジオ番組が録音されている。
+Example2_EN: Old radio programs are recorded on this tape.
+Example3: 録音した音声を文字に起こすのは大変だ。
+Example3_EN: Transcribing recorded audio is hard work.
+
+===word: 擦り減らす / 磨り減る===
+Meaning: to wear away; to rub down; to abrade / to be worn down; to be reduced
+Nuance_EN: 擦り減らす is transitive (you wear something down), while 磨り減る is intransitive (something gets worn down). Both imply gradual physical or metaphorical erosion.
+Nuance_JP: 「擦り減らす」は他動詞で、何かをすり減らす行為を表し、「磨り減る」は自動詞で、自然に減っていく状態を表します。物理的な摩耗だけでなく、忍耐や資源などにも使えます。
+Example1: 毎日の通勤で靴の底を擦り減らしてしまった。
+Example1_EN: I wore down the soles of my shoes from commuting every day.
+Example2: 長年の使用でタイヤが磨り減っている。
+Example2_EN: The tires have worn down from years of use.
+Example3: 彼の忍耐力は限界まで擦り減らされていた。
+Example3_EN: His patience was worn down to the limit.
+
+===word: 顔が火照る===
+Meaning: Face feels hot / burns
+Nuance_EN: Describes a physical sensation of the face becoming hot, often due to embarrassment, fever, alcohol, or exertion. It implies a flushed, warm feeling.
+Nuance_JP: 顔が熱くなる感覚を表し、恥ずかしさ、発熱、飲酒、運動などが原因で起こります。赤面やほてりを伴う状態です。
+Example1: お酒を飲むとすぐに顔が火照ります。
+Example1_EN: My face gets hot as soon as I drink alcohol.
+Example2: 恥ずかしくて顔が火照るのを感じた。
+Example2_EN: I felt my face burn with embarrassment.
+Example3: 熱があるのか、顔が火照っている。
+Example3_EN: My face feels hot; maybe I have a fever.
+
+===word: 木にブランコを吊るしました。===
+Meaning: I hung a swing up on the tree.
+Nuance_EN: This is a complete sentence example. 吊るす means "to hang (something suspended)," often from a hook or branch. It's more casual than 吊る.
+Nuance_JP: 「吊るす」は、物を高いところからぶら下げる意味で、日常的な表現です。「吊る」よりも口語的で、ブランコや提灯などに使います。
+Example1: 庭の木にブランコを吊るしました。
+Example1_EN: I hung a swing on the tree in the garden.
+Example2: 天井からランプを吊るした。
+Example2_EN: I hung a lamp from the ceiling.
+Example3: 洗濯物を竿に吊るしてください。
+Example3_EN: Please hang the laundry on the pole.
+
+===word: だけましだ===
+Meaning: it’s better than…; one should feel grateful for
+Nuance_EN: A fixed expression meaning "at least (this) is better than nothing" or "one should be thankful that it's only (this)." It implies a comparative consolation in a bad situation.
+Nuance_JP: 悪い状況の中で「少なくともこれだけはマシだ」と、比較的に慰めや感謝の気持ちを表す表現です。「～だけましだ」の形で使います。
+Example1: 遅れたけど、来られただけましだ。
+Example1_EN: I was late, but at least I made it here.
+Example2: 全部壊れたわけじゃない。半分残っただけましだ。
+Example2_EN: Not everything broke. At least half is left.
+Example3: 給料は安いが、仕事があるだけましだと思おう。
+Example3_EN: The salary is low, but let's think it's better than having no job.
+
+===word: グイグイ===
+Meaning: Doing something forcefully and continuously (pulling hard etc)
+Nuance_EN: An onomatopoeia describing a strong, steady, and continuous action, like pulling, pushing, drinking, or advancing. It conveys vigor and persistence.
+Nuance_JP: 力強く、勢いよく、連続的に何かをする様子を表す擬態語です。引っ張る、飲む、進むなどの動作に使われ、積極的な印象を与えます。
+Example1: 彼はグイグイとロープを引っ張った。
+Example1_EN: He pulled the rope hard and steadily.
+Example2: 彼女はビールをグイグイ飲んだ。
+Example2_EN: She chugged the beer down.
+Example3: 新入社員がグイグイ仕事を覚えていく。
+Example3_EN: The new employee is learning the job quickly and aggressively.
+
+===word: 復号化 する===
+Meaning: To decrypt
+Nuance_EN: A technical term for decoding encrypted data, commonly used in IT and security contexts. 復号 is more common in casual tech talk, but 復号化 emphasizes the process.
+Nuance_JP: 暗号化されたデータを元に戻す技術用語です。ITやセキュリティの分野で使われます。「復号」の方が口語的ですが、「復号化」はプロセスを強調します。
+Example1: このファイルを復号化するにはパスワードが必要です。
+Example1_EN: You need a password to decrypt this file.
+Example2: データを復号化してから読み取りましょう。
+Example2_EN: Let's read the data after decrypting it.
+Example3: 復号化に成功しました。
+Example3_EN: Decryption was successful.
+
+===word: 給水等===
+Meaning: Water tower
+Nuance_EN: 給水塔 (water tower) is the full term; 給水等 is likely a misreading or abbreviation. 給水 means "water supply," and 等 can mean "etc." but here it's part of 給水塔. Be careful with kanji readings.
+Nuance_JP: 「給水塔」の誤読または省略形かもしれません。「給水」は水の供給、「塔」はタワーを意味します。正しくは「きゅうすいとう」です。
+Example1: あの給水塔は街のシンボルです。
+Example1_EN: That water tower is a symbol of the town.
+Example2: 給水塔の点検が行われた。
+Example2_EN: An inspection of the water tower was conducted.
+Example3: 古い給水塔が取り壊された。
+Example3_EN: The old water tower was demolished.
+
+===word: ドシドシ読め===
+Meaning: Read away!
+Nuance_EN: An imperative phrase using the onomatopoeia ドシドシ, which implies doing something boldly, without hesitation, and in large volume. It encourages enthusiastic reading.
+Nuance_JP: 遠慮せずにどんどん読んでいいという意味の命令形です。「ドシドシ」は勢いよく、ためらわずに行動する様子を表します。
+Example1: この本は面白いから、ドシドシ読んでください。
+Example1_EN: This book is interesting, so please read it without hesitation.
+Example2: 質問があればドシドシ聞いてください。
+Example2_EN: If you have questions, please ask away.
+Example3: 新しいアイデアをドシドシ提案しよう。
+Example3_EN: Let's propose new ideas boldly.
+
+===word: まだ時差ボケが取れません===
+Meaning: I have no recovered from jet lag
+Nuance_EN: A natural expression meaning "I still haven't gotten over jet lag." 時差ボケ is jet lag, and 取れる here means "to go away" or "to recover from."
+Nuance_JP: 時差ボケがまだ治っていないという意味の自然な表現です。「取れる」は症状や状態が消えることを表します。
+Example1: 海外から帰ってきたばかりで、まだ時差ボケが取れません。
+Example1_EN: I just came back from abroad, and I still haven't recovered from jet lag.
+Example2: 時差ボケを取るために早く寝るようにしている。
+Example2_EN: I'm trying to go to bed early to get over jet lag.
+Example3: 時差ボケがなかなか取れなくて困っている。
+Example3_EN: I'm struggling because my jet lag won't go away.
+
+===word: 耳にする===
+Meaning: To hear by chance
+Nuance_EN: Means "to happen to hear" or "to overhear," implying the information was caught unintentionally, not actively sought.
+Nuance_JP: 偶然耳に入ってくる、または立ち聞きするようにして聞くことを意味します。意図的に聞いたわけではない情報に対して使います。
+Example1: 噂を耳にしたんだけど、本当なの？
+Example1_EN: I happened to hear a rumor; is it true?
+Example2: 駅で知らない人の会話を耳にした。
+Example2_EN: I overheard a stranger's conversation at the station.
+Example3: その話は何度も耳にしている。
+Example3_EN: I've heard that story many times.
+
+===word: 一まず休憩しましょう。===
+Meaning: Let's take a rest first.
+Nuance_EN: 一まず means "for now" or "first of all," implying a temporary pause before continuing. It's a polite suggestion using ましょう.
+Nuance_JP: 「一まず」は「とりあえず」「ひとまず」の意味で、一旦休憩を入れてからまた続けようという提案です。丁寧な言い方です。
+Example1: 一まず休憩して、その後続けましょう。
+Example1_EN: Let's take a rest for now, and then continue afterward.
+Example2: 一まずここで止めておこう。
+Example2_EN: Let's stop here for now.
+Example3: 一まず落ち着いて話を聞いてください。
+Example3_EN: Please calm down first and listen to the story.
+
+===word: 識別し===
+Meaning: Identifier
+Nuance_EN: This is the stem form of 識別する (to identify/discriminate). It's often used in compound words like 識別子 (identifier) in programming or technical contexts.
+Nuance_JP: 「識別する」の連用形で、物事を見分けることを意味します。「識別子」のように複合語で使われることが多いです。
+Example1: このシステムは指紋を識別します。
+Example1_EN: This system identifies fingerprints.
+Example2: ユーザーを識別するためにIDが必要です。
+Example2_EN: An ID is needed to identify the user.
+Example3: 色で識別しやすいようにラベルを貼った。
+Example3_EN: I put labels on them so they can be easily identified by color.
+
+===word: 治療 『する』===
+Meaning: Cure / Remedy / Treatment
+Nuance_EN: 治療 refers to medical treatment or therapy for an illness or injury. Adding する makes it a verb (to treat). It's formal and used in medical contexts.
+Nuance_JP: 病気や怪我を治すための医療行為を指します。「治療する」で動詞になります。医療現場で使われる正式な言葉です。
+Example1: この病気は治療が難しい。
+Example1_EN: This disease is difficult to treat.
+Example2: 毎日治療を受けています。
+Example2_EN: I am receiving treatment every day.
+Example3: 早期発見が治療の鍵です。
+Example3_EN: Early detection is the key to treatment.
+
+===word: ガールフレンドに見限られた===
+Meaning: I was dumped by my girlfriend
+Nuance_EN: 見限る means "to give up on" or "to abandon" someone, often implying disappointment. It's a strong word for being dumped or rejected.
+Nuance_JP: 「見限る」は、相手に見切りをつけて関係を断つことを意味します。恋人に振られる場合に使われ、やや強い表現です。
+Example1: 彼女に見限られて、とても悲しい。
+Example1_EN: I was dumped by my girlfriend, and I'm very sad.
+Example2: 友達に見限られたくない。
+Example2_EN: I don't want to be abandoned by my friends.
+Example3: 彼は周りから見限られてしまった。
+Example3_EN: He was given up on by everyone around him.
+
+===word: 中央線沿線に住む===
+Meaning: People living along the Chuo line
+Nuance_EN: This phrase means "to live along the Chuo Line" (a major train line in Tokyo). It's often used to describe residents or lifestyle in that area.
+Nuance_JP: JR中央線の沿線に住むことを意味します。東京の主要路線で、この表現はその地域の住民や生活スタイルを指すのに使われます。
+Example1: 私は中央線沿線に住んでいます。
+Example1_EN: I live along the Chuo Line.
+Example2: 中央線沿線には美味しいラーメン屋が多い。
+Example2_EN: There are many good ramen shops along the Chuo Line.
+Example3: 中央線沿線に住む人々は電車通勤が多い。
+Example3_EN: Many people living along the Chuo Line commute by train.
+
+===word: ~めく===
+Meaning: To indicate an atmosphere of a state. Only used with Nouns! がる is for adjectives, ばかりに for verbs
+Nuance_EN: A suffix added to nouns to mean "to show signs of" or "to have an air of." It creates verbs like 春めく (to feel like spring). It's literary and nuanced.
+Nuance_JP: 名詞に付いて「～の様子を見せる」「～の気配がある」という意味の動詞を作る接尾語です。「春めく」「色めく」など、やや文語的で趣のある表現です。
+Example1: 最近、ようやく春めいてきましたね。
+Example1_EN: It's finally starting to feel like spring recently.
+Example2: 彼の態度は謎めいている。
+Example2_EN: His attitude is mysterious (has an air of mystery).
+Example3: 街がクリスマスめいてきた。
+Example3_EN: The town is starting to feel like Christmas.
+
+===word: 洞察(力)===
+Meaning: Insight / Perception / Acumen
+Nuance_EN: 洞察 means "insight" or "discernment," and 洞察力 is "perceptive ability." It refers to the ability to see deeply into things, often used in intellectual or business contexts.
+Nuance_JP: 物事の本質を見抜く力や深い理解を意味します。「洞察力」はその能力を指し、ビジネスや学術的な場面で使われます。
+Example1: 彼は優れた洞察力を持っている。
+Example1_EN: He has excellent insight.
+Example2: この問題を解決するには洞察が必要だ。
+Example2_EN: Insight is needed to solve this problem.
+Example3: 彼女の洞察にはいつも驚かされる。
+Example3_EN: I'm always amazed by her insight.
+
+===word: 興味をそそる===
+Meaning: to arouse someone's interest; to whet (appetite); to be appealing; to be intriguing; to be fascinating
+Nuance_EN: A set phrase meaning "to pique one's interest" or "to be intriguing." そそる means "to stimulate" (appetite, curiosity). It's a common, slightly formal expression.
+Nuance_JP: 人の興味や関心を引き起こすという意味の慣用句です。「そそる」は食欲や好奇心を刺激することを表します。ややフォーマルな表現です。
+Example1: その話は私の興味をそそりました。
+Example1_EN: That story piqued my interest.
+Example2: この本のタイトルが興味をそそる。
+Example2_EN: The title of this book is intriguing.
+Example3: 彼の提案は興味をそそられるものだった。
+Example3_EN: His proposal was fascinating.
+
+===word: 芸をする犬===
+Meaning: dog that knows (does) tricks
+Nuance_EN: 芸 refers to a "trick" or "performance" (like a dog trick). 芸をする means "to perform a trick." This phrase describes a dog trained to do tricks.
+Nuance_JP: 「芸」は動物が覚える技や芸当を指します。「芸をする犬」は、芸を覚えた犬という意味です。サーカスやペットのしつけで使われます。
+Example1: あの犬は芸をたくさんできる。
+Example1_EN: That dog can do many tricks.
+Example2: 芸をする犬を見にサーカスに行った。
+Example2_EN: I went to the circus to see dogs doing tricks.
+Example3: うちの犬は「お手」という芸をする。
+Example3_EN: My dog does a trick called "shake hands."

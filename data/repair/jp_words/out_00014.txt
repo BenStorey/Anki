@@ -1,0 +1,64 @@
+===word: 人海戦術===
+Meaning: human wave tactics
+Nuance_EN: A military or business strategy that relies on overwhelming numbers of people rather than quality or technology. Often used critically in business to describe inefficient, labor-intensive methods.
+Nuance_JP: 大量の人員を投入して圧倒する戦術。軍事用語から転じて、ビジネスで非効率な「数で押す」やり方を批判的に指すこともある。
+
+===word: 仄暗い===
+Meaning: dim, faintly dark
+Nuance_EN: Describes a space that is not completely dark but has a faint, eerie, or subdued dimness. Often used in literary contexts to evoke a melancholic or mysterious atmosphere.
+Nuance_JP: 完全な暗闇ではなく、ほのかに暗い様子。不気味さや物悲しさを含んだ文学的な表現で使われる。
+
+===word: 人当たり===
+Meaning: manner, demeanor
+Nuance_EN: Refers to how one comes across to others in social interaction, especially first impressions. Often used in phrases like "人当たりが良い" (pleasant manner) or "人当たりが悪い" (unfriendly manner).
+Nuance_JP: 他人に対する接し方や印象。初対面での感じの良し悪しを表す。「人当たりが良い/悪い」で日常的に使われる。
+
+===word: アクセス例外===
+Meaning: access violation
+Nuance_EN: A computer term for an error when a program tries to access memory it is not permitted to. Used in programming and system administration contexts.
+Nuance_JP: プログラムが許可されていないメモリ領域にアクセスしようとした際のエラー。ソフトウェア開発やシステム管理の専門用語。
+
+===word: 表出===
+Meaning: expression, manifestation
+Nuance_EN: The act of something (emotion, symptom, phenomenon) appearing or becoming outwardly visible. Formal term used in psychology, medicine, and academic writing.
+Nuance_JP: 感情や症状、現象などが外部に現れること。心理学や医学、学術的な文章で使われる硬い表現。
+
+===word: 血栓症===
+Meaning: thrombosis
+Nuance_EN: A medical condition where a blood clot forms in a blood vessel, potentially blocking circulation. Used in clinical and health contexts.
+Nuance_JP: 血管内で血液が固まり（血栓）、血流を妨げる病気。医学用語で、診断や健康記事で使われる。
+
+===word: 可否===
+Meaning: propriety, feasibility
+Nuance_EN: A formal term meaning "whether something is good or bad" or "whether something is possible or not." Often used in decision-making, proposals, or legal contexts.
+Nuance_JP: 「良いか悪いか」「可能か不可能か」という判断を表す硬い表現。提案の是非や法律上の判断で使われる。
+
+===word: 口に含む===
+Meaning: take into the mouth
+Nuance_EN: To put something (liquid or small solid) into the mouth without swallowing immediately. Used for tasting, rinsing, or holding something in the mouth.
+Nuance_JP: 飲み込まずに、口の中に入れておく動作。味わう、うがいする、薬を口に含むなどの場面で使う。
+
+===word: 被後見人===
+Meaning: ward (legal)
+Nuance_EN: A person under legal guardianship, typically due to incapacity (minor or adult). Legal term used in family law and adult guardianship contexts.
+Nuance_JP: 後見人の監督下にある人。未成年者や判断能力が不十分な成人に対する法的な保護制度で使われる専門用語。
+
+===word: ピンと立てる===
+Meaning: prick up (ears)
+Nuance_EN: To raise something sharply and straight, like an animal's ears or a finger. Often used for dogs/cats perking up their ears when alert, or for holding a finger upright.
+Nuance_JP: 耳や指などをまっすぐに立てる動作。動物が警戒して耳を立てる様子や、指を一本立てる仕草に使う。
+
+===word: 金が物を言う===
+Meaning: money talks
+Nuance_EN: An idiom meaning that money has the power to influence situations or people, often overriding other considerations. Used cynically about corruption or privilege.
+Nuance_JP: 金の力で物事が思い通りに動くという意味の慣用句。賄賂や特権的な状況を皮肉って使われる。
+
+===word: 人妻===
+Meaning: married woman
+Nuance_EN: Refers to a woman who is married. Can be neutral, but often carries a nuance of romantic or sexual interest from someone outside the marriage (e.g., in dramas or gossip).
+Nuance_JP: 結婚している女性。単に「既婚女性」の意味だが、恋愛や不倫の文脈で使われることが多いため、注意が必要な語。
+
+===word: 血気盛ん===
+Meaning: spirited, hot-blooded
+Nuance_EN: Describes someone full of youthful energy, passion, or aggression, often implying recklessness or lack of restraint. Used for young people or warriors.
+Nuance_JP: 若さゆえの勢いや闘志にあふれている様子。しばしば無鉄砲さや抑制のなさを含意し、若者や武士の描写で使われる。

@@ -1,0 +1,140 @@
+===word: みんな彼の温かい人柄が大好きだよ。===
+Example1: みんな彼の温かい人柄が大好きです。
+Example1_EN: Everyone really likes his warm personality.
+Example2: 彼の温かい人柄が、職場でも評判です。
+Example2_EN: His warm personality is well-regarded even at work.
+Example3: 温かい人柄の彼は、誰からも信頼されています。
+Example3_EN: He, with his warm personality, is trusted by everyone.
+===word: 嘆いていても何も変わりません。===
+Example1: 嘆いていても何も変わりませんから、前を向きましょう。
+Example1_EN: Nothing will change even if you lament, so let's look forward.
+Example2: 過去を嘆いていても、未来は開けません。
+Example2_EN: Even if you lament the past, the future won't open up.
+Example3: 嘆いていても仕方ないので、次の計画を立てます。
+Example3_EN: Since lamenting won't help, I'll make the next plan.
+===word: 詰まる===
+Example1: この問題で頭が詰まってしまいました。
+Example1_EN: My mind got stuck on this problem.
+Example2: 排水溝が詰まっているので、掃除してください。
+Example2_EN: The drain is clogged, so please clean it.
+Example3: 会議で意見が詰まって、話が進みませんでした。
+Example3_EN: Opinions got stuck in the meeting, and the discussion didn't progress.
+===word: 太陽は東から昇ります。===
+Example1: 太陽は東から昇り、西に沈みます。
+Example1_EN: The sun rises in the east and sets in the west.
+Example2: 毎朝、太陽が東から昇るのを見るのが好きです。
+Example2_EN: I like watching the sun rise from the east every morning.
+Example3: 太陽は東から昇ると決まっています。
+Example3_EN: It is fixed that the sun rises from the east.
+===word: いつも9時に子供を寝かします。===
+Example1: 私はいつも9時に子供を寝かせます。
+Example1_EN: I always put my child to bed at 9 o'clock.
+Example2: 忙しい日でも、9時には子供を寝かせるようにしています。
+Example2_EN: Even on busy days, I try to put my child to bed by 9 o'clock.
+Example3: 子供を9時に寝かせると、朝の準備が楽です。
+Example3_EN: Putting the child to bed at 9 makes morning preparations easier.
+===word: 彼の家柄は武士でした。===
+Example1: 彼の家柄は武士だったそうです。
+Example1_EN: I heard his family lineage was that of a samurai.
+Example2: 家柄を問わず、実力で評価されるべきです。
+Example2_EN: One should be evaluated by ability, regardless of family background.
+Example3: 彼は家柄が良いので、周りから尊敬されています。
+Example3_EN: He is respected by those around him because of his good family background.
+===word: 彼に近寄らないで。===
+Example1: 彼に近寄らないでください。危険です。
+Example1_EN: Please don't approach him. It's dangerous.
+Example2: 彼に近寄らないで、距離を保ちましょう。
+Example2_EN: Don't get close to him; let's keep our distance.
+Example3: 彼に近寄らないでと言われました。
+Example3_EN: I was told not to approach him.
+===word: セーターが縮んでしまったな。===
+Example1: セーターが縮んでしまいました。洗濯方法を間違えたようです。
+Example1_EN: The sweater shrank. It seems I made a mistake in the washing method.
+Example2: このセーターは縮みやすいので、手洗いしてください。
+Example2_EN: This sweater shrinks easily, so please hand-wash it.
+Example3: セーターが縮んで、着られなくなりました。
+Example3_EN: The sweater shrank and I can no longer wear it.
+===word: 授業料を学校に払い込みました。===
+Example1: 授業料を学校に払い込みましたので、領収書をください。
+Example1_EN: I paid the tuition to the school, so please give me a receipt.
+Example2: 今月の授業料を銀行から払い込みました。
+Example2_EN: I paid this month's tuition from the bank.
+Example3: 授業料を払い込むのを忘れないでください。
+Example3_EN: Please don't forget to pay the tuition.
+===word: 警察が飲酒運転を取り締まっていますよ。===
+Example1: 警察が飲酒運転を取り締まっていますので、注意してください。
+Example1_EN: The police are cracking down on drunk driving, so please be careful.
+Example2: 最近、警察が飲酒運転を厳しく取り締まっています。
+Example2_EN: Recently, the police have been strictly cracking down on drunk driving.
+Example3: 飲酒運転の取り締まりが強化されています。
+Example3_EN: The crackdown on drunk driving has been strengthened.
+===word: 値打ち===
+Example1: この骨董品には大きな値打ちがあります。
+Example1_EN: This antique has great value.
+Example2: 彼のアドバイスは値打ちのあるものでした。
+Example2_EN: His advice was valuable.
+Example3: 値打ちのある経験を積みたいです。
+Example3_EN: I want to gain valuable experience.
+===word: 疲れた体を休めてください。===
+Example1: 疲れた体を休めて、ゆっくりしてください。
+Example1_EN: Please rest your tired body and take it easy.
+Example2: 仕事の後は、疲れた体を休めることが大切です。
+Example2_EN: After work, it's important to rest your tired body.
+Example3: 疲れた体を休めないと、病気になりますよ。
+Example3_EN: If you don't rest your tired body, you'll get sick.
+===word: 追突===
+Example1: 高速道路で後ろの車に追突されました。
+Example1_EN: I was rear-ended by the car behind on the highway.
+Example2: 追突事故を防ぐために、車間距離を保ちましょう。
+Example2_EN: To prevent rear-end collisions, let's keep a safe distance.
+Example3: 彼は追突されて、首を痛めました。
+Example3_EN: He was rear-ended and hurt his neck.
+===word: 彼はヒゲを生やしています。===
+Example1: 彼はヒゲを生やしていて、とても大人っぽく見えます。
+Example1_EN: He has a beard and looks very mature.
+Example2: ヒゲを生やすかどうか、迷っています。
+Example2_EN: I'm debating whether to grow a beard.
+Example3: 彼はヒゲを生やしているので、年齢より上に見えます。
+Example3_EN: Because he has a beard, he looks older than his age.
+===word: 論文のまとめを書いています。===
+Example1: 論文のまとめを書いていますが、なかなか進みません。
+Example1_EN: I'm writing a summary of the thesis, but it's not progressing well.
+Example2: 論文のまとめを書くのは、最後の仕上げです。
+Example2_EN: Writing the summary of the thesis is the final touch.
+Example3: 論文のまとめを書いたら、先生に見せてください。
+Example3_EN: Once you write the summary of the thesis, please show it to the teacher.
+===word: 彼が仕事を休むのは稀です。===
+Example1: 彼が仕事を休むのは稀で、とても真面目な社員です。
+Example1_EN: It's rare for him to take a day off; he's a very diligent employee.
+Example2: 彼が仕事を休むのは稀なので、今日は驚きました。
+Example2_EN: Since it's rare for him to miss work, I was surprised today.
+Example3: 彼が仕事を休むのは稀ですが、体調が悪いのでしょう。
+Example3_EN: It's rare for him to take a day off, but he must be feeling unwell.
+===word: 彼はフェンスに寄り掛かった。===
+Example1: 彼はフェンスに寄り掛かって、休んでいました。
+Example1_EN: He was leaning against the fence and resting.
+Example2: フェンスに寄り掛かると、危ないのでやめてください。
+Example2_EN: Leaning on the fence is dangerous, so please stop.
+Example3: 彼はフェンスに寄り掛かったまま、話を続けました。
+Example3_EN: He continued talking while leaning against the fence.
+===word: 家から学校までの道順を教えてください。===
+Example1: 家から学校までの道順を教えてください。初めてなので不安です。
+Example1_EN: Please tell me the route from home to school. I'm nervous since it's my first time.
+Example2: 家から学校までの道順を地図に書いてもらいました。
+Example2_EN: I had someone draw the route from home to school on a map.
+Example3: 家から学校までの道順を覚えるのに時間がかかりました。
+Example3_EN: It took time to memorize the route from home to school.
+===word: 帰ろうとする友達を引き止めたんだ。===
+Example1: 帰ろうとする友達を引き止めて、もう少し話しました。
+Example1_EN: I stopped a friend who was about to leave and talked a bit more.
+Example2: 帰ろうとする友達を引き止めるのは、失礼かもしれません。
+Example2_EN: Stopping a friend who is about to leave might be rude.
+Example3: 彼は帰ろうとする私を引き止めて、コーヒーをご馳走してくれました。
+Example3_EN: He stopped me as I was about to leave and treated me to coffee.
+===word: その部屋に入るやいなや彼らは話をやめた。===
+Example1: その部屋に入るやいなや、彼らは話をやめました。
+Example1_EN: As soon as I entered the room, they stopped talking.
+Example2: その部屋に入るやいなや、異臭に気づきました。
+Example2_EN: As soon as I entered the room, I noticed a strange smell.
+Example3: その部屋に入るやいなや、彼は電話を切りました。
+Example3_EN: As soon as he entered the room, he hung up the phone.

@@ -1,0 +1,59 @@
+===sentence: ベッドから起きなさい。さもないと遅刻するよ。 &nbsp;
+Translation: Get out of bed. Otherwise, you'll be late.
+
+===sentence: この検査の結果に応じて手術をするか薬餌療法にするかを決めたい。
+Translation: I want to decide whether to perform surgery or use medication therapy based on the results of this test.
+
+===sentence: 権利の保護には最善の努力をなすことを目標にしている。
+Translation: We aim to make the best efforts to protect rights.
+
+===sentence: 余程おなかが空いていたのだろう。食べるわ食べるわ、またたく間に多いな茶わんでご飯を５杯も平らげた
+Translation: He must have been very hungry. He ate and ate, and in no time polished off five bowls of rice with large bowls.
+
+===sentence: とのことだ (Grammar)
+Translation: It is said that (grammar).
+
+===sentence: 一体いつになったら自分の家が持てることやら。
+Translation: I wonder when I will ever be able to own my own house.
+
+===sentence: たとえいくらかかろうともその傑作は手に入れると、その大富豪は言い張った。
+Translation: The wealthy man insisted that he would obtain that masterpiece no matter how much it cost.
+
+===sentence: 明日で丸々１週間雨が降り続く事になっているでしょう。
+Translation: It will have been raining for a full week as of tomorrow, I suppose.
+
+===sentence: 彼は特派員として海外に派遣された。
+Translation: He was dispatched overseas as a correspondent.
+
+===sentence: わたしたちの会社はマンモス会社で、繁雑な面を少くし能率を上げるために、改正あるいは撤廃すべき規則とか規約がいくつかある。
+Translation: Our company is a mammoth corporation, and there are several rules or regulations that should be revised or abolished to reduce complexity and increase efficiency.
+
+===sentence: あの人の歌は玄人はだしです。
+Translation: That person's singing is so good it puts professionals to shame.
+
+===sentence: 彼は総理大臣になりたいという野心を抱いた。
+Translation: He harbored the ambition to become Prime Minister.
+
+===sentence: この辞書の改訂には６年かかった。
+Translation: It took six years to revise this dictionary.
+
+===sentence: <div>君が入賞したのには驚いた。</div>
+Translation: I was surprised that you won a prize.
+
+===sentence: 子供達は、足し算と引き算を習っている。
+Translation: The children are learning addition and subtraction.
+
+===sentence: 彼は糖尿病のどんな兆しにも注意していた。
+Translation: He was paying attention to any signs of diabetes.
+
+===sentence: 日本の多くの河川は工場の廃液で汚染されている。
+Translation: Many rivers in Japan are polluted by factory wastewater.
+
+===sentence: この指輪は光沢をうしなった。
+Translation: This ring has lost its luster.
+
+===sentence: 彼女は大学の名誉だ。
+Translation: She is an honor to the university.
+
+===sentence: 私は自分の名誉がかかっていると感じた。
+Translation: I felt that my honor was at stake.

@@ -1,0 +1,159 @@
+===word:慕う===
+Example1: 私は先輩のことを心から慕っております。
+Example1_EN: I truly admire and look up to my senior.
+Example2: 彼は恩師を慕って、よく手紙を書いています。
+Example2_EN: He writes letters often out of deep affection for his mentor.
+Example3: 子供たちはその優しい先生を慕っています。
+Example3_EN: The children adore their kind teacher.
+
+===word: 先代===
+Example1: 先代の社長は地域社会に大きく貢献しました。
+Example1_EN: The previous president made significant contributions to the local community.
+Example2: このお店の味は先代から受け継いだものです。
+Example2_EN: The flavor of this shop is something inherited from the previous generation.
+Example3: 先代の作品は今でも多くの人に愛されています。
+Example3_EN: The works of the previous generation are still loved by many people.
+
+===word: 塗装する===
+Example1: 来週、家の外壁を塗装する予定です。
+Example1_EN: We plan to paint the exterior walls of the house next week.
+Example2: この部分は専門の業者に塗装してもらいました。
+Example2_EN: I had this part painted by a professional contractor.
+Example3: 金属部分を錆びないように塗装する必要があります。
+Example3_EN: It is necessary to paint the metal parts to prevent rust.
+
+===word: いい響きだな。。===
+Example1: その言葉はとてもいい響きだなと思います。
+Example1_EN: I think those words have a very nice ring to them.
+Example2: 「自由」という言葉はいい響きだなと感じます。
+Example2_EN: I feel the word "freedom" has a nice sound.
+Example3: その曲のタイトルはいい響きだなと評判です。
+Example3_EN: The title of that song is said to have a nice ring to it.
+
+===word: 文法：　ではあるまいし===
+Example1: 子供ではあるまいし、自分のことは自分で決めてください。
+Example1_EN: You're not a child, so please decide your own matters yourself.
+Example2: 専門家ではあるまいし、そんな細かいことまで知りません。
+Example2_EN: I'm not an expert, so I don't know such detailed things.
+Example3: 神様ではあるまいし、未来を予測することはできません。
+Example3_EN: I'm not a god, so I cannot predict the future.
+
+===word: 君は懲りないやつだなあ===
+Example1: また同じ失敗をしたんですか。君は懲りないやつだなあ。
+Example1_EN: You made the same mistake again? You never learn, do you.
+Example2: 何度注意されても繰り返すなんて、君は懲りないやつだなあ。
+Example2_EN: Even after being warned many times, you repeat it—you're incorrigible.
+Example3: また新しい挑戦をするの？君は懲りないやつだなあと感心します。
+Example3_EN: You're taking on a new challenge again? I admire how you never give up.
+
+===word: 型にはまる===
+Example1: 彼の考え方はいつも型にはまっていて、面白みがありません。
+Example1_EN: His way of thinking is always conventional and lacks interest.
+Example2: 型にはまった教育より、自由な発想を育てる方が大切です。
+Example2_EN: It is more important to foster free thinking than to follow conventional education.
+Example3: このデザインは型にはまらず、斬新だと評価されました。
+Example3_EN: This design was praised as innovative, not falling into a mold.
+
+===word: 手口===
+Example1: 詐欺の手口が年々巧妙になっています。
+Example1_EN: The methods of fraud are becoming more sophisticated year by year.
+Example2: 警察は犯人の手口を詳しく分析しています。
+Example2_EN: The police are analyzing the criminal's modus operandi in detail.
+Example3: 新しい手口の犯罪に注意してくださいと注意喚起がありました。
+Example3_EN: There was a warning to be cautious of crimes with new methods.
+
+===word: 仮想現実===
+Example1: 仮想現実の技術はゲーム以外にも医療分野で活用されています。
+Example1_EN: Virtual reality technology is used in the medical field as well as in games.
+Example2: 仮想現実の体験イベントが来月開催されます。
+Example2_EN: A virtual reality experience event will be held next month.
+Example3: 仮想現実の中で会議を行う企業が増えています。
+Example3_EN: An increasing number of companies are holding meetings in virtual reality.
+
+===word: 敬称===
+Example1: 手紙を書くときは、相手に適した敬称を使いましょう。
+Example1_EN: When writing a letter, use an appropriate honorific title for the recipient.
+Example2: この書類では、敬称を省略せずに記載してください。
+Example2_EN: Please write the honorific titles in full on this document without omitting them.
+Example3: 敬称の使い方を間違えると、失礼にあたることがあります。
+Example3_EN: Using honorific titles incorrectly can be considered rude.
+
+===word: 中華人民共和国===
+Example1: 中華人民共和国はアジアで最も人口の多い国です。
+Example1_EN: The People's Republic of China is the most populous country in Asia.
+Example2: 私は去年、中華人民共和国の北京を訪れました。
+Example2_EN: I visited Beijing in the People's Republic of China last year.
+Example3: 中華人民共和国との貿易関係は非常に重要です。
+Example3_EN: Trade relations with the People's Republic of China are very important.
+
+===word: 太極拳===
+Example1: 毎朝、公園で太極拳をしている人たちがいます。
+Example1_EN: There are people doing tai chi in the park every morning.
+Example2: 太極拳は健康に良いと聞いて、始めてみました。
+Example2_EN: I heard tai chi is good for health, so I started it.
+Example3: 祖母は太極拳の先生として地域で活躍しています。
+Example3_EN: My grandmother is active in the community as a tai chi instructor.
+
+===word: 多重(な)===
+Example1: この問題は多重な要素が絡み合っていて複雑です。
+Example1_EN: This problem is complex because multiple factors are intertwined.
+Example2: 多重な役割をこなすのは大変なことです。
+Example2_EN: Handling multiple roles is a tough task.
+Example3: システムに多重な防御策を講じています。
+Example3_EN: We have implemented multiple layers of defense in the system.
+
+===word: 図解===
+Example1: この本は図解が多くて、初心者にもわかりやすいです。
+Example1_EN: This book has many diagrams and is easy for beginners to understand.
+Example2: 説明書を図解で示していただけますか。
+Example2_EN: Could you show the instructions with diagrams?
+Example3: 図解を使ってプレゼンテーションをすると効果的です。
+Example3_EN: Using diagrams in a presentation is effective.
+
+===word: 整合性===
+Example1: このデータには整合性がないので、もう一度確認してください。
+Example1_EN: This data lacks consistency, so please check it again.
+Example2: プロジェクト全体の整合性を保つことが重要です。
+Example2_EN: It is important to maintain consistency throughout the entire project.
+Example3: 彼の証言には整合性が見られませんでした。
+Example3_EN: No consistency was found in his testimony.
+
+===word: 私に二言がない===
+Example1: 私に二言はありません。約束は必ず守ります。
+Example1_EN: I won't go back on my word. I will definitely keep my promise.
+Example2: 彼は私に二言がない人物だと信頼されています。
+Example2_EN: He is trusted as a person who never breaks his word.
+Example3: 一度決めたら私に二言はないので、安心してください。
+Example3_EN: Once I decide, I won't change my mind, so please rest assured.
+
+===word: 疚しい===
+Example1: 彼は何か疚しいことがあるのか、目を合わせようとしません。
+Example1_EN: He won't meet my eyes, as if he has something on his conscience.
+Example2: 疚しい気持ちがあると、なかなか眠れないものです。
+Example2_EN: When you feel guilty, it's hard to fall asleep.
+Example3: 彼女の態度には疚しいところは全く感じられません。
+Example3_EN: I don't sense any guilt in her attitude at all.
+
+===word: 半殺しになるまで===
+Example1: 昔の映画では、悪役が半殺しになるまで殴られる場面がありました。
+Example1_EN: In old movies, there were scenes where the villain was beaten half to death.
+Example2: あの選手は半殺しになるまで練習を続けることで有名です。
+Example2_EN: That athlete is famous for continuing to train until he is half dead.
+Example3: 半殺しになるまで働かされるのは、もうたくさんです。
+Example3_EN: I've had enough of being worked until I'm half dead.
+
+===word: やり残したことはない===
+Example1: 引退する前に、やり残したことはないか確認しました。
+Example1_EN: Before retiring, I checked if there was anything left undone.
+Example2: この仕事でやり残したことはないので、安心して次に進めます。
+Example2_EN: There is nothing left undone in this task, so I can move on with peace of mind.
+Example3: 彼は「やり残したことはない」と言って、旅立ちました。
+Example3_EN: He said, "There's nothing left undone," and departed.
+
+===word: 遅きに失する===
+Example1: 対策を講じたのは遅きに失した感があります。
+Example1_EN: I feel that taking countermeasures was too late.
+Example2: 謝罪のタイミングが遅きに失して、信頼を損ねてしまいました。
+Example2_EN: The timing of the apology was too late, and it damaged trust.
+Example3: 今さら改善しても遅きに失するかもしれません。
+Example3_EN: Even if we improve now, it might be too late.

@@ -1,0 +1,59 @@
+===sentence: 今日はたくさん歩いてくたくたです。===
+Translation: I walked a lot today and I'm exhausted.
+
+===sentence: 小さなバケツで水を汲んだの。===
+Translation: I drew water with a small bucket.
+
+===sentence: この病人はとても助からない。===
+Translation: This patient is very unlikely to recover.
+
+===sentence: いかに暫定的処置とは言え、これはずさんすぎる。===
+Translation: Even if it's a temporary measure, this is too sloppy.
+
+===sentence: 彼の仕事を見ているとじれったいのでつい手を貸してしまう。===
+Translation: Watching him work makes me impatient, so I end up helping him.
+
+===sentence: 新しくインターネット販売の事業を始める計画です。つきましては、その資金を融資していただきたいのです。===
+Translation: We are planning to start a new internet sales business. Accordingly, we would like to request a loan for the funds.
+
+===sentence: 大きな書類を保存するのを忘れてコンピュータがフリーズした時の情けなさと言ったらない。===
+Translation: The feeling of helplessness when I forgot to save a large document and the computer froze is beyond description.
+
+===sentence: 昔、痛風にかかったことがあるが、その痛みと言ったらなかった。===
+Translation: I once had gout, and the pain was indescribable.
+
+===sentence: この賞は、生活者の目に触れるか触れないかは別として、人々の生活を豊かにする技術や発明に対して与えられる。===
+Translation: This award is given to technologies or inventions that enrich people's lives, regardless of whether they are visible to the public.
+
+===sentence: 今日は久しぶりに日が射してるね。===
+Translation: The sun is shining today for the first time in a while.
+
+===sentence: こしょうを入れ過ぎてスープが辛い。===
+Translation: I put in too much pepper, so the soup is spicy.
+
+===sentence: 彼女の肌はすべすべしているね。===
+Translation: Her skin is smooth, isn't it.
+
+===sentence: 部屋の空きはありますか。===
+Translation: Is there a room available?
+
+===sentence: このブラウスは後ろ開きです。===
+Translation: This blouse opens at the back.
+
+===sentence: 彼は悪女に騙されたんだ。===
+Translation: He was deceived by a wicked woman.
+
+===sentence: 彼のあだなは「りき」です。===
+Translation: His nickname is "Riki."
+
+===sentence: 彼は強盗に家の中を荒されたの。===
+Translation: His house was ransacked by a burglar.
+
+===sentence: その映画はどんな粗筋ですか。===
+Translation: What is the plot of that movie?
+
+===sentence: 有りのままを話して下さい。===
+Translation: Please tell me the truth as it is.
+
+===sentence: この気持ちをうまく言い表わせません。===
+Translation: I can't express this feeling well.

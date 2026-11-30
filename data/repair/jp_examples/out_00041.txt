@@ -1,0 +1,159 @@
+===word: 前置===
+Example1: 会議の前置として、簡単な説明をさせていただきます。
+Example1_EN: As a preface to the meeting, allow me to give a brief explanation.
+Example2: 前置が長いと、本題に入る前に聞き手が飽きてしまいます。
+Example2_EN: If the preface is too long, the audience gets bored before getting to the main topic.
+Example3: 前置きなしで、結論からお話しします。
+Example3_EN: I'll skip the introduction and start with the conclusion.
+
+===word: 多作===
+Example1: 彼は多作な作家で、年に三冊も小説を出版しています。
+Example1_EN: He is a prolific writer, publishing three novels a year.
+Example2: 多作の芸術家は、質より量を重視しがちだと言われます。
+Example2_EN: It is said that prolific artists tend to prioritize quantity over quality.
+Example3: 多作な作曲家は、生涯で千曲以上の作品を残しました。
+Example3_EN: The prolific composer left behind over a thousand works in his lifetime.
+
+===word: 鍵束===
+Example1: 鍵束を机の上に置いたまま、出かけてしまいました。
+Example1_EN: I left my key ring on the desk and went out.
+Example2: 彼女は鍵束を取り出して、玄関の鍵を開けました。
+Example2_EN: She took out her key ring and unlocked the front door.
+Example3: 鍵束が重くて、ポケットが破れそうになりました。
+Example3_EN: The key ring was so heavy that it almost tore my pocket.
+
+===word: 悪知恵===
+Example1: 彼は悪知恵が働いて、ずるい方法で問題を解決しました。
+Example1_EN: He used his cunning and solved the problem in a sneaky way.
+Example2: 悪知恵を子供に教えるのは、教育上好ましくありません。
+Example2_EN: Teaching cunning to children is not desirable from an educational standpoint.
+Example3: 悪知恵だけで生きていくのは、長続きしません。
+Example3_EN: Living by cunning alone doesn't last long.
+
+===word: 気後れ===
+Example1: 初めてのプレゼンで、気後れして声が小さくなってしまいました。
+Example1_EN: I felt intimidated during my first presentation and my voice became quiet.
+Example2: 相手が専門家だと分かると、どうしても気後れしてしまいます。
+Example2_EN: When I realize the other person is an expert, I can't help feeling intimidated.
+Example3: 気後れしないように、事前にしっかり準備をしました。
+Example3_EN: I prepared thoroughly beforehand so as not to feel intimidated.
+
+===word: 異能===
+Example1: 彼女は異能の持ち主で、一度見たものを完璧に再現できます。
+Example1_EN: She possesses a special talent and can perfectly reproduce anything she sees once.
+Example2: 異能を発揮して、会社の難題を解決してくれました。
+Example2_EN: He demonstrated his extraordinary ability and solved the company's difficult problem.
+Example3: 異能の人材を集めるために、特別な採用枠を設けています。
+Example3_EN: We have set up a special recruitment category to gather people with extraordinary talents.
+
+===word: 総勘定===
+Example1: 旅行の総勘定を計算したら、予算を超えていました。
+Example1_EN: When I calculated the total bill for the trip, it exceeded the budget.
+Example2: 総勘定で見ると、今年の利益は去年より増えています。
+Example2_EN: Looking at the overall account, this year's profits have increased compared to last year.
+Example3: 総勘定元帳を確認して、間違いがないか調べてください。
+Example3_EN: Please check the general ledger to see if there are any errors.
+
+===word: 根抵当権===
+Example1: 銀行は工場に根抵当権を設定して、融資を実行しました。
+Example1_EN: The bank set up a revolving mortgage on the factory and executed the loan.
+Example2: 根抵当権の極度額を変更するには、登記が必要です。
+Example2_EN: To change the maximum amount of a revolving mortgage, registration is required.
+Example3: 根抵当権は、継続的な取引に便利な担保方法です。
+Example3_EN: A revolving mortgage is a convenient collateral method for ongoing transactions.
+
+===word: 下請け===
+Example1: 大手企業から下請けの仕事を請け負っています。
+Example1_EN: We are subcontracting work from a major company.
+Example2: 下請けの会社は、納期に追われることが多いです。
+Example2_EN: Subcontracting companies are often pressed for deadlines.
+Example3: 下請けの立場では、価格交渉が難しいです。
+Example3_EN: In the position of a subcontractor, price negotiations are difficult.
+
+===word: 一枚上手===
+Example1: 彼は交渉の場で、いつも一枚上手の戦略を取ります。
+Example1_EN: He always takes a strategy that is one step ahead in negotiations.
+Example2: 相手が一枚上手で、こちらの計画を見抜かれました。
+Example2_EN: The other party was one step ahead and saw through our plan.
+Example3: 彼女は経験豊富で、私より一枚上手です。
+Example3_EN: She is experienced and one step ahead of me.
+
+===word: 引当金===
+Example1: 来年度の引当金として、売上の一部を積み立てています。
+Example1_EN: We are setting aside a portion of sales as a reserve for next year.
+Example2: 貸倒引当金を計上して、財務諸表を作成しました。
+Example2_EN: We recorded an allowance for doubtful accounts and prepared the financial statements.
+Example3: 引当金の額は、過去の実績に基づいて算出します。
+Example3_EN: The amount of the reserve is calculated based on past performance.
+
+===word: 倦怠感===
+Example1: 最近、倦怠感が続いていて、仕事に集中できません。
+Example1_EN: Lately, I've been feeling persistent fatigue and can't concentrate on work.
+Example2: 倦怠感を感じたら、無理をせず休むことが大切です。
+Example2_EN: When you feel fatigue, it's important to rest without overdoing it.
+Example3: 倦怠感の原因を調べるために、病院で検査を受けました。
+Example3_EN: I had a medical checkup to investigate the cause of my fatigue.
+
+===word: 復調===
+Example1: 経済が復調し始めて、雇用状況も改善しています。
+Example1_EN: The economy is starting to recover, and the employment situation is also improving.
+Example2: 患者の体調が復調して、退院の目処が立ちました。
+Example2_EN: The patient's condition has recovered, and a discharge date is in sight.
+Example3: 市場が復調するまで、投資は控えたほうが良いでしょう。
+Example3_EN: It would be better to refrain from investing until the market recovers.
+
+===word: ガチ===
+Example1: 彼はガチで勉強しているので、成績が急に上がりました。
+Example1_EN: He's studying seriously, so his grades have suddenly improved.
+Example2: ガチの勝負になると、彼の実力が発揮されます。
+Example2_EN: When it comes to a serious match, his true ability comes out.
+Example3: ガチで怒っているのかと思ったら、冗談でした。
+Example3_EN: I thought he was seriously angry, but it was a joke.
+
+===word: 証明謄本===
+Example1: 登記証明謄本を取得するには、法務局に行く必要があります。
+Example1_EN: To obtain a certified copy of the registration, you need to go to the Legal Affairs Bureau.
+Example2: 証明謄本は、原本と同じ効力を持ちます。
+Example2_EN: A certified copy has the same legal effect as the original.
+Example3: 会社の登記証明謄本を、取引先に提出しました。
+Example3_EN: I submitted a certified copy of the company's registration to the business partner.
+
+===word: 繭===
+Example1: 蚕が繭を作り、その中で蛹になります。
+Example1_EN: The silkworm spins a cocoon and becomes a pupa inside it.
+Example2: 繭から生糸を取る工程は、とても繊細です。
+Example2_EN: The process of extracting raw silk from cocoons is very delicate.
+Example3: 繭のような形をしたキャンドルが、部屋に飾ってありました。
+Example3_EN: A candle shaped like a cocoon was displayed in the room.
+
+===word: 封蝋===
+Example1: 手紙に封蝋を使って、大切な文書を封印しました。
+Example1_EN: I sealed the important document with sealing wax on the letter.
+Example2: 封蝋には、家紋入りの印章を押すのが伝統です。
+Example2_EN: It is traditional to press a seal with a family crest onto sealing wax.
+Example3: 封蝋の色は、赤や金色が一般的ですが、青もあります。
+Example3_EN: Common colors for sealing wax are red and gold, but blue also exists.
+
+===word: えぐい===
+Example1: このラーメンは、にんにくが効いていて味がえぐいです。
+Example1_EN: This ramen has a strong garlic kick and a pungent flavor.
+Example2: 彼の話はえぐい内容で、聞いているのが辛くなりました。
+Example2_EN: His story was so harsh that it became painful to listen to.
+Example3: えぐい経験をしたからこそ、今の自分があると思います。
+Example3_EN: I think I am who I am today because of those tough experiences.
+
+===word: 検視===
+Example1: 不審死のため、警察が検視を行いました。
+Example1_EN: The police conducted an inquest due to the suspicious death.
+Example2: 検視の結果、事件性はないと判断されました。
+Example2_EN: As a result of the inquest, it was determined that there was no criminal involvement.
+Example3: 検視官は、遺体の状態を詳しく調べました。
+Example3_EN: The coroner examined the condition of the body in detail.
+
+===word: 気風===
+Example1: この学校は自由な気風で、生徒の自主性を尊重しています。
+Example1_EN: This school has a free-spirited atmosphere and respects student autonomy.
+Example2: 会社の気風が合わず、転職を考えています。
+Example2_EN: The company culture doesn't suit me, so I'm considering changing jobs.
+Example3: 地域の気風は、長年の歴史や習慣によって形成されます。
+Example3_EN: The local character is formed by long-standing history and customs.

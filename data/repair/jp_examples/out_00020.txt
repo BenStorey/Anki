@@ -1,0 +1,71 @@
+===word: 破裂===
+Example1: 古い水道管が破裂して、道路が水浸しになりました。
+Example1_EN: An old water pipe burst, flooding the road.
+Example2: タイヤが突然破裂して、運転手は驚きました。
+Example2_EN: The tire suddenly burst, surprising the driver.
+Example3: そのダムは豪雨で破裂し、村に大きな被害が出ました。
+Example3_EN: The dam burst due to heavy rain, causing major damage to the village.
+
+===word: 免除===
+Example1: 彼は優秀な成績で授業料の一部を免除されました。
+Example1_EN: He was exempted from part of the tuition fee due to his excellent grades.
+Example2: 健康上の理由で、彼女は試験の受験を免除されました。
+Example2_EN: She was exempted from taking the exam for health reasons.
+Example3: この国では、特定の職業の人が税金を免除されています。
+Example3_EN: In this country, people in certain professions are exempted from taxes.
+
+===word: 兵役===
+Example1: 日本では現在、兵役制度はありません。
+Example1_EN: In Japan, there is currently no military service system.
+Example2: 彼は兵役を終えた後、大学に進学しました。
+Example2_EN: After completing his military service, he entered university.
+Example3: 多くの国で、若者は兵役の義務を負っています。
+Example3_EN: In many countries, young people have an obligation to perform military service.
+
+===word: 母君===
+Example1: 彼の母君はとても優しい方で、いつも笑顔を絶やしません。
+Example1_EN: His mother is a very kind person, always smiling.
+Example2: 母君は息子の結婚を心から喜んでいました。
+Example2_EN: His mother was genuinely delighted about her son's marriage.
+Example3: その小説では、主人公の母君が重要な役割を果たします。
+Example3_EN: In that novel, the protagonist's mother plays an important role.
+
+===word: 決行===
+Example1: 雨が降っていましたが、イベントは予定通り決行されました。
+Example1_EN: Although it was raining, the event was held as scheduled.
+Example2: 準備が整わない場合でも、計画は決行するつもりです。
+Example2_EN: Even if preparations are not complete, we intend to go ahead with the plan.
+Example3: 警備上の問題があれば、決行を延期すべきだと思います。
+Example3_EN: If there are security issues, I think we should postpone carrying it out.
+
+===word: 風土===
+Example1: この地域の風土は、ぶどうの栽培に非常に適しています。
+Example1_EN: The climate and soil of this region are very suitable for growing grapes.
+Example2: その国の風土に合わせた農業技術が開発されました。
+Example2_EN: Agricultural techniques tailored to that country's climate and soil were developed.
+Example3: 日本の風土は四季がはっきりしていて、多様な文化を育みました。
+Example3_EN: Japan's climate and natural features have distinct four seasons, fostering diverse cultures.
+
+===word: 名残===
+Example1: 春の名残を感じさせる桜の花びらが、まだ道に散っていました。
+Example1_EN: Cherry blossom petals, a vestige of spring, were still scattered on the road.
+Example2: 彼女との別れの名残を惜しんで、駅で長く話しました。
+Example2_EN: Reluctant to part from her, we talked for a long time at the station.
+Example3: この町には、昔の面影の名残が所々に見られます。
+Example3_EN: Traces of the town's old appearance can be seen here and there.
+
+===word: 瓶===
+Example1: この瓶には、自家製のジャムが入っています。
+Example1_EN: This jar contains homemade jam.
+Example2: 彼は空の瓶をリサイクルボックスに捨てました。
+Example2_EN: He threw the empty bottle into the recycling bin.
+Example3: ワインの瓶を開けるのに、コルク抜きが必要です。
+Example3_EN: You need a corkscrew to open the wine bottle.
+
+===word: 夜行性===
+Example1: フクロウは夜行性の鳥で、夜に活動します。
+Example1_EN: Owls are nocturnal birds that are active at night.
+Example2: 夜行性の動物は、暗闇の中で獲物を探す能力に優れています。
+Example2_EN: Nocturnal animals are excellent at finding prey in the dark.
+Example3: この森には、多くの夜行性の生き物が生息しています。
+Example3_EN: Many nocturnal creatures inhabit this forest.

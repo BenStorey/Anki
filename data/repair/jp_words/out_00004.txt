@@ -1,0 +1,99 @@
+===word: 日本人自身===
+Meaning: the Japanese themselves
+Nuance_EN: This phrase emphasizes the subject "Japanese people" themselves, often used to contrast with outsiders or to highlight self-agency.
+Nuance_JP: 「日本人自身」は、日本人そのものを指し、外部との対比や自己の主体性を強調する際に使われる。
+
+===word: 学生自身===
+Meaning: students themselves
+Nuance_EN: Similar to above, but for students. It stresses the students' own perspective or responsibility.
+Nuance_JP: 「学生自身」は、学生本人を指し、学生の自主性や責任を強調する表現。
+
+===word: 人道的===
+Meaning: humanitarian
+Nuance_EN: An adjective describing something related to humanitarian principles, often used in contexts of aid or ethics.
+Nuance_JP: 「人道的」は、人道に関する様子を表し、援助や倫理的な文脈で使われる。
+
+===word: 誇張する===
+Meaning: exaggerate
+Nuance_EN: To overstate or magnify something beyond reality. Often used in negative contexts.
+Nuance_JP: 「誇張する」は、事実以上に大げさに言うことで、否定的な意味合いで使われることが多い。
+
+===word: ６割です===
+Meaning: it's 60%
+Nuance_EN: A phrase indicating a proportion of 60%. Used in statistics or discussions of percentages.
+Nuance_JP: 「６割です」は、割合が60%であることを示す。日常会話やデータの文脈で使われる。
+
+===word: 皮切りに===
+Meaning: as a start
+Nuance_EN: An expression meaning "as a starting point" or "to kick things off". Often used in sequential contexts.
+Nuance_JP: 「皮切りに」は、物事を始める最初のきっかけとして使われる表現。連続する出来事の最初を指す。
+
+===word: 長い目で見る===
+Meaning: take a long-term view
+Nuance_EN: To consider something from a long-term perspective rather than immediate results.
+Nuance_JP: 「長い目で見る」は、短期的な結果ではなく、長期的な視点で物事を評価することを意味する。
+
+===word: 不公平を正す===
+Meaning: correct injustice
+Nuance_EN: To rectify unfairness or inequality. Often used in social or legal contexts.
+Nuance_JP: 「不公平を正す」は、不公平や不平等を是正することを意味し、社会的・法的な文脈で使われる。
+
+===word: 人件費===
+Meaning: labor costs
+Nuance_EN: Expenses related to personnel, such as salaries and benefits. Used in business and accounting.
+Nuance_JP: 「人件費」は、人材にかかる費用を指し、給与や福利厚生などを含む。ビジネスや会計で使われる。
+
+===word: 人材派遣===
+Meaning: temporary staffing
+Nuance_EN: The business of supplying temporary workers to companies. Common in Japanese employment context.
+Nuance_JP: 「人材派遣」は、人材を一時的に他社に派遣するサービスを指す。日本の雇用形態でよく見られる。
+
+===word: 街頭演説===
+Meaning: street speech
+Nuance_EN: A speech given in a public place, often by politicians or activists. Common during elections.
+Nuance_JP: 「街頭演説」は、街頭で行われる演説で、政治家や活動家がよく行う。選挙期間中によく見られる。
+
+===word: 助け船を出す===
+Meaning: lend a helping hand
+Nuance_EN: An idiom meaning to offer assistance or support to someone in trouble.
+Nuance_JP: 「助け船を出す」は、困っている人に助けや支援を提供するという慣用表現。
+
+===word: 批判能力===
+Meaning: critical thinking ability
+Nuance_EN: The capacity to analyze and evaluate issues objectively. Valued in academic and professional settings.
+Nuance_JP: 「批判能力」は、物事を客観的に分析・評価する能力を指す。学術や職業の場で重視される。
+
+===word: 車中では===
+Meaning: in the car
+Nuance_EN: A phrase meaning "inside a vehicle". Often used to describe actions or situations during travel.
+Nuance_JP: 「車中では」は、車や電車などの乗り物の中での状況を表す。移動中の行動や出来事に使われる。
+
+===word: 衛生兵===
+Meaning: combat medic
+Nuance_EN: A soldier trained to provide medical care on the battlefield.
+Nuance_JP: 「衛生兵」は、戦場で医療を提供する兵士を指す。軍隊における医療担当者。
+
+===word: C言語===
+Meaning: C programming language
+Nuance_EN: A widely-used programming language. Known for its efficiency and low-level control.
+Nuance_JP: 「C言語」は、プログラミング言語の一つで、効率性と低レベル制御で知られる。
+
+===word: 専用(の)===
+Meaning: exclusive
+Nuance_EN: Indicates something is reserved for a specific purpose or user. Often used with "の" as a modifier.
+Nuance_JP: 「専用(の)」は、特定の目的や使用者のために確保されていることを示す。修飾語として使われる。
+
+===word: 気が合う===
+Meaning: get along well
+Nuance_EN: An idiom meaning that two people have compatible personalities or get along easily.
+Nuance_JP: 「気が合う」は、二人の性格や感覚が合って、うまくいくことを意味する慣用表現。
+
+===word: 花を摘む===
+Meaning: pick flowers
+Nuance_EN: Literally means to pick flowers. Can also be used metaphorically in some contexts.
+Nuance_JP: 「花を摘む」は、文字通り花を摘む行為を指す。比喩的に使われることもある。
+
+===word: 話がこじれる===
+Meaning: get complicated
+Nuance_EN: An idiom meaning that a discussion or situation becomes more complex or difficult to resolve.
+Nuance_JP: 「話がこじれる」は、話や状況が複雑になって解決が難しくなることを意味する。

@@ -1,0 +1,59 @@
+===sentence: 私は彼女に英語で話さないでほしい===
+Translation: I want her not to speak to me in English.
+
+===sentence: 先生は僕に英語を話させてくれませんでした===
+Translation: The teacher didn't let me speak English.
+
+===sentence: 私にこの仕事をやらせてください===
+Translation: Please let me do this job.
+
+===sentence: 家にいるのに、電話に出ない===
+Translation: Even though I'm at home, I don't answer the phone.
+
+===sentence: 大きい問題なのに、あの人は誰にも相談しない===
+Translation: Even though it's a big problem, that person doesn't consult anyone.
+
+===sentence: 下手だから歌いたくなかったのに、歌を歌わされました===
+Translation: Even though I didn't want to sing because I'm bad at it, I was made to sing.
+
+===sentence: 子供でも分かります===
+Translation: Even a child can understand.
+
+===sentence: 車を買うことにしました===
+Translation: I decided to buy a car.
+
+===sentence: 毎日十一時に寝ることにしている===
+Translation: I make it a rule to go to bed at eleven every day.
+
+===sentence: 日本語が上手になるまで、国に帰りません===
+Translation: I won't go back to my country until I become good at Japanese.
+
+===sentence: 大学に入ったばかりだから、十八歳でしょう===
+Translation: Since I just entered university, I'm probably eighteen years old.
+
+===sentence: 漢字を勉強しなければ、日本語の新聞が読めるようにならない===
+Translation: If I don't study kanji, I won't become able to read Japanese newspapers.
+
+===sentence: 日本で英語を教えることになっています===
+Translation: I am scheduled to teach English in Japan.
+
+===sentence: 毎日テープを聞くことにした===
+Translation: I decided to listen to tapes every day.
+
+===sentence: 漢字は、一つのものにも読み方がたくさんあるので、むずかしい===
+Translation: Kanji is difficult because even a single character has many readings.
+
+===sentence: 大学に入って初めて日本人に会いました===
+Translation: I met a Japanese person for the first time after entering university.
+
+===sentence: アメリカに着いて初めてのカルチャーショックだった===
+Translation: It was my first culture shock after arriving in America.
+
+===sentence: 学校が始まって初めてのピクニックで、先生や他の学生に大勢あった===
+Translation: At the first picnic after school started, I met many teachers and other students.
+
+===sentence: 日本では、何も言わないで食事を始めるのは失礼だ===
+Translation: In Japan, it's rude to start eating without saying anything.
+
+===sentence: もっと早く寝ればいいのに===
+Translation: I wish you would go to bed earlier.

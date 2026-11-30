@@ -1,0 +1,159 @@
+===word:乗算===
+Example1: この計算機は複雑な乗算を瞬時に行うことができます。
+Example1_EN: This calculator can perform complex multiplication instantly.
+Example2: 乗算の結果を確認してから次のステップに進みましょう。
+Example2_EN: Let's check the multiplication result before moving on to the next step.
+Example3: 彼は乗算のアルゴリズムについて詳しく説明してくれました。
+Example3_EN: He explained the multiplication algorithm in detail.
+
+===word:来たす===
+Example1: この政策は予期せぬ混乱を来たす可能性があります。
+Example1_EN: This policy may cause unexpected confusion.
+Example2: 過度のストレスは健康問題を来たすことが知られています。
+Example2_EN: It is known that excessive stress can lead to health problems.
+Example3: 彼の発言はチーム内の対立を来たしてしまいました。
+Example3_EN: His remarks caused conflict within the team.
+
+===word:準拠===
+Example1: この報告書は国際基準に準拠して作成されています。
+Example1_EN: This report has been prepared in accordance with international standards.
+Example2: 新しいシステムは法律に準拠した設計になっています。
+Example2_EN: The new system is designed in compliance with the law.
+Example3: 当社の製品は安全規格に準拠しておりますのでご安心ください。
+Example3_EN: Please rest assured that our products comply with safety standards.
+
+===word:醍醐味===
+Example1: 旅行の醍醐味は現地の文化に触れることだと思います。
+Example1_EN: I think the real pleasure of traveling is experiencing the local culture.
+Example2: このゲームの醍醐味は仲間と協力して敵を倒すところです。
+Example2_EN: The highlight of this game is defeating enemies together with teammates.
+Example3: 料理の醍醐味は自分好みにアレンジできる自由さにあります。
+Example3_EN: The joy of cooking lies in the freedom to arrange it to your liking.
+
+===word:彩り===
+Example1: サラダに彩りを加えるためにトマトを入れました。
+Example1_EN: I added tomatoes to the salad to add some color.
+Example2: 彼女のスピーチはユーモアを交えて彩りを添えていました。
+Example2_EN: Her speech added color with touches of humor.
+Example3: 庭の花々が季節ごとに彩りを変えて楽しませてくれます。
+Example3_EN: The garden flowers change their colors with each season, delighting us.
+
+===word:船賃===
+Example1: 船賃は距離によって変わるので事前に確認してください。
+Example1_EN: The fare varies by distance, so please check in advance.
+Example2: この航路の船賃は他の交通手段より安いです。
+Example2_EN: The fare for this route is cheaper than other means of transportation.
+Example3: 船賃を支払ってから乗船券を受け取りました。
+Example3_EN: I paid the fare and then received the boarding ticket.
+
+===word:統括===
+Example1: 彼はプロジェクト全体を統括する責任者です。
+Example1_EN: He is the person in charge of overseeing the entire project.
+Example2: 各部署の業務を統括する役割を担っています。
+Example2_EN: He is responsible for coordinating the operations of each department.
+Example3: この部門は海外支店の活動を統括しています。
+Example3_EN: This department oversees the activities of overseas branches.
+
+===word:調達===
+Example1: 必要な資材を迅速に調達することが求められています。
+Example1_EN: It is required to procure the necessary materials quickly.
+Example2: 資金調達のために銀行と交渉しています。
+Example2_EN: We are negotiating with the bank for funding.
+Example3: 地元の農家から新鮮な野菜を調達しています。
+Example3_EN: We source fresh vegetables from local farmers.
+
+===word:官房長官===
+Example1: 官房長官は記者会見で新しい政策について説明しました。
+Example1_EN: The Chief Cabinet Secretary explained the new policy at a press conference.
+Example2: 官房長官の発表は国民に大きな影響を与えました。
+Example2_EN: The announcement by the Chief Cabinet Secretary had a major impact on the public.
+Example3: 官房長官は政府の立場を明確に示す役割を果たしています。
+Example3_EN: The Chief Cabinet Secretary plays a role in clearly stating the government's position.
+
+===word:有り余る===
+Example1: 彼は有り余るエネルギーを持っていて、いつも活発です。
+Example1_EN: He has an abundance of energy and is always active.
+Example2: この地域には有り余るほどの自然資源が眠っています。
+Example2_EN: This region has more than enough natural resources lying dormant.
+Example3: 彼女の才能は有り余るほどで、多くの人が認めています。
+Example3_EN: Her talent is more than abundant, and many people recognize it.
+
+===word:凝った実装になっています===
+Example1: このアプリはユーザー体験を重視した凝った実装になっています。
+Example1_EN: This app has an elaborate implementation focused on user experience.
+Example2: ゲームのグラフィックは非常に凝った実装になっていて驚きました。
+Example2_EN: I was amazed that the game's graphics have such an elaborate implementation.
+Example3: このシステムはセキュリティ面でも凝った実装になっています。
+Example3_EN: This system also has a sophisticated implementation in terms of security.
+
+===word:ないし　（Grammar)===
+Example1: 会議は来週の月曜日ないし火曜日に開催します。
+Example1_EN: The meeting will be held next Monday or Tuesday.
+Example2: 参加費は千円ないし二千円程度を予定しています。
+Example2_EN: The participation fee is planned to be around 1,000 to 2,000 yen.
+Example3: この問題は専門家ないし経験者に相談してください。
+Example3_EN: Please consult an expert or someone experienced about this issue.
+
+===word:根強い===
+Example1: この地域には古い習慣が根強く残っています。
+Example1_EN: Old customs remain deeply rooted in this region.
+Example2: 彼の理論は学界で根強い支持を得ています。
+Example2_EN: His theory enjoys persistent support in academic circles.
+Example3: 根強い人気があるため、この商品は今でも売れ続けています。
+Example3_EN: Because of its enduring popularity, this product continues to sell well.
+
+===word:むき出す===
+Example1: 彼は怒りをむき出しにして大声で叫びました。
+Example1_EN: He bared his anger and shouted loudly.
+Example2: その動物は牙をむき出して威嚇してきました。
+Example2_EN: The animal bared its fangs and threatened us.
+Example3: 彼女は本音をむき出しにして話してくれました。
+Example3_EN: She spoke to me, laying bare her true feelings.
+
+===word:逝く===
+Example1: 彼は若くして逝ってしまい、多くの人々が悲しみました。
+Example1_EN: He passed away young, and many people grieved.
+Example2: その偉大な作家は昨年、静かに逝きました。
+Example2_EN: That great writer passed away quietly last year.
+Example3: 彼女は病院で家族に見守られながら逝きました。
+Example3_EN: She passed away in the hospital, surrounded by her family.
+
+===word:引き離す===
+Example1: 彼は競争相手を大きく引き離してゴールしました。
+Example1_EN: He finished far ahead of his competitors.
+Example2: 親子を引き離すようなことは避けるべきです。
+Example2_EN: We should avoid separating parents and children.
+Example3: そのチームは後半で点差を引き離しました。
+Example3_EN: That team widened the point gap in the second half.
+
+===word:剣戟===
+Example1: 映画の中で剣戟の音が迫力満点に響いていました。
+Example1_EN: The sound of clashing swords resonated powerfully in the movie.
+Example2: 歴史ドラマでは剣戟のシーンがよく見られます。
+Example2_EN: Sword-fighting scenes are often seen in historical dramas.
+Example3: 彼は剣戟の技術を磨くために毎日練習しています。
+Example3_EN: He practices every day to hone his swordsmanship skills.
+
+===word:響き渡る===
+Example1: 鐘の音が山全体に響き渡りました。
+Example1_EN: The sound of the bell echoed throughout the entire mountain.
+Example2: 彼の歌声はホールに響き渡り、観客を魅了しました。
+Example2_EN: His singing voice resonated through the hall, captivating the audience.
+Example3: 雷の音が遠くまで響き渡っていました。
+Example3_EN: The sound of thunder echoed far and wide.
+
+===word:余韻===
+Example1: コンサートの余韻に浸りながら帰宅しました。
+Example1_EN: I went home while savoring the afterglow of the concert.
+Example2: この小説は読後も余韻が残る素晴らしい作品です。
+Example2_EN: This novel is a wonderful work that leaves a lingering impression after reading.
+Example3: 彼女の言葉の余韻が私の心に長く残っています。
+Example3_EN: The resonance of her words has stayed in my heart for a long time.
+
+===word:辛抱強い===
+Example1: 彼は辛抱強い性格で、どんな困難にも耐えられます。
+Example1_EN: He has a patient personality and can endure any hardship.
+Example2: 辛抱強い人は長期的な目標を達成しやすいです。
+Example2_EN: Patient people tend to achieve long-term goals more easily.
+Example3: 彼女は子供たちに対してとても辛抱強く接しています。
+Example3_EN: She treats the children with great patience.

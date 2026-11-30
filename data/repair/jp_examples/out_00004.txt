@@ -1,0 +1,159 @@
+===word: その女の子は母親を見るやいなやわっと泣き出した。===
+Example1: その女の子は母親を見るやいなやわっと泣き出しました。
+Example1_EN: As soon as the girl saw her mother, she burst into tears.
+Example2: 彼は私の顔を見るやいなやわっと笑い出しました。
+Example2_EN: As soon as he saw my face, he burst out laughing.
+Example3: 赤ちゃんはおもちゃを見るやいなやわっと手を伸ばしました。
+Example3_EN: As soon as the baby saw the toy, he reached out for it.
+
+===word: 慕う===
+Example1: 彼女は子供の頃から先生を慕っています。
+Example1_EN: She has adored her teacher since she was a child.
+Example2: 多くのファンがその歌手を慕ってコンサートに集まりました。
+Example2_EN: Many fans gathered at the concert out of admiration for the singer.
+Example3: 彼は故郷を慕ってよく帰省します。
+Example3_EN: He often returns to his hometown out of longing for it.
+
+===word: 出社している===
+Example1: 今日はまだ誰も出社していません。
+Example1_EN: No one has come to the office yet today.
+Example2: 彼は毎朝早く出社しています。
+Example2_EN: He comes to the office early every morning.
+Example3: 出社している社員は全員会議に参加しました。
+Example3_EN: All employees who were at the office attended the meeting.
+
+===word: 有難いけど。。===
+Example1: お気持ちは有難いけど、今回は遠慮させていただきます。
+Example1_EN: I appreciate your kindness, but I'll decline this time.
+Example2: お誘いは有難いけど、ちょっと都合が悪いんです。
+Example2_EN: I appreciate the invitation, but it's not convenient for me.
+Example3: 手伝ってくれるのは有難いけど、自分でやってみます。
+Example3_EN: I appreciate your offer to help, but I'll try doing it myself.
+
+===word: 土砂崩れ===
+Example1: 大雨の影響で土砂崩れが発生しました。
+Example1_EN: A landslide occurred due to the heavy rain.
+Example2: 土砂崩れのため、その道路は通行止めになっています。
+Example2_EN: The road is closed due to a landslide.
+Example3: 土砂崩れの危険がある地域には近づかないでください。
+Example3_EN: Please do not approach areas at risk of landslides.
+
+===word: 図星===
+Example1: 彼に言われて、図星だったので何も言えませんでした。
+Example1_EN: He hit the nail on the head, so I couldn't say anything.
+Example2: あなたの推測は図星です。よくわかりましたね。
+Example2_EN: Your guess is exactly right. You really understand well.
+Example3: 図星を指されて、彼女は顔を赤らめました。
+Example3_EN: She blushed when the truth was pointed out.
+
+===word: 汚れ===
+Example1: このシャツの汚れはなかなか落ちません。
+Example1_EN: The stain on this shirt won't come off easily.
+Example2: 台所の汚れをきれいに掃除しました。
+Example2_EN: I cleaned the dirt in the kitchen thoroughly.
+Example3: 心の汚れを落とすために、静かな場所で過ごしたいです。
+Example3_EN: I want to spend time in a quiet place to cleanse my heart's impurities.
+
+===word: ～ともなく===
+Example1: テレビを見るともなく見ていたら、懐かしい曲が流れてきました。
+Example1_EN: As I was half-watching TV, a nostalgic song came on.
+Example2: 彼は窓の外を見るともなく眺めていました。
+Example2_EN: He was gazing out the window absentmindedly.
+Example3: 本を読むともなく読んでいたら、いつの間にか眠っていました。
+Example3_EN: I was half-reading a book and fell asleep before I knew it.
+
+===word: ゴロゴロしながら見るともなく外を見ると、アンパンマンがいました！===
+Example1: ゴロゴロしながら見るともなく外を見ると、アンパンマンがいました！
+Example1_EN: While lounging around and half-looking outside, I saw Anpanman!
+Example2: ゴロゴロしながら見るともなくテレビを見ると、面白い番組がやっていました。
+Example2_EN: While lounging around and half-watching TV, an interesting show was on.
+Example3: ゴロゴロしながら見るともなく窓の外を見ると、虹が出ていました。
+Example3_EN: While lounging around and half-looking out the window, I saw a rainbow.
+
+===word: 遅かれ早かれ===
+Example1: 遅かれ早かれ、この問題は解決しなければなりません。
+Example1_EN: Sooner or later, we have to solve this problem.
+Example2: 彼の嘘は遅かれ早かればれるでしょう。
+Example2_EN: His lie will be found out sooner or later.
+Example3: 遅かれ早かれ、あなたもこの決断をしなければならなくなります。
+Example3_EN: Sooner or later, you will have to make this decision.
+
+===word: 。。と言ったらない===
+Example1: 彼の驚いた顔と言ったらなかったです。
+Example1_EN: His surprised expression was beyond description.
+Example2: 試験に合格した時の嬉しさと言ったらなかったです。
+Example2_EN: The joy of passing the exam was indescribable.
+Example3: その光景の美しさと言ったらなかったです。
+Example3_EN: The beauty of that scene was beyond words.
+
+===word: 思いきや grammar===
+Example1: 簡単に終わると思いきや、とても時間がかかりました。
+Example1_EN: I thought it would end easily, but it took a very long time.
+Example2: 彼は賛成すると思いきや、反対しました。
+Example2_EN: I thought he would agree, but he opposed it.
+Example3: 晴れると思いきや、急に雨が降り出しました。
+Example3_EN: I thought it would clear up, but suddenly it started raining.
+
+===word: 印刷機が安いほど、インクが高い===
+Example1: 印刷機が安いほど、インクが高いという傾向があります。
+Example1_EN: There is a tendency that the cheaper the printer, the more expensive the ink.
+Example2: この店では、印刷機が安いほどインクが高いので注意してください。
+Example2_EN: Please note that in this store, the cheaper the printer, the more expensive the ink.
+Example3: 印刷機が安いほどインクが高いのは、ビジネスモデルの一つです。
+Example3_EN: The fact that the cheaper the printer, the more expensive the ink is one business model.
+
+===word: If ばかりに is preceded by と, then it takes on the meaning of "as if someone was saying ~".===
+Example1: 彼は「もう終わりだ」とばかりに、仕事を投げ出しました。
+Example1_EN: He quit his job as if to say, "It's over."
+Example2: 彼女は「知らない」とばかりに、顔をそらしました。
+Example2_EN: She looked away as if to say, "I don't know."
+Example3: その選手は「勝った」とばかりに、ガッツポーズをしました。
+Example3_EN: The athlete made a victory pose as if to say, "I won."
+
+===word: ｢もうダメだ｣とばかりに===
+Example1: 彼は「もうダメだ」とばかりに、ため息をつきました。
+Example1_EN: He sighed as if to say, "It's hopeless."
+Example2: その学生は「もうダメだ」とばかりに、机にうつ伏せになりました。
+Example2_EN: The student lay face down on the desk as if to say, "I give up."
+Example3: 彼女は「もうダメだ」とばかりに、涙を流しました。
+Example3_EN: She shed tears as if to say, "It's no use."
+
+===word: かいがあって (Grammar)===
+Example1: 毎日練習したかいがあって、ピアノが上手になりました。
+Example1_EN: Thanks to practicing every day, I got better at the piano.
+Example2: 一生懸命勉強したかいがあって、試験に合格しました。
+Example2_EN: Thanks to studying hard, I passed the exam.
+Example3: 早起きしたかいがあって、いい席を取れました。
+Example3_EN: Thanks to waking up early, I got a good seat.
+
+===word: のなんのって　Grammar===
+Example1: 彼の料理の美味しさのなんのって、本当に感動しました。
+Example1_EN: The deliciousness of his cooking was just incredible; I was truly impressed.
+Example2: その映画の面白さのなんのって、時間を忘れて見てしまいました。
+Example2_EN: The movie was so interesting that I lost track of time watching it.
+Example3: 彼女の歌声の綺麗さのなんのって、鳥肌が立ちました。
+Example3_EN: The beauty of her singing voice was so amazing that I got goosebumps.
+
+===word: あながち===
+Example1: 彼の言うこともあながち間違いではありません。
+Example1_EN: What he says is not entirely wrong.
+Example2: その噂はあながち嘘とは言えないでしょう。
+Example2_EN: That rumor cannot be said to be completely false.
+Example3: 彼女の予想はあながち外れていませんでした。
+Example3_EN: Her prediction was not entirely off the mark.
+
+===word: ごとき、ごとく、ごとし　Grammar===
+Example1: 彼のごとき天才はめったに現れません。
+Example1_EN: A genius like him rarely appears.
+Example2: 雪のごとく白い花が咲いていました。
+Example2_EN: Flowers as white as snow were blooming.
+Example3: 彼の実力は、まさに伝説のごとしです。
+Example3_EN: His ability is truly like a legend.
+
+===word: 供述===
+Example1: 容疑者は事件当時の供述をしました。
+Example1_EN: The suspect gave a statement about the time of the incident.
+Example2: 彼の供述には矛盾点があります。
+Example2_EN: There are inconsistencies in his statement.
+Example3: 証人の供述が事件解決の鍵となりました。
+Example3_EN: The witness's testimony became the key to solving the case.

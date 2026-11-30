@@ -1,0 +1,59 @@
+===sentence: この曲は誰が作曲したのですか。
+Translation: Who composed this piece of music?
+
+===sentence: 年と共に体力が衰えています。
+Translation: My physical strength is declining with age.
+
+===sentence: この鐘の音はとてもきれいですね。
+Translation: The sound of this bell is very beautiful, isn't it?
+
+===sentence: 昔は結核でたくさんの人が亡くなった。
+Translation: Many people died from tuberculosis in the past.
+
+===sentence: ここはかつてゴールドラッシュで栄えた町だよ。
+Translation: This is a town that once flourished due to the gold rush.
+
+===sentence: 昼ごはんは簡単に済ませましょう。
+Translation: Let's keep lunch simple.
+
+===sentence: 彼は気力にあふれていますね。
+Translation: He is full of energy, isn't he?
+
+===sentence: 運動場でサッカーをしよう。
+Translation: Let's play soccer on the field.
+
+===sentence: 娘は市立の学校に通っています。
+Translation: My daughter attends a municipal school.
+
+===sentence: 彼は試合の途中で棄権したぞ。
+Translation: He withdrew from the match halfway through.
+
+===sentence: 彼は質問の答えをごまかしたね。
+Translation: He dodged the answer to the question, didn't he?
+
+===sentence: 彼は空想にふけっているの。
+Translation: He is lost in daydreams.
+
+===sentence: 彼女はインテリで、しかも美人ですね。
+Translation: She is an intellectual, and also beautiful, isn't she?
+
+===sentence: 彼は家から追い出された。
+Translation: He was kicked out of the house.
+
+===sentence: 応募受付は締め切りました。
+Translation: Applications are now closed.
+
+===sentence: 彼女はその映画に出演しているよ。
+Translation: She appears in that movie.
+
+===sentence: 彼は積極的に攻めたが勝てなかったな。
+Translation: He attacked aggressively, but couldn't win.
+
+===sentence: 彼女の思いやりが嬉しかった。
+Translation: I was happy about her thoughtfulness.
+
+===sentence: 彼は顔色がよくありませんね。
+Translation: He doesn't look well, does he?
+
+===sentence: 今日大学に願書を送りました。
+Translation: I sent the application form to the university today.

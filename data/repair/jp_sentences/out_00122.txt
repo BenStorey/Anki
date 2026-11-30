@@ -1,0 +1,59 @@
+===sentence: この仕事は日給一万円だ===
+Translation: This job pays 10,000 yen per day.
+
+===sentence: 彼女はとても繊細な人です===
+Translation: She is a very sensitive person.
+
+===sentence: 子供は力加減を知らないことが多い===
+Translation: Children often don't know their own strength.
+
+===sentence: このゲームは人気のため売り切れが続出している===
+Translation: This game is so popular that it keeps selling out.
+
+===sentence: 彼は遠距離通勤をしています===
+Translation: He commutes a long distance.
+
+===sentence: その農家ではトマトの促成栽培をしている===
+Translation: That farm is forcing tomatoes.
+
+===sentence: 叩きで埃を落としました===
+Translation: I knocked the dust off.
+
+===sentence: その法律は婦女を守るためのものだ===
+Translation: That law is for protecting women.
+
+===sentence: 彼女は美しい高音で歌う===
+Translation: She sings with a beautiful high note.
+
+===sentence: 今彼はちょっぴり不安になっている===
+Translation: He is feeling a little anxious right now.
+
+===sentence: 私は夕暮れの渚が好きです===
+Translation: I like the beach at dusk.
+
+===sentence: 彼は病気の療養中です===
+Translation: He is recuperating from an illness.
+
+===sentence: 試験前夜彼はもう一度ノートに目を通した===
+Translation: The night before the exam, he glanced over his notes once more.
+
+===sentence: お出でを待ちしておりました===
+Translation: I have been waiting for your arrival.
+
+===sentence: そのボトルの容積は１リットルだ===
+Translation: The volume of that bottle is 1 liter.
+
+===sentence: その建物は修繕が必要だ===
+Translation: That building needs repairs.
+
+===sentence: 彼は逆境に強いひとです===
+Translation: He is a person who is strong in adversity.
+
+===sentence: 彼女は無地のTシャツを着ています===
+Translation: She is wearing a plain T-shirt.
+
+===sentence: そのニュースは紙面の下の方に出ていた===
+Translation: That news appeared near the bottom of the page.
+
+===sentence: 後程折り返しお電話いたします===
+Translation: I will call you back later.

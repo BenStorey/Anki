@@ -1,0 +1,65 @@
+===word: 発明（する）===
+Meaning: Invention
+Nuance_EN: This word refers to the creation of something new, typically a device or method, through ingenuity. It is used in formal and technical contexts, often with a positive connotation of innovation.
+Nuance_JP: 新しいものや方法を考え出し、作り出すことを指します。発明は独創性や技術的進歩を強調し、特許や科学の文脈でよく使われるフォーマルな表現です。
+Example1: 彼は新しいエネルギー技術を発明しました。
+Example1_EN: He invented a new energy technology.
+Example2: この機械は江戸時代に発明されたそうです。
+Example2_EN: I heard this machine was invented in the Edo period.
+Example3: 発明には多くの試行錯誤が必要です。
+Example3_EN: Invention requires a lot of trial and error.
+
+===word: 断水した===
+Meaning: The water supply was cut off
+Nuance_EN: This phrase describes a situation where water service is interrupted, often due to maintenance, accidents, or natural disasters. It is a practical, everyday term used in news or household contexts.
+Nuance_JP: 水道の供給が止まった状態を表します。工事や災害などが原因で、日常生活に直接影響するため、ニュースや会話でよく使われます。
+Example1: 昨夜の地震でこの地域が断水しました。
+Example1_EN: The water supply was cut off in this area due to last night's earthquake.
+Example2: 断水したので、バケツに水をためておきました。
+Example2_EN: Since the water supply was cut off, I stored water in a bucket.
+Example3: 断水は午後3時まで続く予定です。
+Example3_EN: The water supply cut is scheduled to continue until 3 p.m.
+
+===word: 〜ごっこ===
+Meaning: Make believe
+Nuance_EN: This suffix indicates a playful imitation or pretend game, often used by children. It carries a light, nostalgic tone and is attached to nouns to describe role-playing activities.
+Nuance_JP: 子供が遊びで何かの真似をすることを表す接尾語です。例えば「おままごと」や「戦争ごっこ」のように、非現実的な状況を楽しむニュアンスがあります。
+Example1: 子供たちは公園でお店屋さんごっこをしています。
+Example1_EN: The children are playing make-believe shop in the park.
+Example2: 大人になってもヒーローごっこを楽しむ人はいます。
+Example2_EN: Even as adults, some people enjoy playing make-believe hero.
+Example3: 学校ごっこをして、私は先生役になりました。
+Example3_EN: We played make-believe school, and I took the role of the teacher.
+
+===word: 脳〜===
+Meaning: Brain ~
+Nuance_EN: This prefix is used in compound words related to the brain, such as in medical or scientific terms. It is formal and technical, often appearing in academic or health contexts.
+Nuance_JP: 「脳」を冠する複合語を作る接頭語で、医学や科学の分野で使われます。例えば「脳科学」や「脳卒中」のように、専門的なニュアンスを持ちます。
+Example1: 脳科学の研究は近年急速に進んでいます。
+Example1_EN: Research in brain science has advanced rapidly in recent years.
+Example2: 脳トレーニングは認知機能の維持に役立ちます。
+Example2_EN: Brain training helps maintain cognitive function.
+Example3: 彼は脳外科手術を受けることになりました。
+Example3_EN: He is scheduled to undergo brain surgery.
+
+===word: 寝ぼけ（る）===
+Meaning: Sleepy / be half asleep
+Nuance_EN: This verb describes a state of being drowsy or not fully awake, often leading to confused actions or speech. It is informal and used in casual conversation about morning or waking moments.
+Nuance_JP: 眠りから覚めきらず、ぼんやりしている状態を指します。朝や夜中に使われることが多く、行動がおかしくなる様子を表すカジュアルな言葉です。
+Example1: 朝、寝ぼけて靴下を逆に履いてしまいました。
+Example1_EN: This morning, I was half asleep and put my socks on the wrong feet.
+Example2: 彼は寝ぼけて電話に出て、変なことを言いました。
+Example2_EN: He answered the phone half asleep and said something weird.
+Example3: 寝ぼけているときに質問されても答えられません。
+Example3_EN: I can't answer questions when I'm half asleep.
+
+===word: 誰だっけ？===
+Meaning: Who is it again?
+Nuance_EN: This phrase is used when you can't recall someone's name or identity, often in a casual or slightly embarrassed tone. It is a common, informal expression in everyday conversation.
+Nuance_JP: 人の名前や正体を思い出せない時に使う表現で、「〜だっけ？」は確認や回想のニュアンスを加えます。カジュアルな会話でよく使われます。
+Example1: あの人、誰だっけ？ 名前を忘れてしまいました。
+Example1_EN: Who is that person again? I forgot their name.
+Example2: 昨日会った人の名前、誰だっけ？
+Example2_EN: What was the name of the person I met yesterday again?
+Example3: この写真の人物、誰だっけ？ 思い出せない。
+Example3_EN: Who is the person in this photo again? I can't remember.

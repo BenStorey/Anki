@@ -1,0 +1,159 @@
+===word:呆気ない===
+Example1: 試合は呆気ない終わり方をしました。
+Example1_EN: The match ended in an anticlimactic way.
+Example2: 彼の成功は呆気ないほど簡単でした。
+Example2_EN: His success was almost disappointingly simple.
+Example3: その計画は呆気なく却下されました。
+Example3_EN: The plan was rejected without much fuss.
+
+===word:戦争のさいには歩兵はとるに足らないものだ。===
+Example1: 現代の戦争では歩兵はとるに足らない存在だと言われています。
+Example1_EN: It is said that infantry are considered insignificant in modern warfare.
+Example2: 彼は戦争のさいには歩兵はとるに足らないものだと主張しました。
+Example2_EN: He argued that infantry are negligible during war.
+Example3: 戦争のさいには歩兵はとるに足らないものだという意見もあります。
+Example3_EN: There is an opinion that infantry are of little importance in war.
+
+===word:方舟===
+Example1: ノアの方舟の話は有名です。
+Example1_EN: The story of Noah's Ark is famous.
+Example2: 方舟は洪水から命を守るための船でした。
+Example2_EN: The ark was a vessel to protect lives from the flood.
+Example3: 現代では方舟は比喩的に使われることもあります。
+Example3_EN: Nowadays, "ark" is sometimes used metaphorically.
+
+===word:橋梁===
+Example1: この橋梁は来月完成する予定です。
+Example1_EN: This bridge is scheduled to be completed next month.
+Example2: 橋梁の点検は定期的に行われています。
+Example2_EN: Bridge inspections are conducted regularly.
+Example3: 新しい橋梁の設計が承認されました。
+Example3_EN: The design for the new bridge has been approved.
+
+===word:稟議===
+Example1: この案件は稟議を回す必要があります。
+Example1_EN: This matter needs to go through the approval process.
+Example2: 稟議書を作成して上司に提出しました。
+Example2_EN: I prepared the approval document and submitted it to my boss.
+Example3: 稟議が通るまでには時間がかかります。
+Example3_EN: It takes time for the approval to go through.
+
+===word:苦境===
+Example1: 彼は経済的な苦境に立たされています。
+Example1_EN: He is in a difficult financial situation.
+Example2: 苦境を乗り越えるために努力しています。
+Example2_EN: I am making efforts to overcome the hardship.
+Example3: その会社は苦境から脱出できませんでした。
+Example3_EN: That company could not escape from its predicament.
+
+===word:零細企業はインフレで苦境に陥っています。===
+Example1: 多くの零細企業はインフレで苦境に陥っています。
+Example1_EN: Many small businesses are falling into hardship due to inflation.
+Example2: 零細企業はインフレで苦境に陥っていると報告されました。
+Example2_EN: It was reported that small businesses are in trouble because of inflation.
+Example3: 零細企業はインフレで苦境に陥っていますが、支援策が検討されています。
+Example3_EN: Small businesses are suffering from inflation, but support measures are being considered.
+
+===word:字義===
+Example1: この言葉の字義通りの意味を教えてください。
+Example1_EN: Please tell me the literal meaning of this word.
+Example2: 字義にこだわりすぎると誤解が生じます。
+Example2_EN: Sticking too closely to the literal meaning can cause misunderstandings.
+Example3: 彼は字義を無視して解釈しました。
+Example3_EN: He interpreted it ignoring the literal meaning.
+
+===word:鬩ぐ===
+Example1: 兄弟が遺産をめぐって鬩ぎ合っています。
+Example1_EN: The brothers are quarreling over the inheritance.
+Example2: 彼らは意見の違いで鬩ぎ合いました。
+Example2_EN: They argued fiercely over differences of opinion.
+Example3: 鬩ぎ合いを続けるのは得策ではありません。
+Example3_EN: It is not wise to keep quarreling.
+
+===word:小出し===
+Example1: 情報を小出しにして話しました。
+Example1_EN: I revealed the information bit by bit.
+Example2: 彼は知識を小出しにする癖があります。
+Example2_EN: He has a habit of sharing his knowledge sparingly.
+Example3: 小出しにしないで全部教えてください。
+Example3_EN: Please tell me everything without holding back.
+
+===word:愛は小出しにせよ。===
+Example1: 愛は小出しにせよ、という格言があります。
+Example1_EN: There is a proverb that says, "Give love in small doses."
+Example2: 彼は愛は小出しにせよと忠告しました。
+Example2_EN: He advised that love should be given sparingly.
+Example3: 愛は小出しにせよという考え方に賛成しますか。
+Example3_EN: Do you agree with the idea of giving love in small doses?
+
+===word:非ず===
+Example1: それは真実に非ずと断言できます。
+Example1_EN: I can assert that it is not the truth.
+Example2: 彼の言うことは道理に非ずと思います。
+Example2_EN: I think what he says is not reasonable.
+Example3: この結果は望ましいものに非ず。
+Example3_EN: This result is not desirable.
+
+===word:かりそめ===
+Example1: かりそめの関係を続けるのはやめましょう。
+Example1_EN: Let's stop continuing a temporary relationship.
+Example2: かりそめの気持ちで決断してはいけません。
+Example2_EN: You must not make a decision with a fleeting feeling.
+Example3: これはかりそめの楽しみに過ぎません。
+Example3_EN: This is nothing more than a temporary pleasure.
+
+===word:訳詞===
+Example1: この曲の訳詞を担当しました。
+Example1_EN: I was in charge of the translated lyrics for this song.
+Example2: 訳詞は原曲の雰囲気を大切にしています。
+Example2_EN: The translated lyrics respect the atmosphere of the original song.
+Example3: 彼の訳詞はとても自然な日本語です。
+Example3_EN: His translated lyrics are in very natural Japanese.
+
+===word:とやかく言う===
+Example1: 他人の生活にとやかく言うべきではありません。
+Example1_EN: You should not nitpick about other people's lives.
+Example2: 彼は私のやり方にとやかく言いました。
+Example2_EN: He made various criticisms about my methods.
+Example3: とやかく言われるのは嫌です。
+Example3_EN: I don't like being criticized in various ways.
+
+===word:鍼灸===
+Example1: 鍼灸治療で肩こりが改善しました。
+Example1_EN: My stiff shoulders improved with acupuncture and moxibustion treatment.
+Example2: 鍼灸は東洋医学の一つです。
+Example2_EN: Acupuncture and moxibustion are part of Eastern medicine.
+Example3: 鍼灸院に通っています。
+Example3_EN: I am going to an acupuncture and moxibustion clinic.
+
+===word:乗り捨てできますか。===
+Example1: このレンタカーはどこでも乗り捨てできますか。
+Example1_EN: Can I drop off this rental car anywhere?
+Example2: 乗り捨てできますかと聞いてみました。
+Example2_EN: I asked if I could drop it off.
+Example3: 乗り捨てできますかどうか確認してください。
+Example3_EN: Please check whether you can drop it off.
+
+===word:先触れ===
+Example1: 会議の先触れをメールで送りました。
+Example1_EN: I sent a preliminary notice of the meeting by email.
+Example2: 先触れなしに訪問するのは失礼です。
+Example2_EN: It is rude to visit without prior notice.
+Example3: イベントの先触れが新聞に載りました。
+Example3_EN: A preview of the event appeared in the newspaper.
+
+===word:喀血===
+Example1: 彼は喀血して病院に運ばれました。
+Example1_EN: He coughed up blood and was taken to the hospital.
+Example2: 喀血の原因を調べる必要があります。
+Example2_EN: We need to investigate the cause of the hemoptysis.
+Example3: 喀血した場合はすぐに医師に相談してください。
+Example3_EN: If you cough up blood, please consult a doctor immediately.
+
+===word:失踪===
+Example1: 彼は突然失踪してしまいました。
+Example1_EN: He suddenly disappeared.
+Example2: 失踪事件が警察で捜査されています。
+Example2_EN: The disappearance case is being investigated by the police.
+Example3: 失踪から一週間が経ちました。
+Example3_EN: A week has passed since the disappearance.

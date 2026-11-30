@@ -1,0 +1,159 @@
+===word: 別れ話===
+Example1: 彼女と別れ話をしているところです。
+Example1_EN: I am in the middle of breakup talks with my girlfriend.
+Example2: 別れ話はいつも感情的になりがちです。
+Example2_EN: Breakup talks tend to become emotional.
+Example3: 別れ話を切り出すタイミングが難しいですね。
+Example3_EN: It's hard to find the right timing to bring up a breakup.
+
+===word: 悪しからず===
+Example1: ご期待に沿えず、悪しからずお許しください。
+Example1_EN: I couldn't meet your expectations; please forgive me.
+Example2: この件については悪しからずご了承願います。
+Example2_EN: Please kindly understand regarding this matter.
+Example3: 結果が思わしくなく、悪しからずお詫び申し上げます。
+Example3_EN: The result was unfavorable; I sincerely apologize.
+
+===word: 口にするな===
+Example1: その話はもう口にするなと彼に言われました。
+Example1_EN: He told me not to speak about that topic anymore.
+Example2: 秘密は絶対に口にするなと約束しました。
+Example2_EN: I promised never to utter the secret.
+Example3: 彼の前でその名前を口にするなと警告されました。
+Example3_EN: I was warned not to mention that name in front of him.
+
+===word: 遅漏===
+Example1: 彼は遅漏で悩んでいて、専門医に相談しました。
+Example1_EN: He suffers from delayed ejaculation and consulted a specialist.
+Example2: 遅漏の治療法には様々なものがあります。
+Example2_EN: There are various treatments for delayed ejaculation.
+Example3: 遅漏は男性の性機能障害の一つです。
+Example3_EN: Delayed ejaculation is one of the male sexual dysfunctions.
+
+===word: 通販===
+Example1: 最近は通販で日用品を買うことが多いです。
+Example1_EN: I often buy daily necessities through online shopping these days.
+Example2: 通販の返品ポリシーを確認しておきましょう。
+Example2_EN: Let's check the return policy of the mail-order service.
+Example3: 通販で注文した商品がすぐに届きました。
+Example3_EN: The product I ordered online arrived quickly.
+
+===word: 切迫感===
+Example1: 締め切りが近づき、強い切迫感を感じています。
+Example1_EN: As the deadline approaches, I feel a strong sense of urgency.
+Example2: 彼の話にはいつも切迫感が欠けています。
+Example2_EN: His speech always lacks a sense of urgency.
+Example3: 切迫感を持って行動しないと、チャンスを逃しますよ。
+Example3_EN: If you don't act with a sense of urgency, you'll miss the opportunity.
+
+===word: 男からして===
+Example1: 男からして、あの映画は感動的だと思います。
+Example1_EN: Even as a man, I find that movie moving.
+Example2: 男からして見ても、彼女の勇気は立派です。
+Example2_EN: Even from a man's perspective, her courage is admirable.
+Example3: 男からして言わせてもらえば、その意見は間違っています。
+Example3_EN: If I may speak as a man, that opinion is wrong.
+
+===word: 爆撃===
+Example1: 戦時中、その都市は激しい爆撃を受けました。
+Example1_EN: During the war, the city suffered heavy bombing.
+Example2: 爆撃の被害は甚大で、多くの建物が破壊されました。
+Example2_EN: The bombing damage was enormous, and many buildings were destroyed.
+Example3: 歴史の授業で爆撃の記録を学びました。
+Example3_EN: We studied records of the bombing in history class.
+
+===word: 配列===
+Example1: このプログラムではデータの配列を変更します。
+Example1_EN: This program changes the array of data.
+Example2: 文字の配列をアルファベット順に並べ替えました。
+Example2_EN: I rearranged the array of characters in alphabetical order.
+Example3: 配列のインデックスは0から始まることに注意してください。
+Example3_EN: Please note that array indices start from 0.
+
+===word: 座標系===
+Example1: この問題では三次元座標系を使います。
+Example1_EN: We use a three-dimensional coordinate system for this problem.
+Example2: 座標系を設定してから図形を描いてください。
+Example2_EN: Please set up the coordinate system before drawing the figure.
+Example3: 極座標系は円運動の記述に便利です。
+Example3_EN: The polar coordinate system is convenient for describing circular motion.
+
+===word: 一企業人===
+Example1: 一企業人として、社会貢献にも努めたいです。
+Example1_EN: As a corporate person, I also want to contribute to society.
+Example2: 彼は一企業人の立場で意見を述べました。
+Example2_EN: He expressed his opinion from the standpoint of a corporate employee.
+Example3: 一企業人としての責任を果たすべきです。
+Example3_EN: We should fulfill our responsibilities as corporate individuals.
+
+===word: ～といい　（文法）===
+Example1: 彼女は顔立ちといい、性格といい、完璧な人です。
+Example1_EN: She is perfect in terms of both her facial features and personality.
+Example2: このレストランは味といい、サービスといい、最高です。
+Example2_EN: This restaurant is excellent in both taste and service.
+Example3: 彼のプレゼンは内容といい、話し方といい、申し分ありません。
+Example3_EN: His presentation is flawless in both content and delivery.
+
+===word: 家柄といい学歴といい、彼は非の打ちどころがない。&nbsp;&nbsp;===
+Example1: 家柄といい学歴といい、彼は非の打ちどころがないですね。
+Example1_EN: In terms of both family background and education, he is flawless.
+Example2: 彼女は家柄といい学歴といい、非の打ちどころがない人です。
+Example2_EN: She is a person with no faults in either family background or academic record.
+Example3: 家柄といい学歴といい、非の打ちどころがないと言われると、かえってプレッシャーです。
+Example3_EN: Being told that I have no faults in family background or education actually puts pressure on me.
+
+===word: 喘息の発作===
+Example1: 喘息の発作が起きたら、すぐに薬を使います。
+Example1_EN: If an asthma attack occurs, I use the medication immediately.
+Example2: 彼は夜中に喘息の発作で目が覚めました。
+Example2_EN: He woke up in the middle of the night due to an asthma attack.
+Example3: 喘息の発作を予防するために、定期的に通院しています。
+Example3_EN: I visit the hospital regularly to prevent asthma attacks.
+
+===word: 頭が冴える===
+Example1: 朝のコーヒーを飲むと、頭が冴えます。
+Example1_EN: Drinking coffee in the morning clears my mind.
+Example2: 睡眠不足だと頭が冴えません。
+Example2_EN: When I lack sleep, my mind isn't sharp.
+Example3: この問題を解くには、頭が冴えている必要があります。
+Example3_EN: To solve this problem, you need to have a clear mind.
+
+===word: 片言===
+Example1: 彼は片言の日本語で自己紹介をしました。
+Example1_EN: He introduced himself in broken Japanese.
+Example2: 片言の英語でも、伝えようとする気持ちが大切です。
+Example2_EN: Even with broken English, the willingness to communicate is important.
+Example3: 子供が片言で話す様子がとても可愛いです。
+Example3_EN: The way a child speaks in halting words is very cute.
+
+===word: まだ首がつながっている===
+Example1: あのプロジェクトはまだ首がつながっている状態です。
+Example1_EN: That project is still barely surviving.
+Example2: 会社は倒産寸前ですが、まだ首がつながっています。
+Example2_EN: The company is on the verge of bankruptcy, but it's still hanging on.
+Example3: 彼の仕事はまだ首がつながっているだけで、安心できません。
+Example3_EN: His job is just barely holding on, so he can't relax.
+
+===word: 審判員===
+Example1: 審判員は試合のルールを厳正に適用します。
+Example1_EN: The referee applies the rules of the game strictly and fairly.
+Example2: 彼は国際試合の審判員を務めました。
+Example2_EN: He served as a referee for an international match.
+Example3: 審判員の判定に異議を唱える選手もいました。
+Example3_EN: Some players disputed the referee's decision.
+
+===word: 素朴===
+Example1: 彼女の素朴な人柄に惹かれました。
+Example1_EN: I was drawn to her simple and honest personality.
+Example2: この料理は素朴な味わいで、とても美味しいです。
+Example2_EN: This dish has a rustic flavor and is very delicious.
+Example3: 子供の素朴な質問に、大人は考えさせられます。
+Example3_EN: Children's simple questions make adults think.
+
+===word: 未だに===
+Example1: 彼は未だにその事故のショックから立ち直れていません。
+Example1_EN: He still hasn't recovered from the shock of that accident.
+Example2: 未だに彼女から連絡がなく、心配しています。
+Example2_EN: I still haven't heard from her, and I'm worried.
+Example3: この問題は未だに解決されていません。
+Example3_EN: This problem has still not been resolved.

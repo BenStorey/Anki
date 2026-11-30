@@ -1,0 +1,59 @@
+===sentence: 今日は筆記用具を忘れました。===
+Translation: I forgot my writing tools today.
+
+===sentence: 彼は府庁で働いています。===
+Translation: He works at the prefectural office.
+
+===sentence: 彼女は物覚えがいい。===
+Translation: She has a good memory.
+
+===sentence: この土地の面積は約100平方メートルです。===
+Translation: The area of this land is about 100 square meters.
+
+===sentence: 友達が蜂に刺されたんだ。===
+Translation: My friend got stung by a bee.
+
+===sentence: 彼は目下の者にも優しいんだ。===
+Translation: He is kind even to those beneath him.
+
+===sentence: お金がないなら私が立て替えておきます。===
+Translation: If you don't have money, I'll pay for you in advance.
+
+===sentence: 彼は彼女に心から詫びたんだ。===
+Translation: He sincerely apologized to her.
+
+===sentence: 父兄の方々はこちらへどうぞ。===
+Translation: Parents, please come this way.
+
+===sentence: まあまあ、落ち着いてください。===
+Translation: There, there, please calm down.
+
+===sentence: 夜道は用心して歩きましょう。===
+Translation: Let's walk carefully on the night road.
+
+===sentence: このベランダは見晴らしがいい。===
+Translation: This balcony has a good view.
+
+===sentence: この映画は割に面白いわ。===
+Translation: This movie is fairly interesting.
+
+===sentence: とっさに彼の名前が出てこなかった。===
+Translation: His name didn't come to me right away.
+
+===sentence: 電話があったら取り次いでください。===
+Translation: If there's a phone call, please put it through.
+
+===sentence: うなぎはぬるぬるしていますね。===
+Translation: Eels are slimy, aren't they.
+
+===sentence: カエルがぴょんぴょんはねているね。===
+Translation: Frogs are hopping around.
+
+===sentence: 彼女は文系です。===
+Translation: She is in the humanities.
+
+===sentence: この農薬は人には無害です。===
+Translation: This pesticide is harmless to humans.
+
+===sentence: 私は玉ねぎが嫌いです。===
+Translation: I dislike onions.

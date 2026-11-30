@@ -1,0 +1,59 @@
+===sentence: この製品は有害な化学物質を含んでいるわよ。===
+Translation: This product contains harmful chemicals, you know.
+
+===sentence: 昨日株価が暴落しました。===
+Translation: Stock prices crashed yesterday.
+
+===sentence: 今回は長期の滞在です。===
+Translation: This time, it's a long-term stay.
+
+===sentence: 彼は絵を本格的に勉強しているんだ。===
+Translation: He's studying painting seriously.
+
+===sentence: 彼の声はよく響きます。===
+Translation: His voice resonates well.
+
+===sentence: これらの本を分類してください。===
+Translation: Please classify these books.
+
+===sentence: この服、私にはやや小さいみたい。===
+Translation: This clothing seems a bit small for me.
+
+===sentence: 今、経済の動向は読みにくいわ。===
+Translation: It's hard to read the economic trends now.
+
+===sentence: あの村は伝統を保守している。===
+Translation: That village conserves its traditions.
+
+===sentence: これは機械の内部の問題です。===
+Translation: This is an internal problem of the machine.
+
+===sentence: その制度は廃止されました。===
+Translation: That system has been abolished.
+
+===sentence: これから身長と体重を測定します。===
+Translation: We will now measure height and weight.
+
+===sentence: 私は民族の歴史に興味があります。===
+Translation: I am interested in ethnic history.
+
+===sentence: 彼は今月の売上目標を達成した。===
+Translation: He achieved this month's sales target.
+
+===sentence: 私たちはがんの要因を研究しています。===
+Translation: We are researching the factors of cancer.
+
+===sentence: 最近甘いものを控えています。===
+Translation: I've been cutting back on sweets lately.
+
+===sentence: その学校の教育は特色がありますね。===
+Translation: That school's education has distinctive features, doesn't it.
+
+===sentence: 日本では北海道に滞在しました。===
+Translation: In Japan, I stayed in Hokkaido.
+
+===sentence: 私は早朝のジョギングを日課にしています。===
+Translation: I make early morning jogging a daily routine.
+
+===sentence: 先生の論文が雑誌に載りましたよ。===
+Translation: The teacher's paper was published in a magazine, you know.

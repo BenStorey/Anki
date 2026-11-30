@@ -1,0 +1,59 @@
+===sentence: バスの回数券を買いました。===
+Translation: I bought a book of bus tickets.
+
+===sentence: 軽率な発言はしないよう気をつけなさい。===
+Translation: Be careful not to make any rash statements.
+
+===sentence: 知り合いが急病で倒れた。===
+Translation: An acquaintance collapsed from a sudden illness.
+
+===sentence: 秋は行楽にいい季節ですね。===
+Translation: Autumn is a good season for outings, isn't it?
+
+===sentence: この仕事は時給1000円です。===
+Translation: This job pays 1000 yen per hour.
+
+===sentence: 十字路で車とバイクが衝突したぞ。===
+Translation: A car and a motorcycle collided at the intersection!
+
+===sentence: 私用で出かけなければなりません。===
+Translation: I have to go out for personal reasons.
+
+===sentence: お酢を入れすぎて酸っぱい。===
+Translation: I added too much vinegar, so it's sour.
+
+===sentence: イベント会場は廊下と言わず階段と言わず、参加者で溢れていた。===
+Translation: The event venue was overflowing with participants, not only in the corridors but also on the stairs.
+
+===sentence: 何てずうずうしい人なんだろう。===
+Translation: What a brazen person!
+
+===sentence: 彼女は負けずに言い返したの。===
+Translation: She retorted without giving in.
+
+===sentence: 彼はいやらしい男ね。===
+Translation: He is a disgusting man.
+
+===sentence: この鉢植えは観賞用です。===
+Translation: This potted plant is for ornamental use.
+
+===sentence: 3は奇数です。===
+Translation: 3 is an odd number.
+
+===sentence: 新しい国立劇場が完成しました。===
+Translation: The new national theater has been completed.
+
+===sentence: シチューが焦げたよー。===
+Translation: The stew got burnt!
+
+===sentence: 彼は最近、失恋したらしいの。===
+Translation: He seems to have been heartbroken recently.
+
+===sentence: それは主観的な意見だ。===
+Translation: That is a subjective opinion.
+
+===sentence: それとなく飯田に聞いてみたらどう。===
+Translation: How about asking Iida indirectly?
+
+===sentence: 経済情勢は悪化しているとの見方が優勢だ。===
+Translation: The prevailing view is that the economic situation is worsening.

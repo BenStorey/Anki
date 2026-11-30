@@ -1,0 +1,59 @@
+===sentence: 彼女は演劇を学んでいます。===
+Translation: She is studying theater.
+
+===sentence: 嬉しくて思わず涙が出ました。===
+Translation: I was so happy that tears came out involuntarily.
+
+===sentence: 新聞の活字が読みやすくなったね。===
+Translation: The newspaper print has become easier to read, hasn't it.
+
+===sentence: 彼女はアンケートに答えたよ。===
+Translation: She answered the questionnaire.
+
+===sentence: 彼らは労働を強制されたんだ。===
+Translation: They were forced to work.
+
+===sentence: 1週間後に出国します。===
+Translation: I will leave the country in a week.
+
+===sentence: その計画に反対の人はほんの少数だったよ。===
+Translation: Only a few people were opposed to that plan.
+
+===sentence: 自動車税を納めたよ。===
+Translation: I paid the automobile tax.
+
+===sentence: 彼は芸術的な才能にあふれているね。===
+Translation: He is overflowing with artistic talent, isn't he.
+
+===sentence: 私の学校には制服がありません。===
+Translation: My school does not have a uniform.
+
+===sentence: このカメラなら水中の写真が撮れますね。===
+Translation: With this camera, you can take underwater photos, right.
+
+===sentence: ご感想をお聞かせ下さい。===
+Translation: Please let us know your impressions.
+
+===sentence: 彼女はとても素直で可愛いですね。===
+Translation: She is very obedient and cute, isn't she.
+
+===sentence: プールで男の子が救助されました。===
+Translation: A boy was rescued in the pool.
+
+===sentence: 彼らは互いに再会を喜んだの。===
+Translation: They rejoiced at their reunion with each other.
+
+===sentence: 彼は意志の強い人です。===
+Translation: He is a strong-willed person.
+
+===sentence: これまで話し合った事柄をまとめてください。===
+Translation: Please summarize the matters we have discussed so far.
+
+===sentence: 索引はたいてい本の後ろについていますよ。===
+Translation: The index is usually at the back of the book.
+
+===sentence: 彼は感情を込めてその歌を歌ったの。===
+Translation: He sang that song with emotion.
+
+===sentence: 彼は今日入ったばかりの新人です。===
+Translation: He is a newcomer who just joined today.

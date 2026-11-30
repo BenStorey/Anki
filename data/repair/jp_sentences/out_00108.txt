@@ -1,0 +1,59 @@
+===sentence: <span style=" font-style: normal; font-weight: normal;">近くにお越しの節はお電話下さい。</span>===
+Translation: Please call us when you are in the area.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">さらに500人の人員が整理される見通した。</span>===
+Translation: It is expected that an additional 500 staff will be cut.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">機動隊はデモ隊に向けて催涙弾を発射した。</span>===
+Translation: The riot police fired tear gas at the demonstrators.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">彼はなんと気の早いことに、高校1年にして大学受験日記をつけ始めた。</span>===
+Translation: He is so impatient that he started keeping a diary for university entrance exams in his first year of high school.
+
+===sentence: 先生にして間違えるのだから、できないのは当然である===
+Translation: If even a teacher can make a mistake, then it's only natural that you cannot do it.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">現在日本の政党は乱立しているが、将来あるいはアメリカのように二大政党になるかもしれない。</span>===
+Translation: Currently, there are many political parties in Japan, but in the future, it might become a two-party system like the United States.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">修士論文の題目をどのように決めたものか迷っています。</span>===
+Translation: I am unsure how to decide on a topic for my master's thesis.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">世界一週と言うからには、経度の基準点であるグリニッジ天文台から出発しようと決め込んだ。</span>===
+Translation: Since it's called a trip around the world, I decided to start from the Greenwich Observatory, the reference point for longitude.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">当地区には、言わば幽霊人口である非合法居住者が7-10万人いますが、この人たちは補助金対象外となります。</span>===
+Translation: In this district, there are 70,000 to 100,000 illegal residents, so to speak, a ghost population, but these people are not eligible for subsidies.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">最後の一章はやや蛇足とも思えるが、そのエピソードは読んでいて気分がいい。ということは、あながち蛇足とは言えないということか。</span>===
+Translation: The last chapter might seem somewhat superfluous, but reading that episode makes me feel good. That means it might not be entirely unnecessary after all.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">私は家に帰るなり目眩がして玄関にしゃがみこんでしまった。</span>===
+Translation: As soon as I got home, I felt dizzy and crouched down at the entrance.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">彼の研究範囲は哲学だけにとどまるず、認知心理学の領域まで広がっている。</span>===
+Translation: His research scope is not limited to philosophy but extends to the field of cognitive psychology.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">センサーでデータを集め、これをさらに同一チップ上の増幅器で増幅する。</span>===
+Translation: Data is collected by a sensor and then amplified by an amplifier on the same chip.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">犬じゃあるまいし、そんなに人にじゃれるようなことはやめなさい。</span>===
+Translation: You're not a dog, so stop acting so clingy with people.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">総会の議決は会員の過半数を以って決定される。但し、規定改定はこの限りではない。</span>===
+Translation: Decisions at the general meeting are made by a majority of members. However, this does not apply to amendments of the regulations.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">保守と言わず革新と言わず、どんな政治家もみな選挙資金集めのために奔走する。</span>===
+Translation: Whether conservative or reformist, all politicians rush around to raise campaign funds.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">米国議会は上院と下院よりなる。</span>===
+Translation: The U.S. Congress consists of the Senate and the House of Representatives.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">なまじっか物を知ってる人よりは全然知らない人の方が、「知らないことを知る楽しみ」を感じられると思う。</span>===
+Translation: I think that people who know nothing can enjoy "the pleasure of learning something new" more than those who know a little.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">会社のリストラで職を失うのではないかと思うと、気が重いです。</span>===
+Translation: When I think that I might lose my job due to the company's restructuring, I feel depressed.
+
+===sentence: <span style=" font-style: normal; font-weight: normal;">スイカマラソンは、レース中やレース後にスイカが食べられる。でも、走り終わったら、へとへとで、とてもスイカを食べるどころではないそうだ。</span>===
+Translation: In the Watermelon Marathon, you can eat watermelon during and after the race. But they say that after running, you're so exhausted that you're in no mood to eat watermelon.

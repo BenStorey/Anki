@@ -1,0 +1,59 @@
+===sentence: この定規にはミリメートルの目盛りがある。===
+Translation: This ruler has millimeter markings.
+
+===sentence: それは罪人に対する最も人道的な刑罰ではないか。===
+Translation: Isn't that the most humane punishment for a criminal?
+
+===sentence: 「居住外国人」とは、どういう意味ですか。===
+Translation: What does "resident foreigner" mean?
+
+===sentence: 彼は先人と同じ道を歩むことを名誉だと信じている。===
+Translation: He believes it is an honor to walk the same path as his predecessors.
+
+===sentence: 彼は暖炉用に丸太を鋸で切った。===
+Translation: He sawed logs for the fireplace.
+
+===sentence: 王は人民から税を厳しく取り立てた。===
+Translation: The king strictly collected taxes from the people.
+
+===sentence: 日本人の精神はその独特の風土に根ざしている。===
+Translation: The Japanese spirit is rooted in its unique climate and culture.
+
+===sentence: 風土病に対する予防接種を受けていたのは１００人中１人にも満たないということが見出された。===
+Translation: It was found that fewer than one in a hundred people had received vaccinations against endemic diseases.
+
+===sentence: 神戸の荒廃は、私が想像していたとおり酷いものであった。===
+Translation: The devastation in Kobe was as terrible as I had imagined.
+
+===sentence: 彼は水泳によって健康を増進させた。===
+Translation: He improved his health through swimming.
+
+===sentence: 私は女性が男性より道徳的だという考えにはまったく同調しません。===
+Translation: I do not agree at all with the idea that women are more moral than men.
+
+===sentence: 私はあなたの計画に同調します。===
+Translation: I agree with your plan.
+
+===sentence: 新刊書の目録を作って欲しいと思います。===
+Translation: I would like you to make a catalog of new books.
+
+===sentence: この規則は貴方には当てはめることはできない===
+Translation: This rule cannot be applied to you.
+
+===sentence: <div>日の丸がはためいていた</div>===
+Translation: The Rising Sun flag was fluttering.
+
+===sentence: 私たちの前途には幾多の困難が横たわっている。===
+Translation: Many difficulties lie ahead of us.
+
+===sentence: その国は公然と核武装するとおどしている===
+Translation: That country is openly threatening to arm itself with nuclear weapons.
+
+===sentence: 現状の打開策を暗中模索している。===
+Translation: They are groping in the dark for a way to break through the current situation.
+
+===sentence: その村は海から何キロも隔たっている。===
+Translation: That village is many kilometers away from the sea.
+
+===sentence: これは私によい教訓を与えた。===
+Translation: This taught me a good lesson.

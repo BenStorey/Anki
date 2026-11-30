@@ -1,0 +1,59 @@
+===sentence: 私は古典を読むのが好きです。===
+Translation: I like reading classics.
+
+===sentence: 日本の国旗は描くのが簡単です。===
+Translation: The Japanese flag is easy to draw.
+
+===sentence: 学生たちは自主的に勉強会を開いたわよ。===
+Translation: The students held a study session on their own initiative.
+
+===sentence: 彼の我慢強さには感心しました。===
+Translation: I admired his patience.
+
+===sentence: その瞬間、猫が跳び出しました。===
+Translation: At that moment, the cat jumped out.
+
+===sentence: これを順番通りに並べ替えて下さい。===
+Translation: Please rearrange these in order.
+
+===sentence: 新幹線の最高時速は300キロです。===
+Translation: The maximum speed of the Shinkansen is 300 kilometers per hour.
+
+===sentence: その町は織物業で有名です。===
+Translation: That town is famous for its textile industry.
+
+===sentence: あの国とは国交がない。===
+Translation: We have no diplomatic relations with that country.
+
+===sentence: 彼は頻りに時計を気にしていた。===
+Translation: He was frequently checking his watch.
+
+===sentence: 彼はモデルと交際していたんだ。===
+Translation: He was dating a model.
+
+===sentence: 彼女は合理的な考え方をする人です。===
+Translation: She is a person who thinks rationally.
+
+===sentence: 誕生日に小鳥を買ってもらいました。===
+Translation: I was bought a small bird for my birthday.
+
+===sentence: 彼女は結婚生活に失望していたの。===
+Translation: She was disappointed in her married life.
+
+===sentence: 娘が今年成人します。===
+Translation: My daughter will come of age this year.
+
+===sentence: お風呂に花を浮かべて入ったの。===
+Translation: I floated flowers in the bath and got in.
+
+===sentence: 何事も最初が肝心だ。===
+Translation: The beginning is the most important in everything.
+
+===sentence: 彼は形式的な質問をしただけだった。===
+Translation: He only asked a formal question.
+
+===sentence: この道をまっすぐ進むと国道に出ます。===
+Translation: If you go straight down this road, you'll reach the national highway.
+
+===sentence: 火事は無事消火されました。===
+Translation: The fire was safely extinguished.

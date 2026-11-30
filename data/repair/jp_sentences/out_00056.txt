@@ -1,0 +1,59 @@
+===sentence: これからは経営の合理化を図りたいと思います。===
+Translation: From now on, I would like to aim for rationalizing management.
+
+===sentence: 秋は虫の音が心地良いです。===
+Translation: In autumn, the sounds of insects are pleasant.
+
+===sentence: ひらがなをカタカナに変換しました。===
+Translation: I converted hiragana to katakana.
+
+===sentence: 大雨で川の水かさが増しているな。===
+Translation: The river's water level is rising due to the heavy rain.
+
+===sentence: 船が長い航海に乗り出したの。===
+Translation: The ship set out on a long voyage.
+
+===sentence: その土地は民間企業に売却されたんだ。===
+Translation: That land was sold to a private company.
+
+===sentence: 彼女はスペイン語に取り組んでいます。===
+Translation: She is working on Spanish.
+
+===sentence: 仕事の見通しがたたない。===
+Translation: I cannot see the outlook for the work.
+
+===sentence: 今の経済の動きを分析しています。===
+Translation: I am analyzing the current economic movements.
+
+===sentence: 夜中もテレビで台風の報道をしていた。===
+Translation: They were reporting on the typhoon on TV even in the middle of the night.
+
+===sentence: 新幹線の速度はどれくらいですか。===
+Translation: How fast is the Shinkansen?
+
+===sentence: このビルは大地震に耐えられるでしょうか。===
+Translation: Can this building withstand a major earthquake?
+
+===sentence: ニュースでは標準語が使われるの。===
+Translation: Standard Japanese is used in the news.
+
+===sentence: 果たす　(二番目の意味）===
+Translation: Fulfill (second meaning)
+
+===sentence: 課題は7月5日までに提出してください。===
+Translation: Please submit the assignment by July 5th.
+
+===sentence: 彼はイギリスに派遣されました。===
+Translation: He was dispatched to the United Kingdom.
+
+===sentence: 彼はこの国に平和をもたらしたのよ。===
+Translation: He brought peace to this country.
+
+===sentence: その国の政府は各国に支援を要請したのよ。===
+Translation: That country's government requested support from various nations.
+
+===sentence: 応募者の年齢は問いません。===
+Translation: The age of applicants does not matter.
+
+===sentence: 入国手続きが終わりました。===
+Translation: The immigration procedures are complete.

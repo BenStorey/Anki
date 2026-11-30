@@ -1,0 +1,59 @@
+===sentence: バツが三つあるので85点です。
+Translation: There are three X marks, so it's 85 points.
+
+===sentence: 彼は車にはねられたけど無事だったの。
+Translation: He was hit by a car, but he was safe.
+
+===sentence: クローバーの原でピクニックをしたよ。
+Translation: We had a picnic in the clover field.
+
+===sentence: 今朝は目が腫れています。
+Translation: My eyes are swollen this morning.
+
+===sentence: 今日は私が皿を洗う番ですね。
+Translation: It's my turn to wash the dishes today, isn't it?
+
+===sentence: 車にひかれないよう、気をつけなさい。
+Translation: Be careful not to get hit by a car.
+
+===sentence: 彼女の誕生日パーティーを密かに計画しています。
+Translation: I am secretly planning her birthday party.
+
+===sentence: 私の息子は左利きです。
+Translation: My son is left-handed.
+
+===sentence: その選手はハードルに足を引っ掛けたんだ。
+Translation: That athlete caught his foot on the hurdle.
+
+===sentence: ミーティングの日にちを間違えました。
+Translation: I got the meeting date wrong.
+
+===sentence: 手と手が触れてどきどきしたよ。
+Translation: Our hands touched, and my heart raced.
+
+===sentence: 彼は山の麓に住んでいるよ。
+Translation: He lives at the foot of the mountain.
+
+===sentence: 彼女はほおを赤く染めたわ。
+Translation: She blushed her cheeks red.
+
+===sentence: ほうきで庭を掃除しました。
+Translation: I cleaned the yard with a broom.
+
+===sentence: 解く （NOT とく）
+Translation: Untie (NOT "toku")
+
+===sentence: 彼は木の像を彫ったの。
+Translation: He carved a wooden statue.
+
+===sentence: 彼女は真心をこめて彼にケーキを作ったよ。
+Translation: She made him a cake with all her heart.
+
+===sentence: 彼女は真っ赤な頬をしているね。
+Translation: She has bright red cheeks, doesn't she?
+
+===sentence: 娘はよく私のまねをします。
+Translation: My daughter often imitates me.
+
+===sentence: 人参の皮をむきました。
+Translation: I peeled the carrot.

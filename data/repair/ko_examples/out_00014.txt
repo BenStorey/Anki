@@ -1,0 +1,219 @@
+===word: 비빔밥===
+1. 점심에 비빔밥을 먹으러 식당에 갔어요.
+   <japanese>昼食にビビンバを食べに食堂へ行きました。</japanese>
+   <english>I went to a restaurant to eat bibimbap for lunch.</english>
+2. 비빔밥에 고추장을 넣으면 더 맛있어요.
+   <japanese>ビビンバにコチュジャンを入れるとより美味しいです。</japanese>
+   <english>If you add gochujang to bibimbap, it's more delicious.</english>
+3. 한국에 오면 꼭 비빔밥을 먹어 봐요.
+   <japanese>韓国に来たらぜひビビンバを食べてみてください。</japanese>
+   <english>When you come to Korea, be sure to try bibimbap.</english>
+
+===word: 걸리다===
+1. 집에서 학교까지 30분쯤 걸려요.
+   <japanese>家から学校まで30分くらいかかります。</japanese>
+   <english>It takes about 30 minutes from home to school.</english>
+2. 옷걸이에 코트를 걸었어요.
+   <japanese>ハンガーにコートを掛けました。</japanese>
+   <english>I hung the coat on the hanger.</english>
+3. 감기에 걸려서 병원에 갔어요.
+   <japanese>風邪を引いて病院に行きました。</japanese>
+   <english>I caught a cold and went to the hospital.</english>
+
+===word: 창문===
+1. 아침에 창문을 열어서 환기했어요.
+   <japanese>朝、窓を開けて換気しました。</japanese>
+   <english>I opened the window in the morning to air out the room.</english>
+2. 창문 밖으로 눈이 내리는 게 보여요.
+   <japanese>窓の外に雪が降っているのが見えます。</japanese>
+   <english>I can see snow falling outside the window.</english>
+3. 방에 창문이 하나밖에 없어서 답답해요.
+   <japanese>部屋に窓が一つしかなくて息苦しいです。</japanese>
+   <english>The room has only one window, so it feels stuffy.</english>
+
+===word: 일본어===
+1. 일본어를 공부한 지 3년이 됐어요.
+   <japanese>日本語を勉強して3年になります。</japanese>
+   <english>It's been three years since I started studying Japanese.</english>
+2. 일본어로 편지를 쓰는 게 아직 어려워요.
+   <japanese>日本語で手紙を書くのはまだ難しいです。</japanese>
+   <english>Writing a letter in Japanese is still difficult for me.</english>
+3. 일본어를 잘하려면 매일 듣고 말하는 게 중요해요.
+   <japanese>日本語を上手になるには毎日聞いて話すことが大切です。</japanese>
+   <english>To become good at Japanese, it's important to listen and speak every day.</english>
+
+===word: 싫어하다===
+1. 저는 매운 음식을 별로 싫어하지 않아요.
+   <japanese>私は辛い料理をあまり嫌いではありません。</japanese>
+   <english>I don't really dislike spicy food.</english>
+2. 그 친구는 거짓말하는 사람을 정말 싫어해요.
+   <japanese>その友達は嘘をつく人を本当に嫌います。</japanese>
+   <english>That friend really dislikes people who lie.</english>
+3. 왜 그 일을 그렇게 싫어하는지 이유를 말해 봐요.
+   <japanese>なぜその仕事をそんなに嫌っているのか理由を言ってみてください。</japanese>
+   <english>Tell me the reason why you dislike that task so much.</english>
+
+===word: 또===
+1. 또 같은 실수를 하면 안 되겠어요.
+   <japanese>また同じミスをしてはいけません。</japanese>
+   <english>I must not make the same mistake again.</english>
+2. 어제도 비가 왔는데 오늘 또 비가 오네요.
+   <japanese>昨日も雨が降ったのに今日また雨が降っていますね。</japanese>
+   <english>It rained yesterday, and it's raining again today.</english>
+3. 저도 그 영화를 보고 싶어요. 또 재미있대요.
+   <japanese>私もその映画を見たいです。また面白いそうです。</japanese>
+   <english>I also want to see that movie. I heard it's interesting, too.</english>
+
+===word: 기억===
+1. 그날의 일은 아직도 생생하게 기억나요.
+   <japanese>その日のことは今も鮮明に覚えています。</japanese>
+   <english>I still vividly remember what happened that day.</english>
+2. 기억이 잘 안 나는데 다시 설명해 주시겠어요?
+   <japanese>記憶がはっきりしないのですが、もう一度説明していただけますか？</japanese>
+   <english>I don't remember well; could you explain it again?</english>
+3. 어릴 적 기억을 되살리려고 옛날 사진을 꺼냈어요.
+   <japanese>幼い頃の記憶を呼び戻そうと昔の写真を取り出しました。</japanese>
+   <english>I took out old photos to try to revive childhood memories.</english>
+
+===word: 검은색===
+1. 검은색 옷을 입으면 더 날씬해 보여요.
+   <japanese>黒い服を着るとよりスリムに見えます。</japanese>
+   <english>Wearing black clothes makes you look slimmer.</english>
+2. 그 고양이는 온몸이 검은색이라 눈만 반짝여요.
+   <japanese>その猫は全身が黒色で、目だけが輝いています。</japanese>
+   <english>That cat is all black, so only its eyes sparkle.</english>
+3. 검은색과 흰색을 섞으면 회색이 돼요.
+   <japanese>黒色と白色を混ぜると灰色になります。</japanese>
+   <english>If you mix black and white, it becomes gray.</english>
+
+===word: 치다===
+1. 주말에 친구들과 축구를 쳤어요.
+   <japanese>週末に友達とサッカーをしました。</japanese>
+   <english>I played soccer with friends on the weekend.</english>
+2. 모기가 내 팔을 쳐서 빨갛게 부었어요.
+   <japanese>蚊が私の腕を刺して赤く腫れました。</japanese>
+   <english>A mosquito bit my arm, and it swelled up red.</english>
+3. 문을 세게 치지 마세요. 고장 날 수도 있어요.
+   <japanese>ドアを強く叩かないでください。壊れるかもしれません。</japanese>
+   <english>Don't hit the door hard. It might break.</english>
+
+===word: 나무===
+1. 공원에 있는 나무가 벌써 꽃을 피웠어요.
+   <japanese>公園にある木がもう花を咲かせました。</japanese>
+   <english>The tree in the park has already bloomed.</english>
+2. 이 책상은 나무로 만들어서 튼튼해요.
+   <japanese>この机は木でできていて丈夫です。</japanese>
+   <english>This desk is made of wood, so it's sturdy.</english>
+3. 나무 그늘 아래서 더위를 피했어요.
+   <japanese>木陰の下で暑さを避けました。</japanese>
+   <english>I escaped the heat under the shade of a tree.</english>
+
+===word: 대답===
+1. 질문에 대답을 잘못해서 점수를 잃었어요.
+   <japanese>質問に答えを間違えて点数を失いました。</japanese>
+   <english>I lost points because I answered the question incorrectly.</english>
+2. 대답을 들을 때까지 기다려 주세요.
+   <japanese>答えを聞くまでお待ちください。</japanese>
+   <english>Please wait until you hear the answer.</english>
+3. 그녀는 내 질문에 대답 없이 그냥 웃었어요.
+   <japanese>彼女は私の質問に答えずにただ笑いました。</japanese>
+   <english>She just smiled without answering my question.</english>
+
+===word: 설악산===
+1. 가을에 설악산에 가서 단풍을 구경했어요.
+   <japanese>秋に雪岳山へ行って紅葉を見ました。</japanese>
+   <english>I went to Seoraksan in autumn and saw the fall foliage.</english>
+2. 설악산 등산 코스는 초보자에게도 괜찮아요.
+   <japanese>雪岳山の登山コースは初心者にも大丈夫です。</japanese>
+   <english>The hiking trails at Seoraksan are fine for beginners, too.</english>
+3. 설악산 정상에서 본 일출이 정말 아름다웠어요.
+   <japanese>雪岳山の頂上で見た日の出が本当に美しかったです。</japanese>
+   <english>The sunrise I saw from the peak of Seoraksan was truly beautiful.</english>
+
+===word: 깨끗하다===
+1. 이 호텔 방은 정말 깨끗해서 기분이 좋아요.
+   <japanese>このホテルの部屋は本当に清潔で気分がいいです。</japanese>
+   <english>This hotel room is so clean that I feel good.</english>
+2. 강물이 깨끗해서 물고기가 보여요.
+   <japanese>川の水がきれいで魚が見えます。</japanese>
+   <english>The river water is clear, so I can see the fish.</english>
+3. 손을 깨끗이 씻고 나서 식사하세요.
+   <japanese>手をきれいに洗ってから食事をしてください。</japanese>
+   <english>Wash your hands clean before eating.</english>
+
+===word: 모두===
+1. 모두 모였으니 이제 회의를 시작할게요.
+   <japanese>全員集まったので、これから会議を始めます。</japanese>
+   <english>Everyone is here, so I'll start the meeting now.</english>
+2. 이 선물은 모두에게 드리려고 준비했어요.
+   <japanese>このプレゼントは皆さんに差し上げようと準備しました。</japanese>
+   <english>I prepared this gift to give to everyone.</english>
+3. 시험 문제가 모두 어려워서 시간이 모자랐어요.
+   <japanese>試験問題が全部難しくて時間が足りませんでした。</japanese>
+   <english>All the exam questions were difficult, so I ran out of time.</english>
+
+===word: 너===
+1. 너 오늘 왜 이렇게 피곤해 보여?
+   <japanese>お前、今日なんでこんなに疲れて見えるの？</japanese>
+   <english>You look so tired today; why is that?</english>
+2. 너 없으면 나는 심심할 거야.
+   <japanese>君がいなければ私は退屈するよ。</japanese>
+   <english>I'll be bored without you.</english>
+3. 너 먼저 가고 나중에 내가 전화할게.
+   <japanese>お前が先に行って、後で俺が電話するよ。</japanese>
+   <english>You go first, and I'll call you later.</english>
+
+===word: 그래===
+1. 그래, 네 말이 맞는 것 같아.
+   <japanese>うん、君の言う通りみたいだ。</japanese>
+   <english>Yeah, I think you're right.</english>
+2. 그래, 그렇게 하기로 하자.
+   <japanese>そうだね、そうすることにしよう。</japanese>
+   <english>Okay, let's decide to do that.</english>
+3. 그래, 나도 그 영화 보고 싶었어.
+   <japanese>うん、私もその映画見たかったんだ。</japanese>
+   <english>Yes, I wanted to see that movie too.</english>
+
+===word: 수고하다===
+1. 오늘도 일하느라 수고하셨어요.
+   <japanese>今日もお仕事お疲れ様でした。</japanese>
+   <english>You worked hard today as well.</english>
+2. 시험 준비하느라 수고한 보람이 있었어요.
+   <japanese>試験準備に苦労した甲斐がありました。</japanese>
+   <english>The effort you put into preparing for the exam was worth it.</english>
+3. 수고한 만큼 결과가 좋을 거예요.
+   <japanese>苦労した分だけ結果は良くなるでしょう。</japanese>
+   <english>The results will be as good as the effort you put in.</english>
+
+===word: 먼저===
+1. 먼저 인사부터 할게요.
+   <japanese>先に挨拶からしますね。</japanese>
+   <english>I'll start by greeting first.</english>
+2. 먼저 가서 자리를 맡아 주세요.
+   <japanese>先に行って席を取っておいてください。</japanese>
+   <english>Please go ahead and save seats.</english>
+3. 문제를 먼저 읽고 나서 답을 쓰세요.
+   <japanese>問題を先に読んでから答えを書いてください。</japanese>
+   <english>Read the problem first, then write the answer.</english>
+
+===word: 층===
+1. 저희 사무실은 10층에 있어요.
+   <japanese>弊社の事務所は10階にあります。</japanese>
+   <english>Our office is on the 10th floor.</english>
+2. 엘리베이터가 고장 나서 5층까지 걸어 올라갔어요.
+   <japanese>エレベーターが故障して5階まで歩いて上がりました。</japanese>
+   <english>The elevator broke down, so I walked up to the 5th floor.</english>
+3. 이 백화점은 지하 1층에 식당가가 있어요.
+   <japanese>このデパートは地下1階にレストラン街があります。</japanese>
+   <english>This department store has a restaurant area on the first basement floor.</english>
+
+===word: 사월===
+1. 사월이 되면 벚꽃이 활짝 피어요.
+   <japanese>4月になると桜が満開に咲きます。</japanese>
+   <english>When April comes, cherry blossoms bloom fully.</english>
+2. 우리 결혼식은 사월에 하기로 했어요.
+   <japanese>私たちの結婚式は4月にすることにしました。</japanese>
+   <english>We decided to have our wedding in April.</english>
+3. 사월 초에 날씨가 아직 쌀쌀할 때가 있어요.
+   <japanese>4月初めはまだ天気が肌寒い時があります。</japanese>
+   <english>In early April, the weather can still be chilly sometimes.</english>

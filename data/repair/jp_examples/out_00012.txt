@@ -1,0 +1,159 @@
+===word: 通話料===
+Example1: このプランでは、通話料が無料になります。
+Example1_EN: With this plan, call charges become free.
+Example2: 海外に電話すると、通話料が高くなります。
+Example2_EN: When you call overseas, the call charges become expensive.
+Example3: 通話料を節約するために、メッセージを使っています。
+Example3_EN: I use messages to save on call charges.
+
+===word: 下校===
+Example1: 子供たちは午後三時に下校します。
+Example1_EN: The children leave school at three in the afternoon.
+Example2: 下校途中に友達と遊ぶ約束をしました。
+Example2_EN: I made plans to play with friends on the way home from school.
+Example3: 雨の日は下校が少し早くなります。
+Example3_EN: On rainy days, school dismissal is a little earlier.
+
+===word: 返還===
+Example1: この土地は元の所有者に返還されました。
+Example1_EN: This land was returned to its original owner.
+Example2: 図書館に本を返還する期限は来週です。
+Example2_EN: The deadline to return the book to the library is next week.
+Example3: 戦後、多くの文化財が返還されました。
+Example3_EN: After the war, many cultural properties were returned.
+
+===word: 熱量===
+Example1: この食品は熱量が高いので、食べ過ぎに注意してください。
+Example1_EN: This food is high in calories, so please be careful not to eat too much.
+Example2: 運動すると、体内の熱量が消費されます。
+Example2_EN: When you exercise, the calories in your body are consumed.
+Example3: 熱量の計算をして、食事のバランスを整えています。
+Example3_EN: I calculate the calories to balance my meals.
+
+===word: 炎上===
+Example1: その発言が原因で、SNSで炎上してしまいました。
+Example1_EN: That remark caused a firestorm of criticism on social media.
+Example2: 企業の不祥事が報道され、ネット上で炎上しました。
+Example2_EN: The company's scandal was reported and caused an online backlash.
+Example3: 炎上を避けるために、投稿内容を慎重に確認します。
+Example3_EN: I carefully check the content of my posts to avoid online backlash.
+
+===word: 朝寝坊===
+Example1: 今日は朝寝坊してしまい、遅刻しそうになりました。
+Example1_EN: I overslept this morning and almost was late.
+Example2: 週末はいつも朝寝坊をします。
+Example2_EN: I always sleep in on weekends.
+Example3: 朝寝坊を防ぐために、アラームを三つセットしています。
+Example3_EN: I set three alarms to prevent oversleeping.
+
+===word: 労を惜しまず===
+Example1: 彼は労を惜しまず、プロジェクトの成功に貢献しました。
+Example1_EN: He spared no effort and contributed to the project's success.
+Example2: 先生は労を惜しまず、生徒一人ひとりに指導してくださいました。
+Example2_EN: The teacher spared no effort in guiding each student individually.
+Example3: 労を惜しまず働く姿勢が、周囲から評価されています。
+Example3_EN: His attitude of working without sparing effort is appreciated by those around him.
+
+===word: 法令===
+Example1: この製品は新しい法令に従って設計されています。
+Example1_EN: This product is designed in accordance with the new laws and regulations.
+Example2: 法令を遵守することは、企業の責任です。
+Example2_EN: Complying with laws and regulations is a company's responsibility.
+Example3: 法令の改正について、社内で説明会が開かれました。
+Example3_EN: An explanatory meeting was held within the company about the revision of laws and regulations.
+
+===word: 所存===
+Example1: 今後とも努力を続ける所存です。
+Example1_EN: I intend to continue my efforts from now on.
+Example2: ご期待に沿えるよう、精一杯務める所存です。
+Example2_EN: I intend to do my utmost to meet your expectations.
+Example3: その件については、すぐに改善する所存です。
+Example3_EN: Regarding that matter, I intend to improve it immediately.
+
+===word: 連む===
+Example1: この書類は、順番に連んで提出してください。
+Example1_EN: Please arrange these documents in order and submit them.
+Example2: データを日付順に連んで整理しました。
+Example2_EN: I organized the data by arranging it in date order.
+Example3: 名前の五十音順に連んでリストを作成します。
+Example3_EN: I will create a list by arranging them in the order of the Japanese syllabary.
+
+===word: 正規表現===
+Example1: 正規表現を使うと、複雑な検索が簡単にできます。
+Example1_EN: Using regular expressions makes complex searches easy.
+Example2: このプログラムでは、正規表現で文字列を抽出します。
+Example2_EN: In this program, we extract strings using regular expressions.
+Example3: 正規表現の学習には、練習問題が役立ちます。
+Example3_EN: Practice problems are helpful for learning regular expressions.
+
+===word: 店子===
+Example1: 大家さんは店子に家賃の値上げを伝えました。
+Example1_EN: The landlord informed the tenant about the rent increase.
+Example2: 新しい店子が来月からこの部屋に入ります。
+Example2_EN: A new tenant will move into this room starting next month.
+Example3: 店子との契約書を確認しました。
+Example3_EN: I checked the contract with the tenant.
+
+===word: 現下===
+Example1: 現下の経済状況は非常に厳しいです。
+Example1_EN: The current economic situation is very severe.
+Example2: 現下の問題を解決するために、緊急会議が開かれました。
+Example2_EN: An emergency meeting was held to solve the current problems.
+Example3: 現下の情勢を踏まえて、計画を見直します。
+Example3_EN: We will review the plan based on the current situation.
+
+===word: Use までに for deadlines, ie ７時までに帰らないとならない。===
+Example1: レポートは金曜日までに提出しなければなりません。
+Example1_EN: You must submit the report by Friday.
+Example2: 明日の朝九時までにこの書類を完成させます。
+Example2_EN: I will complete this document by nine tomorrow morning.
+Example3: 今週中までに予約を取らないとならないです。
+Example3_EN: I have to make a reservation by the end of this week.
+
+===word: 歪 (な)===
+Example1: この箱は形が歪で、ふたがうまく閉まりません。
+Example1_EN: This box is distorted in shape, so the lid doesn't close properly.
+Example2: 彼の考え方は少し歪で、理解しにくいです。
+Example2_EN: His way of thinking is a bit warped and hard to understand.
+Example3: 歪な人間関係が原因で、チームの雰囲気が悪くなりました。
+Example3_EN: The distorted human relationships caused the team atmosphere to worsen.
+
+===word: ～ときている Grammar===
+Example1: 彼は頭がいいときているから、試験に合格するでしょう。
+Example1_EN: He is smart, and on top of that, he will probably pass the exam.
+Example2: この店は料理が美味しいときているので、いつも混んでいます。
+Example2_EN: This restaurant has delicious food, and on top of that, it's always crowded.
+Example3: 彼女は美人で性格も良いときているから、人気があります。
+Example3_EN: She is beautiful and has a good personality on top of that, so she is popular.
+
+===word: ～にはあたらない　Grammar===
+Example1: 彼の成功は努力の結果であり、驚くにはあたりません。
+Example1_EN: His success is the result of hard work, so it is not worth being surprised.
+Example2: その程度のミスは、叱るにはあたりません。
+Example2_EN: That level of mistake is not worth scolding.
+Example3: 彼の意見はよくある考え方で、特に注目するにはあたりません。
+Example3_EN: His opinion is a common way of thinking, so it is not particularly worth paying attention to.
+
+===word: ～やしない　Grammar===
+Example1: こんなに難しい問題、私には解けやしません。
+Example1_EN: There's no way I can solve such a difficult problem.
+Example2: 彼は約束を守りやしないから、信用できません。
+Example2_EN: He never keeps his promises, so I can't trust him.
+Example3: あの店の料理は美味しくやしないと評判です。
+Example3_EN: It's rumored that the food at that restaurant is not delicious at all.
+
+===word: ～そうもない　Grammar===
+Example1: 雨は今夜中には止みそうもないです。
+Example1_EN: It doesn't look like the rain will stop tonight.
+Example2: 彼はその仕事を引き受けそうもないです。
+Example2_EN: It doesn't seem like he will take on that job.
+Example3: この問題は簡単には解決できそうもないです。
+Example3_EN: It doesn't look like this problem will be solved easily.
+
+===word: 彼はパソコンでゲームを始めたが最後、いつも朝までやり続ける===
+Example1: 彼はパソコンでゲームを始めたが最後、いつも朝までやり続けます。
+Example1_EN: Once he starts playing a game on his computer, he always continues until morning.
+Example2: 彼女は漫画を読み始めたが最後、食事も忘れて読みふけります。
+Example2_EN: Once she starts reading a manga, she gets so absorbed that she even forgets to eat.
+Example3: あの子はお菓子を食べ始めたが最後、止まらなくなります。
+Example3_EN: Once that child starts eating sweets, he can't stop.

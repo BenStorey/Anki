@@ -1,0 +1,159 @@
+===word: ところから grammar===
+Example1: 彼の話し方からすると、専門家ではないところから推測できます。
+Example1_EN: Judging from the way he speaks, we can infer that he is not an expert.
+Example2: この結果からすると、努力が足りなかったところから失敗したのでしょう。
+Example2_EN: From these results, it seems the failure came from a lack of effort.
+Example3: 彼女の表情からすると、何か悩みがあるところからそう見えます。
+Example3_EN: Judging from her expression, it appears she has some worries.
+
+===word: 気触れる===
+Example1: この薬に気触れると、かゆみが出る可能性があります。
+Example1_EN: If you come into contact with this medicine, you may develop itching.
+Example2: 彼は新しい環境に気触れて、ストレスを感じています。
+Example2_EN: He is sensitive to the new environment and feels stressed.
+Example3: この植物に気触れると、皮膚が赤くなることがあります。
+Example3_EN: Touching this plant may cause your skin to turn red.
+
+===word: 腰を落ち着ける===
+Example1: 彼は新しい職場に腰を落ち着けるまでに時間がかかりました。
+Example1_EN: It took him a while to settle down in his new workplace.
+Example2: この町に腰を落ち着けて、ゆっくり暮らしたいです。
+Example2_EN: I want to settle down in this town and live a peaceful life.
+Example3: 彼女は結婚して、ようやく腰を落ち着けることができました。
+Example3_EN: She got married and was finally able to settle down.
+
+===word: 行政書士===
+Example1: 行政書士は、役所に提出する書類の作成を代行してくれます。
+Example1_EN: A judicial scrivener can prepare documents for submission to government offices.
+Example2: 私は行政書士の資格を取るために勉強しています。
+Example2_EN: I am studying to obtain a judicial scrivener qualification.
+Example3: 行政書士に相談して、許可申請の手続きを進めました。
+Example3_EN: I consulted a judicial scrivener and proceeded with the permit application process.
+
+===word: 二次方程式===
+Example1: 二次方程式の解を求めるには、公式を使います。
+Example1_EN: To find the solution to a quadratic equation, we use a formula.
+Example2: この二次方程式は、因数分解で簡単に解けます。
+Example2_EN: This quadratic equation can be easily solved by factorization.
+Example3: 二次方程式の問題は、試験によく出ます。
+Example3_EN: Quadratic equation problems often appear on exams.
+
+===word: 故買===
+Example1: 彼は古物商として、骨董品を故買しています。
+Example1_EN: As an antique dealer, he buys old items.
+Example2: 故買した品物を、店で販売しています。
+Example2_EN: He sells the items he has purchased secondhand at his shop.
+Example3: この店では、故買も行っているので、不要なものがあれば持ってきてください。
+Example3_EN: This store also buys used items, so please bring any unwanted things.
+
+===word: 天引き===
+Example1: 給料から税金が天引きされています。
+Example1_EN: Taxes are deducted from my salary.
+Example2: この保険料は、毎月の給料から天引きされます。
+Example2_EN: This insurance premium is deducted from my monthly salary.
+Example3: 天引きされた金額は、明細書で確認できます。
+Example3_EN: You can check the deducted amount on the statement.
+
+===word: 即戦力===
+Example1: 彼は経験豊富で、入社後すぐに即戦力として活躍しています。
+Example1_EN: He is experienced and is performing immediately as a valuable asset after joining the company.
+Example2: この会社は、即戦力となる人材を求めています。
+Example2_EN: This company is looking for personnel who can contribute immediately.
+Example3: 研修期間が短くても、即戦力になれるように準備しています。
+Example3_EN: Even with a short training period, we are preparing to become immediately effective.
+
+===word: 度外視===
+Example1: 彼は危険を度外視して、子供を助けました。
+Example1_EN: He disregarded the danger and saved the child.
+Example2: コストを度外視して、品質を優先しました。
+Example2_EN: We prioritized quality, disregarding the cost.
+Example3: 時間を度外視して、このプロジェクトに取り組みました。
+Example3_EN: We worked on this project, disregarding the time.
+
+===word: 異世界===
+Example1: この小説は、異世界に転生した主人公の物語です。
+Example1_EN: This novel is about a protagonist who is reincarnated into another world.
+Example2: 異世界を舞台にしたアニメが人気です。
+Example2_EN: Anime set in another world is popular.
+Example3: 彼は異世界に行くことを夢見ています。
+Example3_EN: He dreams of going to another world.
+
+===word: 明示===
+Example1: 契約書に条件を明示してください。
+Example1_EN: Please specify the conditions in the contract.
+Example2: この点については、マニュアルに明示されています。
+Example2_EN: This point is clearly stated in the manual.
+Example3: 彼は自分の意見を明示しませんでした。
+Example3_EN: He did not clearly state his opinion.
+
+===word: 無傷===
+Example1: 彼は事故に遭いましたが、無傷でした。
+Example1_EN: He was in an accident, but he was unharmed.
+Example2: このガラス製品は、配送中に無傷で届きました。
+Example2_EN: This glass product arrived undamaged during delivery.
+Example3: 彼女は批判を浴びましたが、無傷で乗り切りました。
+Example3_EN: She faced criticism but came through unscathed.
+
+===word: 場当たり===
+Example1: 彼の計画は場当たり的で、長期的な視点が欠けています。
+Example1_EN: His plan is ad hoc and lacks a long-term perspective.
+Example2: 場当たり的な対応では、問題は解決しません。
+Example2_EN: An ad hoc response will not solve the problem.
+Example3: このプロジェクトは、場当たり的に進められています。
+Example3_EN: This project is being carried out in an ad hoc manner.
+
+===word: 望外===
+Example1: この賞をいただけて、望外の喜びです。
+Example1_EN: Receiving this award is an unexpected joy.
+Example2: 彼の成功は、望外の結果でした。
+Example2_EN: His success was an unexpected outcome.
+Example3: 望外の幸運に恵まれました。
+Example3_EN: I was blessed with unexpected good fortune.
+
+===word: 打ち割る===
+Example1: 彼は石をハンマーで打ち割りました。
+Example1_EN: He broke the stone with a hammer.
+Example2: この氷を打ち割って、細かくしてください。
+Example2_EN: Please break this ice into smaller pieces.
+Example3: 彼は壁を打ち割って、穴を開けました。
+Example3_EN: He broke through the wall and made a hole.
+
+===word: 訓ずる===
+Example1: 先生は生徒に漢字の読み方を訓じました。
+Example1_EN: The teacher taught the students how to read the kanji.
+Example2: この言葉は、中国語では異なる意味に訓じられます。
+Example2_EN: This word is interpreted with a different meaning in Chinese.
+Example3: 彼は古典を訓じて、その意味を説明しました。
+Example3_EN: He interpreted the classical text and explained its meaning.
+
+===word: 目を見張る===
+Example1: 彼女のパフォーマンスには、目を見張るものがありました。
+Example1_EN: Her performance was astonishing.
+Example2: この景色の美しさに、思わず目を見張りました。
+Example2_EN: I couldn't help but be amazed by the beauty of this scenery.
+Example3: 彼の成長には、目を見張るものがあります。
+Example3_EN: His growth is remarkable.
+
+===word: 安穏===
+Example1: 彼は安穏な生活を望んでいます。
+Example1_EN: He desires a peaceful life.
+Example2: この村では、安穏と暮らしています。
+Example2_EN: We live peacefully in this village.
+Example3: 安穏とした日々が続いています。
+Example3_EN: Peaceful days continue.
+
+===word: ごとく　＝　～ように<br>ごとき　＝　～ような<br>ごとし　＝　～ようだ===
+Example1: 彼は風のごとく走り去りました。
+Example1_EN: He ran away like the wind.
+Example2: 彼女は天使のごとき笑顔をしています。
+Example2_EN: She has a smile like an angel.
+Example3: 人生は夢のごとし、と彼は言いました。
+Example3_EN: He said that life is like a dream.
+
+===word: 互換===
+Example1: この部品は、他社製品との互換性があります。
+Example1_EN: This part is compatible with other companies' products.
+Example2: 互換性のないソフトウェアをインストールしないでください。
+Example2_EN: Please do not install incompatible software.
+Example3: このプリンターのインクは、互換品を使うと安くなります。
+Example3_EN: Using compatible ink for this printer is cheaper.

@@ -1,0 +1,159 @@
+===word: 警察は彼の失踪を調査している。===
+Example1: 警察は彼の失踪を調査しているそうです。
+Example1_EN: I heard the police are investigating his disappearance.
+Example2: 警察は彼の失踪を調査している最中です。
+Example2_EN: The police are in the middle of investigating his disappearance.
+Example3: 警察は彼の失踪を調査していると発表しました。
+Example3_EN: The police announced that they are investigating his disappearance.
+
+===word: 奴等===
+Example1: 奴等の言動にはいつも驚かされます。
+Example1_EN: I am always surprised by the behavior of those guys.
+Example2: 奴等はもうとっくに逃げたようです。
+Example2_EN: It seems those guys have already fled long ago.
+Example3: 奴等の計画は完全に失敗しました。
+Example3_EN: Their plan has completely failed.
+
+===word: 物見遊山===
+Example1: 物見遊山で京都を訪れる観光客が増えています。
+Example1_EN: The number of tourists visiting Kyoto for sightseeing is increasing.
+Example2: 彼は物見遊山のつもりで来たようです。
+Example2_EN: It seems he came just for a pleasure trip.
+Example3: 物見遊山にぴったりの場所を教えてください。
+Example3_EN: Please tell me a place perfect for sightseeing.
+
+===word: 村落===
+Example1: この村落には古い伝統が残っています。
+Example1_EN: This village preserves old traditions.
+Example2: 村落の人々は互いに助け合って暮らしています。
+Example2_EN: The people in the village live by helping each other.
+Example3: 村落を訪れると、時間がゆっくり流れている感じがします。
+Example3_EN: When I visit a village, I feel time flows slowly.
+
+===word: 看取る===
+Example1: 医師が患者の最期を看取りました。
+Example1_EN: The doctor attended to the patient in their final moments.
+Example2: 家族に看取られて、彼は安らかに息を引き取りました。
+Example2_EN: Attended by his family, he passed away peacefully.
+Example3: 看取ることは、とても大切な役割だと思います。
+Example3_EN: I think attending to someone's final moments is a very important role.
+
+===word: 奉じる===
+Example1: 彼は新しい主義を奉じるようになりました。
+Example1_EN: He came to embrace a new doctrine.
+Example2: その団体は平和を奉じる活動をしています。
+Example2_EN: That organization engages in activities that uphold peace.
+Example3: 彼女は常に正義を奉じて行動しています。
+Example3_EN: She always acts in the service of justice.
+
+===word: 肩慣らし===
+Example1: 試合前に軽く肩慣らしをしました。
+Example1_EN: I did a light warm-up before the match.
+Example2: 肩慣らしにジョギングを始めましょう。
+Example2_EN: Let's start with a jog as a warm-up.
+Example3: 肩慣らしのつもりで参加してみてください。
+Example3_EN: Please try participating just as a warm-up.
+
+===word: 疾風迅雷===
+Example1: 彼の動きは疾風迅雷のごとく速かったです。
+Example1_EN: His movements were as fast as a whirlwind and thunderbolt.
+Example2: 疾風迅雷の勢いで問題を解決しました。
+Example2_EN: He solved the problem with lightning speed.
+Example3: そのチームは疾風迅雷の攻撃で勝利しました。
+Example3_EN: That team won with a swift and fierce attack.
+
+===word: 饒舌===
+Example1: 彼は酒が入ると饒舌になります。
+Example1_EN: He becomes talkative when he drinks alcohol.
+Example2: 饒舌な人との会話は疲れることがあります。
+Example2_EN: Conversations with talkative people can be tiring.
+Example3: 彼女は饒舌に自分の体験を語りました。
+Example3_EN: She talked volubly about her experiences.
+
+===word: 艤装===
+Example1: 新しい船の艤装が完了しました。
+Example1_EN: The outfitting of the new ship has been completed.
+Example2: 艤装作業は予定より遅れています。
+Example2_EN: The outfitting work is behind schedule.
+Example3: 艤装には専門的な技術が必要です。
+Example3_EN: Outfitting requires specialized skills.
+
+===word: 独立独歩===
+Example1: 彼は独立独歩の精神で事業を成功させました。
+Example1_EN: He succeeded in his business with a spirit of independence.
+Example2: 独立独歩の道を選ぶ人は少なくありません。
+Example2_EN: There are not a few people who choose the path of self-reliance.
+Example3: 彼女は独立独歩で生きることを決意しました。
+Example3_EN: She decided to live independently and self-reliantly.
+
+===word: 気迫===
+Example1: 彼の演技には気迫が感じられました。
+Example1_EN: I could feel intense spirit in his performance.
+Example2: 気迫あふれるプレーに観客は沸きました。
+Example2_EN: The audience was excited by the spirited play.
+Example3: 彼女の気迫に押されて、私は一歩下がりました。
+Example3_EN: Overwhelmed by her fierce spirit, I stepped back.
+
+===word: 滅相===
+Example1: 滅相もないことをおっしゃらないでください。
+Example1_EN: Please don't say such absurd things.
+Example2: そんな滅相な話は信じられません。
+Example2_EN: I can't believe such an outrageous story.
+Example3: 滅相もない誤解をしてしまいました。
+Example3_EN: I made a completely absurd misunderstanding.
+
+===word: 揺蕩===
+Example1: 葉っぱが風に揺蕩っています。
+Example1_EN: The leaves are swaying in the wind.
+Example2: 彼の心は不安に揺蕩っていました。
+Example2_EN: His heart was wavering with anxiety.
+Example3: 小船が波の上で揺蕩っています。
+Example3_EN: The small boat is bobbing on the waves.
+
+===word: 永きに亘って===
+Example1: 永きに亘って続いた戦争が終わりました。
+Example1_EN: The war that continued for a long time has ended.
+Example2: 彼は永きに亘って研究を続けています。
+Example2_EN: He has continued his research over a long period.
+Example3: 永きに亘る努力が実を結びました。
+Example3_EN: The long-standing efforts have borne fruit.
+
+===word: 帳簿===
+Example1: 帳簿の記入ミスを見つけました。
+Example1_EN: I found an entry error in the ledger.
+Example2: 帳簿を定期的に確認することが大切です。
+Example2_EN: It is important to check the books regularly.
+Example3: 彼は帳簿をつけるのが得意です。
+Example3_EN: He is good at keeping the accounts.
+
+===word: 兼務===
+Example1: 彼は営業部長と広報部長を兼務しています。
+Example1_EN: He concurrently serves as the sales manager and public relations manager.
+Example2: 兼務のため、仕事が多忙です。
+Example2_EN: Due to concurrent duties, he is very busy.
+Example3: 兼務を解かれて、一つの部署に専念することになりました。
+Example3_EN: He was relieved of his concurrent duties and will now focus on one department.
+
+===word: 融和===
+Example1: 両国の融和が進んでいます。
+Example1_EN: Reconciliation between the two countries is progressing.
+Example2: 融和を図るための会議が開かれました。
+Example2_EN: A meeting was held to promote harmony.
+Example3: 社内の融和を促進するイベントを企画しました。
+Example3_EN: We planned an event to promote harmony within the company.
+
+===word: 逆賊===
+Example1: 歴史の教科書では、彼は逆賊として描かれています。
+Example1_EN: In history textbooks, he is depicted as a rebel.
+Example2: 逆賊と見なされた者は厳しい処罰を受けました。
+Example2_EN: Those regarded as rebels received severe punishment.
+Example3: 逆賊の汚名を着せられた将軍の話です。
+Example3_EN: This is the story of a general who was falsely branded as a rebel.
+
+===word: 緩衝地帯===
+Example1: 両国の間に緩衝地帯が設けられました。
+Example1_EN: A buffer zone was established between the two countries.
+Example2: 緩衝地帯での活動は制限されています。
+Example2_EN: Activities in the buffer zone are restricted.
+Example3: この地域は自然保護のための緩衝地帯です。
+Example3_EN: This area is a buffer zone for nature conservation.
