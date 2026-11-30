@@ -147,7 +147,11 @@ def verify_flagged():
             dropped.append(f)   # verified correct
         else:
             api_fails.append(f)  # API error — retry later, NOT a verdict
-        time.sleep(4.0)  # pace: sustained >0.2/s triggers 429 storms
+        time.sleep(3.0)  # pace: sustained >0.2/s triggers 429 storms
+        if (kept_n := len(kept) + len(dropped) + len(api_fails)) % 200 == 0:
+            print(f'verify progress: {kept_n} checked '
+                  f'({len(kept)} confirmed, {len(api_fails)} api-failed)',
+                  flush=True)
     con.close()
     print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} false '
           f'positives, {len(api_fails)} API-failed (retry)', flush=True)
