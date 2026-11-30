@@ -1,0 +1,59 @@
+===sentence: 비가 그쳤어요.===
+Translation: 雨が止みました。
+
+===sentence: 저 신사분이 누구예요?===
+Translation: あの紳士はどなたですか？
+
+===sentence: 때때로 혼자 있고 싶을 때가 있어요.===
+Translation: 時々、一人でいたい時があります。
+
+===sentence: 한국에서는 수저로 밥을 먹어요.===
+Translation: 韓国ではスプーンと箸でご飯を食べます。
+
+===sentence: 그녀가 파티에서 예쁜 드레스를 입었어요.===
+Translation: 彼女はパーティーで綺麗なドレスを着ていました。
+
+===sentence: 한국의 IT 산업이 빠르게 성장하고 있어요.===
+Translation: 韓国のIT産業は急速に成長しています。
+
+===sentence: 이 가방이 많이 낡았어요.===
+Translation: この鞄はかなり古くなりました。
+
+===sentence: 큰형은 저보다 다섯 살 많아요.===
+Translation: 長兄は私より五歳年上です。
+
+===sentence: 도둑이 밤에 집에 들어왔어요.===
+Translation: 泥棒が夜に家に入ってきました。
+
+===sentence: (ko) 명절이 언제예요?===
+Translation: 祝日はいつですか？
+
+===sentence: 저는 주말마다 도서관에서 독서해요.===
+Translation: 私は週末ごとに図書館で読書をします。
+
+===sentence: 겨울에 곰은 동굴에서 겨울잠을 자요.===
+Translation: 冬に熊は洞窟で冬眠します。
+
+===sentence: 친구 앞에서 넘어져서 정말 쪽팔렸어요.===
+Translation: 友達の前で転んで、本当に恥ずかしかったです。
+
+===sentence: 아침에 찬물로 세수하면 개운해요.===
+Translation: 朝に冷たい水で洗顔すると、さっぱりします。
+
+===sentence: 책상 위에 편지가 놓여 있어요.===
+Translation: 机の上に手紙が置いてあります。
+
+===sentence: 그녀는 밤색 긴 머리를 가지고 있어요.===
+Translation: 彼女は栗色の長い髪をしています。
+
+===sentence: 감히 그런 말을 하다니 용감하네요.===
+Translation: よくもそんなことを言うとは、勇敢ですね。
+
+===sentence: 사고가 갑자기 발생해서 모두 놀랐어요.===
+Translation: 事故が突然発生して、皆驚きました。
+
+===sentence: 혼자 있는 게 너무 괴로워요.===
+Translation: 一人でいるのがとても辛いです。
+
+===sentence: 그 소문은 사실이 아니에요.===
+Translation: その噂は事実ではありません。

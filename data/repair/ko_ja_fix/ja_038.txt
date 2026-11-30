@@ -1,0 +1,59 @@
+===sentence: 이 제품의 사양을 확인해 주세요.===
+Translation: この製品の仕様をご確認ください。
+
+===sentence: 그 회사의 소장님이 오늘 오셨어요.===
+Translation: その会社の所長さんが今日いらっしゃいました。
+
+===sentence: 그 기억이 아직도 생생해요.===
+Translation: その記憶が今も鮮明です。
+
+===sentence: 당사자끼리 직접 해결하는 게 좋아요.===
+Translation: 当事者同士で直接解決するのが良いです。
+
+===sentence: 대답을 주저하지 말고 말해 주세요.===
+Translation: 答えをためらわずに言ってください。
+
+===sentence: 다음 만남을 기약할 수 없어요.===
+Translation: 次の約束をすることができません。
+
+===sentence: 그 설명을 듣고 마침내 납득했어요.===
+Translation: その説明を聞いて、ようやく納得しました。
+
+===sentence: 친구가 두 사람의 만남을 주선했어요.===
+Translation: 友人が二人の出会いを仲介しました。
+
+===sentence: 벽에 구멍을 뚫어야 해요.===
+Translation: 壁に穴を開けなければなりません。
+
+===sentence: 독신 생활이 생각보다 편해요.===
+Translation: 独身生活が思ったより楽です。
+
+===sentence: 최대한 빨리 연락드릴게요.===
+Translation: できるだけ早くご連絡いたします。
+
+===sentence: 과거를 미화하는 건 위험할 수 있어요.===
+Translation: 過去を美化することは危険であり得ます。
+
+===sentence: 얼굴에 주름이 생기기 시작했어요.===
+Translation: 顔にしわができ始めました。
+
+===sentence: 이 건축물은 현대 건축의 걸작이에요.===
+Translation: この建築物は現代建築の傑作です。
+
+===sentence: 가방을 뒤지다가 열쇠를 찾았어요.===
+Translation: かばんを探っていて鍵を見つけました。
+
+===sentence: 그녀는 미모뿐 아니라 성격도 좋아요.===
+Translation: 彼女は美貌だけでなく性格も良いです。
+
+===sentence: 그는 지성과 매력을 겸비한 사람이에요.===
+Translation: 彼は知性と魅力を兼ね備えた人です。
+
+===sentence: 그가 이길 거란 생각은 어림없어요.===
+Translation: 彼が勝つという考えは見当違いです。
+
+===sentence: 납기일을 꼭 지켜 주세요.===
+Translation: 納期を必ず守ってください。
+
+===sentence: 동생이 울보라서 자주 울어요.===
+Translation: 弟が泣き虫なのでよく泣きます。

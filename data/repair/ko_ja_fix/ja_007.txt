@@ -1,0 +1,59 @@
+===sentence: 이 가게는 메뉴가 다양해요.===
+Translation: このお店はメニューが豊富です。
+
+===sentence: 무릎이 아파서 병원에 갔어요.===
+Translation: 膝が痛くて病院に行きました。
+
+===sentence: 사회에는 질서가 중요해요.===
+Translation: 社会には秩序が大切です。
+
+===sentence: 시민들이 모여서 의견을 나눴어요.===
+Translation: 市民たちが集まって意見を交わしました。
+
+===sentence: 날씨가 점점 추워져요.===
+Translation: 天気がだんだん寒くなります。
+
+===sentence: 두 사진을 비교해 보세요.===
+Translation: 二枚の写真を比べてみてください。
+
+===sentence: 한식집에서 비빔밥을 먹었어요.===
+Translation: 韓国料理店でビビンバを食べました。
+
+===sentence: 창밖을 바라보고 있어요.===
+Translation: 窓の外を見ています。
+
+===sentence: 이 가방은 가죽으로 만들었어요.===
+Translation: このカバンは革で作りました。
+
+===sentence: 요리에 기름을 너무 많이 넣었어요.===
+Translation: 料理に油を入れすぎました。
+
+===sentence: 인사동에 가면 전통 문화를 느낄 수 있어요.===
+Translation: 仁寺洞に行けば伝統文化を感じることができます。
+
+===sentence: 그 가수가 세계적으로 알려졌어요.===
+Translation: その歌手は世界的に知られるようになりました。
+
+===sentence: 화장을 하고 외출했어요.===
+Translation: 化粧をして外出しました。
+
+===sentence: 우편으로 소포를 보냈어요.===
+Translation: 郵便で小包を送りました。
+
+===sentence: 나는 친구에게 손을 흔들며 인사했어요.===
+Translation: 私は友達に手を振って挨拶しました。
+
+===sentence: 그 음악가는 피아노 연주로 유명해졌어요.===
+Translation: その音楽家はピアノ演奏で有名になりました。
+
+===sentence: 그는 술을 너무 많이 마셔서 취했어요.===
+Translation: 彼は酒を飲みすぎて酔いました。
+
+===sentence: 그 그룹은 매주 금요일에 모임을 가져요.===
+Translation: そのグループは毎週金曜日に集まりを持ちます。
+
+===sentence: 이 노래는 대중에게 큰 인기를 끌었어요.===
+Translation: この歌は大衆に大きな人気を集めました。
+
+===sentence: 그는 시험 준비 때문에 많이 고생했어요.===
+Translation: 彼は試験準備のためにたくさん苦労しました。

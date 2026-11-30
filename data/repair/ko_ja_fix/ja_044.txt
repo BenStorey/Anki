@@ -1,0 +1,59 @@
+===sentence: 쇼핑센터에 새로운 매장이 생겼어요.===
+Translation: ショッピングセンターに新しい店舗ができました。
+
+===sentence: 전세 계약을 2년 연장했어요.===
+Translation: 伝貰契約を2年延長しました。
+
+===sentence: 집주인에게 월세를 보냈어요.===
+Translation: 大家さんに月々の家賃を送りました。
+
+===sentence: 아이들이 놀이기구를 타고 있어요.===
+Translation: 子どもたちが遊具に乗っています。
+
+===sentence: 메시지를 정확히 전달하는 게 중요해요.===
+Translation: メッセージを正確に伝えることが重要です。
+
+===sentence: 베란다에서 커피를 마시고 있어요.===
+Translation: ベランダでコーヒーを飲んでいます。
+
+===sentence: 그 사람 성격이 좀 별나요.===
+Translation: あの人の性格はちょっと変わっています。
+
+===sentence: 칼날이 너무 무뎌서 잘 안 잘려요.===
+Translation: 刃がとても鈍くて、うまく切れません。
+
+===sentence: 권력은 책임을 동반해요.===
+Translation: 権力は責任を伴います。
+
+===sentence: 굳이 그렇게 할 필요는 없어요.===
+Translation: わざわざそうする必要はありません。
+
+===sentence: 국화꽃이 가을에 피어요.===
+Translation: 菊の花が秋に咲きます。
+
+===sentence: 길을 좁혀서 공사 중이에요.===
+Translation: 道路を狭めて工事中です。
+
+===sentence: 내 친구가 다음 달에 장가가요.===
+Translation: 私の友達が来月結婚します。
+
+===sentence: 경찰이 용의자를 감시하고 있어요.===
+Translation: 警察が容疑者を監視しています。
+
+===sentence: 컴퓨터에 새 프로그램을 설치했어요.===
+Translation: パソコンに新しいプログラムをインストールしました。
+
+===sentence: 그 기자가 정치인의 비리를 폭로했어요.===
+Translation: その記者が政治家の不正を暴露しました。
+
+===sentence: 그 영화가 국제 영화제에서 대상을 받았어요.===
+Translation: その映画が国際映画祭で大賞を受賞しました。
+
+===sentence: 이 가구를 할부로 구입할 수 있어요.===
+Translation: この家具を分割払いで購入できます。
+
+===sentence: 이 강좌는 초보자에게 딱 맞아요.===
+Translation: この講座は初心者にぴったりです。
+
+===sentence: 의자 높이를 조정해 주세요.===
+Translation: 椅子の高さを調節してください。

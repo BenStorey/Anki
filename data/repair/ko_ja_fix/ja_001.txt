@@ -1,0 +1,59 @@
+===sentence: 숙제를 거의 다 끝냈어요.===
+Translation: 宿題をほとんど終えました。
+
+===sentence: 시험 결과를 기다리니까 불안해요.===
+Translation: 試験の結果を待っているので不安です。
+
+===sentence: 음식을 배달 시킬까요?===
+Translation: 料理を配達してもらいましょうか。
+
+===sentence: 아무도 그 비밀을 모르고 있어요.===
+Translation: 誰もその秘密を知りません。
+
+===sentence: 곧 점심 시간이에요.===
+Translation: もうすぐ昼食の時間です。
+
+===sentence: (ko) 추석은 한국의 명절이에요.===
+Translation: 秋夕は韓国の祝日です。
+
+===sentence: 공사 때문에 도로가 막혀서 지각할 뻔했어요.===
+Translation: 工事のため道路が渋滞して、遅刻しそうになりました。
+
+===sentence: 커피 좀 갖다주실래요?===
+Translation: コーヒーを少し持ってきていただけますか。
+
+===sentence: 중간에 그만두지 말고 끝까지 해 봐요.===
+Translation: 途中でやめずに、最後までやってみてください。
+
+===sentence: 메뉴 좀 볼 수 있을까요?===
+Translation: メニューを少し見せていただけますか。
+
+===sentence: 차를 길 옆에 세워 주세요.===
+Translation: 車を道の脇に停めてください。
+
+===sentence: 이 부분이 제일 어려운 것 같아요.===
+Translation: この部分が一番難しいようです。
+
+===sentence: 이 소설은 읽을수록 재미있어요.===
+Translation: この小説は読めば読むほど面白いです。
+
+===sentence: 오늘 점심에 자장면을 먹었어요.===
+Translation: 今日の昼食にジャージャー麺を食べました。
+
+===sentence: 비가 안 와서 다행이에요.===
+Translation: 雨が降らなくて良かったです。
+
+===sentence: 시계가 고장 나서 수리점에 고치러 갔어요.===
+Translation: 時計が壊れて修理屋に直しに行きました。
+
+===sentence: 사회는 다양한 사람들로 이루어져 있어요.===
+Translation: 社会は様々な人々で成り立っています。
+
+===sentence: 이 앱을 이용하면 편리해요.===
+Translation: このアプリを利用すると便利です。
+
+===sentence: 홍차에 레몬을 넣어 마셔요.===
+Translation: 紅茶にレモンを入れて飲みます。
+
+===sentence: 두 사람의 관계가 좋아 보여요.===
+Translation: 二人の関係が良さそうに見えます。

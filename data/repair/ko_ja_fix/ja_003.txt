@@ -1,0 +1,59 @@
+===sentence: 우리 동네에는 작은 공원이 있어요.===
+Translation: 私たちの町には小さな公園があります。
+
+===sentence: 기차에서 창가 좌석을 예약했어요.===
+Translation: 電車で窓側の席を予約しました。
+
+===sentence: 제발 조용히 해 주세요.===
+Translation: どうか静かにしてください。
+
+===sentence: 주말에 친구 집을 찾아가기로 했어요.===
+Translation: 週末に友達の家を訪ねることにしました。
+
+===sentence: 대학 시절이 가장 행복했어요.===
+Translation: 大学時代が一番幸せでした。
+
+===sentence: 오늘은 종일 집에서 쉬었어요.===
+Translation: 今日は一日中家で休みました。
+
+===sentence: 버스 정류장에서 10분 동안 기다렸어요.===
+Translation: バス停で10分間待ちました。
+
+===sentence: 작년에 대기업에 취직했어요.===
+Translation: 昨年、大企業に就職しました。
+
+===sentence: 오늘은 어제보다 덜 추워요.===
+Translation: 今日は昨日より寒くないです。
+
+===sentence: 우리 둘이서 영화를 보러 갔어요.===
+Translation: 私たち二人で映画を見に行きました。
+
+===sentence: 그 소식을 듣고 미칠 것 같았어요.===
+Translation: その知らせを聞いて、気が狂いそうでした。
+
+===sentence: 회사 선배가 업무를 가르쳐 줬어요.===
+Translation: 会社の先輩が業務を教えてくれました。
+
+===sentence: 이 지역은 교통이 편리해요.===
+Translation: この地域は交通が便利です。
+
+===sentence: 그렇게 쉽게 속다니, 너 정말 바보구나.===
+Translation: そんなに簡単に騙されるなんて、あなたは本当に馬鹿ですね。
+
+===sentence: 아이가 놀라서 책상 밑에 숨었어요.===
+Translation: 子供が驚いて机の下に隠れました。
+
+===sentence: 넘어져서 무릎에 큰 상처가 났어요.===
+Translation: 転んで膝に大きな傷ができました。
+
+===sentence: 그 비밀은 절대로 누구에게도 말하지 마세요.===
+Translation: その秘密は絶対に誰にも言わないでください。
+
+===sentence: 비를 맞아서 옷이 완전히 젖었어요.===
+Translation: 雨に濡れて服がすっかり濡れました。
+
+===sentence: 저 놈은 항상 남의 일에 참견이야.===
+Translation: あいつはいつも他人のことに干渉します。
+
+===sentence: 일단 집에 가서 짐을 풀고 다시 이야기해요.===
+Translation: 一旦家に帰って荷物を解いてから、また話しましょう。

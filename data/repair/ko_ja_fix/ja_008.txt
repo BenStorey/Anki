@@ -1,0 +1,59 @@
+===sentence: 이 건물의 기초는 매우 튼튼해요.===
+Translation: この建物の基礎はとても頑丈です。
+
+===sentence: 뜨거운 차를 마시다가 혀를 데었어요.===
+Translation: 熱いお茶を飲んでいて舌を火傷しました。
+
+===sentence: 추워서 몸이 계속 떨렸어요.===
+Translation: 寒くて体がずっと震えていました。
+
+===sentence: 이 음식은 우리 가족의 전통 요리예요.===
+Translation: この料理は私たち家族の伝統料理です。
+
+===sentence: 그 회사는 긍정적인 이미지를 만들기 위해 노력해요.===
+Translation: その会社は肯定的なイメージを作るために努力しています。
+
+===sentence: 그녀는 금발 머리가 매우 인상적이었어요.===
+Translation: 彼女の金髪がとても印象的でした。
+
+===sentence: 우리는 맥주와 함께 안주로 치킨을 주문했어요.===
+Translation: 私たちはビールと一緒におつまみにチキンを注文しました。
+
+===sentence: 그는 한 시간 동안 가만히 앉아 있었어요.===
+Translation: 彼は一時間じっと座っていました。
+
+===sentence: 나는 친구와의 약속을 깜빡했어요.===
+Translation: 私は友達との約束をうっかり忘れました。
+
+===sentence: 그녀는 막 집에 도착했어요.===
+Translation: 彼女はちょうど家に着きました。
+
+===sentence: 회장님이 회의를 시작하셨어요.===
+Translation: 会長様が会議を始められました。
+
+===sentence: 오늘 저녁에 동창 모임이 있어요.===
+Translation: 今夜、同窓会があります。
+
+===sentence: 인삼차는 건강에 좋아요.===
+Translation: 高麗人参茶は健康に良いです。
+
+===sentence: 새 영화가 정말 기대돼요.===
+Translation: 新しい映画が本当に楽しみです。
+
+===sentence: 그의 농담에 모두 웃음이 터졌어요.===
+Translation: 彼の冗談に皆が笑い出しました。
+
+===sentence: 한국에서 성인은 만 19세부터예요.===
+Translation: 韓国では成人は満19歳からです。
+
+===sentence: 각각의 학생이 다른 책을 읽었어요.===
+Translation: それぞれの生徒が違う本を読みました。
+
+===sentence: 부모는 자식을 보호해야 해요.===
+Translation: 親は子供を守らなければなりません。
+
+===sentence: 이 터에 새 건물을 지을 거예요.===
+Translation: この土地に新しい建物を建てる予定です。
+
+===sentence: 그는 주먹을 꽉 쥐었어요.===
+Translation: 彼は拳をぎゅっと握りしめました。
