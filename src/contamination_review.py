@@ -113,10 +113,18 @@ def verify_flagged():
     flagged = [f for f in flagged if f['id'] not in confirmed_ids]
     dropped = []
     api_fails = []
-    con = sqlite3.connect(f'file:{COLLECTION}?mode=ro', uri=True)
+    # Per-batch connection pattern: the long-lived ro connection blocked
+    # Anki from opening (Anki wants exclusive access even vs readers).
+    # Now: open → read the flagged note → close, per note. Slower but
+    # coexists with Anki sessions.
     for f in flagged:
-        row = con.execute('SELECT flds FROM notes WHERE id = ?',
-                          (f['id'],)).fetchone()
+        con = sqlite3.connect(
+            f'file:{COLLECTION}?mode=ro&immutable=0', uri=True, timeout=5)
+        try:
+            row = con.execute('SELECT flds FROM notes WHERE id = ?',
+                              (f['id'],)).fetchone()
+        finally:
+            con.close()
         if not row:
             continue
         p = row[0].split('\x1f')
@@ -153,7 +161,6 @@ def verify_flagged():
             print(f'verify progress: {kept_n} checked '
                   f'({len(kept)} confirmed, {len(api_fails)} api-failed)',
                   flush=True)
-    con.close()
     print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} false '
           f'positives, {len(api_fails)} API-failed (retry)', flush=True)
     (ROOT / 'output/contamination_apifails.json').write_text(
