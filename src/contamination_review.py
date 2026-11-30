@@ -153,15 +153,11 @@ def verify_flagged():
 
 
 def review():
-    try:
-        con = sqlite3.connect(str(COLLECTION), timeout=3)
-        con.execute('BEGIN IMMEDIATE')
-        con.execute('ROLLBACK')
-        con.close()
-    except Exception as e:
-        sys.exit(f'ABORT: collection locked ({e})')
-
-    con = sqlite3.connect(f'file:{COLLECTION}?mode=ro', uri=True)
+    # NOTE: this job only READS the collection; the write-lock probe is
+    # unnecessary and would block on the TTS job's periodic commits. Use a
+    # ro connection with a busy timeout instead.
+    con = sqlite3.connect(f'file:{COLLECTION}?mode=ro', uri=True,
+                          timeout=30)
     con.create_collation('unicase', lambda a, b: (a > b) - (a < b))
     entries = []
     for (nid, flds) in con.execute(
