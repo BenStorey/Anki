@@ -1,0 +1,159 @@
+===word: 色紙===
+Example1: 子供たちは色紙で鶴を折っています。
+Example1_EN: The children are folding paper cranes with colored paper.
+Example2: この色紙を使って、飾りを作りましょう。
+Example2_EN: Let's make decorations using this colored paper.
+Example3: 色紙を切って、花の形にしました。
+Example3_EN: I cut the colored paper into the shape of a flower.
+
+===word: 色紙（染めたの）===
+Example1: 染めた色紙を使って、作品を作りました。
+Example1_EN: I made a craft using dyed colored paper.
+Example2: この染めた色紙は、とてもきれいな色ですね。
+Example2_EN: This dyed colored paper has such beautiful colors.
+Example3: 染めた色紙を乾かしています。
+Example3_EN: I am drying the dyed colored paper.
+
+===word: 力走（する）===
+Example1: 彼は最後まで力走しました。
+Example1_EN: He ran with all his might until the end.
+Example2: マラソンで力走する選手たちを応援します。
+Example2_EN: I cheer for the runners who sprint with full effort in the marathon.
+Example3: 力走して、見事に一位になりました。
+Example3_EN: He sprinted powerfully and splendidly took first place.
+
+===word: 誰が店番をしているですか？===
+Example1: 誰が店番をしているのですか。
+Example1_EN: Who is tending the shop?
+Example2: 今日は誰が店番をしているのですか。
+Example2_EN: Who is working at the store today?
+Example3: 店番をしているのは誰ですか。
+Example3_EN: Who is the person minding the store?
+
+===word: 編む===
+Example1: 母はセーターを編んでいます。
+Example1_EN: My mother is knitting a sweater.
+Example2: 毛糸でマフラーを編みました。
+Example2_EN: I knitted a scarf with yarn.
+Example3: かごを竹で編む方法を学びました。
+Example3_EN: I learned how to weave a basket with bamboo.
+
+===word: 悪口を言う===
+Example1: 人の悪口を言うのはやめましょう。
+Example1_EN: Let's stop saying bad things about others.
+Example2: 彼は友達の悪口を言いません。
+Example2_EN: He does not speak ill of his friends.
+Example3: 悪口を言われると、とても悲しくなります。
+Example3_EN: When someone says bad things about me, I feel very sad.
+
+===word: 区分け（する）===
+Example1: ごみを種類ごとに区分けしてください。
+Example1_EN: Please sort the trash by type.
+Example2: この書類を日付で区分けしました。
+Example2_EN: I sorted these documents by date.
+Example3: 部屋を目的別に区分けすると便利です。
+Example3_EN: It is convenient to divide the room by purpose.
+
+===word: 物事===
+Example1: 物事を前向きに考えることが大切です。
+Example1_EN: It is important to think about things positively.
+Example2: 彼は物事を冷静に判断できます。
+Example2_EN: He can judge things calmly.
+Example3: 物事には良い面と悪い面があります。
+Example3_EN: Things have both good and bad aspects.
+
+===word: ご乗車ありがとうございます！===
+Example1: ご乗車ありがとうございます。ドアが閉まりますのでご注意ください。
+Example1_EN: Thank you for boarding. Please be careful as the doors are closing.
+Example2: ご乗車ありがとうございます。次は東京駅です。
+Example2_EN: Thank you for riding with us. The next stop is Tokyo Station.
+Example3: ご乗車ありがとうございます。車内でお忘れ物のないようお気をつけください。
+Example3_EN: Thank you for boarding. Please be careful not to leave any belongings behind on the train.
+
+===word: 海岸===
+Example1: 夏の海岸はとても賑わいます。
+Example1_EN: The coast is very crowded in summer.
+Example2: 海岸を散歩するのが好きです。
+Example2_EN: I like to take walks along the coast.
+Example3: この海岸は波が穏やかで安全です。
+Example3_EN: This coast has calm waves and is safe.
+
+===word: 放送===
+Example1: ニュースの放送が始まりました。
+Example1_EN: The news broadcast has started.
+Example2: この番組は毎週日曜日に放送されます。
+Example2_EN: This program is broadcast every Sunday.
+Example3: 放送中に音声が途切れてしまいました。
+Example3_EN: The audio cut out during the broadcast.
+
+===word: うっかり===
+Example1: うっかり鍵を忘れてしまいました。
+Example1_EN: I carelessly forgot my keys.
+Example2: うっかりして、電車を乗り過ごしました。
+Example2_EN: I absentmindedly rode past my stop on the train.
+Example3: うっかり彼に秘密を話してしまいました。
+Example3_EN: I accidentally told him the secret.
+
+===word: 梅===
+Example1: 梅の花が咲き始めました。
+Example1_EN: The plum blossoms have started to bloom.
+Example2: 梅酒を漬けるのが楽しみです。
+Example2_EN: I look forward to making plum wine.
+Example3: 梅の実を使ってジャムを作りました。
+Example3_EN: I made jam using plum fruit.
+
+===word: 公害===
+Example1: 公害の問題は深刻です。
+Example1_EN: The problem of pollution is serious.
+Example2: 工場の排水が公害の原因になりました。
+Example2_EN: Factory wastewater became a cause of pollution.
+Example3: 公害を防ぐために法律が作られました。
+Example3_EN: Laws were created to prevent pollution.
+
+===word: 自覚（する）===
+Example1: 自分の責任を自覚してください。
+Example1_EN: Please be aware of your own responsibility.
+Example2: 彼は自分の実力を自覚しています。
+Example2_EN: He is aware of his own ability.
+Example3: 病気の症状を自覚したら、すぐに医者に相談しましょう。
+Example3_EN: If you notice symptoms of an illness, consult a doctor immediately.
+
+===word: 首府===
+Example1: 東京は日本の首府です。
+Example1_EN: Tokyo is the capital of Japan.
+Example2: その国の首府はどこですか。
+Example2_EN: Where is the capital of that country?
+Example3: 首府には多くの政府機関があります。
+Example3_EN: There are many government institutions in the capital.
+
+===word: 唱える===
+Example1: 彼は新しい理論を唱えました。
+Example1_EN: He advocated a new theory.
+Example2: お経を唱える習慣があります。
+Example2_EN: There is a custom of chanting sutras.
+Example3: 平和を唱える運動が広がっています。
+Example3_EN: A movement advocating for peace is spreading.
+
+===word: 寒くなるから、ヒーターをつけておきました===
+Example1: 寒くなるから、ヒーターをつけておきました。
+Example1_EN: It's going to get cold, so I turned on the heater in advance.
+Example2: 夜は寒くなるから、ヒーターをつけておきました。
+Example2_EN: It will get cold at night, so I left the heater on.
+Example3: 寒くなるから、ヒーターをつけておきましたが、まだ効きません。
+Example3_EN: It's going to get cold, so I turned on the heater, but it's not working yet.
+
+===word: ホテルを予約しておかなくちゃいけない===
+Example1: ホテルを予約しておかなくちゃいけないので、今電話します。
+Example1_EN: I have to make a hotel reservation, so I'll call now.
+Example2: 旅行の前に、ホテルを予約しておかなくちゃいけないですね。
+Example2_EN: Before the trip, we need to reserve a hotel, right?
+Example3: もうホテルを予約しておかなくちゃいけない時間です。
+Example3_EN: It's already time to make a hotel reservation.
+
+===word: やっぱり、王女様か===
+Example1: やっぱり、王女様が一番きれいですね。
+Example1_EN: As I thought, the princess is the most beautiful.
+Example2: やっぱり、王女様は優しい方でした。
+Example2_EN: Just as I expected, the princess was a kind person.
+Example3: やっぱり、王女様かと思いました。
+Example3_EN: I thought it was the princess, after all.

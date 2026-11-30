@@ -1,0 +1,159 @@
+===word: N という N Grammar===
+Example1: 「社長」という肩書きは、重い責任を伴います。
+Example1_EN: The title of "president" comes with heavy responsibilities.
+Example2: 「友情」という言葉の意味を、改めて考えさせられました。
+Example2_EN: I was made to reconsider the meaning of the word "friendship."
+Example3: 「平和」という状態は、決して当たり前ではないと思います。
+Example3_EN: I believe that the state of "peace" is never something to take for granted.
+
+===word: 彼はお金をもうけんがために、すいぶんひどいことをやってきた。===
+Example1: 彼はお金をもうけるがために、同僚を裏切るようなことも平気でやってきました。
+Example1_EN: In order to make money, he has done things like betraying his colleagues without a second thought.
+Example2: 彼はお金をもうけるがために、法律すら無視する行動を取ったそうです。
+Example2_EN: I heard he took actions that even ignored the law in order to make money.
+Example3: 彼はお金をもうけるがために、長年築いてきた信用をすべて失ってしまいました。
+Example3_EN: He lost all the trust he had built up over many years in order to make money.
+
+===word: ~そばから　 Grammar===
+Example1: 子供たちは片付けたそばからおもちゃを散らかしてしまいます。
+Example1_EN: As soon as I clean up, the children scatter their toys around again.
+Example2: 覚えたそばから新しい単語を忘れてしまい、勉強の効率が悪いです。
+Example2_EN: I forget new words as soon as I learn them, so my study efficiency is poor.
+Example3: 洗濯したそばから子供が服を汚してしまうので、本当に疲れます。
+Example3_EN: The child gets his clothes dirty as soon as I wash them, so I'm really tired.
+
+===word: ~くらいなら　 Grammar===
+Example1: あの人に頼むくらいなら、自分でやったほうがましです。
+Example1_EN: Rather than asking that person, I'd rather do it myself.
+Example2: 給料が安い会社で働くくらいなら、アルバイトを続けたほうがいいと思います。
+Example2_EN: I think it's better to keep working part-time rather than working at a company with low pay.
+Example3: 友達を失うくらいなら、嘘をつかないほうがいいですよ。
+Example3_EN: Rather than losing a friend, it's better not to tell a lie.
+
+===word: 庭があったらあったで、草むしりが大変だ。===
+Example1: 庭があったらあったで、草むしりや水やりが大変だと実感しています。
+Example1_EN: Now that I have a garden, I realize that weeding and watering are tough.
+Example2: 子供がいたらいたで、自由な時間が減ってしまうものです。
+Example2_EN: Once you have children, your free time inevitably decreases.
+Example3: 車があったらあったで、維持費や駐車場代がかかって大変です。
+Example3_EN: Once you have a car, you have to deal with maintenance costs and parking fees, which is tough.
+
+===word: ~ぐるみ　Grammar===
+Example1: 地域ぐるみで防犯活動に取り組んでいます。
+Example1_EN: The entire community is working together on crime prevention activities.
+Example2: 家族ぐるみでお世話になっているご近所さんに、感謝の気持ちを伝えました。
+Example2_EN: I expressed my gratitude to the neighbors who have been helping our whole family.
+Example3: 会社ぐるみで不正を行っていた事件が、大きく報道されました。
+Example3_EN: A case where an entire company was involved in wrongdoing was widely reported.
+
+===word: 彼とは長年家族ぐるみの付き合いをしている。===
+Example1: 彼とは長年家族ぐるみの付き合いをしているので、子供同士も仲が良いです。
+Example1_EN: Since I've had a family-to-family relationship with him for many years, our children also get along well.
+Example2: 家族ぐるみの付き合いがあると、旅行やイベントを一緒に楽しめて便利です。
+Example2_EN: Having a family-to-family relationship is convenient because we can enjoy trips and events together.
+Example3: 彼とは家族ぐるみの付き合いをしているので、困った時にはすぐに助け合えます。
+Example3_EN: Since I have a family-to-family relationship with him, we can help each other immediately when in trouble.
+
+===word: 子どもたちの非行を減らすために、町ぐるみで行動をしている。===
+Example1: 子どもたちの非行を減らすために、町ぐるみでパトロールや啓発活動を行っています。
+Example1_EN: To reduce juvenile delinquency, the entire town is conducting patrols and awareness activities.
+Example2: 町ぐるみで子育てを支援する取り組みが、成果を上げているそうです。
+Example2_EN: I heard that the town-wide effort to support child-rearing is producing results.
+Example3: 子どもたちの非行を減らすために、町ぐるみでイベントを開き、交流の場を作っています。
+Example3_EN: To reduce juvenile delinquency, the entire town is holding events and creating places for interaction.
+
+===word: ~んばかりに　Grammar===
+Example1: 彼は今にも泣き出さんばかりの表情で、私を見つめていました。
+Example1_EN: He looked at me with an expression as if he was about to cry at any moment.
+Example2: そのニュースを聞いて、彼女は飛び上がらんばかりに喜びました。
+Example2_EN: Upon hearing the news, she was so happy she looked as if she would jump for joy.
+Example3: 先生は、これ以上質問するなと言わんばかりに、厳しい目を向けました。
+Example3_EN: The teacher gave me a stern look as if to say, "Don't ask any more questions."
+
+===word: 彼は力強く頷いた。任せろといわんばかりだった。===
+Example1: 彼は力強く頷きました。任せろと言わんばかりの態度で、とても頼もしく感じました。
+Example1_EN: He nodded firmly. With an attitude as if to say, "Leave it to me," I found him very reliable.
+Example2: 彼は力強く頷き、任せろと言わんばかりの笑顔を見せました。
+Example2_EN: He nodded firmly and showed a smile as if to say, "Leave it to me."
+Example3: 彼は力強く頷きました。その表情は、任せろと言わんばかりの自信に満ちていました。
+Example3_EN: He nodded firmly. His expression was full of confidence, as if to say, "Leave it to me."
+
+===word: ~からする　Grammar===
+Example1: このダイヤモンドの指輪は、100万円からする高級品です。
+Example1_EN: This diamond ring is a luxury item that costs at least one million yen.
+Example2: あのレストランのコース料理は、一人一万円からするそうです。
+Example2_EN: I heard that the course meal at that restaurant costs at least 10,000 yen per person.
+Example3: この仕事を完成させるには、三ヶ月からする時間が必要です。
+Example3_EN: Completing this job requires at least three months of time.
+
+===word: 7キロからある道を歩いて帰った。===
+Example1: 7キロからある道を歩いて帰ったので、足がとても疲れました。
+Example1_EN: Since I walked home on a road that was at least 7 kilometers long, my legs got very tired.
+Example2: 7キロからある距離を歩いて帰るのは、さすがに大変でした。
+Example2_EN: Walking home a distance of at least 7 kilometers was indeed tough.
+Example3: 7キロからある道を歩いて帰った経験は、良い運動になりました。
+Example3_EN: The experience of walking home on a road that was at least 7 kilometers long turned out to be good exercise.
+
+===word: 涼しくなって、ずいぶん秋めいてきましたね。===
+Example1: 涼しくなって、ずいぶん秋めいてきましたね。紅葉が楽しみです。
+Example1_EN: It's gotten cooler and really feels like autumn now. I'm looking forward to the fall leaves.
+Example2: 涼しくなって、ずいぶん秋めいてきましたね。そろそろ衣替えをしなければなりません。
+Example2_EN: It's gotten cooler and really feels like autumn now. I need to change my wardrobe soon.
+Example3: 涼しくなって、ずいぶん秋めいてきましたね。今夜は月見をしようと思います。
+Example3_EN: It's gotten cooler and really feels like autumn now. I think I'll do some moon-viewing tonight.
+
+===word: 微分学===
+Example1: 微分学は、関数の変化率を調べるための数学の分野です。
+Example1_EN: Differential calculus is a field of mathematics for studying the rate of change of functions.
+Example2: 大学で微分学を学ぶと、物理や経済の理解が深まります。
+Example2_EN: Studying differential calculus at university deepens your understanding of physics and economics.
+Example3: 微分学の基礎をしっかり理解しておくことが、応用問題を解く鍵です。
+Example3_EN: Having a solid understanding of the basics of differential calculus is the key to solving applied problems.
+
+===word: 何事につけても熱中すると他のことが見えなくなる。===
+Example1: 何事につけても熱中すると他のことが見えなくなるので、時間管理には注意が必要です。
+Example1_EN: When you get absorbed in anything, you lose sight of other things, so you need to be careful about time management.
+Example2: 彼は何事につけても熱中すると他のことが見えなくなるタイプで、周りが心配します。
+Example2_EN: He is the type who loses sight of other things when absorbed in anything, which worries those around him.
+Example3: 何事につけても熱中すると他のことが見えなくなるのは、良い面も悪い面もあります。
+Example3_EN: Losing sight of other things when absorbed in anything has both good and bad aspects.
+
+===word: 催涙ガス===
+Example1: 催涙ガスは、目や呼吸器に強い刺激を与える化学物質です。
+Example1_EN: Tear gas is a chemical substance that strongly irritates the eyes and respiratory system.
+Example2: 催涙ガスは、デモの鎮圧などに使用されることがあります。
+Example2_EN: Tear gas is sometimes used for suppressing demonstrations.
+Example3: 催涙ガスを吸い込むと、激しい痛みと咳が出るので非常に危険です。
+Example3_EN: Inhaling tear gas causes severe pain and coughing, making it very dangerous.
+
+===word: 乱立している===
+Example1: この地域には、新しいマンションが乱立していて、景観が損なわれています。
+Example1_EN: New condominiums are being built haphazardly in this area, spoiling the landscape.
+Example2: 同じような飲食店が乱立しているので、競争が激しくなっています。
+Example2_EN: Similar restaurants are springing up all over, making competition fierce.
+Example3: 政治家のポスターが街中に乱立していて、見苦しいです。
+Example3_EN: Political posters are plastered all over the town, which looks unsightly.
+
+===word: 共生===
+Example1: 人間と自然が共生する社会を目指すべきだと思います。
+Example1_EN: I think we should aim for a society where humans and nature coexist.
+Example2: 異なる文化を持つ人々との共生には、相互理解が欠かせません。
+Example2_EN: Mutual understanding is essential for coexistence with people from different cultures.
+Example3: この地域では、高齢者と若者が共生できるコミュニティづくりを進めています。
+Example3_EN: In this area, they are promoting the creation of a community where the elderly and young people can coexist.
+
+===word: 当事者===
+Example1: この問題の当事者として、責任を持って対応しなければなりません。
+Example1_EN: As a party involved in this issue, I must take responsibility and respond appropriately.
+Example2: 当事者同士の話し合いが、解決への第一歩です。
+Example2_EN: A discussion between the parties involved is the first step toward a resolution.
+Example3: 当事者でない人が勝手に判断するのは、避けるべきです。
+Example3_EN: People who are not involved should avoid making judgments on their own.
+
+===word: の専属になる===
+Example1: 彼は有名なデザイナーの専属モデルになりました。
+Example1_EN: He became an exclusive model for a famous designer.
+Example2: このシェフは、ホテルの専属として働いています。
+Example2_EN: This chef works exclusively for the hotel.
+Example3: 彼女はその劇団の専属俳優になることを夢見ています。
+Example3_EN: She dreams of becoming an exclusive actor for that theater company.

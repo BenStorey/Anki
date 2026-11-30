@@ -1,4 +1,4 @@
-===word:不可能を可能にする===
+===word: 不可能を可能にする===
 Meaning: Make the impossible possible
 Nuance_EN: This is a set phrase expressing determination or a breakthrough, often used in motivational or inspirational contexts. It carries a strong, emphatic tone.
 Nuance_JP: 不可能なことを可能にするという決意や達成を表す決まり文句で、やや力強い表現です。スローガンや自己啓発的な文脈でよく使われます。
@@ -9,7 +9,7 @@ Example2_EN: This project is a challenge to make the impossible possible.
 Example3: チーム一丸となって不可能を可能にしましょう。
 Example3_EN: Let's work together as a team to make the impossible possible.
 
-===word:今度こそやってやる。===
+===word: 今度こそやってやる。===
 Meaning: I'm gonna do it this time or never.
 Nuance_EN: This is a strong, determined statement expressing resolve to succeed after past failures. The "こそ" emphasizes "this time for sure," and "やってやる" adds a defiant, almost aggressive determination.
 Nuance_JP: 過去の失敗を踏まえ、今回は必ず成功させるという強い決意を表します。「こそ」で強調し、「やってやる」はやや荒っぽいが意志の強さを示す口語表現です。
@@ -20,7 +20,7 @@ Example2_EN: I swore in my heart that I would do it this time.
 Example3: 今度こそやってやるから、見ていてください。
 Example3_EN: I'm gonna do it this time, so please watch me.
 
-===word:急転（する）===
+===word: 急転（する）===
 Meaning: To change suddenly / take a sudden turn
 Nuance_EN: This word describes an abrupt, often dramatic shift in events or situations, commonly used in narratives or news reports. It implies a twist or unexpected development.
 Nuance_JP: 状況や出来事が急に変わることを意味し、特に物語やニュースで使われます。予想外の展開や急な方向転換を強調します。
@@ -31,7 +31,7 @@ Example2_EN: The negotiations changed suddenly, and we reached an agreement.
 Example3: 試合は急転して、逆転勝利を収めた。
 Example3_EN: The game took a sudden turn, and they achieved a comeback victory.
 
-===word:〜に先立って - Proceeding===
+===word: 〜に先立って - Proceeding===
 Meaning: 〜に先立って - Proceeding
 Nuance_EN: This is a formal expression meaning "prior to" or "in advance of," used in written or formal speech to indicate something that happens before an event. It often implies preparation or sequence.
 Nuance_JP: ある出来事の前に何かが行われることを示す、やや硬い表現です。主に書き言葉や公式な場で使われ、準備や順序を強調します。
@@ -42,7 +42,7 @@ Example2_EN: Before departure, I will explain the precautions.
 Example3: 式典に先立って、関係者が集まりました。
 Example3_EN: Prior to the ceremony, the相关人员 gathered.
 
-===word:ドシドシ働け===
+===word: ドシドシ働け===
 Meaning: Work away!
 Nuance_EN: This is a casual, imperative phrase meaning "work vigorously" or "work without hesitation." "ドシドシ" is an onomatopoeia for doing something actively and boldly, often used in encouraging or commanding tones.
 Nuance_JP: 「ドシドシ」は積極的で大胆に行動する様子を表す擬態語で、この命令形は「遠慮せずにどんどん働け」という意味です。ややカジュアルで、上司が部下に使うような場面を連想させます。
@@ -53,7 +53,7 @@ Example2_EN: It's a new project, so work vigorously.
 Example3: ドシドシ働いて、結果を出そう。
 Example3_EN: Let's work hard and produce results.
 
-===word:チャンピオンがタイトルを防衛した。===
+===word: チャンピオンがタイトルを防衛した。===
 Meaning: The champion defended the title.
 Nuance_EN: This is a straightforward statement used in sports or competition contexts. "防衛する" is a formal term for "defend" in the sense of retaining a title.
 Nuance_JP: スポーツや競技で、チャンピオンが自分のタイトルを守ったことを表す、標準的な表現です。「防衛」はややフォーマルな言い方です。
@@ -64,7 +64,7 @@ Example2_EN: He brilliantly defended the title.
 Example3: チャンピオンがタイトルを防衛するために、厳しいトレーニングをした。
 Example3_EN: The champion trained hard to defend the title.
 
-===word:水に浸す===
+===word: 水に浸す===
 Meaning: To immerse into water
 Nuance_EN: This is a literal, everyday expression meaning to put something into water, often for washing, soaking, or cooling. It is neutral and commonly used.
 Nuance_JP: 物を水の中に入れるという基本的な動作を表す、日常的な表現です。洗濯や調理など、様々な場面で使われます。
@@ -75,7 +75,7 @@ Example2_EN: Please soak the cloth in water and then wring it out.
 Example3: 足を水に浸すと、気持ちがいいです。
 Example3_EN: It feels good to immerse your feet in water.
 
-===word:操作 する===
+===word: 操作 する===
 Meaning: To operate
 Nuance_EN: This verb means to operate or control a machine, device, or system. It is neutral and widely used in technical or everyday contexts.
 Nuance_JP: 機械や装置、システムを動かしたり制御したりすることを意味する、標準的な動詞です。技術的な場面から日常的な操作まで幅広く使われます。
@@ -86,7 +86,7 @@ Example2_EN: I operate the TV with the remote control.
 Example3: 操作手順を確認してください。
 Example3_EN: Please check the operating procedure.
 
-===word:閉まる　／　閉める===
+===word: 閉まる　／　閉める===
 Meaning: To be closed / to close
 Nuance_EN: This pair distinguishes between intransitive (閉まる, something closes by itself) and transitive (閉める, someone closes something). It's a fundamental grammar point for learners.
 Nuance_JP: 「閉まる」は自動詞で物が自然に閉じることを、「閉める」は他動詞で人が意図的に閉じることを表します。日本語学習者にとって基本的な区別です。
@@ -97,7 +97,7 @@ Example2_EN: Please close the window.
 Example3: 店は午後9時に閉まります。
 Example3_EN: The store closes at 9 PM.
 
-===word:同時（に）===
+===word: 同時（に）===
 Meaning: Same time / At the same time
 Nuance_EN: This expression means "simultaneously" or "at the same time," used in both literal and figurative contexts. It is neutral and common in speech and writing.
 Nuance_JP: 二つ以上のことが同じタイミングで起こることを表す、標準的な表現です。日常会話からフォーマルな文章まで幅広く使えます。
@@ -108,7 +108,7 @@ Example2_EN: They arrived at the same time.
 Example3: 同時に、問題が発生しました。
 Example3_EN: At the same time, a problem occurred.
 
-===word:右脳　・　左脳===
+===word: 右脳　・　左脳===
 Meaning: Right side of brain / Left side of brain
 Nuance_EN: These terms refer to the right and left hemispheres of the brain, often used in psychology or casual discussions about creativity vs. logic. They are neutral and scientific.
 Nuance_JP: 脳の右半球と左半球を指す医学・心理学用語で、創造性や論理性の比喩としても使われます。日常会話でも見聞きします。
@@ -119,7 +119,7 @@ Example2_EN: Please solve this problem using the left brain.
 Example3: 右脳を鍛えるために絵を描いています。
 Example3_EN: I am drawing pictures to train my right brain.
 
-===word:X 乗===
+===word: X 乗===
 Meaning: (nth) power
 Nuance_EN: This is a mathematical term meaning "to the power of X," used in formulas and calculations. It is formal and technical.
 Nuance_JP: 数学で「Xの累乗」を表す専門用語で、数式や計算で使われます。フォーマルで技術的な表現です。
@@ -130,7 +130,7 @@ Example2_EN: Please calculate X squared.
 Example3: 10のマイナス3乗は0.001です。
 Example3_EN: 10 to the negative third power is 0.001.
 
-===word:に即して===
+===word: に即して===
 Meaning: In line with / In keeping with (our customs, etc) - Formal, written material
 Nuance_EN: This is a formal expression meaning "in accordance with" or "based on," often used in official or written contexts to indicate conformity to rules, customs, or facts.
 Nuance_JP: 「〜に基づいて」や「〜に従って」に近い、やや硬い表現です。規則や慣習、事実に沿って行動することを示し、書き言葉や公式な場で使われます。
@@ -141,7 +141,7 @@ Example2_EN: Please report in line with the facts.
 Example3: 伝統に即して、式を行います。
 Example3_EN: We will hold the ceremony in keeping with tradition.
 
-===word:~式===
+===word: ~式===
 Meaning: ~ Ceremony
 Nuance_EN: This suffix means "style," "type," or "ceremony," depending on context. It is used to indicate a specific format, method, or formal event.
 Nuance_JP: 「式」は「様式」「方式」や「儀式」を意味する接尾辞で、文脈によって使い分けられます。結婚式や卒業式などの行事、または方法を示します。
@@ -152,7 +152,7 @@ Example2_EN: This machine is the latest model.
 Example3: 日本式の挨拶を学びました。
 Example3_EN: I learned Japanese-style greetings.
 
-===word:１。室外<br>２。室内===
+===word: １。室外<br>２。室内===
 Meaning: Outside the room / Inside the room
 Nuance_EN: These are basic location words meaning "outdoors/outside the room" and "indoors/inside the room." They are neutral and commonly used in everyday conversation.
 Nuance_JP: 「室外」は部屋の外、「室内」は部屋の中を指す基本的な場所の表現です。日常会話でよく使われ、特に注意点や指示で用いられます。
@@ -163,7 +163,7 @@ Example2_EN: Please be quiet indoors.
 Example3: 室外と室内の温度差に注意してください。
 Example3_EN: Please be careful about the temperature difference between outside and inside.
 
-===word:くたばれ！！===
+===word: くたばれ！！===
 Meaning: Go to hell!
 Nuance_EN: This is a very strong, vulgar insult meaning "drop dead" or "go to hell." It is extremely rude and should be used with caution, typically only in anger or fiction.
 Nuance_JP: 非常に強い罵倒語で、「死ね」「消えろ」に近い意味です。非常に失礼で、実際の会話ではほとんど使われず、アニメや小説などで見られます。
@@ -174,7 +174,7 @@ Example2_EN: I thought that guy should go to hell.
 Example3: くたばれと言いたくなる気持ちは分かる。
 Example3_EN: I understand the feeling of wanting to say "go to hell."
 
-===word:謎が深まる===
+===word: 謎が深まる===
 Meaning: The mystery deepens
 Nuance_EN: This phrase is used in mystery stories or discussions to indicate that a puzzle or situation becomes more complex and intriguing. It is literary and dramatic.
 Nuance_JP: 謎や問題がさらに複雑になり、解明が難しくなることを表す表現です。ミステリー小説や推理の文脈でよく使われ、ドラマチックな響きがあります。
@@ -185,7 +185,7 @@ Example2_EN: The mystery deepened with the new testimony.
 Example3: 謎が深まるにつれて、興味が湧いてきた。
 Example3_EN: As the mystery deepened, my interest grew.
 
-===word:怒りを込めて〜===
+===word: 怒りを込めて〜===
 Meaning: With all your anger...
 Nuance_EN: This phrase means "with anger" or "putting anger into" an action or expression, often used to describe speaking, shouting, or writing with strong emotion.
 Nuance_JP: 怒りの感情を込めて何かをすることを表します。主に話す、叫ぶ、書くなどの動作と共に使われ、感情の強さを強調します。
@@ -196,7 +196,7 @@ Example2_EN: I wrote a letter with anger.
 Example3: 怒りを込めてドアを閉めた。
 Example3_EN: She slammed the door with anger.
 
-===word:無にする===
+===word: 無にする===
 Meaning: To bring to nought
 Nuance_EN: This is a formal, somewhat literary expression meaning to nullify, ruin, or make something worthless. It often appears in set phrases like "努力を無にする" (to waste one's efforts).
 Nuance_JP: 物事を無駄にしたり、台無しにすることを意味する、やや硬い表現です。「努力を無にする」などの慣用句でよく使われ、ネガティブなニュアンスがあります。
@@ -207,7 +207,7 @@ Example2_EN: Please avoid comments that would nullify the plan.
 Example3: せっかくの準備を無にしないでください。
 Example3_EN: Please don't waste all the preparation.
 
-===word:4隻===
+===word: 4隻===
 Meaning: Four Ships
 Nuance_EN: This is a counter for ships or large vessels, using the specific counter "隻" (seki). It is used in formal or logistical contexts, such as maritime reports.
 Nuance_JP: 船や大型の船舶を数える際に使う助数詞「隻」を用いた表現です。海事や物流の文脈で、フォーマルに使われます。

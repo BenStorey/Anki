@@ -1,4 +1,4 @@
-===word:分散===
+===word: 分散===
 Example1: データは複数のサーバーに分散して保存されます。
 Example1_EN: The data is stored distributed across multiple servers.
 Example2: この地域では人口が分散しています。
@@ -6,7 +6,7 @@ Example2_EN: The population is dispersed in this region.
 Example3: 注意が分散しないように集中しましょう。
 Example3_EN: Let's concentrate so that our attention isn't scattered.
 
-===word:火を強めてください。===
+===word: 火を強めてください。===
 Example1: スープが冷めているので、火を強めてください。
 Example1_EN: The soup has cooled down, so please turn up the heat.
 Example2: 料理が焦げそうなので、火を弱めてください。
@@ -14,7 +14,7 @@ Example2_EN: The food is about to burn, so please turn down the heat.
 Example3: もうすぐ沸騰しますから、火を強めてください。
 Example3_EN: It's about to boil, so please turn up the heat.
 
-===word:新しい仕事を引き受けたよ。===
+===word: 新しい仕事を引き受けたよ。===
 Example1: 彼は新しい仕事を引き受けたよ。
 Example1_EN: He took on a new job.
 Example2: 難しいプロジェクトを引き受けたよ。
@@ -22,7 +22,7 @@ Example2_EN: I took on a difficult project.
 Example3: 責任のある役割を引き受けたよ。
 Example3_EN: I took on a role with responsibility.
 
-===word:籤===
+===word: 籤===
 Example1: この籤は当たりが出やすいそうです。
 Example1_EN: I heard this lottery has a high chance of winning.
 Example2: 籤を引いて順番を決めましょう。
@@ -30,7 +30,7 @@ Example2_EN: Let's draw lots to decide the order.
 Example3: 彼は籤で一等賞を当てました。
 Example3_EN: He won first prize in the lottery.
 
-===word:見どころ===
+===word: 見どころ===
 Example1: この美術館の見どころは現代アートのコーナーです。
 Example1_EN: The highlight of this museum is the modern art section.
 Example2: この映画の見どころはラストシーンですね。
@@ -38,7 +38,7 @@ Example2_EN: The highlight of this movie is the final scene.
 Example3: この街の見どころを教えてください。
 Example3_EN: Please tell me the highlights of this city.
 
-===word:俺は照れる事しかできない===
+===word: 俺は照れる事しかできない===
 Example1: 私は照れる事しかできないので、褒められると困ります。
 Example1_EN: I can only get embarrassed, so I'm troubled when praised.
 Example2: 彼は照れる事しかできない性格です。
@@ -46,7 +46,7 @@ Example2_EN: He has a personality where he can only get embarrassed.
 Example3: 照れる事しかできない自分が嫌になります。
 Example3_EN: I get annoyed with myself for only being able to get embarrassed.
 
-===word:超常現象===
+===word: 超常現象===
 Example1: この地域では超常現象の報告が相次いでいます。
 Example1_EN: Reports of paranormal phenomena have been occurring one after another in this area.
 Example2: 彼は超常現象の研究をしています。
@@ -54,7 +54,7 @@ Example2_EN: He is researching paranormal phenomena.
 Example3: 超常現象を信じる人は少なくありません。
 Example3_EN: There are not a few people who believe in paranormal phenomena.
 
-===word:訴訟===
+===word: 訴訟===
 Example1: 彼は会社に対して訴訟を起こしました。
 Example1_EN: He filed a lawsuit against the company.
 Example2: この訴訟は長引く可能性があります。
@@ -62,7 +62,7 @@ Example2_EN: This lawsuit may drag on.
 Example3: 訴訟を避けるために和解しました。
 Example3_EN: We settled to avoid a lawsuit.
 
-===word:疲れて肩が張っています。===
+===word: 疲れて肩が張っています。===
 Example1: 疲れて肩が張っていますので、マッサージに行きたいです。
 Example1_EN: I'm tired and my shoulders are stiff, so I want to go for a massage.
 Example2: デスクワークが続いて、疲れて肩が張っています。
@@ -70,7 +70,7 @@ Example2_EN: After continuous desk work, I'm tired and my shoulders are stiff.
 Example3: 疲れて肩が張っていますが、まだ仕事が残っています。
 Example3_EN: I'm tired and my shoulders are stiff, but I still have work left.
 
-===word:彼は新しいアイデアをすぐ取り入れます。===
+===word: 彼は新しいアイデアをすぐ取り入れます。===
 Example1: 彼は新しいアイデアをすぐ取り入れますので、職場の雰囲気が変わります。
 Example1_EN: He quickly adopts new ideas, so the workplace atmosphere changes.
 Example2: 彼は新しいアイデアをすぐ取り入れますが、時には失敗もします。
@@ -78,7 +78,7 @@ Example2_EN: He quickly adopts new ideas, but sometimes he also fails.
 Example3: 彼は新しいアイデアをすぐ取り入れますから、革新的です。
 Example3_EN: He quickly adopts new ideas, so he is innovative.
 
-===word:当店ではお酒を取り扱っておりません。===
+===word: 当店ではお酒を取り扱っておりません。===
 Example1: 当店ではお酒を取り扱っておりませんので、ご了承ください。
 Example1_EN: We do not handle alcoholic beverages at our store, so please understand.
 Example2: 当店ではお酒を取り扱っておりませんが、ソフトドリンクは豊富です。
@@ -86,7 +86,7 @@ Example2_EN: We do not handle alcoholic beverages at our store, but we have a wi
 Example3: 当店ではお酒を取り扱っておりませんので、お問い合わせいただいてもご案内できません。
 Example3_EN: We do not handle alcoholic beverages at our store, so we cannot assist you even if you inquire.
 
-===word:全般===
+===word: 全般===
 Example1: この問題は経済全般に影響を与えます。
 Example1_EN: This issue affects the economy in general.
 Example2: 彼は文学全般に詳しいです。
@@ -94,7 +94,7 @@ Example2_EN: He is knowledgeable about literature in general.
 Example3: 健康全般についてのアドバイスをお願いします。
 Example3_EN: Please give me advice about health in general.
 
-===word:彼は植物全般に詳しいね。===
+===word: 彼は植物全般に詳しいね。===
 Example1: 彼は植物全般に詳しいね。特に多肉植物に詳しいです。
 Example1_EN: He is knowledgeable about plants in general. He is especially knowledgeable about succulents.
 Example2: 彼は植物全般に詳しいね。庭の手入れも上手です。
@@ -102,7 +102,7 @@ Example2_EN: He is knowledgeable about plants in general. He is also good at gar
 Example3: 彼は植物全般に詳しいね。どんな質問にも答えてくれます。
 Example3_EN: He is knowledgeable about plants in general. He can answer any question.
 
-===word:殺戮===
+===word: 殺戮===
 Example1: 戦争では多くの無実の市民が殺戮されました。
 Example1_EN: Many innocent civilians were slaughtered in the war.
 Example2: その映画には残酷な殺戮シーンがあります。
@@ -110,7 +110,7 @@ Example2_EN: That movie has cruel slaughter scenes.
 Example3: 殺戮を繰り返す行為は許されません。
 Example3_EN: Acts of repeated slaughter are unforgivable.
 
-===word:不可抗力===
+===word: 不可抗力===
 Example1: これは不可抗力の事故ですので、責任は問えません。
 Example1_EN: This is an accident due to force majeure, so responsibility cannot be assigned.
 Example2: 台風による遅延は不可抗力と見なされます。
@@ -118,7 +118,7 @@ Example2_EN: Delays due to typhoons are considered force majeure.
 Example3: 不可抗力の状況で契約を履行できませんでした。
 Example3_EN: We were unable to fulfill the contract due to force majeure circumstances.
 
-===word:振り上げる===
+===word: 振り上げる===
 Example1: 彼は怒って拳を振り上げました。
 Example1_EN: He got angry and raised his fist.
 Example2: 審判が旗を振り上げて合図をしました。
@@ -126,7 +126,7 @@ Example2_EN: The referee raised a flag to signal.
 Example3: 彼女はバットを振り上げて打つ準備をしました。
 Example3_EN: She raised the bat and prepared to hit.
 
-===word:彼はウジ虫みたいなやつだ===
+===word: 彼はウジ虫みたいなやつだ===
 Example1: 彼はウジ虫みたいなやつだと皆が言っています。
 Example1_EN: Everyone says he is a maggot-like person.
 Example2: 彼はウジ虫みたいなやつだと思いますが、直接は言えません。
@@ -134,7 +134,7 @@ Example2_EN: I think he is a maggot-like person, but I can't say it directly.
 Example3: 彼はウジ虫みたいなやつだという噂があります。
 Example3_EN: There is a rumor that he is a maggot-like person.
 
-===word:猿が木にぶら下がってるな。===
+===word: 猿が木にぶら下がってるな。===
 Example1: 猿が木にぶら下がってるな。とても面白いですね。
 Example1_EN: A monkey is hanging from a tree. It's very interesting.
 Example2: 猿が木にぶら下がってるな。写真を撮りましょう。
@@ -142,7 +142,7 @@ Example2_EN: A monkey is hanging from a tree. Let's take a photo.
 Example3: 猿が木にぶら下がってるな。落ちないか心配です。
 Example3_EN: A monkey is hanging from a tree. I'm worried it might fall.
 
-===word:彼は首にカメラをぶら下げているね。===
+===word: 彼は首にカメラをぶら下げているね。===
 Example1: 彼は首にカメラをぶら下げているね。観光客でしょうか。
 Example1_EN: He has a camera hanging around his neck. Is he a tourist?
 Example2: 彼は首にカメラをぶら下げているね。写真が趣味なんですね。
@@ -150,7 +150,7 @@ Example2_EN: He has a camera hanging around his neck. Photography is his hobby.
 Example3: 彼は首にカメラをぶら下げているね。すぐに撮影できるようにしています。
 Example3_EN: He has a camera hanging around his neck. He keeps it ready to take pictures immediately.
 
-===word:紙を細かくちぎってください。===
+===word: 紙を細かくちぎってください。===
 Example1: 紙を細かくちぎってください。工作に使います。
 Example1_EN: Please tear the paper into small pieces. I'll use it for crafts.
 Example2: 紙を細かくちぎってください。ゴミ箱に入れます。

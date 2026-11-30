@@ -1,4 +1,4 @@
-===word:伝来[でんらい]===
+===word: 伝来[でんらい]===
 Example1: このお寺には、中国から伝来した貴重な仏像が安置されています。
 Example1_EN: This temple houses a precious Buddhist statue that was transmitted from China.
 Example2: 茶道は日本に伝来してから、独自の文化として発展しました。
@@ -6,7 +6,7 @@ Example2_EN: Since its introduction to Japan, the tea ceremony has developed as 
 Example3: この地域には、古くから伝来する伝統芸能が今も大切に守られています。
 Example3_EN: In this region, traditional performing arts that have been handed down since ancient times are still carefully preserved.
 
-===word:悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束された。===
+===word: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束された。===
 Example1: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束されました。
 Example1_EN: The notorious rebel soldier was finally captured and detained in a detention center.
 Example2: 警察は悪名高い反乱兵を追跡し、無事に身柄を拘束しました。
@@ -14,7 +14,7 @@ Example2_EN: The police tracked down the notorious rebel soldier and successfull
 Example3: 悪名高い反乱兵の身柄が拘束されたというニュースが、町中に広がりました。
 Example3_EN: News spread throughout the town that the notorious rebel soldier had been taken into custody.
 
-===word:顎[あご]===
+===word: 顎[あご]===
 Example1: 彼は驚いて、顎が外れそうになりました。
 Example1_EN: He was so surprised that his jaw nearly dropped.
 Example2: このスープは顎が疲れるほど固いパンと一緒に食べました。
@@ -22,7 +22,7 @@ Example2_EN: I ate this soup with bread so hard that my jaw got tired.
 Example3: 顎を支えながら、彼女は難しい問題について考えていました。
 Example3_EN: While resting her chin on her hand, she was thinking about the difficult problem.
 
-===word:差し引く[さしひく]===
+===word: 差し引く[さしひく]===
 Example1: 給料から税金を差し引くと、手取りはかなり少なくなります。
 Example1_EN: After deducting taxes from the salary, the take-home pay becomes quite small.
 Example2: この金額から経費を差し引いて、最終的な利益を計算してください。
@@ -30,7 +30,7 @@ Example2_EN: Please calculate the final profit by subtracting the expenses from 
 Example3: 彼の功績を差し引いても、今回の失敗は許されないでしょう。
 Example3_EN: Even considering his achievements, this failure will probably not be forgiven.
 
-===word:意気消沈[いきしょうちん]===
+===word: 意気消沈[いきしょうちん]===
 Example1: 試験に落ちて、彼はすっかり意気消沈してしまいました。
 Example1_EN: After failing the exam, he became completely disheartened.
 Example2: チームは連敗続きで、選手たちは意気消沈した様子でした。
@@ -38,7 +38,7 @@ Example2_EN: The team was on a losing streak, and the players looked dejected.
 Example3: 彼女は意気消沈している友人を励まそうと、温かい言葉をかけました。
 Example3_EN: She offered warm words to encourage her disheartened friend.
 
-===word:からなる===
+===word: からなる===
 Example1: この委員会は、五人の専門家からなっています。
 Example1_EN: This committee consists of five experts.
 Example2: この小説は、三つの章からなる物語です。
@@ -46,7 +46,7 @@ Example2_EN: This novel is a story composed of three chapters.
 Example3: 私たちのチームは、日本人と外国人のメンバーからなっています。
 Example3_EN: Our team is made up of Japanese and foreign members.
 
-===word:までもない===
+===word: までもない===
 Example1: そんな簡単なことは、わざわざ説明するまでもありません。
 Example1_EN: There is no need to go out of my way to explain something so simple.
 Example2: 彼の実力なら、心配するまでもなく合格するでしょう。
@@ -54,7 +54,7 @@ Example2_EN: With his ability, there's no need to worry; he'll surely pass.
 Example3: この結果は予想通りで、驚くまでもないことです。
 Example3_EN: This result is as expected, so there's no need to be surprised.
 
-===word:きらいがある===
+===word: きらいがある===
 Example1: 彼の話は、どうしても誇張するきらいがあります。
 Example1_EN: His stories tend to have a tendency toward exaggeration.
 Example2: この作家の作品は、説明が長くなるきらいがあると批評されました。
@@ -62,7 +62,7 @@ Example2_EN: This author's works were criticized for having a tendency to become
 Example3: 彼女は物事を悲観的に捉えるきらいがあるので、周りが心配します。
 Example3_EN: She has a tendency to view things pessimistically, so those around her worry.
 
-===word:べからざる===
+===word: べからざる===
 Example1: これは、絶対に欠くべからざる重要な条件です。
 Example1_EN: This is an absolutely indispensable and important condition.
 Example2: 現代社会において、情報技術は欠くべからざる存在となっています。
@@ -70,7 +70,7 @@ Example2_EN: In modern society, information technology has become an indispensab
 Example3: 彼はこのプロジェクトに欠くべからざる人材です。
 Example3_EN: He is an indispensable human resource for this project.
 
-===word:ともなると===
+===word: ともなると===
 Example1: 一流のシェフともなると、食材の選び方からして違います。
 Example1_EN: When it comes to a top-class chef, even the way they select ingredients is different.
 Example2: プロの選手ともなると、日々のトレーニングの質が一般人とは桁違いです。
@@ -78,7 +78,7 @@ Example2_EN: When it comes to professional athletes, the quality of their daily 
 Example3: 子供が思春期ともなると、親の言うことを素直に聞かなくなるものです。
 Example3_EN: When children reach adolescence, they tend to stop listening obediently to their parents.
 
-===word:大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ない===
+===word: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ない===
 Example1: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ません。
 Example1_EN: The president's statement inevitably raises doubts that it might spoil the peace unification efforts that the two countries have finally begun.
 Example2: この政策変更は、せっかく進んでいる交渉に水を差すのではないかと懸念されています。
@@ -86,7 +86,7 @@ Example2_EN: This policy change is feared to potentially spoil the negotiations 
 Example3: 彼の不用意な発言は、チームの士気に水を差す結果になりました。
 Example3_EN: His careless remarks ended up dampening the team's morale.
 
-===word:被写体[ひしゃたい]===
+===word: 被写体[ひしゃたい]===
 Example1: この写真の被写体は、夕日を背景にした美しい花です。
 Example1_EN: The subject of this photo is a beautiful flower against the backdrop of a sunset.
 Example2: 彼はポートレート撮影で、被写体の自然な表情を引き出すのが上手です。
@@ -94,7 +94,7 @@ Example2_EN: He is skilled at bringing out natural expressions in his subjects d
 Example3: 野生動物を被写体にするには、忍耐と技術が必要です。
 Example3_EN: Patience and skill are required to make wild animals your photographic subjects.
 
-===word:秀でる[ひいでる]===
+===word: 秀でる[ひいでる]===
 Example1: 彼女は数学の分野で特に秀でた才能を発揮しています。
 Example1_EN: She demonstrates particularly outstanding talent in the field of mathematics.
 Example2: この大学は、研究力において他を秀でていると評価されています。
@@ -102,7 +102,7 @@ Example2_EN: This university is evaluated as excelling others in research capabi
 Example3: 彼はリーダーシップに秀でており、チームをまとめるのが上手です。
 Example3_EN: He excels in leadership and is good at bringing the team together.
 
-===word:両腕にとどまらず、体全身に火傷した。===
+===word: 両腕にとどまらず、体全身に火傷した。===
 Example1: 彼は両腕にとどまらず、体全身に火傷を負ってしまいました。
 Example1_EN: He suffered burns not only on both arms but all over his body.
 Example2: その事故の影響は、両腕にとどまらず全身に及びました。
@@ -110,7 +110,7 @@ Example2_EN: The effects of the accident extended not only to both arms but to h
 Example3: 彼女のやけどは両腕にとどまらず、顔にも広がっていました。
 Example3_EN: Her burns spread not only to both arms but also to her face.
 
-===word:彼ははずっと運動していないだけにやっぱり太った===
+===word: 彼ははずっと運動していないだけにやっぱり太った===
 Example1: 彼は長い間運動していないだけに、やっぱり太ってしまいました。
 Example1_EN: Precisely because he hasn't exercised for a long time, he has indeed gained weight.
 Example2: 彼女は甘いものを控えていないだけに、やはり体重が増えました。
@@ -118,7 +118,7 @@ Example2_EN: Precisely because she hasn't cut back on sweets, her weight has ind
 Example3: 勉強を怠っていただけに、試験の結果はやはり悪かったです。
 Example3_EN: Precisely because I neglected my studies, the exam results were indeed poor.
 
-===word:でなくてなんだろう===
+===word: でなくてなんだろう===
 Example1: この美しい景色は、まさに自然の芸術でなくてなんだろう。
 Example1_EN: This beautiful scenery is nothing if not nature's art.
 Example2: 彼の長年の努力の結晶が、この成功でなくてなんだろう。
@@ -126,7 +126,7 @@ Example2_EN: The fruit of his years of effort is nothing if not this success.
 Example3: この感動は、愛でなくてなんだろうと彼女は思いました。
 Example3_EN: She thought this feeling of emotion was nothing if not love.
 
-===word:租借する[そしゃくする]===
+===word: 租借する[そしゃくする]===
 Example1: その国は、隣国から広大な土地を租借しました。
 Example1_EN: That country leased a vast area of land from its neighboring country.
 Example2: この港は、外国企業に長期租借されています。

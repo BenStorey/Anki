@@ -1,4 +1,4 @@
-===word:稚拙===
+===word: 稚拙===
 Example1: この小説の表現は稚拙で、読むのが苦痛でした。
 Example1_EN: The expressions in this novel were so immature that it was painful to read.
 Example2: 彼の稚拙な説明では、問題の本質が全く伝わりません。
@@ -6,7 +6,7 @@ Example2_EN: His clumsy explanation failed to convey the essence of the problem 
 Example3: 稚拙な翻訳だと、元の文章のニュアンスが失われてしまいます。
 Example3_EN: If the translation is amateurish, the nuances of the original text will be lost.
 
-===word:気泡===
+===word: 気泡===
 Example1: コップの中の気泡が、炭酸の強さを物語っています。
 Example1_EN: The bubbles in the glass tell you how strong the carbonation is.
 Example2: このガラス製品には、製造過程でできた小さな気泡があります。
@@ -14,7 +14,7 @@ Example2_EN: This glass product has tiny bubbles that formed during the manufact
 Example3: 気泡が水面に浮かんで消えるのを、ぼんやりと眺めていました。
 Example3_EN: I was idly watching the bubbles rise to the surface and disappear.
 
-===word:畳み掛ける===
+===word: 畳み掛ける===
 Example1: 彼は矢継ぎ早に質問を畳み掛けて、相手を困惑させました。
 Example1_EN: He fired off one question after another, confusing the other person.
 Example2: 交渉の場で、相手が値引きを畳み掛けてきました。
@@ -22,7 +22,7 @@ Example2_EN: During the negotiation, the other party pressed us hard for a disco
 Example3: 連続して畳み掛けるように攻撃され、防戦一方になりました。
 Example3_EN: We were attacked in a relentless barrage and could only defend ourselves.
 
-===word:怜悧===
+===word: 怜悧===
 Example1: 彼女の怜悧な目つきが、全てを見透かしているようでした。
 Example1_EN: Her sharp, intelligent gaze seemed to see through everything.
 Example2: あの弁護士は怜悧な頭脳で、複雑な事件を次々と解決します。
@@ -30,7 +30,7 @@ Example2_EN: That lawyer solves one complex case after another with his brillian
 Example3: 怜悧な判断力を持つ彼は、常に最適な選択ができます。
 Example3_EN: With his keen judgment, he can always make the optimal choice.
 
-===word:清楚===
+===word: 清楚===
 Example1: 彼女は清楚な白いブラウスを着て、面接に臨みました。
 Example1_EN: She wore a plain, neat white blouse for the interview.
 Example2: 清楚な佇まいのその女性は、周囲の注目を集めていました。
@@ -38,7 +38,7 @@ Example2_EN: That woman, with her refined and pure appearance, drew everyone's a
 Example3: 清楚な印象を与えるためには、過度な装飾は避けた方が良いです。
 Example3_EN: To give a neat and pure impression, it's better to avoid excessive decoration.
 
-===word:待ち寄る===
+===word: 待ち寄る===
 Example1: 敵軍が夜陰に乗じて城に待ち寄ってきました。
 Example1_EN: The enemy army stealthily approached the castle under cover of night.
 Example2: 嵐が待ち寄る気配を感じて、漁師たちは早めに港へ戻りました。
@@ -46,7 +46,7 @@ Example2_EN: Sensing the approaching storm, the fishermen returned to port early
 Example3: 危険が静かに待ち寄っていることに、誰も気づいていませんでした。
 Example3_EN: No one noticed that danger was quietly drawing near.
 
-===word:研磨===
+===word: 研磨===
 Example1: この宝石は職人が丁寧に研磨して、輝きを引き出しました。
 Example1_EN: A craftsman carefully polished this gemstone to bring out its brilliance.
 Example2: 金属の表面を研磨すると、鏡のように滑らかになります。
@@ -54,7 +54,7 @@ Example2_EN: Polishing the metal surface makes it as smooth as a mirror.
 Example3: レンズの研磨技術は、精密機器の性能を左右します。
 Example3_EN: Lens polishing technology determines the performance of precision instruments.
 
-===word:睾丸===
+===word: 睾丸===
 Example1: 睾丸に痛みを感じたら、すぐに医師に相談してください。
 Example1_EN: If you feel pain in your testicles, please consult a doctor immediately.
 Example2: 動物の睾丸は、種類によって大きさや形が大きく異なります。
@@ -62,7 +62,7 @@ Example2_EN: The size and shape of animal testicles vary greatly depending on th
 Example3: 健康診断では、睾丸の状態もチェックする必要があります。
 Example3_EN: During a health check-up, the condition of the testicles also needs to be examined.
 
-===word:塹壕===
+===word: 塹壕===
 Example1: 兵士たちは掘った塹壕の中で、敵の攻撃に備えていました。
 Example1_EN: The soldiers were in the trenches they had dug, preparing for the enemy's attack.
 Example2: 第一次世界大戦では、塹壕戦が主要な戦術の一つでした。
@@ -70,7 +70,7 @@ Example2_EN: Trench warfare was one of the main tactics in World War I.
 Example3: 塹壕の中は泥だらけで、衛生状態は最悪でした。
 Example3_EN: The inside of the trench was muddy, and the sanitary conditions were terrible.
 
-===word:しんみり===
+===word: しんみり===
 Example1: 彼の思い出話を聞いて、皆しんみりとした気持ちになりました。
 Example1_EN: Listening to his reminiscences, everyone felt a quiet, sentimental mood.
 Example2: 別れの場面では、しんみりとした空気が流れていました。
@@ -78,7 +78,7 @@ Example2_EN: At the farewell scene, a subdued and melancholy atmosphere hung in 
 Example3: 雨の日は、なぜかしんみりと物思いにふけってしまいます。
 Example3_EN: On rainy days, I somehow find myself lost in quiet, pensive thought.
 
-===word:竹刀===
+===word: 竹刀===
 Example1: 剣道の稽古では、竹刀をしっかりと握ることが基本です。
 Example1_EN: In kendo practice, gripping the bamboo sword firmly is fundamental.
 Example2: 新しい竹刀は、使う前に手入れをすると長持ちします。
@@ -86,7 +86,7 @@ Example2_EN: If you care for a new bamboo sword before using it, it will last lo
 Example3: 彼は竹刀を振り下ろすと同時に、大きな気合いを入れました。
 Example3_EN: He let out a loud shout at the same time as he swung his bamboo sword down.
 
-===word:〜ありき===
+===word: 〜ありき===
 Example1: 予算ありきの計画では、本当に必要な事業ができない可能性があります。
 Example1_EN: With a budget-first approach, you may not be able to carry out truly necessary projects.
 Example2: 結論ありきの議論は、建設的な話し合いとは言えません。
@@ -94,7 +94,7 @@ Example2_EN: A discussion that assumes the conclusion from the start cannot be c
 Example3: まずは事実を確認すべきで、仮説ありきで調査をするのは危険です。
 Example3_EN: We should first confirm the facts; it's dangerous to conduct an investigation based on a pre-existing hypothesis.
 
-===word:こざっぱり===
+===word: こざっぱり===
 Example1: 彼はいつもこざっぱりとした服装で、清潔感があります。
 Example1_EN: He is always neatly and simply dressed, giving a clean impression.
 Example2: 部屋をこざっぱりと片付けると、気分もすっきりします。
@@ -102,7 +102,7 @@ Example2_EN: When you tidy up a room neatly and simply, your mood also feels ref
 Example3: こざっぱりとした身なりは、周囲に良い印象を与えます。
 Example3_EN: A neat and simple appearance gives a good impression to those around you.
 
-===word:行状===
+===word: 行状===
 Example1: 彼の日頃の行状が悪いので、周囲から信用されていません。
 Example1_EN: Because of his usual bad behavior, he is not trusted by those around him.
 Example2: 子供の行状に悩んでいる親御さんからの相談が増えています。
@@ -110,7 +110,7 @@ Example2_EN: There is an increase in consultations from parents worried about th
 Example3: あの政治家の行状は、常にメディアの注目の的です。
 Example3_EN: That politician's conduct is always the focus of media attention.
 
-===word:さしずめ===
+===word: さしずめ===
 Example1: さしずめ、今回の企画の責任者は私ということになります。
 Example1_EN: For the time being, I am the person in charge of this project.
 Example2: 彼の立場は、さしずめ会社の相談役といったところです。
@@ -118,7 +118,7 @@ Example2_EN: His position is, for now, something like an advisor to the company.
 Example3: さしずめ必要なのは、予算と人材の確保でしょう。
 Example3_EN: For the present, what is needed is securing the budget and personnel.
 
-===word:庁舎===
+===word: 庁舎===
 Example1: 新しい庁舎は、バリアフリー設計でとても使いやすくなっています。
 Example1_EN: The new government building is very user-friendly with its barrier-free design.
 Example2: 市役所の庁舎は、駅から歩いて十分の場所にあります。
@@ -126,7 +126,7 @@ Example2_EN: The city hall building is a ten-minute walk from the station.
 Example3: 老朽化した庁舎の建て替え計画が、ようやく承認されました。
 Example3_EN: The plan to rebuild the aging government building was finally approved.
 
-===word:自粛===
+===word: 自粛===
 Example1: 感染拡大を防ぐため、不要不急の外出は自粛しましょう。
 Example1_EN: To prevent the spread of infection, let's refrain from unnecessary outings.
 Example2: 彼は謹慎の意味を込めて、自ら遊興を自粛しました。
@@ -134,7 +134,7 @@ Example2_EN: He voluntarily refrained from entertainment as a sign of self-disci
 Example3: イベントの中止や自粛が、経済に大きな影響を与えています。
 Example3_EN: The cancellation and voluntary restraint of events are having a major impact on the economy.
 
-===word:大逆===
+===word: 大逆===
 Example1: 歴史の授業で、大逆事件について詳しく学びました。
 Example1_EN: In history class, we learned in detail about the High Treason Incident.
 Example2: 大逆罪は、国家に対する最も重大な犯罪の一つとされています。
@@ -142,7 +142,7 @@ Example2_EN: High treason is considered one of the most serious crimes against t
 Example3: その小説は、大逆を企てた人物の心理を描いています。
 Example3_EN: That novel depicts the psychology of a person who plotted high treason.
 
-===word:指折り===
+===word: 指折り===
 Example1: 彼女はこの町で指折りのピアニストとして知られています。
 Example1_EN: She is known as one of the foremost pianists in this town.
 Example2: 彼は指折りの秀才で、いつも学年トップの成績です。
@@ -150,7 +150,7 @@ Example2_EN: He is a top-notch brilliant student, always at the top of his grade
 Example3: この地域で指折りの観光スポットを巡るツアーに参加しました。
 Example3_EN: I joined a tour that visits the leading tourist spots in this region.
 
-===word:鉢合わせ===
+===word: 鉢合わせ===
 Example1: 駅で元彼と鉢合わせして、とても気まずい思いをしました。
 Example1_EN: I ran into my ex-boyfriend at the station and felt very awkward.
 Example2: 会いたくない人と鉢合わせしないように、裏道を通りました。

@@ -1,4 +1,4 @@
-===word:文は武に勝る===
+===word: 文は武に勝る===
 Example1: この問題は、武力ではなく対話で解決すべきです。文は武に勝るという教えを守りましょう。
 Example1_EN: This problem should be solved through dialogue, not force. Let's follow the teaching that the pen is mightier than the sword.
 Example2: 彼はいつも喧嘩を避けて話し合いで解決します。まさに文は武に勝るを体現していますね。
@@ -6,7 +6,7 @@ Example2_EN: He always avoids fights and resolves things through discussion. He 
 Example3: 歴史を見ても、文化や学問が軍事力に勝る例は多いです。文は武に勝るという言葉の通りです。
 Example3_EN: Looking at history, there are many examples where culture and learning have surpassed military power, just as the saying goes.
 
-===word:気触れ===
+===word: 気触れ===
 Example1: この化粧品を使ってから肌に気触れが出てしまいました。
 Example1_EN: I got a rash on my skin after using this cosmetic product.
 Example2: 彼は金属アレルギーで、時計のバンドに気触れを起こします。
@@ -14,7 +14,7 @@ Example2_EN: He has a metal allergy and gets a rash from his watch band.
 Example3: 新しい洗剤に気触れて、手がかゆくなってしまいました。
 Example3_EN: I got a rash from the new detergent, and my hands became itchy.
 
-===word:世間体===
+===word: 世間体===
 Example1: 彼女は世間体を気にして、本当の気持ちを隠しています。
 Example1_EN: She cares about her public image and hides her true feelings.
 Example2: 世間体が悪いからといって、無理に結婚する必要はありません。
@@ -22,7 +22,7 @@ Example2_EN: You don't have to force yourself to get married just because it loo
 Example3: あの家族は世間体を保つために、贅沢な生活を続けているそうです。
 Example3_EN: I heard that family continues a luxurious lifestyle to maintain their social standing.
 
-===word:世間体を繕う心配をするより他にやることがある===
+===word: 世間体を繕う心配をするより他にやることがある===
 Example1: 世間体を繕う心配をするより他にやることがあると思います。もっと大切なことに集中しましょう。
 Example1_EN: I think there are more important things to do than worrying about keeping up appearances. Let's focus on what truly matters.
 Example2: 彼はいつも世間体を繕う心配をするより他にやることがあると言って、余計な気を使いません。
@@ -30,7 +30,7 @@ Example2_EN: He always says there are more important things to do than worrying 
 Example3: 世間体を繕う心配をするより他にやることがあると気づいてから、彼女はとても楽になりました。
 Example3_EN: After realizing there are more important things to do than worrying about appearances, she felt much relieved.
 
-===word:私はあなたを時々見掛ける。===
+===word: 私はあなたを時々見掛ける。===
 Example1: 私はあなたを時々見掛けますが、いつも忙しそうですね。
 Example1_EN: I sometimes see you around, and you always seem busy.
 Example2: 私はあなたを時々見掛けるので、挨拶しようと思っていました。
@@ -38,7 +38,7 @@ Example2_EN: I sometimes see you, so I've been thinking of saying hello.
 Example3: 私はあなたを時々見掛けるのですが、お名前を伺ってもよろしいですか？
 Example3_EN: I sometimes see you, but may I ask your name?
 
-===word:全盛時代===
+===word: 全盛時代===
 Example1: あの歌手の全盛時代は1980年代で、今でも名曲が愛されています。
 Example1_EN: That singer's golden age was the 1980s, and their famous songs are still loved today.
 Example2: この地域は観光の全盛時代を迎え、多くのホテルが建設されました。
@@ -46,7 +46,7 @@ Example2_EN: This region entered its golden age of tourism, and many hotels were
 Example3: 彼の全盛時代には、どの試合でも必ず得点を挙げていました。
 Example3_EN: During his prime, he scored in every single game.
 
-===word:貝殻===
+===word: 貝殻===
 Example1: 子供たちは浜辺で美しい貝殻をたくさん拾いました。
 Example1_EN: The children collected many beautiful seashells on the beach.
 Example2: この貝殻の模様はとても珍しく、コレクターの間で人気があります。
@@ -54,7 +54,7 @@ Example2_EN: The pattern on this seashell is very rare and popular among collect
 Example3: 貝殻を使ってアクセサリーを作るのが、私の趣味です。
 Example3_EN: Making accessories using seashells is my hobby.
 
-===word:伝来===
+===word: 伝来===
 Example1: このお寺には、中国から伝来した貴重な仏像が安置されています。
 Example1_EN: This temple houses a precious Buddhist statue that was brought from China.
 Example2: 茶道は日本に伝来してから、独自の文化として発展しました。
@@ -62,7 +62,7 @@ Example2_EN: After being introduced to Japan, the tea ceremony developed as a un
 Example3: この地域には、江戸時代に伝来した伝統芸能が今も受け継がれています。
 Example3_EN: This region still preserves a traditional performing art that was introduced during the Edo period.
 
-===word:悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束された。===
+===word: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束された。===
 Example1: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束されました。これで街の安全が守られます。
 Example1_EN: The notorious rebel soldier was finally captured and detained in a detention center. This will ensure the safety of the town.
 Example2: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束されたというニュースが入りました。
@@ -70,7 +70,7 @@ Example2_EN: News has come in that the notorious rebel soldier was finally captu
 Example3: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束されたため、住民は安心しました。
 Example3_EN: The residents felt relieved because the notorious rebel soldier was finally captured and detained in a detention center.
 
-===word:顎===
+===word: 顎===
 Example1: 疲れているときは、無意識に顎に手を当てることが多いです。
 Example1_EN: When I'm tired, I often unconsciously put my hand on my chin.
 Example2: 彼は顎をしゃくって、あっちに行けと合図しました。
@@ -78,7 +78,7 @@ Example2_EN: He jerked his chin to signal me to go over there.
 Example3: このエクササイズは、顎のラインを引き締めるのに効果的です。
 Example3_EN: This exercise is effective for tightening the jawline.
 
-===word:差し引く===
+===word: 差し引く===
 Example1: 給料から税金や保険料を差し引くと、手取りはそれほど多くありません。
 Example1_EN: After deducting taxes and insurance premiums from my salary, my take-home pay isn't that much.
 Example2: 総収入から経費を差し引いた金額が、実際の利益です。
@@ -86,7 +86,7 @@ Example2_EN: The amount after subtracting expenses from gross income is the actu
 Example3: 彼の功績を差し引いても、このプロジェクトの失敗は明らかです。
 Example3_EN: Even taking his achievements into account, the failure of this project is obvious.
 
-===word:１０から２を差し引くと８です。===
+===word: １０から２を差し引くと８です。===
 Example1: １０から２を差し引くと８です。これは簡単な引き算の問題ですね。
 Example1_EN: 10 minus 2 is 8. This is a simple subtraction problem.
 Example2: １０から２を差し引くと８ですから、残りは８個です。
@@ -94,7 +94,7 @@ Example2_EN: Since 10 minus 2 is 8, we have 8 left.
 Example3: １０から２を差し引くと８です。この計算は合っていますか？
 Example3_EN: 10 minus 2 is 8. Is this calculation correct?
 
-===word:意気消沈===
+===word: 意気消沈===
 Example1: 試験に落ちて、彼はすっかり意気消沈してしまいました。
 Example1_EN: He became completely disheartened after failing the exam.
 Example2: プロジェクトが中止になり、チーム全員が意気消沈しています。
@@ -102,7 +102,7 @@ Example2_EN: The entire team is discouraged because the project was canceled.
 Example3: そんなに意気消沈しないでください。次はきっとうまくいきますよ。
 Example3_EN: Please don't be so discouraged. I'm sure it will work out next time.
 
-===word:彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していた。===
+===word: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していた。===
 Example1: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していました。しかし、新たな計画を立て直しました。
 Example1_EN: They were disheartened because the project didn't generate the expected profits. However, they formulated a new plan.
 Example2: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していたため、上司が激励の言葉をかけました。
@@ -110,7 +110,7 @@ Example2_EN: Because they were disheartened that the project didn't generate exp
 Example3: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していたが、諦めずに努力を続けました。
 Example3_EN: They were disheartened that the project didn't generate expected profits, but they continued their efforts without giving up.
 
-===word:からなる===
+===word: からなる===
 Example1: この委員会は、10人の専門家からなっています。
 Example1_EN: This committee consists of ten experts.
 Example2: この小説は、三部からなる長編作品です。
@@ -118,7 +118,7 @@ Example2_EN: This novel is a long work consisting of three parts.
 Example3: 日本は多くの島々からなる国です。
 Example3_EN: Japan is a country made up of many islands.
 
-===word:までもない===
+===word: までもない===
 Example1: そんな簡単なこと、説明するまでもないでしょう。
 Example1_EN: There's no need to explain something so simple.
 Example2: 彼の実力なら、心配するまでもありません。
@@ -126,7 +126,7 @@ Example2_EN: With his ability, there's no need to worry.
 Example3: この結果を見れば、言うまでもなく私たちの勝利です。
 Example3_EN: Looking at these results, it goes without saying that we have won.
 
-===word:きらいがある===
+===word: きらいがある===
 Example1: 彼は物事を悲観的に考えるきらいがあります。
 Example1_EN: He has a tendency to think about things pessimistically.
 Example2: この作家は、話を長くしすぎるきらいがあります。
@@ -134,7 +134,7 @@ Example2_EN: This author has a tendency to make stories too long.
 Example3: 人間は、自分の都合の良いように解釈するきらいがあります。
 Example3_EN: People have a tendency to interpret things in a way that suits themselves.
 
-===word:べからざる===
+===word: べからざる===
 Example1: これは絶対に譲るべからざる原則です。
 Example1_EN: This is an absolute principle that must not be compromised.
 Example2: 学生にとって、勉強は欠くべからざるものです。
@@ -142,7 +142,7 @@ Example2_EN: For students, studying is indispensable.
 Example3: 現代社会において、インターネットは欠くべからざるインフラです。
 Example3_EN: In modern society, the internet is an indispensable infrastructure.
 
-===word:ともなると===
+===word: ともなると===
 Example1: プロの選手ともなると、練習の質が全く違います。
 Example1_EN: When it comes to professional athletes, the quality of their practice is completely different.
 Example2: 年末ともなると、どの家庭も大掃除で忙しくなります。
@@ -150,7 +150,7 @@ Example2_EN: When it comes to the end of the year, every household gets busy wit
 Example3: 彼女ともなると、どんな難しい曲でも簡単に弾きこなします。
 Example3_EN: When it comes to her, she can easily play even the most difficult pieces.
 
-===word:大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ない===
+===word: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ない===
 Example1: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ません。
 Example1_EN: I cannot help but wonder if the president's statement might undermine the peace unification efforts that have finally taken their first steps.
 Example2: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ないと、多くの専門家が指摘しています。

@@ -1,0 +1,99 @@
+===word: 人類|人類[じんるい]===
+Meaning: mankind, humanity
+Nuance_EN: Refers to the human species as a whole; formal, often used in scientific or philosophical contexts.
+Nuance_JP: 人間全体を指す学術的・哲学的な語。日常会話ではあまり使わず、書き言葉やスピーチで用いられる。
+
+===word: 人形|人形[にんぎょう]===
+Meaning: doll, puppet
+Nuance_EN: A figure representing a human or animal, used for play, decoration, or traditional arts.
+Nuance_JP: 玩具や美術品としての「人形」を指す。伝統的な「雛人形」や「操り人形」も含む。
+
+===word: 人魚|人魚[にんぎょ]===
+Meaning: mermaid
+Nuance_EN: A mythical creature with a human upper body and fish tail; common in folklore and pop culture.
+Nuance_JP: 上半身が人間で下半身が魚の伝説上の生物。童話やファンタジー作品に登場する。
+
+===word: 口答え|口答[くちごた]え===
+Meaning: backtalk, sass
+Nuance_EN: Impudent or disrespectful reply, especially from a child to an authority figure; negative connotation.
+Nuance_JP: 目上の人に対して失礼な言い返しをすること。子供が親や教師に反抗する際によく使われる。
+
+===word: 人体|人体[じんたい]===
+Meaning: human body
+Nuance_EN: Refers to the physical structure of a human; used in medical, biological, or anatomical contexts.
+Nuance_JP: 人間のからだを指す医学・生物学用語。解剖学や健康関連で使われる。
+
+===word: 古人|古人[こじん]===
+Meaning: ancient people, the ancients
+Nuance_EN: People who lived in the distant past; often used in historical or literary contexts.
+Nuance_JP: 遠い昔に生きた人々を指す。歴史や古典文学で用いられるやや文語的な表現。
+
+===word: 口笛|口笛[くちぶえ]===
+Meaning: whistle (with the mouth)
+Nuance_EN: Sound produced by blowing through pursed lips; used for signaling or music.
+Nuance_JP: 口をすぼめて息を吹き出し音を出す行為。合図やメロディーを奏でるのに使う。
+
+===word: 表面|表面[ひょうめん]===
+Meaning: surface, exterior
+Nuance_EN: The outermost layer or visible side of an object; also used metaphorically for superficial aspects.
+Nuance_JP: 物の外側の部分。比喩的に「表面的な理解」のように、浅い部分を指すこともある。
+
+===word: 受理（する）|受理[じゅり]（する）===
+Meaning: accept, receive (formally)
+Nuance_EN: Formal acceptance of documents, applications, or cases; used in bureaucratic or legal settings.
+Nuance_JP: 書類や申請などを正式に受け付けること。官公庁や裁判所など公式な場で使う。
+
+===word: 「〜に」移る|「〜に」 移[うつ]る===
+Meaning: move to, shift to
+Nuance_EN: Indicates a change of location, state, or topic; used with various nouns.
+Nuance_JP: 場所や状態、話題が変わることを表す。「次の段階に移る」「東京に移る」など幅広く使う。
+
+===word: 表情|表情[ひょうじょう]===
+Meaning: facial expression
+Nuance_EN: The look on someone's face that conveys emotion; used in psychology, art, and daily conversation.
+Nuance_JP: 顔の筋肉の動きで感情を表すもの。喜怒哀楽を読み取る際に重要。
+
+===word: 満足（する）|満足[まんぞく]（する）===
+Meaning: satisfaction, contentment
+Nuance_EN: State of being pleased or fulfilled; can also mean "enough" in some contexts.
+Nuance_JP: 欲求が満たされて心が満ち足りている状態。また「満足な結果」のように十分である意味もある。
+
+===word: 手伝おうか？|手伝[てつだ]おうか？===
+Meaning: Shall I help?
+Nuance_EN: Polite offer of assistance; casual but friendly, used among acquaintances.
+Nuance_JP: 相手に手助けを申し出る表現。親しい間柄で自然に使える。
+
+===word: 付録（の）|付録[ふろく]（の）===
+Meaning: appendix, supplement
+Nuance_EN: Additional material attached to a book, magazine, or product; also used for anatomical appendix.
+Nuance_JP: 本や雑誌に付属する別冊や小物。医学では「虫垂」を指すこともある。
+
+===word: 試食（する）|試食[ししょく]（する）===
+Meaning: taste test, sample
+Nuance_EN: Eating a small portion to evaluate flavor or quality; common in food marketing.
+Nuance_JP: 料理や食品の味を確かめるために少量を食べること。スーパーやイベントでよく行われる。
+
+===word: 参加（する）|参加[さんか]（する）===
+Meaning: participate, join
+Nuance_EN: To take part in an event, activity, or group; neutral and widely used.
+Nuance_JP: 会合や行事などに加わること。ビジネスから日常まで幅広く使う。
+
+===word: 街灯|街灯[がいとう]===
+Meaning: streetlight, lamppost
+Nuance_EN: A light fixture on a pole that illuminates roads or public spaces; essential for nighttime safety.
+Nuance_JP: 道路や公共の場所を照らすための灯り。夜間の安全に欠かせない。
+
+===word: 手術する|手術[しゅじゅつ]する===
+Meaning: perform surgery, operate
+Nuance_EN: Medical procedure involving incision or manipulation of body tissues; formal term.
+Nuance_JP: 医師が患者の体を切開・治療する医療行為。病院で行われる。
+
+===word: 人事部|人事部[じんじぶ]===
+Meaning: HR department, personnel department
+Nuance_EN: Company division handling hiring, payroll, and employee relations; common in corporate settings.
+Nuance_JP: 企業で採用・給与・人事異動などを担当する部署。ビジネス用語。
+
+===word: 誤解する|誤解[ごかい]する===
+Meaning: misunderstand, misinterpret
+Nuance_EN: To incorrectly understand someone's words, actions, or intentions; often leads to conflict.
+Nuance_JP: 相手の言動や意図を間違って解釈すること。人間関係でトラブルの原因になりやすい。

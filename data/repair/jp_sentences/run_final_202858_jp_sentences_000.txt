@@ -1,0 +1,59 @@
+===sentence: この島は観光で成り立っています。===
+Translation: This island relies on tourism.
+
+===sentence: 彼と新宿で待ち合わせました。===
+Translation: I arranged to meet him in Shinjuku.
+
+===sentence: その国の人々は平和を待ち望んでいるの。===
+Translation: The people of that country are longing for peace.
+
+===sentence: その池の水は濁っているね。===
+Translation: The water in that pond is murky, isn't it.
+
+===sentence: 私は中途採用で入社しました。===
+Translation: I joined the company as a mid-career hire.
+
+===sentence: この村には田畑がたくさんあります。===
+Translation: This village has many fields and paddies.
+
+===sentence: 内科で胃の調子を診てもらったよ。===
+Translation: I had my stomach checked at the internal medicine department.
+
+===sentence: 日の出がとてもきれいですね。===
+Translation: The sunrise is very beautiful, isn't it.
+
+===sentence: 私は毎日寝る前に入浴します。===
+Translation: I take a bath every day before going to bed.
+
+===sentence: 梅雨明けは来週だそうです。===
+Translation: I hear the rainy season will end next week.
+
+===sentence: 彼女は白菜の漬物が好きです。===
+Translation: She likes pickled Chinese cabbage.
+
+===sentence: 彼は晩年を故郷で過ごしたんだ。===
+Translation: He spent his later years in his hometown.
+
+===sentence: 30センチの物差しをください。===
+Translation: Please give me a 30-centimeter ruler.
+
+===sentence: この荷の目方は70キロってとこかね。===
+Translation: The weight of this package is about 70 kilograms, I'd say.
+
+===sentence: 私は週に3本洋画を見ます。===
+Translation: I watch three Western movies a week.
+
+===sentence: 私は洋風の家に住んでいます。===
+Translation: I live in a Western-style house.
+
+===sentence: 彼は理系の学生です。===
+Translation: He is a science student.
+
+===sentence: ここは立ち入り禁止です。===
+Translation: This area is off-limits.
+
+===sentence: 彼はアメリカ領事館に出かけたよ。===
+Translation: He went to the American consulate.
+
+===sentence: 明日から急に冷え込むそうです。===
+Translation: I hear it will suddenly get cold starting tomorrow.

@@ -1,0 +1,59 @@
+===sentence: 彼は過去の事例から解決案を類推しようとした
+Translation: He tried to infer a solution from past cases.
+
+===sentence: 彼は苦笑いを浮かべた
+Translation: He gave a wry smile.
+
+===sentence: その３色の絵の具を混ぜてください
+Translation: Please mix those three colors of paint.
+
+===sentence: パーティーの出欠の返事をしなければならない
+Translation: I have to reply about whether I will attend the party.
+
+===sentence: 祖母は入れ歯を新しくした
+Translation: My grandmother got new dentures.
+
+===sentence: 彼は日本に１０年住んだ後帰化することにした
+Translation: He decided to naturalize after living in Japan for ten years.
+
+===sentence: 子供と大人を同列には扱えない
+Translation: Children and adults cannot be treated on the same level.
+
+===sentence: 彼は瑞々しい感性の持ち主だ
+Translation: He has a fresh sensibility.
+
+===sentence: 祖母が臨終を迎えた
+Translation: My grandmother passed away.
+
+===sentence: 彼女は額に黒子があります
+Translation: She has a mole on her forehead.
+
+===sentence: 明日は月食が見られるそうです
+Translation: I hear that a lunar eclipse will be visible tomorrow.
+
+===sentence: 道に人だかりができている
+Translation: A crowd has gathered on the street.
+
+===sentence: 彼は代議士に立候補した
+Translation: He ran for a seat in the Diet.
+
+===sentence: 彼女の態度は冷ややかでした
+Translation: Her attitude was cold.
+
+===sentence: 誰でも劣等感を感じる事はあります
+Translation: Anyone can feel a sense of inferiority.
+
+===sentence: 全ての道はローマに通ずる
+Translation: All roads lead to Rome.
+
+===sentence: 今あの国では動乱が起きています
+Translation: A disturbance is occurring in that country now.
+
+===sentence: 昔イギリス人と文通していました
+Translation: I used to correspond with an English person.
+
+===sentence: うちの事に口出ししないでください
+Translation: Please don't interfere in our affairs.
+
+===sentence: 彼は不慮の事故で怪我をした
+Translation: He was injured in an accident.

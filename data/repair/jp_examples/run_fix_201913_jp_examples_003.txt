@@ -1,0 +1,83 @@
+===word: 部屋を散らかさないでください。===
+Example1: 母はいつも「部屋を散らかさないでください」と言います。
+Example1_EN: My mother always says, "Please don't make a mess of the room."
+Example2: アパートの規則には「部屋を散らかさないでください」と書いてあります。
+Example2_EN: The apartment rules say, "Please don't make a mess of the room."
+Example3: 先生は生徒に「部屋を散らかさないでください」と注意しました。
+Example3_EN: The teacher warned the students, "Please don't make a mess of the room."
+
+===word: 湖に鶴がいますよ。===
+Example1: 彼は「湖に鶴がいますよ」と教えてくれました。
+Example1_EN: He told me, "There is a crane at the lake."
+Example2: 観光ガイドが「湖に鶴がいますよ」と案内しました。
+Example2_EN: The tour guide informed us, "There is a crane at the lake."
+Example3: 友達が「湖に鶴がいますよ」と写真を見せてくれました。
+Example3_EN: My friend showed me a photo and said, "There is a crane at the lake."
+
+===word: まとめ===
+Example1: この記事のまとめを書いてください。
+Example1_EN: Please write a summary of this article.
+Example2: 会議のまとめを資料として配ります。
+Example2_EN: I will distribute the summary of the meeting as a document.
+Example3: プレゼンテーションの最後にまとめを述べます。
+Example3_EN: At the end of the presentation, I will give a summary.
+
+===word: その部屋に入るやいなや彼らは話をやめた。&nbsp;&nbsp;===
+Example1: 彼らはその部屋に入るやいなや話をやめたと報告しました。
+Example1_EN: They reported that as soon as they entered the room, they stopped talking.
+Example2: その部屋に入るやいなや彼らは話をやめたので、何か隠しているようです。
+Example2_EN: Since they stopped talking as soon as they entered the room, it seems they are hiding something.
+Example3: 先生は「その部屋に入るやいなや彼らは話をやめた」と説明しました。
+Example3_EN: The teacher explained, "As soon as they entered the room, they stopped talking."
+
+===word: ゴロゴロしながら見るともなく外を見ると、アンパンマンがいました！ &nbsp;===
+Example1: 彼はゴロゴロしながら見るともなく外を見ると、アンパンマンがいましたと驚いていました。
+Example1_EN: He was surprised that while lounging around and idly looking outside, there was Anpanman.
+Example2: ゴロゴロしながら見るともなく外を見ると、アンパンマンがいました！という経験をしたことがありますか。
+Example2_EN: Have you ever had the experience of lounging around and idly looking outside and seeing Anpanman?
+Example3: 子供の頃、ゴロゴロしながら見るともなく外を見ると、アンパンマンがいました！ということがありました。
+Example3_EN: When I was a child, there was a time when I was lounging around and idly looking outside and there was Anpanman.
+
+===word: 泣きそうになった&nbsp;===
+Example1: その映画を見て、泣きそうになりました。
+Example1_EN: I almost cried watching that movie.
+Example2: 彼女の話を聞いて、泣きそうになったのを覚えています。
+Example2_EN: I remember that I almost cried listening to her story.
+Example3: 感動的で泣きそうになった経験がありますか。
+Example3_EN: Have you ever had an experience where you were so moved you almost cried?
+
+===word: <div>これはまたとない機会だ</div>===
+Example1: 彼は「これはまたとない機会だ」と言って、その仕事を引き受けました。
+Example1_EN: He said, "This is a once-in-a-lifetime opportunity," and took on the job.
+Example2: このプロジェクトはまたとない機会だと思います。
+Example2_EN: I think this project is a once-in-a-lifetime opportunity.
+Example3: 先生は「これはまたとない機会だ」と強調しました。
+Example3_EN: The teacher emphasized, "This is a once-in-a-lifetime opportunity."
+
+===word: 結合===
+Example1: これらのデータを結合して分析します。
+Example1_EN: We will combine these data and analyze them.
+Example2: 二つの会社の結合が発表されました。
+Example2_EN: The merger of the two companies was announced.
+Example3: 化学では、水素と酸素の結合が重要です。
+Example3_EN: In chemistry, the combination of hydrogen and oxygen is important.
+
+===word: 水素と酸素が結合して水になる。===
+Example1: 理科の授業で「水素と酸素が結合して水になる」と習いました。
+Example1_EN: In science class, I learned that hydrogen and oxygen combine to form water.
+Example2: 水素と酸素が結合して水になるという反応は有名です。
+Example2_EN: The reaction where hydrogen and oxygen combine to form water is famous.
+Example3: 先生は「水素と酸素が結合して水になる」と説明しました。
+Example3_EN: The teacher explained that hydrogen and oxygen combine to form water.
+
+===word: その犬は小さな男の子に向かって唸った。===
+Example1: その犬は小さな男の子に向かって唸ったので、母親は心配しました。
+Example1_EN: The dog growled at the little boy, so his mother was worried.
+Example2: 公園でその犬は小さな男の子に向かって唸ったと聞きました。
+Example2_EN: I heard that in the park, the dog growled at the little boy.
+Example3: その犬は小さな男の子に向かって唸ったが、噛みつきはしませんでした。
+Example3_EN: The dog growled at the little boy but did not bite.
+
+===word: 彼らは破裂したパイプから流れた水を止めた。===
+Example1: 彼らは破裂したパイプから流れた水を止めるために、すぐに修理を始めました。
+Example1_EN: They immediately started repairs to stop the water flowing from

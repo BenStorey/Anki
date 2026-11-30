@@ -1,4 +1,4 @@
-===word:傍聴===
+===word: 傍聴===
 Example1: 裁判の傍聴を希望する方は、事前に申し込みが必要です。
 Example1_EN: Those who wish to observe the trial must apply in advance.
 Example2: 今日は国会の傍聴に行ってきました。
@@ -6,7 +6,7 @@ Example2_EN: I went to observe the Diet session today.
 Example3: 傍聴席は満席で、立ち見の人もいました。
 Example3_EN: The gallery was full, and some people were standing.
 
-===word:脈絡===
+===word: 脈絡===
 Example1: 彼の話には脈絡がなくて、何が言いたいのか分かりません。
 Example1_EN: His story lacks coherence, so I can't understand what he means.
 Example2: この事件は全体の脈絡の中で考える必要があります。
@@ -14,7 +14,7 @@ Example2_EN: This incident needs to be considered within the overall context.
 Example3: 脈絡のない質問をしてしまい、すみません。
 Example3_EN: I'm sorry for asking a question out of context.
 
-===word:横着な奴だ===
+===word: 横着な奴だ===
 Example1: あの横着な奴は、いつも人の仕事に頼っています。
 Example1_EN: That lazy guy always relies on other people's work.
 Example2: 横着な奴だと思われないように、自分から進んで動きましょう。
@@ -22,7 +22,7 @@ Example2_EN: Let's take initiative so we won't be seen as lazy people.
 Example3: 彼は横着な奴で、宿題を全然やりません。
 Example3_EN: He is a lazy person and never does his homework.
 
-===word:寝返り===
+===word: 寝返り===
 Example1: 赤ちゃんが夜中に何度も寝返りを打って、布団から出てしまいました。
 Example1_EN: The baby turned over many times during the night and came out from under the blanket.
 Example2: 寝返りが打てないと、体が痛くなります。
@@ -30,7 +30,7 @@ Example2_EN: If you can't turn over in bed, your body will get sore.
 Example3: 彼は政治的に寝返りを打って、反対派に加わりました。
 Example3_EN: He switched sides politically and joined the opposition.
 
-===word:モデルはショーで颯爽と歩いた===
+===word: モデルはショーで颯爽と歩いた===
 Example1: モデルはショーで颯爽と歩き、観客の注目を集めました。
 Example1_EN: The model walked briskly and gracefully on the runway, drawing the audience's attention.
 Example2: 彼女は颯爽とステージを歩き、とてもかっこよかったです。
@@ -38,7 +38,7 @@ Example2_EN: She walked across the stage with a brisk and stylish air, and it wa
 Example3: モデルは颯爽と歩く練習を毎日欠かしません。
 Example3_EN: The model practices walking briskly and gracefully every day without fail.
 
-===word:軍国主義===
+===word: 軍国主義===
 Example1: 軍国主義の時代には、多くの若者が戦場に送られました。
 Example1_EN: During the era of militarism, many young people were sent to the battlefield.
 Example2: 現代の日本では、軍国主義は否定されています。
@@ -46,7 +46,7 @@ Example2_EN: In modern Japan, militarism is rejected.
 Example3: 軍国主義の影響で、教育も大きく変わったそうです。
 Example3_EN: I heard that education also changed greatly under the influence of militarism.
 
-===word:祖父は軍国主義の時代に育ちました===
+===word: 祖父は軍国主義の時代に育ちました===
 Example1: 祖父は軍国主義の時代に育ちましたので、厳しい教育を受けたそうです。
 Example1_EN: My grandfather grew up in the era of militarism, so he received a strict education.
 Example2: 祖父は軍国主義の時代に育ちましたが、平和を大切にしています。
@@ -54,7 +54,7 @@ Example2_EN: Although my grandfather grew up in the era of militarism, he values
 Example3: 祖父は軍国主義の時代に育ちましたから、その経験をよく話してくれます。
 Example3_EN: Since my grandfather grew up in the era of militarism, he often tells me about his experiences.
 
-===word:落ちこぼれ===
+===word: 落ちこぼれ===
 Example1: 彼は学生時代に落ちこぼれだと思われていましたが、今は立派な社会人です。
 Example1_EN: He was considered a dropout during his school days, but now he is a respectable member of society.
 Example2: 落ちこぼれと呼ばれる生徒にも、それぞれの才能があります。
@@ -62,7 +62,7 @@ Example2_EN: Even students called dropouts have their own talents.
 Example3: 教育の現場では、落ちこぼれを出さないための取り組みが進んでいます。
 Example3_EN: In the field of education, efforts are being made to prevent students from falling behind.
 
-===word:代議士===
+===word: 代議士===
 Example1: 代議士は国民の代表として、国会で議論を行います。
 Example1_EN: Diet members hold discussions in the National Diet as representatives of the people.
 Example2: 地元の代議士に陳情に行きました。
@@ -70,7 +70,7 @@ Example2_EN: I went to petition my local Diet member.
 Example3: 代議士の仕事は多忙で、休日もほとんどないそうです。
 Example3_EN: I hear that the work of a Diet member is very busy, with almost no days off.
 
-===word:彼は痛烈な批判を浴びている===
+===word: 彼は痛烈な批判を浴びている===
 Example1: 彼は痛烈な批判を浴びていますが、それでも自分の意見を変えません。
 Example1_EN: He is receiving harsh criticism, but he still won't change his opinion.
 Example2: その発言で彼は痛烈な批判を浴びることになりました。
@@ -78,7 +78,7 @@ Example2_EN: He ended up facing severe criticism because of that remark.
 Example3: 彼は痛烈な批判を浴びているので、今は静かにしている方がいいでしょう。
 Example3_EN: Since he is under harsh criticism, it would be better for him to stay quiet for now.
 
-===word:あなたの言葉で報われました===
+===word: あなたの言葉で報われました===
 Example1: あなたの言葉で報われました。本当にありがとうございます。
 Example1_EN: Your words have rewarded me. Thank you very much.
 Example2: 長い努力が、あなたの言葉で報われました。
@@ -86,7 +86,7 @@ Example2_EN: My long efforts were rewarded by your words.
 Example3: あなたの言葉で報われましたので、これからも頑張れます。
 Example3_EN: Because your words have rewarded me, I can keep trying from now on.
 
-===word:子供が親におもちゃをねだっている===
+===word: 子供が親におもちゃをねだっている===
 Example1: 子供が親におもちゃをねだっていて、泣きそうな顔をしています。
 Example1_EN: The child is begging his parent for a toy, looking like he's about to cry.
 Example2: 子供が親におもちゃをねだっているのを見て、昔を思い出しました。
@@ -94,7 +94,7 @@ Example2_EN: Seeing a child begging a parent for a toy reminded me of the old da
 Example3: 子供が親におもちゃをねだっている時は、きちんと話し合うことが大切です。
 Example3_EN: When a child is begging a parent for a toy, it's important to have a proper discussion.
 
-===word:彼は心が歪んでいる===
+===word: 彼は心が歪んでいる===
 Example1: 彼は心が歪んでいるので、周りの人とうまく付き合えません。
 Example1_EN: Because his heart is twisted, he can't get along well with people around him.
 Example2: 彼は心が歪んでいるように見えますが、実は優しいところもあります。
@@ -102,7 +102,7 @@ Example2_EN: He seems to have a twisted heart, but actually he has a kind side t
 Example3: 彼は心が歪んでいる原因を探るために、カウンセリングを受けています。
 Example3_EN: He is undergoing counseling to find the cause of his twisted heart.
 
-===word:校長先生は子供たちに慕われています===
+===word: 校長先生は子供たちに慕われています===
 Example1: 校長先生は子供たちに慕われていて、いつも笑顔で挨拶をしています。
 Example1_EN: The principal is adored by the children and always greets them with a smile.
 Example2: 校長先生は子供たちに慕われていますので、学校全体が明るい雰囲気です。
@@ -110,7 +110,7 @@ Example2_EN: Because the principal is loved by the children, the whole school ha
 Example3: 校長先生は子供たちに慕われているので、卒業式では多くの生徒が涙を流しました。
 Example3_EN: Since the principal is adored by the children, many students shed tears at the graduation ceremony.
 
-===word:暑くて汗がたらたら流れてきた===
+===word: 暑くて汗がたらたら流れてきた===
 Example1: 暑くて汗がたらたら流れてきたので、冷たい水を飲みました。
 Example1_EN: It was so hot that sweat was dripping down, so I drank some cold water.
 Example2: 運動の後は暑くて汗がたらたら流れてきます。
@@ -118,7 +118,7 @@ Example2_EN: After exercise, it's so hot that sweat drips down.
 Example3: 暑くて汗がたらたら流れてきたので、タオルで拭きました。
 Example3_EN: It was so hot that sweat was dripping, so I wiped it with a towel.
 
-===word:彼は均整がとれた顔立ちをしている===
+===word: 彼は均整がとれた顔立ちをしている===
 Example1: 彼は均整がとれた顔立ちをしていて、とてもハンサムです。
 Example1_EN: He has well-proportioned features and is very handsome.
 Example2: 彼は均整がとれた顔立ちをしているので、モデルとしても活躍しています。
@@ -126,7 +126,7 @@ Example2_EN: Because he has well-balanced features, he also works as a model.
 Example3: 彼は均整がとれた顔立ちをしていると、よく褒められます。
 Example3_EN: He is often praised for having well-proportioned facial features.
 
-===word:水溜りを跨いだ===
+===word: 水溜りを跨いだ===
 Example1: 雨の後、水溜りを跨いで歩くのに苦労しました。
 Example1_EN: After the rain, I had trouble stepping over puddles.
 Example2: 子供が水溜りを跨いだつもりが、足を滑らせてしまいました。
@@ -134,7 +134,7 @@ Example2_EN: The child thought he stepped over the puddle, but he slipped.
 Example3: 水溜りを跨ぐ時は、足元に気をつけてください。
 Example3_EN: Please be careful of your feet when stepping over a puddle.
 
-===word:みんな口々に意見を言った===
+===word: みんな口々に意見を言った===
 Example1: 会議ではみんな口々に意見を言ったので、まとめるのが大変でした。
 Example1_EN: In the meeting, everyone spoke their opinions all at once, so it was hard to summarize.
 Example2: みんな口々に意見を言った結果、良いアイデアがたくさん出ました。
@@ -142,7 +142,7 @@ Example2_EN: As a result of everyone voicing their opinions, many good ideas cam
 Example3: みんな口々に意見を言ったので、誰の意見か分からなくなりました。
 Example3_EN: Everyone was speaking their opinions at the same time, so I lost track of who said what.
 
-===word:彼はぶっきらぼうな性格です===
+===word: 彼はぶっきらぼうな性格です===
 Example1: 彼はぶっきらぼうな性格ですが、実はとても親切です。
 Example1_EN: He has a blunt personality, but he is actually very kind.
 Example2: 彼はぶっきらぼうな性格なので、初対面の人には誤解されやすいです。
@@ -150,7 +150,7 @@ Example2_EN: Because he has a curt personality, he is easily misunderstood by pe
 Example3: 彼はぶっきらぼうな性格ですが、仕事は丁寧にこなします。
 Example3_EN: Although he has a brusque personality, he handles his work carefully.
 
-===word:私たちを見捨てないでください===
+===word: 私たちを見捨てないでください===
 Example1: 私たちを見捨てないでください。一緒に頑張りましょう。
 Example1_EN: Please don't abandon us. Let's work hard together.
 Example2: 困った時は、私たちを見捨てないでください。

@@ -1,4 +1,4 @@
-===word:に限ったことではない===
+===word: に限ったことではない===
 Example1: この問題は日本に限ったことではなく、世界中で見られる現象です。
 Example1_EN: This issue is not limited to Japan; it is a phenomenon seen worldwide.
 Example2: 彼の失敗は今回に限ったことではないので、注意が必要です。
@@ -6,7 +6,7 @@ Example2_EN: His failure is not limited to this time, so caution is necessary.
 Example3: この傾向は若者に限ったことではなく、年配の方にも見られます。
 Example3_EN: This trend is not limited to young people; it is also seen among the elderly.
 
-===word:～ぐるみ　Grammar===
+===word: ～ぐるみ　Grammar===
 Example1: 彼とは長年家族ぐるみの付き合いをしています。
 Example1_EN: I have had a family-wide relationship with him for many years.
 Example2: 子どもたちの非行を減らすために、町ぐるみで行動しています。
@@ -14,7 +14,7 @@ Example2_EN: We are taking community-wide action to reduce juvenile delinquency.
 Example3: このイベントは学校ぐるみで準備を進めています。
 Example3_EN: We are preparing for this event with the whole school involved.
 
-===word:～んばかりに　Grammar===
+===word: ～んばかりに　Grammar===
 Example1: 彼は力強く頷きました。任せろといわんばかりでした。
 Example1_EN: He nodded firmly, as if to say, "Leave it to me."
 Example2: 彼女は泣き出さんばかりの表情で謝りました。
@@ -22,7 +22,7 @@ Example2_EN: She apologized with an expression as if she was about to cry.
 Example3: その犬は飛びかからんばかりに私に近づいてきました。
 Example3_EN: The dog approached me as if it was about to jump on me.
 
-===word:～からする　Grammar===
+===word: ～からする　Grammar===
 Example1: 7キロからある道を歩いて帰りました。
 Example1_EN: I walked home on a road that is at least 7 kilometers long.
 Example2: この指輪は10万円からする高級品です。
@@ -30,7 +30,7 @@ Example2_EN: This ring is a luxury item costing at least 100,000 yen.
 Example3: 彼のコレクションは100点からあるそうです。
 Example3_EN: I heard his collection has at least 100 items.
 
-===word:秋めく===
+===word: 秋めく===
 Example1: 涼しくなって、ずいぶん秋めいてきましたね。
 Example1_EN: It's gotten cooler, and it's really starting to feel like autumn.
 Example2: 日が短くなり、空気も秋めいてきました。
@@ -38,7 +38,7 @@ Example2_EN: The days are getting shorter, and the air is becoming more autumnal
 Example3: 街路樹の葉が色づき、すっかり秋めいています。
 Example3_EN: The leaves on the street trees are changing color, and it's completely autumnal now.
 
-===word:～た　ところで　～ない===
+===word: ～た　ところで　～ない===
 Example1: 今さら謝ったところで、許してもらえないでしょう。
 Example1_EN: Even if you apologize now, you probably won't be forgiven.
 Example2: 急いだところで、間に合いませんよ。
@@ -46,7 +46,7 @@ Example2_EN: Even if you hurry, you won't make it in time.
 Example3: たくさん勉強したところで、一夜漬けでは覚えきれません。
 Example3_EN: Even if you study a lot, you can't memorize everything with just one night of cramming.
 
-===word:～にあって Grammar===
+===word: ～にあって Grammar===
 Example1: この困難な状況にあって、彼は冷静さを保っています。
 Example1_EN: In this difficult situation, he is maintaining his composure.
 Example2: 忙しい毎日にあって、趣味の時間を確保するのは大変です。
@@ -54,7 +54,7 @@ Example2_EN: In the midst of busy days, it's hard to secure time for hobbies.
 Example3: 厳しい競争社会にあって、生き残るためには努力が必要です。
 Example3_EN: In a harsh competitive society, effort is necessary to survive.
 
-===word:微分学===
+===word: 微分学===
 Example1: 微分学は数学の重要な分野の一つです。
 Example1_EN: Differential calculus is one of the important fields of mathematics.
 Example2: 大学で微分学を勉強しましたが、とても難しかったです。
@@ -62,7 +62,7 @@ Example2_EN: I studied differential calculus at university, but it was very diff
 Example3: 微分学を理解するには、まず基礎からしっかり学ぶ必要があります。
 Example3_EN: To understand differential calculus, you need to first learn the basics thoroughly.
 
-===word:何事につけても===
+===word: 何事につけても===
 Example1: 何事につけても熱中すると他のことが見えなくなります。
 Example1_EN: When you get absorbed in anything, you become blind to other things.
 Example2: 何事につけても彼は慎重に行動します。
@@ -70,7 +70,7 @@ Example2_EN: He acts cautiously in everything.
 Example3: 何事につけても感謝の気持ちを忘れてはいけません。
 Example3_EN: You must not forget a sense of gratitude in all matters.
 
-===word:催涙ガス===
+===word: 催涙ガス===
 Example1: デモ隊に催涙ガスが使用されました。
 Example1_EN: Tear gas was used against the demonstrators.
 Example2: 催涙ガスは目や呼吸器に強い刺激を与えます。
@@ -78,7 +78,7 @@ Example2_EN: Tear gas causes strong irritation to the eyes and respiratory syste
 Example3: 警察は群衆を制圧するために催涙ガスを発射しました。
 Example3_EN: The police fired tear gas to subdue the crowd.
 
-===word:乱立している===
+===word: 乱立している===
 Example1: この地域には新しいマンションが乱立しています。
 Example1_EN: New condominiums are springing up haphazardly in this area.
 Example2: 同じような店が駅前に乱立しているため、競争が激しいです。
@@ -86,7 +86,7 @@ Example2_EN: Similar shops are popping up all over the station area, so competit
 Example3: 政治家の乱立により、選挙が混乱しています。
 Example3_EN: The election is in chaos due to the proliferation of politicians.
 
-===word:共生===
+===word: 共生===
 Example1: 人間と自然の共生が重要だと考えられています。
 Example1_EN: It is considered important for humans and nature to coexist.
 Example2: この魚は他の生物と共生しています。
@@ -94,7 +94,7 @@ Example2_EN: This fish lives in symbiosis with other organisms.
 Example3: 異なる文化の共生を目指して、交流イベントが開かれました。
 Example3_EN: An exchange event was held aiming for coexistence of different cultures.
 
-===word:当事者===
+===word: 当事者===
 Example1: この問題の当事者として、意見を述べさせていただきます。
 Example1_EN: As a party involved in this issue, allow me to state my opinion.
 Example2: 当事者同士で話し合いをすることが大切です。
@@ -102,7 +102,7 @@ Example2_EN: It is important for the parties involved to discuss among themselve
 Example3: 彼は事件の当事者なので、詳しい事情を知っています。
 Example3_EN: He is a party to the incident, so he knows the detailed circumstances.
 
-===word:～ながらに　Grammar===
+===word: ～ながらに　Grammar===
 Example1: 彼は生まれながらにして音楽の才能を持っています。
 Example1_EN: He has had a talent for music since birth.
 Example2: 昔ながらの方法で味噌を作っています。
@@ -110,7 +110,7 @@ Example2_EN: They make miso using traditional methods.
 Example3: 涙ながらに彼女は真実を語りました。
 Example3_EN: She told the truth with tears in her eyes.
 
-===word:の専属になる===
+===word: の専属になる===
 Example1: 彼はその劇団の専属になりました。
 Example1_EN: He became an exclusive member of that theater company.
 Example2: この歌手は大手レコード会社の専属です。
@@ -118,7 +118,7 @@ Example2_EN: This singer is exclusive to a major record label.
 Example3: 彼女はあのブランドの専属モデルになりたいそうです。
 Example3_EN: She says she wants to become an exclusive model for that brand.
 
-===word:韻律===
+===word: 韻律===
 Example1: この詩は美しい韻律を持っています。
 Example1_EN: This poem has a beautiful rhythm.
 Example2: 日本語の韻律は英語とは大きく異なります。

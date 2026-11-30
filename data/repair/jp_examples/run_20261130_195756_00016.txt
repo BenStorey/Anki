@@ -1,0 +1,159 @@
+===word: 彼の失敗に鑑みて, 我々は新たな方法を案出しなければなるまい===
+Example1: 彼の失敗に鑑みて、我々は新たな方法を案出しなければならないでしょう。
+Example1_EN: In light of his failure, we will have to devise a new method.
+Example2: 過去の事例に鑑みて、慎重に対応する必要があります。
+Example2_EN: In light of past cases, we need to respond carefully.
+Example3: この状況に鑑みて、計画を変更したほうがいいと思います。
+Example3_EN: Considering this situation, I think we should change the plan.
+
+===word: 君が固執していると===
+Example1: 君がその考えに固執していると、周りから孤立してしまいますよ。
+Example1_EN: If you persist in that idea, you'll become isolated from those around you.
+Example2: 自分の意見に固執していると、新しい可能性を見逃すかもしれません。
+Example2_EN: If you cling to your own opinion, you might miss new possibilities.
+Example3: 彼は古い方法に固執していると、時代に取り残されるでしょう。
+Example3_EN: If he insists on old methods, he will be left behind by the times.
+
+===word: 風がさっと吹いて来た===
+Example1: 窓を開けたら、風がさっと吹いて来て気持ちよかったです。
+Example1_EN: When I opened the window, a breeze blew in quickly and felt nice.
+Example2: 風がさっと吹いて来て、彼女の髪がなびきました。
+Example2_EN: A gust of wind blew in, and her hair fluttered.
+Example3: 秋の夕方、冷たい風がさっと吹いて来ました。
+Example3_EN: On an autumn evening, a cold wind suddenly blew in.
+
+===word: 貫き通す===
+Example1: 彼は自分の信念を貫き通して、最後までやり遂げました。
+Example1_EN: He stuck to his beliefs and saw it through to the end.
+Example2: この方針を貫き通すことが、チームの成功につながると思います。
+Example2_EN: I think sticking to this policy will lead to the team's success.
+Example3: 彼女は夢を貫き通すために、多くの困難に立ち向かいました。
+Example3_EN: She faced many difficulties in order to pursue her dream to the end.
+
+===word: 卑下してはいけない===
+Example1: 自分の能力を卑下してはいけません。もっと自信を持ちましょう。
+Example1_EN: You must not belittle your own abilities. Let's have more confidence.
+Example2: 他人と比べて卑下してはいけない。あなたにはあなたの良さがあります。
+Example2_EN: You shouldn't disparage yourself by comparing with others. You have your own strengths.
+Example3: 失敗したからといって、自分を卑下してはいけません。
+Example3_EN: Just because you failed, you must not put yourself down.
+
+===word: 元も子もない===
+Example1: そんな無茶な投資をしたら、元も子もなくなってしまいますよ。
+Example1_EN: If you make such a reckless investment, you'll lose everything.
+Example2: 彼はギャンブルで元も子もなくしてしまいました。
+Example2_EN: He lost everything through gambling.
+Example3: 急ぎすぎてミスをすると、元も子もなくなる可能性があります。
+Example3_EN: If you rush and make mistakes, you risk losing everything.
+
+===word: 蝶番===
+Example1: このドアの蝶番が古くなって、きしむ音がします。
+Example1_EN: The hinge on this door is old and makes a creaking sound.
+Example2: 蝶番を交換したら、ドアの開閉がスムーズになりました。
+Example2_EN: After replacing the hinge, the door opened and closed smoothly.
+Example3: 蝶番に油をさすと、音が静かになりますよ。
+Example3_EN: If you oil the hinge, the noise will quiet down.
+
+===word: 塚===
+Example1: 公園の隅に小さな塚があり、そこに花が供えられていました。
+Example1_EN: There was a small mound in the corner of the park, and flowers were offered there.
+Example2: 古戦場には、戦没者を悼む塚がいくつか残っています。
+Example2_EN: Several mounds mourning the war dead remain on the old battlefield.
+Example3: この塚は、昔この地域で栄えた村の跡だと言われています。
+Example3_EN: This mound is said to be the remains of a village that once flourished in this area.
+
+===word: 散弾===
+Example1: 猟師は散弾銃を使って、鳥を撃ちました。
+Example1_EN: The hunter used a shotgun to shoot birds.
+Example2: 散弾は広範囲に飛散するため、近距離での使用は危険です。
+Example2_EN: Because shot scatters over a wide area, using it at close range is dangerous.
+Example3: 彼は散弾の詰まったカートリッジを装填しました。
+Example3_EN: He loaded a cartridge filled with shot.
+
+===word: 積ん読===
+Example1: 本を買ったまま積ん読にしてしまう癖があります。
+Example1_EN: I have a habit of buying books and leaving them unread in a pile.
+Example2: 積ん読の山が増えるばかりで、なかなか読めません。
+Example2_EN: The pile of unread books keeps growing, and I can't seem to read them.
+Example3: 積ん読を解消するために、毎日少しずつ読むようにしています。
+Example3_EN: To reduce my pile of unread books, I try to read a little every day.
+
+===word: ～思いきや===
+Example1: 簡単に終わると思いきや、予想以上に時間がかかりました。
+Example1_EN: I thought it would end easily, but it took more time than expected.
+Example2: 彼が来たと思いきや、すぐに帰ってしまいました。
+Example2_EN: I thought he had arrived, but he left right away.
+Example3: 成功したと思いきや、実は大きなミスがあったのです。
+Example3_EN: I thought it was a success, but actually there was a big mistake.
+
+===word: 共々===
+Example1: 家族共々、楽しい週末を過ごしました。
+Example1_EN: The whole family had a pleasant weekend together.
+Example2: 社員共々、会社の発展に努めてまいります。
+Example2_EN: Together with all employees, we will strive for the company's growth.
+Example3: 友人共々、このイベントに参加させていただきます。
+Example3_EN: Along with my friends, I will participate in this event.
+
+===word: 恩給===
+Example1: 祖父は退職後、恩給を受け取っていました。
+Example1_EN: My grandfather received a pension after retirement.
+Example2: 恩給制度は、長年勤めた人々を支える重要な仕組みです。
+Example2_EN: The pension system is an important structure that supports those who worked for many years.
+Example3: 彼は恩給で生活しているので、あまり贅沢はできません。
+Example3_EN: He lives on his pension, so he can't afford much luxury.
+
+===word: 迂闊千万===
+Example1: パスワードを他人に教えるなんて、迂闊千万な行為です。
+Example1_EN: Telling someone your password is an extremely careless act.
+Example2: 彼の迂闊千万な発言で、プロジェクトが台無しになりました。
+Example2_EN: His incredibly careless remark ruined the project.
+Example3: 書類を置き忘れるとは、迂闊千万でお詫びのしようもありません。
+Example3_EN: Forgetting the documents is so careless that I have no excuse.
+
+===word: 始末書===
+Example1: 遅刻が続いたので、上司に始末書を提出しました。
+Example1_EN: Because I was late repeatedly, I submitted a written apology to my boss.
+Example2: ミスを犯した社員は、始末書を書かされました。
+Example2_EN: The employee who made the mistake was made to write a letter of apology.
+Example3: 始末書を書くことで、反省の気持ちを示しました。
+Example3_EN: By writing a written apology, I showed my remorse.
+
+===word: 忠言逆耳===
+Example1: 忠言逆耳と言いますが、厳しい助言こそ成長につながります。
+Example1_EN: As they say, "Good advice is harsh to the ear," but strict advice leads to growth.
+Example2: 彼は忠言逆耳の言葉を真摯に受け止めました。
+Example2_EN: He sincerely accepted the harsh but well-meaning advice.
+Example3: 忠言逆耳というように、耳の痛い話ほどためになるものです。
+Example3_EN: As the saying goes, "Good advice is harsh to the ear," the more painful the advice, the more beneficial it is.
+
+===word: 所用===
+Example1: 所用で午後は外出しますので、ご連絡は明日お願いします。
+Example1_EN: I will be out in the afternoon on business, so please contact me tomorrow.
+Example2: 急な所用ができたため、会議を欠席します。
+Example2_EN: I have some urgent business, so I will miss the meeting.
+Example3: 所用がありまして、本日は早退させていただきます。
+Example3_EN: I have some matters to attend to, so I will leave early today.
+
+===word: 二人目===
+Example1: 二人目の子どもが生まれて、家族が賑やかになりました。
+Example1_EN: With the birth of our second child, the family became livelier.
+Example2: 試験に合格したのは、彼が二人目でした。
+Example2_EN: He was the second person to pass the exam.
+Example3: 二人目の候補者が、非常に優秀なプレゼンテーションをしました。
+Example3_EN: The second candidate gave an excellent presentation.
+
+===word: 線画===
+Example1: この線画は、シンプルながらも力強い印象を与えます。
+Example1_EN: This line drawing gives a simple yet powerful impression.
+Example2: 彼女は鉛筆で繊細な線画を描くのが得意です。
+Example2_EN: She is good at drawing delicate line art with a pencil.
+Example3: 線画に色を塗ると、また違った雰囲気になりますね。
+Example3_EN: When you color in a line drawing, it takes on a different atmosphere.
+
+===word: 偏に===
+Example1: 成功したのは、偏にチーム全員の努力のおかげです。
+Example1_EN: The success was solely due to the efforts of the entire team.
+Example2: この賞を受賞できたのは、偏に先生のご指導の賜物です。
+Example2_EN: Receiving this award is entirely the fruit of my teacher's guidance.
+Example3: 偏に皆様のご支援の結果、このプロジェクトは実現しました。
+Example3_EN: This project was realized solely as a result of everyone's support.

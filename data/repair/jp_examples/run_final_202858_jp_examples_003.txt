@@ -1,0 +1,159 @@
+===word: 彼ははずっと運動していないだけにやっぱり太った===
+Example1: 彼ははずっと運動していないだけに、やっぱり太ってしまいましたね。
+Example1_EN: Since he hasn't been exercising at all, he ended up gaining weight after all, didn't he?
+Example2: 運動していないだけに、彼の健康状態が心配です。
+Example2_EN: Precisely because he doesn't exercise, I'm worried about his health condition.
+Example3: 彼は努力しただけに、結果が出なくて残念でした。
+Example3_EN: Because he worked so hard, it was disappointing that he didn't see results.
+
+===word: このケーキが世界一でなくてなんだろう。===
+Example1: このケーキが世界一でなくてなんだろう、本当に美味しいです。
+Example1_EN: If this cake isn't the best in the world, then what is? It's truly delicious.
+Example2: 彼の演奏が最高でなくてなんだろう、感動しました。
+Example2_EN: If his performance isn't the best, then what is? I was deeply moved.
+Example3: この景色が絶景でなくてなんだろう、息を呑みますね。
+Example3_EN: If this scenery isn't a breathtaking view, then what is? It takes your breath away.
+
+===word: 眩い===
+Example1: 夏の日差しが眩しくて、目を開けていられませんでした。
+Example1_EN: The summer sunlight was so dazzling that I couldn't keep my eyes open.
+Example2: 彼女の笑顔が眩しくて、思わず見とれてしまいました。
+Example2_EN: Her smile was so radiant that I found myself captivated.
+Example3: 未来が眩しく輝いているように感じられます。
+Example3_EN: The future feels as if it's shining brilliantly.
+
+===word: 心臓の鼓動===
+Example1: 緊張して心臓の鼓動が速くなりました。
+Example1_EN: I was so nervous that my heartbeat quickened.
+Example2: 静かな夜に心臓の鼓動がはっきり聞こえました。
+Example2_EN: I could clearly hear my heartbeat in the quiet night.
+Example3: 心臓の鼓動が落ち着くまで、深呼吸をしました。
+Example3_EN: I took deep breaths until my heartbeat calmed down.
+
+===word: 予行===
+Example1: 明日の発表のために、今日は予行練習をします。
+Example1_EN: We will have a rehearsal today for tomorrow's presentation.
+Example2: 予行演習で問題点が見つかりました。
+Example2_EN: We found some issues during the rehearsal.
+Example3: 本番前に予行を何度も行うことが大切です。
+Example3_EN: It's important to do several rehearsals before the actual performance.
+
+===word: あなたがどんなに謝ろうとも、今回は許さない===
+Example1: あなたがどんなに謝ろうとも、今回は許せません。
+Example1_EN: No matter how much you apologize, I cannot forgive you this time.
+Example2: 彼がどんなに説明しようとも、納得できませんでした。
+Example2_EN: No matter how much he explained, I couldn't be convinced.
+Example3: どんなに努力しようとも、結果が出ないこともあります。
+Example3_EN: No matter how hard you try, there are times when you don't get results.
+
+===word: 今から急いだとしたって間に合わないだろう。===
+Example1: 今から急いだとしたって、会議に間に合わないでしょう。
+Example1_EN: Even if we hurry now, we probably won't make it to the meeting in time.
+Example2: 今から勉強したとしたって、試験に合格するのは難しいです。
+Example2_EN: Even if I start studying now, it would be difficult to pass the exam.
+Example3: 今から準備したとしたって、間に合わないかもしれません。
+Example3_EN: Even if we start preparing now, we might not make it in time.
+
+===word: 子供が子供なら、親も親だ。===
+Example1: 子供が子供なら、親も親ですね。両方とも問題があります。
+Example1_EN: Like child, like parent. Both of them have issues.
+Example2: 先生が先生なら、生徒も生徒です。お互い様ですね。
+Example2_EN: Like teacher, like student. It goes both ways.
+Example3: 上司が上司なら、部下も部下です。チーム全体に問題があります。
+Example3_EN: Like boss, like subordinate. The whole team has problems.
+
+===word: ～もしないで　Grammar===
+Example1: 挨拶もしないで、部屋に入ってきました。
+Example1_EN: He came into the room without even greeting anyone.
+Example2: 確認もしないで、勝手に決めてしまいました。
+Example2_EN: He decided on his own without even checking.
+Example3: 謝りもしないで、帰ってしまいました。
+Example3_EN: He went home without even apologizing.
+
+===word: N という N　Grammar===
+Example1: 田中という田中さんをご存知ですか。
+Example1_EN: Do you know a person named Tanaka?
+Example2: 桜という桜の木が公園にあります。
+Example2_EN: There is a cherry blossom tree called Sakura in the park.
+Example3: 「友情」という言葉の意味を考えてみましょう。
+Example3_EN: Let's think about the meaning of the word "friendship."
+
+===word: 彼はお金をもうけんがために、すいぶんひどいことをやってきた。===
+Example1: 彼はお金をもうけるがために、ひどいことをしてきました。
+Example1_EN: He has done terrible things for the sake of making money.
+Example2: 彼女は出世するがために、同僚を蹴落としました。
+Example2_EN: She stepped on her colleagues for the sake of getting promoted.
+Example3: 彼は家族を守るがために、危険な仕事を引き受けました。
+Example3_EN: He took on a dangerous job for the sake of protecting his family.
+
+===word: ～そばから　Grammar===
+Example1: 掃除したそばから、子供が散らかしてしまいます。
+Example1_EN: No sooner do I clean up than the children make a mess again.
+Example2: 覚えたそばから、新しい単語を忘れてしまいます。
+Example2_EN: I forget new words as soon as I learn them.
+Example3: 直したそばから、また壊れてしまいました。
+Example3_EN: No sooner did I fix it than it broke again.
+
+===word: ～くらいなら　Grammar===
+Example1: そんなに嫌ならやめるくらいなら、最初からやらないほうがいいです。
+Example1_EN: If you dislike it that much, rather than quitting, it's better not to start at all.
+Example2: 彼に頼むくらいなら、自分でやったほうがましです。
+Example2_EN: Rather than asking him, it would be better to do it myself.
+Example3: 泣くくらいなら、もっと早く相談すればよかったですね。
+Example3_EN: If you were going to cry, you should have consulted sooner.
+
+===word: 庭があったらあったで、草むしりが大変だ。===
+Example1: 庭があったらあったで、手入れが大変です。
+Example1_EN: Having a garden has its own troubles; maintenance is hard work.
+Example2: 車があったらあったで、維持費がかかります。
+Example2_EN: Having a car has its own issues; it costs money to maintain.
+Example3: 子供がいたらいたで、心配が尽きません。
+Example3_EN: Having children has its own worries; there's no end to concern.
+
+===word: ～ぐるみ　Grammar===
+Example1: この問題は町ぐるみで解決しなければなりません。
+Example1_EN: This problem must be solved by the whole town together.
+Example2: 家族ぐるみでお世話になっています。
+Example2_EN: Our entire family is indebted to you.
+Example3: 会社ぐるみで不正を行っていたことが判明しました。
+Example3_EN: It was revealed that the entire company was involved in wrongdoing.
+
+===word: 彼とは長年家族ぐるみの付き合いをしている。===
+Example1: 彼とは長年家族ぐるみの付き合いをしています。
+Example1_EN: I have had a family-to-family relationship with him for many years.
+Example2: 家族ぐるみの旅行を計画しています。
+Example2_EN: We are planning a trip involving the whole family.
+Example3: 家族ぐるみの付き合いは、子供たちにも良い影響があります。
+Example3_EN: Family-to-family relationships have a positive influence on children as well.
+
+===word: 子どもたちの非行を減らすために、町ぐるみで行動をしている。===
+Example1: 子どもたちの非行を減らすために、町ぐるみで行動しています。
+Example1_EN: The entire town is taking action to reduce juvenile delinquency.
+Example2: 町ぐるみで防犯パトロールを行っています。
+Example2_EN: The whole town conducts crime prevention patrols.
+Example3: 地域ぐるみで子育てを支援する体制が必要です。
+Example3_EN: A community-wide system to support child-rearing is necessary.
+
+===word: ～んばかりに　Grammar===
+Example1: 彼は泣き出さんばかりに、唇を震わせていました。
+Example1_EN: He was trembling his lips as if he were about to burst into tears.
+Example2: 彼女は怒らんばかりに、私を睨みつけました。
+Example2_EN: She glared at me as if she were about to get angry.
+Example3: 試験に合格して、彼は跳び上がらんばかりに喜びました。
+Example3_EN: He was so happy that he looked like he was about to jump for joy after passing the exam.
+
+===word: 彼は力強く頷いた。任せろといわんばかりだった。===
+Example1: 彼は力強く頷きました。任せろと言わんばかりの態度でした。
+Example1_EN: He nodded firmly. His attitude seemed to say, "Leave it to me."
+Example2: 彼女は自信満々に微笑みました。大丈夫と言わんばかりでした。
+Example2_EN: She smiled confidently, as if to say, "It's okay."
+Example3: 彼は手を振りました。もういいと言わんばかりでした。
+Example3_EN: He waved his hand, as if to say, "That's enough."
+
+===word: ～からする　Grammar===
+Example1: この時計は百万円からする高級品です。
+Example1_EN: This watch is a luxury item costing from one million yen.
+Example2: 修理代は五万円からすると見積もりが出ました。
+Example2_EN: The estimate for the repair cost came out to be from 50,000 yen.
+Example3: このコースの参加費は一万円からします。
+Example3_EN: The participation fee for this course starts from 10,000 yen.

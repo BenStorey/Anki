@@ -1,0 +1,159 @@
+===word: この年鑑には美しい写真がたくさん載っている。===
+Example1: この年鑑には美しい写真がたくさん載っていますね。
+Example1_EN: This yearbook has many beautiful photos, doesn't it?
+Example2: 先日買った年鑑には、特に風景写真が多く載っていました。
+Example2_EN: The yearbook I bought the other day had particularly many landscape photos.
+Example3: この年鑑の写真はどれも素晴らしいので、ぜひご覧になってください。
+Example3_EN: All the photos in this yearbook are wonderful, so please take a look.
+
+===word: 彼は兵役を免除されている。===
+Example1: 彼は健康上の理由で兵役を免除されています。
+Example1_EN: He is exempted from military service for health reasons.
+Example2: その国の法律では、特定の職業に就いている人は兵役を免除されます。
+Example2_EN: Under that country's law, people in certain professions are exempted from military service.
+Example3: 彼は兵役を免除されたので、大学院に進学することにしました。
+Example3_EN: Since he was exempted from military service, he decided to go to graduate school.
+
+===word: 駅の近くの歩道には何処に行ってもおびただしい数の自転車が放置されているのが見かけられる。===
+Example1: 駅の近くの歩道には、どこに行ってもおびただしい数の自転車が放置されているのが見かけられます。
+Example1_EN: Near the station, you can see a huge number of bicycles abandoned on the sidewalks everywhere you go.
+Example2: この街では、おびただしい数の自転車が放置されていて、歩行者の邪魔になっています。
+Example2_EN: In this city, a huge number of bicycles are abandoned, obstructing pedestrians.
+Example3: 駅周辺では、おびただしい数の放置自転車が問題になっていますね。
+Example3_EN: The huge number of abandoned bicycles around the station has become a problem, hasn't it?
+
+===word: 試合は雨天決行です。===
+Example1: 明日の試合は雨天決行ですので、雨具をご用意ください。
+Example1_EN: Tomorrow's game will be held rain or shine, so please bring rain gear.
+Example2: この大会は雨天決行ですが、雷雨の場合は中止になります。
+Example2_EN: This tournament will be held rain or shine, but will be canceled in case of thunderstorms.
+Example3: 雨天決行と聞いて、参加者は皆、覚悟を決めました。
+Example3_EN: Hearing that the event would be held rain or shine, all the participants resigned themselves to it.
+
+===word: 少年たちは「万難を排して決行しましょう」と言った。===
+Example1: 少年たちは「万難を排して決行しましょう」と言って、計画を実行に移しました。
+Example1_EN: The boys said, "Let's carry it out despite all difficulties," and put their plan into action.
+Example2: 彼らは万難を排して決行する決意を固めました。
+Example2_EN: They were determined to carry it out despite all difficulties.
+Example3: 万難を排して決行しましょうとリーダーが言い、皆が賛成しました。
+Example3_EN: The leader said, "Let's carry it out despite all difficulties," and everyone agreed.
+
+===word: 世の中をなじる者は世の中からなじられる。===
+Example1: 世の中をなじる者は世の中からなじられるということを、彼は身をもって経験しました。
+Example1_EN: He learned from experience that those who criticize society are criticized by society in return.
+Example2: このことわざは、世の中をなじる者は世の中からなじられるという教訓を示しています。
+Example2_EN: This proverb teaches the lesson that those who criticize society are criticized by society.
+Example3: 彼はよく世の中をなじりますが、世の中をなじる者は世の中からなじられるものですよ。
+Example3_EN: He often criticizes society, but you know, those who criticize society are criticized by society in return.
+
+===word: スポロアウト先生が植物を新しい風土に馴染ませた。===
+Example1: スポロアウト先生は、その植物を新しい風土に馴染ませることに成功しました。
+Example1_EN: Professor Sporout succeeded in acclimating the plant to the new climate.
+Example2: この植物を新しい風土に馴染ませるには、時間と手間がかかります。
+Example2_EN: It takes time and effort to acclimate this plant to a new climate.
+Example3: スポロアウト先生は、熱帯の植物を寒冷地の風土に馴染ませる研究をしています。
+Example3_EN: Professor Sporout is researching how to acclimate tropical plants to cold climates.
+
+===word: 非常にうまい洒落だったので、満場爆笑した。===
+Example1: 彼の冗談は非常にうまい洒落だったので、満場爆笑しました。
+Example1_EN: His joke was such a clever pun that the whole audience burst into laughter.
+Example2: あの落語家の洒落は非常にうまくて、毎回満場爆笑です。
+Example2_EN: That rakugo performer's puns are so clever that the whole audience laughs every time.
+Example3: 非常にうまい洒落を言って、彼は会場を爆笑の渦に巻き込みました。
+Example3_EN: He told a very clever pun and plunged the venue into a whirlwind of laughter.
+
+===word: 猫は夜行性の動物だ===
+Example1: 猫は夜行性の動物なので、夜中に活発に動き回ります。
+Example1_EN: Cats are nocturnal animals, so they are active and move around at night.
+Example2: 猫は夜行性の動物だと知っていますか？
+Example2_EN: Did you know that cats are nocturnal animals?
+Example3: 夜行性の動物である猫は、昼間はよく寝ていますね。
+Example3_EN: Cats, being nocturnal animals, sleep a lot during the day, don't they?
+
+===word: 文は武に勝る===
+Example1: 昔から「文は武に勝る」と言いますが、現代社会でもその通りだと思います。
+Example1_EN: It's been said since ancient times that "the pen is mightier than the sword," and I think it's still true in modern society.
+Example2: 彼は「文は武に勝る」という言葉を信じて、武力ではなく対話で問題を解決しようとしました。
+Example2_EN: Believing that "the pen is mightier than the sword," he tried to solve the problem through dialogue, not force.
+Example3: 「文は武に勝る」という教えは、知識や教養の重要性を説いています。
+Example3_EN: The teaching that "the pen is mightier than the sword" emphasizes the importance of knowledge and education.
+
+===word: 気触れ===
+Example1: この化粧品で肌に気触れが出てしまいました。
+Example1_EN: I got a rash on my skin from this cosmetic product.
+Example2: 気触れがひどいので、皮膚科に行くつもりです。
+Example2_EN: The rash is severe, so I plan to go to a dermatologist.
+Example3: 金属アレルギーの気触れは、かゆみが強いです。
+Example3_EN: Rashes from metal allergies are very itchy.
+
+===word: 世間体===
+Example1: 彼女は世間体を気にして、本当の気持ちを隠しています。
+Example1_EN: She cares about her public image and hides her true feelings.
+Example2: 世間体ばかり気にすると、自分らしさを失ってしまいますよ。
+Example2_EN: If you care too much about appearances, you'll lose your individuality.
+Example3: あの家族は世間体を非常に重視しているようです。
+Example3_EN: That family seems to place great importance on social appearances.
+
+===word: 世間体を繕う心配をするより他にやることがある===
+Example1: 世間体を繕う心配をするより他にやることがあると思いませんか？
+Example1_EN: Don't you think there are more important things to do than worrying about keeping up appearances?
+Example2: 彼はいつも世間体を繕う心配ばかりしていて、もっとやるべきことがあるのにと思います。
+Example2_EN: He's always worried about keeping up appearances, but I think he has more important things to do.
+Example3: 世間体を繕う心配をするより他にやることがあるはずです。もっと生産的なことに時間を使いましょう。
+Example3_EN: There must be more important things to do than worrying about appearances. Let's spend time on more productive things.
+
+===word: 私はあなたを時々見掛ける。===
+Example1: 私はあなたを時々駅で見掛けます。
+Example1_EN: I sometimes see you at the station.
+Example2: 最近、私はあなたを図書館でよく見掛けるようになりました。
+Example2_EN: Lately, I've been seeing you often at the library.
+Example3: 私はあなたを時々見掛けますが、話す機会がありませんでしたね。
+Example3_EN: I sometimes see you, but I never had a chance to talk to you.
+
+===word: 全盛時代===
+Example1: 彼の全盛時代は、まさに輝かしいものでした。
+Example1_EN: His heyday was truly brilliant.
+Example2: あのバンドの全盛時代には、どの曲もヒットしていました。
+Example2_EN: In that band's heyday, every song they released was a hit.
+Example3: 日本の経済の全盛時代は、1980年代だったと言われています。
+Example3_EN: It is said that Japan's economic heyday was in the 1980s.
+
+===word: １０から２を差し引くと８です。===
+Example1: 10から2を差し引くと8になります。
+Example1_EN: If you subtract 2 from 10, you get 8.
+Example2: この計算では、10から2を差し引いてください。
+Example2_EN: In this calculation, please subtract 2 from 10.
+Example3: 10から2を差し引くと8です。これは簡単な引き算ですね。
+Example3_EN: 10 minus 2 is 8. That's a simple subtraction, isn't it?
+
+===word: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していた。===
+Example1: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していました。
+Example1_EN: They were disheartened because the project didn't generate the expected profits.
+Example2: 思ったように収益が上がらず、チーム全体が意気消沈しています。
+Example2_EN: The entire team is disheartened because profits aren't coming in as expected.
+Example3: 彼らはプロジェクトの失敗で意気消沈していましたが、次の機会に向けて気持ちを切り替えました。
+Example3_EN: They were disheartened by the project's failure, but they changed their mindset for the next opportunity.
+
+===word: までもない　Grammar===
+Example1: そんなことはわざわざ説明するまでもありません。
+Example1_EN: There's no need to go out of your way to explain something like that.
+Example2: この問題は簡単ですから、先生に聞くまでもないでしょう。
+Example2_EN: This problem is easy, so there's no need to ask the teacher.
+Example3: 彼の実力なら、心配するまでもないと思います。
+Example3_EN: Given his ability, I think there's no need to worry.
+
+===word: きらいがある　Grammar===
+Example1: 彼の話は長くなるきらいがあります。
+Example1_EN: His stories tend to become long.
+Example2: この文章は説明が不足しているきらいがあるので、もう少し加筆したほうがいいです。
+Example2_EN: This text has a tendency to lack explanation, so you should add a bit more.
+Example3: 彼女は物事を悲観的に捉えるきらいがありますね。
+Example3_EN: She has a tendency to view things pessimistically, doesn't she?
+
+===word: べからざる　Grammar===
+Example1: これは学生として許すべからざる行為です。
+Example1_EN: This is an act that should not be tolerated for a student.
+Example2: 環境破壊は、未来の世代に対して許すべからざることです。
+Example2_EN: Environmental destruction is something that should not be forgiven for future generations.
+Example3: 彼の言動は、社会人としてあるべからざるものだった。
+Example3_EN: His words and actions were unbecoming of a working professional.

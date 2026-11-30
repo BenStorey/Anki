@@ -1,0 +1,59 @@
+===sentence: 夜は10時までに寝るのが望ましいの。
+Translation: It's desirable to go to bed by 10 p.m.
+
+===sentence: あの都市はオリンピックの有力な候補地です。
+Translation: That city is a strong candidate for the Olympics.
+
+===sentence: 試験で不正が見つかったよ。
+Translation: Cheating was found in the exam.
+
+===sentence: 彼は長年の友人です。
+Translation: He is a longtime friend.
+
+===sentence: 彼のことを見直しました。
+Translation: I reconsidered him.
+
+===sentence: 彼女の名を騙る
+Translation: Impersonating her name
+
+===sentence: 数秒の沈黙があった
+Translation: There was a few seconds of silence
+
+===sentence: 彼は父親の店を継いだの。
+Translation: He took over his father's shop.
+
+===sentence: あの国は強力な兵器を持っている。
+Translation: That country possesses powerful weapons.
+
+===sentence: 彼はトップに次ぐ好成績でした。
+Translation: He achieved excellent results, second only to the top.
+
+===sentence: 3月に大学を卒業の見込みです。
+Translation: I am expected to graduate from university in March.
+
+===sentence: この人とその人は、同一人物ですか。
+Translation: Is this person and that person the same individual?
+
+===sentence: お客様の要望を聞かせてください。
+Translation: Please let us hear your requests.
+
+===sentence: 被災地に物資を送ったよ。
+Translation: I sent supplies to the disaster-stricken area.
+
+===sentence: このビルは完成までに2年を要した。
+Translation: This building took two years to complete.
+
+===sentence: 今日はどうも体の調子が悪い。
+Translation: I'm feeling unwell today.
+
+===sentence: これが建物の側面の写真です。
+Translation: This is a photo of the side of the building.
+
+===sentence: 婦人服売り場は5階でございます。
+Translation: The women's clothing section is on the fifth floor.
+
+===sentence: この薬はまだ認可されていません。
+Translation: This medicine has not yet been approved.
+
+===sentence: この島は観光で成り立っています。
+Translation: This island relies on tourism.

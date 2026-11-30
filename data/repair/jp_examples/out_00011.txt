@@ -1,4 +1,4 @@
-===word:ずんずん===
+===word: ずんずん===
 Example1: 作業はずんずん進んでいます。
 Example1_EN: The work is progressing steadily.
 Example2: 彼はずんずん前に進みました。
@@ -6,7 +6,7 @@ Example2_EN: He moved forward without hesitation.
 Example3: 木がずんずん伸びています。
 Example3_EN: The tree is growing rapidly.
 
-===word:捲り上げる===
+===word: 捲り上げる===
 Example1: 彼女は袖を捲り上げて皿を洗いました。
 Example1_EN: She rolled up her sleeves and washed the dishes.
 Example2: 風がカーペットを捲り上げました。
@@ -14,7 +14,7 @@ Example2_EN: The wind rolled up the carpet.
 Example3: 彼はシャツの裾を捲り上げて作業を始めました。
 Example3_EN: He rolled up the hem of his shirt and started working.
 
-===word:酌===
+===word: 酌===
 Example1: 彼は酌をしてくれました。
 Example1_EN: He poured sake for me.
 Example2: お酌をどうぞ。
@@ -22,7 +22,7 @@ Example2_EN: Please, let me pour you a drink.
 Example3: 彼女は丁寧に酌をしました。
 Example3_EN: She poured the drink politely.
 
-===word:道具屋===
+===word: 道具屋===
 Example1: 道具屋で古い工具を買いました。
 Example1_EN: I bought old tools at the tool shop.
 Example2: あの道具屋は品揃えが豊富です。
@@ -30,7 +30,7 @@ Example2_EN: That tool shop has a wide selection.
 Example3: 道具屋の店主は親切でした。
 Example3_EN: The owner of the tool shop was kind.
 
-===word:葬り去る===
+===word: 葬り去る===
 Example1: 彼は過去の失敗を葬り去りました。
 Example1_EN: He buried his past failures.
 Example2: その計画は葬り去られました。
@@ -38,7 +38,7 @@ Example2_EN: That plan was abandoned.
 Example3: 彼女は悪い噂を葬り去ろうとしました。
 Example3_EN: She tried to bury the bad rumors.
 
-===word:何処ぞ===
+===word: 何処ぞ===
 Example1: 何処ぞで休みましょう。
 Example1_EN: Let's rest somewhere.
 Example2: 何処ぞの国で見た景色です。
@@ -46,7 +46,7 @@ Example2_EN: It's a scene I saw in some country.
 Example3: 何処ぞで彼に会いましたか。
 Example3_EN: Did you meet him somewhere?
 
-===word:わらわ===
+===word: わらわ===
 Example1: わらわはこの城の主です。
 Example1_EN: I am the lord of this castle.
 Example2: わらわに従いなさい。
@@ -54,7 +54,7 @@ Example2_EN: Obey me.
 Example3: わらわの力を示しましょう。
 Example3_EN: Let me show my power.
 
-===word:～かね===
+===word: ～かね===
 Example1: それはできかねます。
 Example1_EN: I'm afraid I cannot do that.
 Example2: 彼の意見には賛成しかねます。
@@ -62,7 +62,7 @@ Example2_EN: I find it hard to agree with his opinion.
 Example3: その提案は受け入れかねます。
 Example3_EN: I cannot accept that proposal.
 
-===word:逃げ延びる===
+===word: 逃げ延びる===
 Example1: 彼は危険から逃げ延びました。
 Example1_EN: He escaped from danger.
 Example2: 戦火を逃げ延びた人々がいます。
@@ -70,7 +70,7 @@ Example2_EN: There are people who escaped the war.
 Example3: 彼女は追手から逃げ延びました。
 Example3_EN: She escaped from her pursuers.
 
-===word:要注意===
+===word: 要注意===
 Example1: この地域は要注意です。
 Example1_EN: This area requires caution.
 Example2: 彼は要注意人物としてリストに載っています。
@@ -78,7 +78,7 @@ Example2_EN: He is on the list as a person to watch.
 Example3: この薬は副作用に要注意です。
 Example3_EN: This medicine requires caution regarding side effects.
 
-===word:一瞥===
+===word: 一瞥===
 Example1: 彼は私に一瞥をくれました。
 Example1_EN: He gave me a glance.
 Example2: 一瞥しただけで内容が分かりました。
@@ -86,7 +86,7 @@ Example2_EN: I understood the content with just a glance.
 Example3: 彼女は一瞥もせずに去りました。
 Example3_EN: She left without even a glance.
 
-===word:お負けに===
+===word: お負けに===
 Example1: お負けに、これも差し上げます。
 Example1_EN: As a bonus, I'll give you this too.
 Example2: お負けに、サービスを付けました。
@@ -94,7 +94,7 @@ Example2_EN: I added a service as a bonus.
 Example3: お負けに、もう一つおまけをします。
 Example3_EN: As a bonus, I'll throw in one more.
 
-===word:気負う===
+===word: 気負う===
 Example1: 彼は気負いすぎて失敗しました。
 Example1_EN: He was too eager and failed.
 Example2: 気負わずに頑張りましょう。
@@ -102,7 +102,7 @@ Example2_EN: Let's do our best without being too eager.
 Example3: 彼女は気負った態度を見せました。
 Example3_EN: She showed an overly eager attitude.
 
-===word:画竜点睛===
+===word: 画竜点睛===
 Example1: 最後の仕上げが画竜点睛です。
 Example1_EN: The final touch is the finishing stroke.
 Example2: 画竜点睛を欠いています。
@@ -110,7 +110,7 @@ Example2_EN: It lacks the finishing touch.
 Example3: この作品は画竜点睛の一筆が必要です。
 Example3_EN: This work needs a final stroke to complete it.
 
-===word:当てにならない===
+===word: 当てにならない===
 Example1: 彼の約束は当てになりません。
 Example1_EN: His promises are unreliable.
 Example2: この天気予報は当てになりません。
@@ -118,7 +118,7 @@ Example2_EN: This weather forecast is unreliable.
 Example3: 彼の意見は当てになりません。
 Example3_EN: His opinion is not to be relied upon.
 
-===word:張り付く===
+===word: 張り付く===
 Example1: 彼は壁に張り付きました。
 Example1_EN: He stuck to the wall.
 Example2: 子供が母親に張り付いています。
@@ -126,7 +126,7 @@ Example2_EN: The child is clinging to his mother.
 Example3: 湿気で紙が机に張り付きました。
 Example3_EN: The paper stuck to the desk due to humidity.
 
-===word:後退り===
+===word: 後退り===
 Example1: 彼は驚いて後退りしました。
 Example1_EN: He stepped back in surprise.
 Example2: 後退りしながら話しました。
@@ -134,7 +134,7 @@ Example2_EN: He spoke while stepping back.
 Example3: 彼女は恐怖で後退りしました。
 Example3_EN: She stepped back in fear.
 
-===word:眩い===
+===word: 眩い===
 Example1: 太陽が眩いです。
 Example1_EN: The sun is dazzling.
 Example2: 彼女の笑顔は眩いほどでした。
@@ -142,7 +142,7 @@ Example2_EN: Her smile was dazzling.
 Example3: 眩い光に目を細めました。
 Example3_EN: I squinted at the dazzling light.
 
-===word:心臓の鼓動===
+===word: 心臓の鼓動===
 Example1: 心臓の鼓動が速くなりました。
 Example1_EN: My heartbeat quickened.
 Example2: 心臓の鼓動が聞こえますか。
@@ -150,7 +150,7 @@ Example2_EN: Can you hear the heartbeat?
 Example3: 緊張で心臓の鼓動が激しいです。
 Example3_EN: My heartbeat is intense from nervousness.
 
-===word:予行===
+===word: 予行===
 Example1: 明日は予行練習があります。
 Example1_EN: There will be a rehearsal tomorrow.
 Example2: 予行をしてから本番に臨みました。

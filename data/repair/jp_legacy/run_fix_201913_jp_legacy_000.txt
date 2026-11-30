@@ -1,0 +1,65 @@
+===word: 擦り減らす===
+Meaning: to wear away; to rub down; to abrade
+Nuance_EN: This verb describes the act of physically wearing something down through friction or use. It can also be used metaphorically for depleting energy or patience. It's a transitive verb, often used in practical or mechanical contexts.
+Nuance_JP: 物理的な摩擦や使用によって物をすり減らす行為を指します。比喩的に体力や気力を消耗する意味でも使われます。他動詞で、日常的または機械的な場面でよく用いられます。
+Example1: 毎日の通勤で靴底が擦り減らされてしまった。
+Example1_EN: The soles of my shoes have been worn down from my daily commute.
+Example2: 彼は神経を擦り減らしながら仕事を続けた。
+Example2_EN: He continued working while wearing down his nerves.
+Example3: この機械は部品を擦り減らさないように設計されている。
+Example3_EN: This machine is designed so that parts don't wear down.
+
+===word: だけましだ===
+Meaning: it’s better than…; one should feel grateful for
+Nuance_EN: This phrase expresses that a situation, though not ideal, is still better than a worse alternative. It conveys a sense of relief or grudging acceptance, often used to comfort oneself or others.
+Nuance_JP: 理想的ではないが、もっと悪い状況に比べればまだ良いという意味を表します。自分や他人を慰めたり、仕方なく受け入れるニュアンスがあります。
+Example1: 遅刻したけど、来られなかっただけましだと思おう。
+Example1_EN: I was late, but let's think it's better than not being able to come at all.
+Example2: 給料は少ないが、仕事があるだけましだ。
+Example2_EN: The salary is low, but it's better than having no job.
+Example3: 雨が降っているが、昨日の嵐だけましだ。
+Example3_EN: It's raining, but it's better than yesterday's storm.
+
+===word: ヘリコプターが飛び立った。===
+Meaning: The helicopters took off together.
+Nuance_EN: This sentence describes helicopters taking off, but the input meaning says "together," which may be a mistranslation; the Japanese simply means "The helicopter took off." It's a straightforward statement of action.
+Nuance_JP: ヘリコプターが離陸する動作を述べた文です。入力の意味に「一緒に」とありますが、原文は単に「飛び立った」で、複数形か単数形かは文脈次第です。日常的な報告や描写で使われます。
+Example1: ヘリコプターが飛び立ったので、耳をふさいだ。
+Example1_EN: The helicopter took off, so I covered my ears.
+Example2: 朝早く、ヘリコプターが飛び立った音がした。
+Example2_EN: Early in the morning, I heard the sound of a helicopter taking off.
+Example3: 救助ヘリコプターが飛び立ったのを見た。
+Example3_EN: I saw the rescue helicopter take off.
+
+===word: 〜に先立って===
+Meaning: 〜に先立って - Proceeding
+Nuance_EN: This is a formal expression meaning "prior to" or "preceding" something. It is used in announcements, schedules, or formal writing to indicate an event that happens before another. It's not casual speech.
+Nuance_JP: 「〜の前に」という意味の形式的な表現です。発表、予定表、または正式な文章で、ある出来事の前に起こることを示すのに使われます。カジュアルな会話ではあまり使われません。
+Example1: 会議に先立って、資料を配布します。
+Example1_EN: Prior to the meeting, we will distribute the materials.
+Example2: 出発に先立って、全員に注意事項を伝えた。
+Example2_EN: Before departure, I informed everyone of the precautions.
+Example3: 式典に先立って、関係者だけの集まりがあった。
+Example3_EN: Preceding the ceremony, there was a gathering for相关人员 only.
+
+===word: 室外===
+Meaning: 部屋の外
+Nuance_EN: This noun means "outside the room" or "outdoor." It is a formal or technical term, often used in signs, instructions, or descriptions of spaces. It contrasts with 室内 (inside the room).
+Nuance_JP: 「部屋の外」を意味する名詞で、フォーマルまたは技術的な用語です。標識、指示、空間の説明でよく使われ、室内と対比されます。
+Example1: 室外に置いてある自転車は盗まれるかもしれません。
+Example1_EN: Bicycles left outside the room might get stolen.
+Example2: この機械は室外での使用を想定していません。
+Example2_EN: This machine is not intended for outdoor use.
+Example3: 室外の温度計を見て、寒さを確認した。
+Example3_EN: I checked the cold by looking at the outdoor thermometer.
+
+===word: 室内===
+Meaning: 部屋の中
+Nuance_EN: This noun means "inside the room" or "indoor." It is a formal or technical term, commonly used in contexts like building layouts, rules, or descriptions. It contrasts with 室外 (outside the room).
+Nuance_JP: 「部屋の中」を意味する名詞で、フォーマルまたは技術的な用語です。建物の配置、規則、説明などでよく使われ、室外と対比されます。
+Example1: 室内では靴を脱ぐのがルールです。
+Example1_EN: It's a rule to take off your shoes indoors.
+Example2: 室内の照明を調節してください。
+Example2_EN: Please adjust the indoor lighting.
+Example3: 室内でペットを飼う場合は注意が必要です。
+Example3_EN: If you keep a pet indoors, caution is necessary.

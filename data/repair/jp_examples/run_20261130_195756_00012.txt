@@ -1,0 +1,124 @@
+===word: この本は新聞に掲載された随筆をまとめたものだ===
+Example1: この本は新聞に掲載された随筆をまとめたものだと、著者が説明しています。
+Example1_EN: The author explains that this book is a collection of essays published in the newspaper.
+Example2: この本は新聞に掲載された随筆をまとめたものだということを、多くの読者が知っています。
+Example2_EN: Many readers know that this book is a collection of essays published in the newspaper.
+Example3: この本は新聞に掲載された随筆をまとめたものだと思いますが、いかがでしょうか。
+Example3_EN: I think this book is a collection of essays published in the newspaper; what do you think?
+
+===word: 卸売り===
+Example1: 卸売りは小売りよりも単価が安いです。
+Example1_EN: Wholesale has a lower unit price than retail.
+Example2: 当社では卸売りを専門に行っております。
+Example2_EN: Our company specializes in wholesale.
+Example3: 卸売りの市場は朝早くから賑わっています。
+Example3_EN: The wholesale market is bustling from early morning.
+
+===word: 自棄===
+Example1: 彼は試験に失敗して自棄になってしまいました。
+Example1_EN: He failed the exam and became desperate.
+Example2: 自棄になって食べ過ぎてしまうことがあります。
+Example2_EN: Sometimes I eat too much out of desperation.
+Example3: 自棄を起こして、大事な書類を破ってしまいました。
+Example3_EN: He became desperate and tore up important documents.
+
+===word: 今月は光熱費が高かった===
+Example1: 今月は光熱費が高かったので、節約を心がけています。
+Example1_EN: Since utility costs were high this month, I am trying to save.
+Example2: 今月は光熱費が高かったと、妻が言っておりました。
+Example2_EN: My wife said that utility costs were high this month.
+Example3: 今月は光熱費が高かったですが、来月はもっと節約したいです。
+Example3_EN: Utility costs were high this month, but I want to save more next month.
+
+===word: 一昔前に===
+Example1: 一昔前に比べて、技術は格段に進歩しました。
+Example1_EN: Compared to a decade ago, technology has advanced dramatically.
+Example2: 一昔前には考えられなかったことが、今では当たり前です。
+Example2_EN: Things that were unthinkable a decade ago are now common.
+Example3: 一昔前に流行したファッションが、再び注目されています。
+Example3_EN: Fashion that was popular a decade ago is attracting attention again.
+
+===word: 猫はくるりと体を丸めて眠りについた===
+Example1: 猫はくるりと体を丸めて眠りについたので、静かにしていました。
+Example1_EN: The cat curled up and went to sleep, so we were quiet.
+Example2: 猫はくるりと体を丸めて眠りについた様子が、とても可愛らしかったです。
+Example2_EN: The sight of the cat curling up and going to sleep was very cute.
+Example3: 猫はくるりと体を丸めて眠りについた後、朝まで起きませんでした。
+Example3_EN: After the cat curled up and went to sleep, it did not wake until morning.
+
+===word: 傍聴===
+Example1: 裁判を傍聴するために、朝早くから並びました。
+Example1_EN: I lined up early in the morning to observe the trial.
+Example2: 傍聴席は満員で、立ち見が出るほどでした。
+Example2_EN: The gallery was so full that there were standing spectators.
+Example3: この事件の傍聴を希望される方は、こちらにお申し出ください。
+Example3_EN: Those who wish to observe this case, please apply here.
+
+===word: 脈絡===
+Example1: 彼の話には脈絡がなくて、理解するのが難しかったです。
+Example1_EN: His story lacked coherence, making it difficult to understand.
+Example2: 脈絡のない質問をされると、答えに困ります。
+Example2_EN: When asked a question without context, I am at a loss for an answer.
+Example3: 文章の脈絡を考えながら読むことが大切です。
+Example3_EN: It is important to read while considering the context of the text.
+
+===word: 横着な奴だ===
+Example1: あの横着な奴だと思いましたが、実はいい人でした。
+Example1_EN: I thought he was a cheeky guy, but actually he was a nice person.
+Example2: 横着な奴だと注意されても、彼は全く気にしません。
+Example2_EN: Even when told he is a cheeky guy, he doesn't care at all.
+Example3: 横着な奴だという評判ですが、仕事はきちんとします。
+Example3_EN: He has a reputation as a cheeky guy, but he does his work properly.
+
+===word: 寝返り===
+Example1: 赤ちゃんが寝返りを打つようになりました。
+Example1_EN: The baby has started to turn over in bed.
+Example2: 彼は寝返りを打つたびに、布団が乱れてしまいます。
+Example2_EN: Every time he turns over, the futon gets messy.
+Example3: 政治の世界では、寝返りがよくあると聞きます。
+Example3_EN: I hear that betrayals are common in the political world.
+
+===word: モデルはショーで颯爽と歩いた===
+Example1: モデルはショーで颯爽と歩いたので、観客から拍手が起こりました。
+Example1_EN: The model walked briskly in the show, so the audience applauded.
+Example2: モデルはショーで颯爽と歩いた姿が、とても印象的でした。
+Example2_EN: The sight of the model walking briskly in the show was very impressive.
+Example3: モデルはショーで颯爽と歩いた後、インタビューに答えました。
+Example3_EN: After walking briskly in the show, the model answered interviews.
+
+===word: 軍国主義===
+Example1: 軍国主義の時代には、多くの若者が戦場に送られました。
+Example1_EN: During the era of militarism, many young people were sent to the battlefield.
+Example2: 軍国主義は平和を重視する現代の価値観とは相容れません。
+Example2_EN: Militarism is incompatible with modern values that emphasize peace.
+Example3: 歴史の授業で軍国主義について学びました。
+Example3_EN: I learned about militarism in history class.
+
+===word: 祖父は軍国主義の時代に育ちました===
+Example1: 祖父は軍国主義の時代に育ちましたので、当時の話をよくしてくれます。
+Example1_EN: Since my grandfather grew up in the era of militarism, he often tells me stories of that time.
+Example2: 祖父は軍国主義の時代に育ちましたが、平和を強く願っています。
+Example2_EN: My grandfather grew up in the era of militarism, but he strongly desires peace.
+Example3: 祖父は軍国主義の時代に育ちましたと、先日教えてくれました。
+Example3_EN: The other day, my grandfather told me that he grew up in the era of militarism.
+
+===word: 落ちこぼれ===
+Example1: 彼は学校の落ちこぼれでしたが、今では立派な起業家です。
+Example1_EN: He was a school dropout, but now he is a successful entrepreneur.
+Example2: 落ちこぼれを出さない教育が求められています。
+Example2_EN: Education that does not leave anyone behind is required.
+Example3: 落ちこぼれと決めつけるのは早計です。
+Example3_EN: It is hasty to label someone as a dropout.
+
+===word: 代議士===
+Example1: 代議士の方々が地域の問題について議論しています。
+Example1_EN: The members of the Diet are discussing local issues.
+Example2: 彼は三選を果たしたベテランの代議士です。
+Example2_EN: He is a veteran Diet member who has won three terms.
+Example3: 代議士の仕事は多岐にわたります。
+Example3_EN: The work of a Diet member covers a wide range.
+
+===word: 彼は痛烈な批判を浴びている===
+Example1: 彼は痛烈な批判を浴びているため、コメントを控えています。
+Example1_EN: Because he is receiving severe criticism, he is refraining from commenting.
+Example2

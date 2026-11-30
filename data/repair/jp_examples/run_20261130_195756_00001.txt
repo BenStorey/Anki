@@ -1,0 +1,159 @@
+===word: 明日から来なくていい===
+Example1: 明日から来なくていいと言われて、少しほっとしました。
+Example1_EN: I was told I don’t have to come from tomorrow, so I felt a bit relieved.
+Example2: この仕事はもう終わったので、明日から来なくていいですよ。
+Example2_EN: Since this work is already finished, you don’t need to come starting tomorrow.
+Example3: 先生が「明日から来なくていい」と言ったので、驚きました。
+Example3_EN: The teacher said, “You don’t have to come from tomorrow,” so I was surprised.
+
+===word: 雨が降らないといいですね===
+Example1: 明日のピクニック、雨が降らないといいですね。
+Example1_EN: I hope it doesn’t rain for tomorrow’s picnic.
+Example2: 試合の日は、雨が降らないといいですね。
+Example2_EN: I hope it doesn’t rain on the day of the match.
+Example3: 花火大会の夜は、雨が降らないといいですね。
+Example3_EN: I hope it doesn’t rain on the night of the fireworks festival.
+
+===word: スーさんが来てくれるといいんです===
+Example1: スーさんが来てくれるといいんですが、まだ返事がありません。
+Example1_EN: I hope Ms. Su will come, but I haven’t heard back yet.
+Example2: パーティーにスーさんが来てくれるといいんですけどね。
+Example2_EN: I wish Ms. Su would come to the party, you know.
+Example3: スーさんが来てくれるといいんですが、都合が合うかどうか。
+Example3_EN: I hope Ms. Su will come, but I wonder if she’s available.
+
+===word: ロンドンにいた時、ビサを取りました===
+Example1: ロンドンにいた時、ビサを取りましたが、手続きは簡単でした。
+Example1_EN: When I was in London, I got a visa, and the procedure was simple.
+Example2: ロンドンにいた時、ビサを取りました。とても時間がかかりました。
+Example2_EN: When I was in London, I got a visa. It took a very long time.
+Example3: ロンドンにいた時、ビサを取りましたが、今はもう期限が切れています。
+Example3_EN: When I was in London, I got a visa, but it has already expired now.
+
+===word: 疲れた時、ゆっくりお風呂に入る===
+Example1: 疲れた時、ゆっくりお風呂に入ると、とてもリラックスできます。
+Example1_EN: When I’m tired, taking a slow bath helps me relax a lot.
+Example2: 疲れた時、ゆっくりお風呂に入るのが私の習慣です。
+Example2_EN: It’s my habit to take a slow bath when I’m tired.
+Example3: 疲れた時、ゆっくりお風呂に入ることをおすすめします。
+Example3_EN: I recommend taking a slow bath when you’re tired.
+
+===word: そういうことか？===
+Example1: そういうことか？やっと意味がわかりました。
+Example1_EN: Oh, is that it? I finally understand the meaning.
+Example2: そういうことか？もっと早く教えてほしかったです。
+Example2_EN: Is that so? I wish you had told me earlier.
+Example3: そういうことか？それなら納得できます。
+Example3_EN: Oh, is that the case? Then I can accept it.
+
+===word: 放置===
+Example1: この問題を放置すると、もっと悪化する恐れがあります。
+Example1_EN: If we leave this problem unattended, it may get worse.
+Example2: 放置された自転車が駐輪場にたくさんあります。
+Example2_EN: There are many abandoned bicycles in the bicycle parking lot.
+Example3: 健康を放置すると、後で大きな病気になるかもしれません。
+Example3_EN: If you neglect your health, you might develop a serious illness later.
+
+===word: 靴を脱がなくてもいい===
+Example1: この部屋では靴を脱がなくてもいいですよ。
+Example1_EN: You don’t have to take off your shoes in this room.
+Example2: 靴を脱がなくてもいいと言われたので、そのまま入りました。
+Example2_EN: I was told I didn’t need to take off my shoes, so I went in as I was.
+Example3: 畳の部屋では靴を脱がなくてもいいわけではありません。
+Example3_EN: It’s not that you don’t have to take off your shoes in a tatami room.
+
+===word: 明日来ないみたいですね===
+Example1: 田中さんは明日来ないみたいですね。体調が悪いそうです。
+Example1_EN: It seems Tanaka won’t come tomorrow. I heard he’s not feeling well.
+Example2: 明日来ないみたいですね。予定が合わなかったのでしょう。
+Example2_EN: It looks like he won’t come tomorrow. I guess the schedule didn’t work out.
+Example3: 明日来ないみたいですね。連絡がなかったので心配です。
+Example3_EN: It seems he won’t come tomorrow. I’m worried because there was no contact.
+
+===word: いい友達でいてくれてありがとう===
+Example1: いい友達でいてくれてありがとう。いつも助けられています。
+Example1_EN: Thank you for being such a good friend. You always help me.
+Example2: いい友達でいてくれてありがとう。これからもよろしくね。
+Example2_EN: Thank you for being a good friend. I look forward to our continued friendship.
+Example3: いい友達でいてくれてありがとう。あなたのおかげで楽しいです。
+Example3_EN: Thank you for being a good friend. Thanks to you, I’m happy.
+
+===word: 美樹がどこに住んでいるか知っている？===
+Example1: 美樹がどこに住んでいるか知っている？引っ越したと聞いたんですが。
+Example1_EN: Do you know where Miki lives? I heard she moved.
+Example2: 美樹がどこに住んでいるか知っている？手紙を送りたいんです。
+Example2_EN: Do you know where Miki lives? I want to send her a letter.
+Example3: 美樹がどこに住んでいるか知っている？教えてくれますか。
+Example3_EN: Do you know where Miki lives? Could you tell me?
+
+===word: ルームメートがコンピューターを使っている間、私は本を読んで待ちました===
+Example1: ルームメートがコンピューターを使っている間、私は本を読んで待ちました。
+Example1_EN: While my roommate was using the computer, I waited by reading a book.
+Example2: ルームメートがコンピューターを使っている間、私は本を読んで待ちましたが、とても長く感じました。
+Example2_EN: While my roommate was using the computer, I waited by reading a book, but it felt very long.
+Example3: ルームメートがコンピューターを使っている間、私は本を読んで待ちました。静かで良かったです。
+Example3_EN: While my roommate was using the computer, I waited by reading a book. It was quiet and nice.
+
+===word: お父さんは子供に野菜を食べさせた===
+Example1: お父さんは子供に野菜を食べさせましたが、なかなか食べませんでした。
+Example1_EN: The father made his child eat vegetables, but the child wouldn’t eat them easily.
+Example2: お父さんは子供に野菜を食べさせた後、デザートをあげました。
+Example2_EN: After the father made his child eat vegetables, he gave him dessert.
+Example3: お父さんは子供に野菜を食べさせたので、健康に良いと思っています。
+Example3_EN: The father made his child eat vegetables, so he thinks it’s good for his health.
+
+===word: お母さんは子供に本を読ませました===
+Example1: お母さんは子供に本を読ませましたが、子供は眠くなってしまいました。
+Example1_EN: The mother made her child read a book, but the child got sleepy.
+Example2: お母さんは子供に本を読ませました。毎晩の習慣です。
+Example2_EN: The mother made her child read a book. It’s a nightly habit.
+Example3: お母さんは子供に本を読ませました。子供はとても楽しんでいました。
+Example3_EN: The mother made her child read a book. The child was enjoying it very much.
+
+===word: 生活になくてはならない===
+Example1: 水は生活になくてはならないものです。
+Example1_EN: Water is indispensable for daily life.
+Example2: インターネットは現代の生活になくてはならない存在です。
+Example2_EN: The internet is an indispensable part of modern life.
+Example3: この道具は私の生活になくてはならないものです。
+Example3_EN: This tool is essential for my daily life.
+
+===word: 暑くても、エアコンをつけない===
+Example1: 暑くても、エアコンをつけない主義なんです。
+Example1_EN: Even if it’s hot, I have a policy of not turning on the air conditioner.
+Example2: 暑くても、エアコンをつけないと決めています。
+Example2_EN: I’ve decided not to turn on the air conditioner even if it’s hot.
+Example3: 暑くても、エアコンをつけない方が体にいいと言われました。
+Example3_EN: I was told it’s better for your health not to turn on the air conditioner even if it’s hot.
+
+===word: ステーキは、おはしでは食べにくい===
+Example1: ステーキは、おはしでは食べにくいので、フォークを使います。
+Example1_EN: Steak is hard to eat with chopsticks, so I use a fork.
+Example2: ステーキは、おはしでは食べにくいですが、頑張ってみます。
+Example2_EN: Steak is hard to eat with chopsticks, but I’ll try my best.
+Example3: ステーキは、おはしでは食べにくいとよく言われます。
+Example3_EN: It’s often said that steak is difficult to eat with chopsticks.
+
+===word: コーヒーを飲んだので、なかなか眠られなかった===
+Example1: コーヒーを飲んだので、なかなか眠られなかったです。
+Example1_EN: Because I drank coffee, I had trouble falling asleep.
+Example2: 夜にコーヒーを飲んだので、なかなか眠られませんでした。
+Example2_EN: I drank coffee at night, so I couldn’t sleep easily.
+Example3: コーヒーを飲んだので、なかなか眠られなかった経験があります。
+Example3_EN: I’ve had the experience of having trouble sleeping because I drank coffee.
+
+===word: いいレストランであればあるほど高い===
+Example1: いいレストランであればあるほど高いというわけではありません。
+Example1_EN: It’s not necessarily true that the better the restaurant, the more expensive it is.
+Example2: いいレストランであればあるほど高い傾向があります。
+Example2_EN: There is a tendency that the better the restaurant, the more expensive it is.
+Example3: いいレストランであればあるほど高いですが、たまには行きたいです。
+Example3_EN: The better the restaurant, the more expensive it is, but I want to go sometimes.
+
+===word: 説明は簡単であればあるほどいい===
+Example1: 説明は簡単であればあるほどいいと私は思います。
+Example1_EN: I think the simpler the explanation, the better.
+Example2: 説明は簡単であればあるほどいいですが、内容は正確でなければなりません。
+Example2_EN: The simpler the explanation, the better, but the content must be accurate.
+Example3: 説明は簡単であればあるほどいいとよく言われます。
+Example3_EN: It’s often said that the simpler the explanation, the better.

@@ -1,0 +1,159 @@
+===word: 庁舎===
+Example1: 新しい庁舎の建設が来月から始まります。
+Example1_EN: Construction of the new government building will start next month.
+Example2: あの庁舎には多くの市民が訪れます。
+Example2_EN: Many citizens visit that government building.
+Example3: 庁舎の周りには公園が整備されています。
+Example3_EN: A park is maintained around the government building.
+
+===word: 自粛===
+Example1: イベントの自粛が呼びかけられています。
+Example1_EN: Self-restraint from events is being called for.
+Example2: 彼は外出を自粛することにしました。
+Example2_EN: He decided to refrain from going out.
+Example3: 自粛期間中は家で過ごすようにしましょう。
+Example3_EN: Let's spend time at home during the self-restraint period.
+
+===word: 大逆===
+Example1: 大逆罪は歴史上重要な概念です。
+Example1_EN: High treason is an important concept in history.
+Example2: その事件は大逆行為として扱われました。
+Example2_EN: That incident was treated as an act of high treason.
+Example3: 大逆の罪で処刑された人物がいます。
+Example3_EN: There are people executed for the crime of high treason.
+
+===word: 指折り===
+Example1: 彼は指折りのピアニストとして知られています。
+Example1_EN: He is known as a leading pianist.
+Example2: この町で指折りのレストランを予約しました。
+Example2_EN: I reserved a table at one of the top restaurants in this town.
+Example3: 彼女はクラスで指折りの優秀な学生です。
+Example3_EN: She is one of the top excellent students in the class.
+
+===word: 鉢合わせ===
+Example1: 駅で偶然彼と鉢合わせしました。
+Example1_EN: I happened to run into him at the station.
+Example2: 鉢合わせしないように時間をずらしましょう。
+Example2_EN: Let's stagger the times to avoid bumping into each other.
+Example3: 会議の前に彼女と鉢合わせて驚きました。
+Example3_EN: I was surprised to run into her before the meeting.
+
+===word: 呆気ない===
+Example1: 試合は呆気ない結果に終わりました。
+Example1_EN: The match ended in an anticlimactic result.
+Example2: 彼の返事は呆気ないものでした。
+Example2_EN: His reply was disappointingly brief.
+Example3: 呆気ないほど簡単に問題が解けました。
+Example3_EN: I solved the problem so easily it was almost disappointing.
+
+===word: 戦争のさいには歩兵はとるに足らないものだ。===
+Example1: 戦争のさいには歩兵はとるに足らないものだと言われますが、実際は重要です。
+Example1_EN: It is said that infantry are insignificant in war, but in reality they are important.
+Example2: 戦争のさいには歩兵はとるに足らないものだという意見もあります。
+Example2_EN: There is an opinion that infantry are negligible during war.
+Example3: 戦争のさいには歩兵はとるに足らないものだと考えてはいけません。
+Example3_EN: You must not think that infantry are worthless in times of war.
+
+===word: 方舟===
+Example1: ノアの方舟の物語は有名です。
+Example1_EN: The story of Noah's Ark is famous.
+Example2: 方舟は洪水から命を守るための船です。
+Example2_EN: An ark is a ship to protect life from floods.
+Example3: その方舟の模型を博物館で見ました。
+Example3_EN: I saw a model of that ark at the museum.
+
+===word: 橋梁===
+Example1: この橋梁は来年完成する予定です。
+Example1_EN: This bridge is scheduled to be completed next year.
+Example2: 橋梁の点検は定期的に行われます。
+Example2_EN: Bridge inspections are conducted regularly.
+Example3: 古い橋梁は耐震補強が必要です。
+Example3_EN: Old bridges need seismic reinforcement.
+
+===word: 稟議===
+Example1: この企画は稟議を通さなければなりません。
+Example1_EN: This plan must go through the approval process.
+Example2: 稟議書を提出しました。
+Example2_EN: I submitted the approval request document.
+Example3: 稟議が承認されるまで待ちましょう。
+Example3_EN: Let's wait until the approval is granted.
+
+===word: 苦境===
+Example1: 彼は経済的な苦境に立たされています。
+Example1_EN: He is in a difficult financial situation.
+Example2: 苦境を乗り越えるために努力しています。
+Example2_EN: I am making efforts to overcome the hardship.
+Example3: その会社は苦境から脱却しました。
+Example3_EN: That company has emerged from its difficulties.
+
+===word: 零細企業はインフレで苦境に陥っています。===
+Example1: 零細企業はインフレで苦境に陥っていますが、支援が必要です。
+Example1_EN: Small businesses are in a difficult situation due to inflation, and they need support.
+Example2: 零細企業はインフレで苦境に陥っていますから、対策を考えましょう。
+Example2_EN: Since small businesses are struggling with inflation, let's think of countermeasures.
+Example3: 零細企業はインフレで苦境に陥っていますので、助成金が役立ちます。
+Example3_EN: As small businesses are in distress due to inflation, subsidies will help.
+
+===word: 字義===
+Example1: この言葉は字義通りに解釈してください。
+Example1_EN: Please interpret this word literally.
+Example2: 字義を調べると意味が明確になります。
+Example2_EN: Looking up the literal meaning clarifies it.
+Example3: 字義と実際の用法は異なることがあります。
+Example3_EN: The literal meaning and actual usage sometimes differ.
+
+===word: 鬩ぐ===
+Example1: 兄弟が遺産をめぐって鬩ぎ合っています。
+Example1_EN: The siblings are squabbling over the inheritance.
+Example2: 彼らは意見の違いで鬩ぎ合いました。
+Example2_EN: They quarreled over differences of opinion.
+Example3: 犬たちが餌をめぐって鬩ぎ合っています。
+Example3_EN: The dogs are fighting over food.
+
+===word: 小出し===
+Example1: 情報を小出しにするのはやめてください。
+Example1_EN: Please stop releasing information bit by bit.
+Example2: 彼は資金を小出しに渡しました。
+Example2_EN: He handed over the funds in small amounts.
+Example3: 小出しにすると相手が混乱します。
+Example3_EN: Giving it out little by little confuses the other party.
+
+===word: 愛は小出しにせよ。===
+Example1: 愛は小出しにせよという格言があります。
+Example1_EN: There is a proverb that says to give love little by little.
+Example2: 愛は小出しにせよと彼女にアドバイスしました。
+Example2_EN: I advised her to show love in small doses.
+Example3: 愛は小出しにせよと言われますが、私は賛成しません。
+Example3_EN: It is said to give love sparingly, but I disagree.
+
+===word: ウカウカせぬ===
+Example1: ウカウカせぬように気をつけてください。
+Example1_EN: Please be careful not to be careless.
+Example2: 彼はウカウカせずに仕事を進めました。
+Example2_EN: He proceeded with the work without being careless.
+Example3: ウカウカせぬと失敗しますよ。
+Example3_EN: If you are not careful, you will fail.
+
+===word: 仕事をほったらかしておいた===
+Example1: 仕事をほったらかしておいたので、後で大変でした。
+Example1_EN: I left the work undone, so it was tough later.
+Example2: 彼は仕事をほったらかしておいて遊びに行きました。
+Example2_EN: He neglected his work and went out to play.
+Example3: 仕事をほったらかしておいたことを謝りました。
+Example3_EN: I apologized for having left the work unattended.
+
+===word: 痛快な文章===
+Example1: 彼の痛快な文章は読者を魅了します。
+Example1_EN: His exhilarating writing captivates readers.
+Example2: この痛快な文章をぜひ読んでみてください。
+Example2_EN: Please do read this exhilarating piece of writing.
+Example3: 痛快な文章を書くのが彼の得意です。
+Example3_EN: Writing exhilarating prose is his specialty.
+
+===word: まんざら夢ではない===
+Example1: 彼の計画はまんざら夢ではないと思います。
+Example1_EN: I think his plan is not entirely a dream.
+Example2: 成功はまんざら夢ではないと信じています。
+Example2_EN: I believe success is not completely out of reach.
+Example3: その目標はまんざら夢ではないでしょう。
+Example3_EN: That goal is not entirely a dream, is it?

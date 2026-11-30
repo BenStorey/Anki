@@ -1,0 +1,159 @@
+===word: 色紙===
+Example1: 友達と一緒に色紙で鶴を折りました。
+Example1_EN: I folded a paper crane with my friend using colored paper.
+Example2: 卒業記念に色紙にメッセージを書いてもらいました。
+Example2_EN: I had everyone write messages on a colored paper board as a graduation souvenir.
+Example3: この色紙は手作りのカードにぴったりですね。
+Example3_EN: This colored paper is perfect for handmade cards, isn't it?
+
+===word: 色紙（染めたの）===
+Example1: 染めた色紙を使って、美しい貼り絵を作りました。
+Example1_EN: I made a beautiful collage using dyed colored paper.
+Example2: この染めた色紙は、独特な風合いがあって素敵です。
+Example2_EN: This dyed colored paper has a unique texture and is lovely.
+Example3: 染めた色紙を乾かしてから、工作に使ってください。
+Example3_EN: Please dry the dyed colored paper before using it for crafts.
+
+===word: 力走（する）===
+Example1: 彼はマラソンで最後まで力走しました。
+Example1_EN: He ran with all his might to the end of the marathon.
+Example2: 選手たちがゴールを目指して力走しています。
+Example2_EN: The athletes are sprinting with full effort toward the goal.
+Example3: このレースでは、全員が力走する姿が印象的でした。
+Example3_EN: In this race, the sight of everyone running with all their strength was impressive.
+
+===word: 誰が店番をしているですか？===
+Example1: すみません、今日は誰が店番をしていますか。
+Example1_EN: Excuse me, who is minding the store today?
+Example2: 午後は誰が店番をしているか教えてください。
+Example2_EN: Please tell me who is working at the store in the afternoon.
+Example3: 店番をしている人は誰ですか。
+Example3_EN: Who is the person minding the store?
+
+===word: 編む===
+Example1: 母がセーターを編んでくれました。
+Example1_EN: My mother knitted a sweater for me.
+Example2: このバスケットは竹で編んであります。
+Example2_EN: This basket is woven from bamboo.
+Example3: 彼女は髪を三つ編みに編みました。
+Example3_EN: She braided her hair into a three-strand braid.
+
+===word: 悪口を言う===
+Example1: 他人の悪口を言うのはやめましょう。
+Example1_EN: Let's stop saying bad things about others.
+Example2: 彼は友達の悪口を言って、後で後悔しました。
+Example2_EN: He spoke ill of his friend and later regretted it.
+Example3: 悪口を言う代わりに、直接話し合うことが大切です。
+Example3_EN: Instead of speaking ill, it's important to discuss things directly.
+
+===word: 区分け（する）===
+Example1: ごみを種類ごとに区分けしてください。
+Example1_EN: Please sort the garbage by type.
+Example2: この書類は日付で区分けしてあります。
+Example2_EN: These documents are sorted by date.
+Example3: 部屋を用途に応じて区分けする必要があります。
+Example3_EN: We need to divide the room according to its use.
+
+===word: 物事===
+Example1: 物事を冷静に判断することが大切です。
+Example1_EN: It is important to judge things calmly.
+Example2: 彼は物事を前向きに考える人です。
+Example2_EN: He is a person who thinks about things positively.
+Example3: 物事には良い面と悪い面があります。
+Example3_EN: Things have both good and bad aspects.
+
+===word: ご乗車ありがとうございます！===
+Example1: ご乗車ありがとうございます。次の駅は東京駅です。
+Example1_EN: Thank you for boarding. The next station is Tokyo Station.
+Example2: ご乗車ありがとうございます。お忘れ物のないようご注意ください。
+Example2_EN: Thank you for boarding. Please be careful not to leave anything behind.
+Example3: ご乗車ありがとうございます。本日はご利用いただき誠にありがとうございます。
+Example3_EN: Thank you for boarding. We truly appreciate your patronage today.
+
+===word: 海岸===
+Example1: 夏休みに家族で海岸へ行きました。
+Example1_EN: I went to the beach with my family during summer vacation.
+Example2: この海岸は夕日がとても美しいです。
+Example2_EN: The sunset at this coast is very beautiful.
+Example3: 海岸を散歩しながら、貝殻を拾いました。
+Example3_EN: I picked up shells while walking along the coast.
+
+===word: 放送===
+Example1: このニュースは午後七時に放送されます。
+Example1_EN: This news will be broadcast at 7 p.m.
+Example2: ラジオの放送を聞きながら、朝ごはんを食べました。
+Example2_EN: I ate breakfast while listening to the radio broadcast.
+Example3: 放送が始まるまで、しばらくお待ちください。
+Example3_EN: Please wait a moment until the broadcast begins.
+
+===word: うっかり===
+Example1: うっかり傘を電車に置き忘れてしまいました。
+Example1_EN: I carelessly left my umbrella on the train.
+Example2: うっかり約束の時間を間違えてしまいました。
+Example2_EN: I mistakenly got the appointment time wrong.
+Example3: うっかりコップを倒して、水をこぼしました。
+Example3_EN: I accidentally knocked over a glass and spilled water.
+
+===word: 梅===
+Example1: 春になると梅の花が美しく咲きます。
+Example1_EN: In spring, plum blossoms bloom beautifully.
+Example2: 梅酒は梅の実を漬けて作るお酒です。
+Example2_EN: Umeshu is a liquor made by steeping plum fruits.
+Example3: この梅は甘酸っぱくて、とても美味しいです。
+Example3_EN: This plum is sweet and sour, and very delicious.
+
+===word: 公害===
+Example1: 公害を防ぐために、工場の規制が強化されました。
+Example1_EN: Regulations on factories have been strengthened to prevent pollution.
+Example2: この地域では、かつて深刻な公害問題がありました。
+Example2_EN: This area once had a serious pollution problem.
+Example3: 公害のない社会を目指して、環境保護活動が行われています。
+Example3_EN: Environmental protection activities are being carried out to aim for a society without pollution.
+
+===word: 自覚（する）===
+Example1: 彼は自分の責任を自覚しています。
+Example1_EN: He is aware of his own responsibility.
+Example2: 健康管理の大切さを自覚する必要があります。
+Example2_EN: We need to be aware of the importance of health management.
+Example3: 彼女は自分の能力を十分に自覚していません。
+Example3_EN: She is not fully aware of her own abilities.
+
+===word: 首府===
+Example1: 東京は日本の首府です。
+Example1_EN: Tokyo is the capital of Japan.
+Example2: この国の首府は歴史的な建造物が多くあります。
+Example2_EN: The capital of this country has many historical buildings.
+Example3: 首府には政府の主要な機関が集まっています。
+Example3_EN: The main government institutions are concentrated in the capital.
+
+===word: 唱える===
+Example1: 彼は平和を唱える演説を行いました。
+Example1_EN: He gave a speech advocating for peace.
+Example2: 新しい理論を唱える学者が現れました。
+Example2_EN: A scholar advocating a new theory has appeared.
+Example3: お経を唱えることで、心が落ち着きます。
+Example3_EN: By chanting sutras, my mind becomes calm.
+
+===word: 寒くなるから、ヒーターをつけておきました===
+Example1: 寒くなるから、ヒーターをつけておきました。
+Example1_EN: It's going to get cold, so I turned on the heater in advance.
+Example2: 寒くなるから、ヒーターをつけておきました。部屋が暖かくなっていますよ。
+Example2_EN: It's going to get cold, so I turned on the heater beforehand. The room is getting warm.
+Example3: 寒くなるから、ヒーターをつけておきました。これで大丈夫でしょう。
+Example3_EN: It's going to get cold, so I turned on the heater in advance. This should be fine.
+
+===word: ホテルを予約しておかなくちゃいけない===
+Example1: 旅行の前に、ホテルを予約しておかなくちゃいけません。
+Example1_EN: I have to make a hotel reservation before the trip.
+Example2: ホテルを予約しておかなくちゃいけないので、今すぐ電話します。
+Example2_EN: I need to reserve a hotel, so I'll call right now.
+Example3: 混雑する時期なので、ホテルを予約しておかなくちゃいけないと思います。
+Example3_EN: Since it's a busy season, I think we need to reserve a hotel in advance.
+
+===word: やっぱり、王女様か===
+Example1: やっぱり、あの方は王女様だったんですね。
+Example1_EN: As I thought, that person was the princess.
+Example2: やっぱり、王女様かと思いました。お美しい方ですね。
+Example2_EN: I thought so, she is the princess. She is a beautiful person.
+Example3: やっぱり、王女様か。その証拠を見せていただけますか。
+Example3_EN: So she is the princess after all. Could you show me the proof?

@@ -1,88 +1,88 @@
-===word:直列===
+===word: 直列===
 Example1: この回路は直列に接続されています。
 Example1_EN: This circuit is connected in series.
 Example2: 直列エンジンは整備がしやすいと言われています。
 Example2_EN: Inline engines are said to be easy to maintain.
 Example3: 直列に並んだ数字を確認してください。
 Example3_EN: Please check the numbers lined up in a row.
-===word:便乗===
+===word: 便乗===
 Example1: 人気に便乗して新商品を発売するのはよくある戦略です。
 Example1_EN: It's a common strategy to launch a new product by riding on a trend.
 Example2: 彼の意見に便乗するのはやめたほうがいいと思います。
 Example2_EN: I think you should stop jumping on his opinion.
 Example3: 便乗値上げは消費者から批判を受けやすいです。
 Example3_EN: Opportunistic price hikes are likely to draw criticism from consumers.
-===word:貨車===
+===word: 貨車===
 Example1: 貨車には大量の石炭が積まれていました。
 Example1_EN: The freight car was loaded with a large amount of coal.
 Example2: 貨車を連結する作業は危険を伴います。
 Example2_EN: The work of coupling freight cars involves danger.
 Example3: 古い貨車が線路脇に放置されていました。
 Example3_EN: An old freight car was left abandoned by the trackside.
-===word:卸売り===
+===word: 卸売り===
 Example1: この商品は卸売り価格で提供しています。
 Example1_EN: We offer this product at wholesale prices.
 Example2: 卸売り市場では早朝から取引が始まります。
 Example2_EN: Transactions begin early in the morning at the wholesale market.
 Example3: 卸売りと小売りでは価格が大きく違います。
 Example3_EN: There is a big difference in price between wholesale and retail.
-===word:自棄===
+===word: 自棄===
 Example1: 自棄になって甘いものを食べ過ぎてしまいました。
 Example1_EN: I gave up and ate too many sweets.
 Example2: 彼は自棄っぽい態度で仕事を投げ出しました。
 Example2_EN: He abandoned his work with a reckless attitude.
 Example3: 自棄を起こして無茶な運転をするのは危険です。
 Example3_EN: It's dangerous to drive recklessly out of desperation.
-===word:一昔前に===
+===word: 一昔前に===
 Example1: 一昔前には考えられなかった技術ですね。
 Example1_EN: This is technology that would have been unthinkable a decade ago.
 Example2: 一昔前の流行が再び注目されています。
 Example2_EN: Trends from a decade ago are getting attention again.
 Example3: 一昔前と比べて生活様式が大きく変わりました。
 Example3_EN: Lifestyles have changed greatly compared to a decade ago.
-===word:傍聴===
+===word: 傍聴===
 Example1: 裁判を傍聴するために早く並びました。
 Example1_EN: I lined up early to observe the trial.
 Example2: 傍聴席は満員で立ち見が出ていました。
 Example2_EN: The gallery was full, with some people standing.
 Example3: 議会の傍聴は誰でも自由にできます。
 Example3_EN: Anyone can freely observe the parliamentary session.
-===word:脈絡===
+===word: 脈絡===
 Example1: 彼の話には脈絡がなくて理解できませんでした。
 Example1_EN: His story had no coherence, so I couldn't understand it.
 Example2: 脈絡のない質問をされると戸惑います。
 Example2_EN: I get confused when asked a question with no context.
 Example3: この文章は脈絡が通っていて読みやすいです。
 Example3_EN: This text is coherent and easy to read.
-===word:横着===
+===word: 横着===
 Example1: 横着をして宿題を後回しにしたら叱られました。
 Example1_EN: I got scolded for being lazy and putting off my homework.
 Example2: 彼は横着な性格で、いつも人に頼ります。
 Example2_EN: He has a lazy personality and always relies on others.
 Example3: 横着な方法で問題を解決しようとするのは良くないです。
 Example3_EN: It's not good to try to solve problems in a lazy way.
-===word:寝返り===
+===word: 寝返り===
 Example1: 赤ちゃんが初めて寝返りを打ちました。
 Example1_EN: The baby rolled over for the first time.
 Example2: 寝返りを打つたびに布団がずれてしまいます。
 Example2_EN: Every time I turn over in bed, the futon shifts.
 Example3: 彼は政治的に寝返りを打ったと批判されました。
 Example3_EN: He was criticized for switching sides politically.
-===word:軍国主義===
+===word: 軍国主義===
 Example1: 軍国主義の時代には教育も大きく影響を受けました。
 Example1_EN: During the era of militarism, education was also greatly affected.
 Example2: 軍国主義を批判する本を読みました。
 Example2_EN: I read a book that criticizes militarism.
 Example3: 現代では軍国主義は否定される傾向にあります。
 Example3_EN: In modern times, militarism tends to be rejected.
-===word:落ちこぼれ===
+===word: 落ちこぼれ===
 Example1: 落ちこぼれと言われても諦めたくありません。
 Example1_EN: Even if I'm called a dropout, I don't want to give up.
 Example2: 教育現場では落ちこぼれを出さない工夫が必要です。
 Example2_EN: In education, efforts are needed to prevent students from falling behind.
 Example3: 彼は落ちこぼれだったが、努力して成功しました。
 Example3_EN: He was a dropout, but he succeeded through hard work.
-===word:代議士===
+===word: 代議士===
 Example1: 代議士は国民の代表として責任があります。
 Example1_EN: A member of the Diet has responsibility as a representative of the people.
 Example2: 地元の代議士に陳情に行きました。

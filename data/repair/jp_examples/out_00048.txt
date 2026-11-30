@@ -1,4 +1,4 @@
-===word:散財===
+===word: 散財===
 Example1: 先月の旅行でかなり散財してしまいました。
 Example1_EN: I ended up spending quite a lot on last month's trip.
 Example2: 彼は高級レストランで散財するのが好きです。
@@ -6,7 +6,7 @@ Example2_EN: He likes to splurge at high-end restaurants.
 Example3: ボーナスが出たので、つい散財してしまいました。
 Example3_EN: Since I got a bonus, I ended up spending recklessly.
 
-===word:気詰まり===
+===word: 気詰まり===
 Example1: 初めてのパーティーで、知らない人ばかりで気詰まりでした。
 Example1_EN: At the first party, I felt awkward because there were only strangers.
 Example2: 上司と二人きりになると、いつも気詰まりを感じます。
@@ -14,7 +14,7 @@ Example2_EN: I always feel constrained when I'm alone with my boss.
 Example3: 彼女の前で失敗して、気詰まりな空気になりました。
 Example3_EN: After making a mistake in front of her, the atmosphere became awkward.
 
-===word:回れ右===
+===word: 回れ右===
 Example1: 先生の指示で、全員が回れ右をしました。
 Example1_EN: Everyone did an about-face at the teacher's instruction.
 Example2: 彼はその提案を聞いて、即座に回れ右をして去りました。
@@ -22,7 +22,7 @@ Example2_EN: Upon hearing the proposal, he immediately turned around and left.
 Example3: 回れ右をして、元の場所に戻ってください。
 Example3_EN: Please turn around and go back to where you were.
 
-===word:高らか===
+===word: 高らか===
 Example1: 彼は優勝の知らせを高らかに宣言しました。
 Example1_EN: He loudly and proudly announced the news of his victory.
 Example2: 鐘の音が山々に高らかに響き渡りました。
@@ -30,7 +30,7 @@ Example2_EN: The sound of the bell resounded loudly through the mountains.
 Example3: 彼女は高らかに笑いながら、部屋に入ってきました。
 Example3_EN: She entered the room laughing loudly and cheerfully.
 
-===word:懸け橋===
+===word: 懸け橋===
 Example1: このプロジェクトは日米交流の懸け橋となるでしょう。
 Example1_EN: This project will become a bridge for Japan-US exchange.
 Example2: 彼は異なる文化の懸け橋として活躍しています。
@@ -38,7 +38,7 @@ Example2_EN: He is active as a bridge between different cultures.
 Example3: この協定が両国の懸け橋になることを願っています。
 Example3_EN: I hope this agreement will become a bridge between the two countries.
 
-===word:いいようにする===
+===word: いいようにする===
 Example1: 彼はいつも私をいいように使います。
 Example1_EN: He always uses me as he pleases.
 Example2: 彼女にいいようにされて、悔しい思いをしました。
@@ -46,7 +46,7 @@ Example2_EN: I felt frustrated because she took advantage of me.
 Example3: あの会社は下請けをいいように扱っていると聞きました。
 Example3_EN: I heard that company treats its subcontractors as they like.
 
-===word:天狗礫===
+===word: 天狗礫===
 Example1: 昔話では、天狗礫が山で起こる不思議な現象とされています。
 Example1_EN: In old tales, tengu tsubute is considered a mysterious phenomenon that occurs in the mountains.
 Example2: 彼は天狗礫に当たって怪我をしたと言っています。
@@ -54,7 +54,7 @@ Example2_EN: He says he was hit by a tengu tsubute and got injured.
 Example3: この地域では天狗礫の伝説が今も語り継がれています。
 Example3_EN: In this region, the legend of tengu tsubute is still passed down.
 
-===word:腫れぼったい===
+===word: 腫れぼったい===
 Example1: 昨夜あまり眠れなかったので、目が腫れぼったいです。
 Example1_EN: I couldn't sleep well last night, so my eyes are puffy.
 Example2: アレルギーのせいで、まぶたが腫れぼったくなりました。
@@ -62,7 +62,7 @@ Example2_EN: My eyelids became swollen due to allergies.
 Example3: 泣いた後はいつも顔が腫れぼったくなります。
 Example3_EN: My face always gets puffy after crying.
 
-===word:所番地===
+===word: 所番地===
 Example1: この書類には所番地を正確に記入してください。
 Example1_EN: Please fill in the property number accurately on this document.
 Example2: その土地の所番地を確認する必要があります。
@@ -70,7 +70,7 @@ Example2_EN: We need to confirm the property number of that land.
 Example3: 所番地が変わったので、登記の修正をしました。
 Example3_EN: Since the property number changed, I corrected the registration.
 
-===word:神経を尖らせる===
+===word: 神経を尖らせる===
 Example1: 彼は周囲の音に神経を尖らせていました。
 Example1_EN: He was sharpening his senses to the sounds around him.
 Example2: 試験の結果が気になって、神経を尖らせています。
@@ -78,7 +78,7 @@ Example2_EN: I'm on edge worrying about the exam results.
 Example3: 彼女は些細なことに神経を尖らせる癖があります。
 Example3_EN: She has a habit of getting worked up over trivial things.
 
-===word:細引き===
+===word: 細引き===
 Example1: この細引きはとても丈夫で、荷造りに便利です。
 Example1_EN: This thin rope is very strong and convenient for packing.
 Example2: 細引きで荷物をしっかり縛ってください。
@@ -86,7 +86,7 @@ Example2_EN: Please tie the luggage tightly with the thin rope.
 Example3: 細引きは百円ショップでも手に入ります。
 Example3_EN: Thin rope is also available at 100-yen shops.
 
-===word:一字一句===
+===word: 一字一句===
 Example1: 彼のスピーチを一字一句正確に書き留めました。
 Example1_EN: I wrote down his speech accurately, word for word.
 Example2: この契約書は一字一句確認する必要があります。
@@ -94,7 +94,7 @@ Example2_EN: We need to check this contract word for word.
 Example3: 彼女はその詩を一字一句暗記しています。
 Example3_EN: She has memorized that poem word for word.
 
-===word:一家団欒===
+===word: 一家団欒===
 Example1: 年末は一家団欒で過ごすのが我が家の伝統です。
 Example1_EN: Spending the year-end in family harmony is a tradition in our home.
 Example2: 一家団欒の時間は何よりの幸せです。
@@ -102,7 +102,7 @@ Example2_EN: Family time together is the greatest happiness.
 Example3: 暖炉の前で一家団欒を楽しみました。
 Example3_EN: We enjoyed family togetherness in front of the fireplace.
 
-===word:解禁===
+===word: 解禁===
 Example1: その映画の公開が来月解禁されます。
 Example1_EN: The release of that movie will be lifted next month.
 Example2: 今年の鮭漁がついに解禁になりました。
@@ -110,7 +110,7 @@ Example2_EN: This year's salmon fishing has finally been opened.
 Example3: その情報の報道解禁は明日の午後三時です。
 Example3_EN: The embargo on reporting that information will be lifted tomorrow at 3 PM.
 
-===word:滞空時間===
+===word: 滞空時間===
 Example1: この飛行機の滞空時間は約十時間です。
 Example1_EN: The flight time of this airplane is about ten hours.
 Example2: 彼のジャンプの滞空時間は驚くほど長かったです。
@@ -118,7 +118,7 @@ Example2_EN: The hang time of his jump was surprisingly long.
 Example3: 滞空時間を延ばすために、軽量素材が使われています。
 Example3_EN: Lightweight materials are used to extend the flight time.
 
-===word:杜絶===
+===word: 杜絶===
 Example1: その地域では交通が杜絶してしまいました。
 Example1_EN: Traffic in that area has been completely cut off.
 Example2: 戦争により、物資の供給が杜絶しました。
@@ -126,7 +126,7 @@ Example2_EN: The supply of goods was severed due to the war.
 Example3: 連絡が杜絶していた友人が、突然訪ねてきました。
 Example3_EN: A friend with whom I had lost contact suddenly came to visit.
 
-===word:サイケ===
+===word: サイケ===
 Example1: 彼女はサイケな模様の服が大好きです。
 Example1_EN: She loves clothes with psychedelic patterns.
 Example2: その部屋はサイケな雰囲気で飾られていました。
@@ -134,7 +134,7 @@ Example2_EN: The room was decorated with a psychedelic atmosphere.
 Example3: サイケな音楽を聴くと、不思議な気分になります。
 Example3_EN: Listening to psychedelic music puts me in a strange mood.
 
-===word:初手===
+===word: 初手===
 Example1: 将棋の初手はとても重要です。
 Example1_EN: The first move in shogi is very important.
 Example2: 交渉の初手で、彼は強気な姿勢を見せました。
@@ -142,7 +142,7 @@ Example2_EN: He showed an aggressive stance from the first move in the negotiati
 Example3: この問題の初手として、データを集める必要があります。
 Example3_EN: As a first step for this problem, we need to collect data.
 
-===word:核抑止===
+===word: 核抑止===
 Example1: 核抑止力は国際政治の重要な要素です。
 Example1_EN: Nuclear deterrence is an important element in international politics.
 Example2: 核抑止に頼るだけでは、平和は維持できないと多くの専門家が言います。
@@ -150,7 +150,7 @@ Example2_EN: Many experts say that peace cannot be maintained by relying only on
 Example3: この条約は核抑止の枠組みを強化することを目的としています。
 Example3_EN: This treaty aims to strengthen the framework of nuclear deterrence.
 
-===word:選り好み===
+===word: 選り好み===
 Example1: 彼女は食べ物の選り好みが激しいです。
 Example1_EN: She is very picky about food.
 Example2: 仕事に選り好みをすると、チャンスを逃しますよ。

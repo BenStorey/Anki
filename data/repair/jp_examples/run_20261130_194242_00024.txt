@@ -1,4 +1,4 @@
-===word:図太い===
+===word: 図太い===
 Example1: 彼は図太い神経の持ち主で、どんな批判にも動じません。
 Example1_EN: He has thick skin and is unfazed by any criticism.
 Example2: あの政治家は図太い態度で非難をかわしました。
@@ -6,7 +6,7 @@ Example2_EN: That politician brushed off the criticism with a brazen attitude.
 Example3: 図太い性格の彼女は、失敗してもすぐに立ち直ります。
 Example3_EN: With her bold personality, she bounces back quickly even after failure.
 
-===word:配給===
+===word: 配給===
 Example1: 戦時中は食料が厳しく配給されていました。
 Example1_EN: During the war, food was strictly rationed.
 Example2: この地域では水の配給が定期的に行われています。
@@ -14,7 +14,7 @@ Example2_EN: Water distribution is carried out regularly in this area.
 Example3: 配給制度は物資不足の際に重要でした。
 Example3_EN: The rationing system was important during times of shortage.
 
-===word:直向に===
+===word: 直向に===
 Example1: 彼は直向に研究に打ち込んでいます。
 Example1_EN: He is devoting himself single-mindedly to his research.
 Example2: 直向に努力を続ければ、必ず成果が出ます。
@@ -22,7 +22,7 @@ Example2_EN: If you keep making earnest efforts, results will surely come.
 Example3: 彼女は直向に夢を追いかけています。
 Example3_EN: She is pursuing her dream with unwavering dedication.
 
-===word:審問===
+===word: 審問===
 Example1: 裁判所で証人の審問が行われました。
 Example1_EN: The examination of the witness was conducted in court.
 Example2: 審問の結果、容疑者は無罪となりました。
@@ -30,7 +30,7 @@ Example2_EN: As a result of the interrogation, the suspect was found innocent.
 Example3: 厳しい審問に耐えなければなりませんでした。
 Example3_EN: They had to endure a rigorous questioning.
 
-===word:輪廻===
+===word: 輪廻===
 Example1: 仏教では輪廻の考え方が重要です。
 Example1_EN: The concept of reincarnation is important in Buddhism.
 Example2: 輪廻から解脱することが悟りの目標です。
@@ -38,7 +38,7 @@ Example2_EN: Attaining liberation from the cycle of rebirth is the goal of enlig
 Example3: 彼は輪廻について深く考えています。
 Example3_EN: He is deeply contemplating the cycle of rebirth.
 
-===word:後見人===
+===word: 後見人===
 Example1: 彼は未成年の子供の後見人に任命されました。
 Example1_EN: He was appointed as the guardian of the minor child.
 Example2: 後見人は被後見人の財産を管理します。
@@ -46,7 +46,7 @@ Example2_EN: The guardian manages the ward's property.
 Example3: 後見人制度は高齢者を守るためにあります。
 Example3_EN: The guardianship system exists to protect the elderly.
 
-===word:排撃===
+===word: 排撃===
 Example1: その意見は会議で激しく排撃されました。
 Example1_EN: That opinion was vehemently rejected at the meeting.
 Example2: 彼の提案は排撃されてしまいました。
@@ -54,7 +54,7 @@ Example2_EN: His proposal was shot down.
 Example3: 排撃的な態度は議論の妨げになります。
 Example3_EN: A dismissive attitude hinders discussion.
 
-===word:愛想嘆願===
+===word: 愛想嘆願===
 Example1: 彼女は愛想嘆願をして、許しを求めました。
 Example1_EN: She made a flattering plea and begged for forgiveness.
 Example2: 愛想嘆願の手紙を送りましたが、返事はありませんでした。
@@ -62,7 +62,7 @@ Example2_EN: I sent a fawning petition letter, but there was no reply.
 Example3: そんな愛想嘆願は逆効果ですよ。
 Example3_EN: Such ingratiating pleas are counterproductive.
 
-===word:引き合わせ===
+===word: 引き合わせ===
 Example1: 彼と彼女の引き合わせをしてあげました。
 Example1_EN: I arranged an introduction between him and her.
 Example2: 引き合わせの場で、お互いに好感を持ちました。
@@ -70,7 +70,7 @@ Example2_EN: At the meeting, they took a liking to each other.
 Example3: 取引先との引き合わせをお願いできますか。
 Example3_EN: Could you arrange a meeting with the client?
 
-===word:稚拙===
+===word: 稚拙===
 Example1: その小説の文体は稚拙だと批評されました。
 Example1_EN: The novel's writing style was criticized as immature.
 Example2: 稚拙な説明では相手に伝わりません。
@@ -78,7 +78,7 @@ Example2_EN: A clumsy explanation won't get through to the other person.
 Example3: 彼の絵は稚拙ですが、努力が感じられます。
 Example3_EN: His painting is crude, but you can feel his effort.
 
-===word:気泡===
+===word: 気泡===
 Example1: グラスの中に気泡がたくさん見えます。
 Example1_EN: You can see many bubbles in the glass.
 Example2: この素材には気泡が含まれています。
@@ -86,7 +86,7 @@ Example2_EN: This material contains air bubbles.
 Example3: 気泡が液体の表面に浮かび上がりました。
 Example3_EN: Bubbles rose to the surface of the liquid.
 
-===word:畳み掛ける===
+===word: 畳み掛ける===
 Example1: 彼は質問を畳み掛けて、相手を困惑させました。
 Example1_EN: He bombarded the other person with questions, confusing them.
 Example2: 攻撃を畳み掛けて、相手に反撃の隙を与えません。
@@ -94,7 +94,7 @@ Example2_EN: They pressed the attack relentlessly, giving the opponent no chance
 Example3: 畳み掛けるような催促に、彼は折れました。
 Example3_EN: He gave in to the relentless urging.
 
-===word:怜悧===
+===word: 怜悧===
 Example1: 彼は怜悧な頭脳で難問を解決しました。
 Example1_EN: He solved the difficult problem with his sharp intellect.
 Example2: 怜悧な目つきで相手を観察しています。
@@ -102,7 +102,7 @@ Example2_EN: He is observing the other person with a keen gaze.
 Example3: 彼女の怜悧な判断はチームを救いました。
 Example3_EN: Her astute judgment saved the team.
 
-===word:清楚===
+===word: 清楚===
 Example1: 彼女は清楚な服装で式に出席しました。
 Example1_EN: She attended the ceremony in a neat and modest outfit.
 Example2: 清楚な佇まいが印象的でした。
@@ -110,7 +110,7 @@ Example2_EN: Her neat and graceful appearance was impressive.
 Example3: 清楚な白い花が庭に咲いています。
 Example3_EN: Pure white flowers are blooming in the garden.
 
-===word:待ち寄る===
+===word: 待ち寄る===
 Example1: ファンが駅に待ち寄って、アイドルを出迎えました。
 Example1_EN: Fans gathered at the station to welcome the idol.
 Example2: 敵が城に待ち寄ってきました。
@@ -118,7 +118,7 @@ Example2_EN: The enemy approached the castle and gathered.
 Example3: 人々が広場に待ち寄って、演説を聞きました。
 Example3_EN: People gathered in the square to listen to the speech.
 
-===word:研磨===
+===word: 研磨===
 Example1: この宝石は丁寧に研磨されています。
 Example1_EN: This gemstone has been carefully polished.
 Example2: 研磨作業には熟練の技術が必要です。
@@ -126,7 +126,7 @@ Example2_EN: Polishing work requires skilled technique.
 Example3: 彼は刃物の研磨を専門にしています。
 Example3_EN: He specializes in sharpening blades.
 
-===word:睾丸===
+===word: 睾丸===
 Example1: 睾丸は男性の生殖器官の一部です。
 Example1_EN: The testicles are part of the male reproductive organs.
 Example2: 医者が睾丸の検査をしました。
@@ -134,7 +134,7 @@ Example2_EN: The doctor examined the testicles.
 Example3: 睾丸に痛みを感じたら、すぐに受診してください。
 Example3_EN: If you feel pain in your testicles, please see a doctor immediately.
 
-===word:塹壕===
+===word: 塹壕===
 Example1: 兵士たちは塹壕の中で敵を待ち構えていました。
 Example1_EN: The soldiers were waiting for the enemy in the trenches.
 Example2: 塹壕戦は第一次世界大戦で多く見られました。
@@ -142,7 +142,7 @@ Example2_EN: Trench warfare was common in World War I.
 Example3: 彼らは塹壕を掘って防御を固めました。
 Example3_EN: They dug trenches to strengthen their defenses.
 
-===word:しんみり===
+===word: しんみり===
 Example1: 別れの話を聞いて、皆しんみりしました。
 Example1_EN: Everyone felt somber after hearing the farewell story.
 Example2: しんみりとした雰囲気の中で、彼は思い出を語りました。
@@ -150,7 +150,7 @@ Example2_EN: In a quiet and emotional atmosphere, he spoke about his memories.
 Example3: 映画の終わりはしんみりとさせられました。
 Example3_EN: The end of the movie left me feeling wistful.
 
-===word:竹刀===
+===word: 竹刀===
 Example1: 剣道では竹刀を使って稽古します。
 Example1_EN: In kendo, we practice using a bamboo sword.
 Example2: 竹刀が壊れたので、新しいものを買いました。

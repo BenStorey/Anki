@@ -1,0 +1,140 @@
+===word: 祖父は少しだけぼけている===
+Example1: 祖父は少しだけぼけているので、家族が彼の世話をしています。
+Example1_EN: Since grandfather is a little senile, the family takes care of him.
+Example2: 祖父は少しだけぼけているが、昔の話はよく覚えています。
+Example2_EN: Grandfather is a little senile, but he remembers old stories well.
+Example3: 祖父は少しだけぼけていると医者に診断されました。
+Example3_EN: Grandfather was diagnosed as being a little senile by the doctor.
+===word: 彼は先生に歯向かった===
+Example1: 彼は先生に歯向かったので、クラス中が驚きました。
+Example1_EN: The whole class was surprised because he defied the teacher.
+Example2: 彼は先生に歯向かったことを後悔しています。
+Example2_EN: He regrets having defied the teacher.
+Example3: 彼は先生に歯向かったが、後で丁寧に謝りました。
+Example3_EN: He defied the teacher, but later apologized politely.
+===word: 赤いバラが萎れてしまった===
+Example1: 赤いバラが萎れてしまったので、花瓶から捨てました。
+Example1_EN: Since the red rose withered, I threw it away from the vase.
+Example2: 赤いバラが萎れてしまって、とても残念です。
+Example2_EN: It is very regrettable that the red rose withered.
+Example3: 赤いバラが萎れてしまった原因は水不足でした。
+Example3_EN: The cause of the red rose withering was lack of water.
+===word: そのホームレスは継ぎはぎだらけの服を着ていた===
+Example1: そのホームレスは継ぎはぎだらけの服を着ていたので、とても寒そうでした。
+Example1_EN: That homeless person was wearing patched clothes, so he looked very cold.
+Example2: そのホームレスは継ぎはぎだらけの服を着ていたが、笑顔を絶やしませんでした。
+Example2_EN: That homeless person was wearing patched clothes, but he never stopped smiling.
+Example3: そのホームレスは継ぎはぎだらけの服を着ていたと聞きました。
+Example3_EN: I heard that homeless person was wearing patched clothes.
+===word: ホームレスにお金を恵んだ===
+Example1: 私はホームレスにお金を恵んだことがあります。
+Example1_EN: I have given money to a homeless person.
+Example2: 彼女はホームレスにお金を恵んで、感謝されました。
+Example2_EN: She gave money to a homeless person and was thanked.
+Example3: ホームレスにお金を恵んだ人は優しい人です。
+Example3_EN: The person who gave money to the homeless is a kind person.
+===word: 彼には不思議な力が具わっている===
+Example1: 彼には不思議な力が具わっていると信じられています。
+Example1_EN: It is believed that he possesses a mysterious power.
+Example2: 彼には不思議な力が具わっているので、多くの人が尊敬しています。
+Example2_EN: Many people respect him because he possesses a mysterious power.
+Example3: 彼には不思議な力が具わっているかどうかは分かりません。
+Example3_EN: I don't know whether he possesses a mysterious power.
+===word: 彼はいつもサンダルを突っ掛けている===
+Example1: 彼はいつもサンダルを突っ掛けているので、足が日焼けしています。
+Example1_EN: He always wears sandals, so his feet are tanned.
+Example2: 彼はいつもサンダルを突っ掛けているが、たまに靴も履きます。
+Example2_EN: He always wears sandals, but sometimes he also wears shoes.
+Example3: 彼はいつもサンダルを突っ掛けていると友達が言っていました。
+Example3_EN: A friend said that he always wears sandals.
+===word: 輪廻===
+Example1: 輪廻は仏教の重要な概念です。
+Example1_EN: Reincarnation is an important concept in Buddhism.
+Example2: 輪廻から解脱することが悟りの目的です。
+Example2_EN: Attaining liberation from reincarnation is the goal of enlightenment.
+Example3: 輪廻の輪から抜け出すのは難しいと言われています。
+Example3_EN: It is said that it is difficult to escape from the cycle of reincarnation.
+===word: 後見人===
+Example1: 彼は未成年の子供の後見人に選ばれました。
+Example1_EN: He was chosen as the guardian of the minor child.
+Example2: 後見人は被後見人の財産を管理します。
+Example2_EN: The guardian manages the property of the ward.
+Example3: 後見人としての責任は重大です。
+Example3_EN: The responsibility as a guardian is serious.
+===word: 排撃===
+Example1: 敵の攻撃を排撃する作戦を立てました。
+Example1_EN: We planned a strategy to repulse the enemy's attack.
+Example2: 排撃の技術を習得するのは難しいです。
+Example2_EN: It is difficult to master the technique of repulsion.
+Example3: 彼は相手の動きを排撃して勝利しました。
+Example3_EN: He repulsed the opponent's movements and won.
+===word: 愛想嘆願===
+Example1: 彼女の愛想嘆願に心を動かされました。
+Example1_EN: I was moved by her charming plea.
+Example2: 愛想嘆願は効果的な交渉術です。
+Example2_EN: A charming plea is an effective negotiation technique.
+Example3: 愛想嘆願で許可を得ることができました。
+Example3_EN: I was able to obtain permission through a charming plea.
+===word: 引き合わせ===
+Example1: 引き合わせの場を設けていただきました。
+Example1_EN: We were given an opportunity for an introduction.
+Example2: この二つのデータを引き合わせてみましょう。
+Example2_EN: Let's compare these two data sets.
+Example3: 引き合わせがうまくいって、二人は結婚しました。
+Example3_EN: The introduction went well, and the two got married.
+===word: 稚拙===
+Example1: 彼の絵は稚拙ですが、味があります。
+Example1_EN: His painting is crude but has charm.
+Example2: 稚拙な表現を避けるように指導されました。
+Example2_EN: I was instructed to avoid childish expressions.
+Example3: この文章は稚拙すぎて、修正が必要です。
+Example3_EN: This sentence is too childish and needs correction.
+===word: 気泡===
+Example1: 水中に気泡が発生しました。
+Example1_EN: Air bubbles appeared in the water.
+Example2: 気泡を取り除くために、液体を静かに混ぜます。
+Example2_EN: To remove air bubbles, mix the liquid gently.
+Example3: このガラスには気泡が入っていて、欠陥品です。
+Example3_EN: This glass has air bubbles in it and is defective.
+===word: 畳み掛ける===
+Example1: 彼は質問を畳み掛けて、相手を困惑させました。
+Example1_EN: He pressed questions repeatedly and confused the opponent.
+Example2: 敵に畳み掛けるように攻撃しました。
+Example2_EN: We attacked the enemy in a pressing manner.
+Example3: 布を畳み掛けて、きれいに収納します。
+Example3_EN: I fold the cloth over and store it neatly.
+===word: 怜悧===
+Example1: 彼は怜悧な頭脳で問題を解決しました。
+Example1_EN: He solved the problem with his sharp intellect.
+Example2: 怜悧な判断が求められる状況です。
+Example2_EN: This is a situation that requires shrewd judgment.
+Example3: 彼女の怜悧さにはいつも感心します。
+Example3_EN: I am always impressed by her cleverness.
+===word: 清楚===
+Example1: 彼女は清楚な印象を与えます。
+Example1_EN: She gives a clean and neat impression.
+Example2: 清楚な服装で式に出席しました。
+Example2_EN: I attended the ceremony in neat attire.
+Example3: 清楚な美しさが彼女の魅力です。
+Example3_EN: Her neat beauty is her charm.
+===word: 待ち寄る===
+Example1: 人々が待ち寄って、演説を聞きました。
+Example1_EN: People gathered around and listened to the speech.
+Example2: 駅前に関係者が待ち寄っています。
+Example2_EN: Interested parties are gathering in front of the station.
+Example3: 彼の周りにファンが待ち寄りました。
+Example3_EN: Fans crowded around him.
+===word: 研磨===
+Example1: この宝石は研磨されて、輝いています。
+Example1_EN: This gem has been polished and shines.
+Example2: 研磨の技術を磨くことが大切です。
+Example2_EN: It is important to hone the skill of polishing.
+Example3: レンズを研磨して、曇りを取り除きました。
+Example3_EN: I polished the lens and removed the cloudiness.
+===word: 睾丸===
+Example1: 睾丸は男性の生殖器官の一部です。
+Example1_EN: The testicle is part of the male reproductive organ.
+Example2: 睾丸に痛みを感じたので、医者に診てもらいました。
+Example2_EN: I felt pain in my testicle, so I saw a doctor.
+Example3: 睾丸の腫れは病気のサインかもしれません。
+Example3_EN: Swelling of the testicle may be a sign of disease.

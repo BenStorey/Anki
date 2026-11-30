@@ -1,4 +1,4 @@
-===word:中傷合戦===
+===word: 中傷合戦===
 Example1: あの二人の政治家は、選挙期間中に激しい中傷合戦を繰り広げました。
 Example1_EN: Those two politicians engaged in a fierce mudslinging battle during the election campaign.
 Example2: ネット上での根拠のない中傷合戦は、見ていてとても不快です。
@@ -6,7 +6,7 @@ Example2_EN: Baseless mudslinging battles online are very unpleasant to watch.
 Example3: 中傷合戦になると、お互いの本当の主張が埋もれてしまいます。
 Example3_EN: When it turns into a mudslinging match, each side's real arguments get buried.
 
-===word:蟷螂===
+===word: 蟷螂===
 Example1: 庭の草むらで、大きな蟷螂がじっと獲物を狙っていました。
 Example1_EN: In the garden grass, a large praying mantis was silently stalking its prey.
 Example2: 蟷螂の前脚は、獲物を捕らえるための鎌のような形をしています。
@@ -14,7 +14,7 @@ Example2_EN: The front legs of a praying mantis are shaped like sickles for catc
 Example3: 子供の頃、蟷螂の卵の塊を見つけて観察したことがあります。
 Example3_EN: When I was a child, I once found and observed a praying mantis egg case.
 
-===word:サバゲ===
+===word: サバゲ===
 Example1: 今週末、友達と一緒にサバゲを楽しむ予定です。
 Example1_EN: I'm planning to enjoy some survival games with my friends this weekend.
 Example2: サバゲの初心者でも、安全な装備をすれば気軽に参加できます。
@@ -22,7 +22,7 @@ Example2_EN: Even beginners in survival games can easily join if they have safe 
 Example3: 彼はサバゲの経験が豊富で、いつもチームを勝利に導いてくれます。
 Example3_EN: He has extensive experience in survival games and always leads the team to victory.
 
-===word:彼は我々からすたこら逃げた。===
+===word: 彼は我々からすたこら逃げた。===
 Example1: 彼は我々からすたこら逃げたので、追いかけることができませんでした。
 Example1_EN: He scurried away from us, so we couldn't chase after him.
 Example2: 借金の取り立てに来た人を見て、彼はすたこら逃げ出しました。
@@ -30,7 +30,7 @@ Example2_EN: Upon seeing the debt collector, he scurried away.
 Example3: 彼は我々からすたこら逃げた後、二度と姿を見せませんでした。
 Example3_EN: After scurrying away from us, he never showed his face again.
 
-===word:張子 / 張り抜き / 張りぼて===
+===word: 張子 / 張り抜き / 張りぼて===
 Example1: この張子の虎は、伝統的な技法で作られたおもちゃです。
 Example1_EN: This papier-mâché tiger is a toy made using traditional techniques.
 Example2: 張りぼての建物は一見立派に見えますが、中は空っぽでした。
@@ -38,7 +38,7 @@ Example2_EN: The papier-mâché building looked impressive at first glance, but 
 Example3: 張り抜きの細工は、職人の熟練した技術が必要です。
 Example3_EN: The hollow papier-mâché craft requires the skilled technique of an artisan.
 
-===word:追いすがる===
+===word: 追いすがる===
 Example1: 彼女は去っていく恋人に追いすがって、もう一度チャンスをくれと懇願しました。
 Example1_EN: She clung to her departing lover, begging for another chance.
 Example2: 子供が母親のスカートに追いすがって、離れようとしませんでした。
@@ -46,7 +46,7 @@ Example2_EN: The child clung to his mother's skirt and refused to let go.
 Example3: 負けが決まった選手が審判に追いすがって抗議しました。
 Example3_EN: The player who lost clung to the referee and protested.
 
-===word:おすそ分け===
+===word: おすそ分け===
 Example1: 隣の方が手作りのケーキをおすそ分けしてくれました。
 Example1_EN: My neighbor shared some homemade cake with me.
 Example2: 旅行のお土産をおすそ分けしますので、皆さんどうぞ召し上がってください。
@@ -54,7 +54,7 @@ Example2_EN: I'm sharing some souvenirs from my trip, so please everyone help yo
 Example3: 畑で採れた野菜をおすそ分けしていただき、ありがとうございます。
 Example3_EN: Thank you for sharing some vegetables from your garden with me.
 
-===word:轢く===
+===word: 轢く===
 Example1: 車で猫を轢きそうになって、急ブレーキを踏みました。
 Example1_EN: I almost ran over a cat with my car and slammed on the brakes.
 Example2: 線路に落ちていた物を電車が轢いて、大きな音がしました。
@@ -62,7 +62,7 @@ Example2_EN: The train ran over something that had fallen on the tracks, making 
 Example3: 自転車で歩行者を轢かないように、注意して運転してください。
 Example3_EN: Please ride carefully so you don't hit a pedestrian with your bicycle.
 
-===word:擦り合い===
+===word: 擦り合い===
 Example1: あの二人はいつも擦り合いをしていて、周りが困っています。
 Example1_EN: Those two are always rubbing each other the wrong way, and it bothers everyone around them.
 Example2: 意見の擦り合いを続けるよりも、妥協点を探したほうがいいですよ。
@@ -70,7 +70,7 @@ Example2_EN: Rather than continuing to clash over opinions, it's better to find 
 Example3: 彼らの擦り合いはもう何年も続いていて、解決の見込みがありません。
 Example3_EN: Their friction has been going on for years, and there's no sign of resolution.
 
-===word:言い諭す===
+===word: 言い諭す===
 Example1: 先生は生徒を優しく言い諭して、間違いに気づかせました。
 Example1_EN: The teacher gently admonished the student and made him realize his mistake.
 Example2: 母親は子供に危険を言い諭しながら、道路を渡る方法を教えました。
@@ -78,7 +78,7 @@ Example2_EN: The mother admonished her child about the danger while teaching him
 Example3: 上司は部下を言い諭して、チームワークの大切さを理解させました。
 Example3_EN: The boss admonished his subordinate and made him understand the importance of teamwork.
 
-===word:お暇===
+===word: お暇===
 Example1: 長い間お世話になりましたが、本日をもってお暇させていただきます。
 Example1_EN: Thank you for your long support, but I will be leaving as of today.
 Example2: そろそろお暇しなければなりません。楽しい時間をありがとうございました。
@@ -86,7 +86,7 @@ Example2_EN: I must be taking my leave soon. Thank you for the enjoyable time.
 Example3: 彼女は会社を辞めて、ゆっくりお暇を取ることにしました。
 Example3_EN: She quit her job and decided to take a long leave of absence.
 
-===word:目玉焼き===
+===word: 目玉焼き===
 Example1: 朝食に目玉焼きとトーストをいただきました。
 Example1_EN: I had a fried egg and toast for breakfast.
 Example2: 目玉焼きは、黄身が半熟のものが一番好きです。
@@ -94,7 +94,7 @@ Example2_EN: I like my fried eggs best with a runny yolk.
 Example3: フライパンに油をひいて、目玉焼きを上手に焼くコツを教えてください。
 Example3_EN: Please teach me the trick to frying an egg well in a greased pan.
 
-===word:揉みくちゃ===
+===word: 揉みくちゃ===
 Example1: 満員電車の中で揉みくちゃにされて、とても疲れました。
 Example1_EN: I was jostled around in the crowded train and got very tired.
 Example2: 子供たちは布団の上で揉みくちゃになって遊んでいました。
@@ -102,7 +102,7 @@ Example2_EN: The children were playing by tumbling all over each other on the fu
 Example3: コンサート会場でファンに揉みくちゃにされて、彼はステージに上がれませんでした。
 Example3_EN: He was mobbed by fans at the concert venue and couldn't get on stage.
 
-===word:議場===
+===word: 議場===
 Example1: 議場では、議員たちが活発に意見を交わしていました。
 Example1_EN: In the assembly hall, the members were actively exchanging opinions.
 Example2: 議場の静寂を破って、一人の議員が声を上げました。
@@ -110,7 +110,7 @@ Example2_EN: Breaking the silence in the assembly hall, one member raised his vo
 Example3: 議場の傍聴席から、その討論を見学することができます。
 Example3_EN: You can observe the debate from the visitors' gallery in the assembly hall.
 
-===word:堕する===
+===word: 堕する===
 Example1: 彼は悪い仲間と付き合って、堕落の道に堕してしまいました。
 Example1_EN: He fell into a life of depravity by associating with bad company.
 Example2: その国は長い内戦の末、混乱のどん底に堕しました。
@@ -118,7 +118,7 @@ Example2_EN: The country fell into the depths of chaos after a long civil war.
 Example3: 彼女は名声に溺れて、かつての理想を捨てる境地に堕しました。
 Example3_EN: She was intoxicated by fame and fell to the point of abandoning her former ideals.
 
-===word:丸裸にする===
+===word: 丸裸にする===
 Example1: 詐欺師は彼の全財産を丸裸にしてしまいました。
 Example1_EN: The swindler stripped him of all his assets.
 Example2: そのスキャンダルで、彼の隠された過去が丸裸にされました。
@@ -126,7 +126,7 @@ Example2_EN: The scandal laid bare his hidden past.
 Example3: 強盗に家を丸裸にされて、彼は一文無しになりました。
 Example3_EN: His house was stripped bare by burglars, and he was left penniless.
 
-===word:締めくくり===
+===word: 締めくくり===
 Example1: 今年の締めくくりとして、盛大なパーティーを開きました。
 Example1_EN: As a conclusion to this year, we held a grand party.
 Example2: プロジェクトの締めくくりに、全員で成果を祝いました。
@@ -134,7 +134,7 @@ Example2_EN: At the conclusion of the project, everyone celebrated the results t
 Example3: スピーチの締めくくりに、彼は感謝の言葉を述べました。
 Example3_EN: At the end of his speech, he expressed words of gratitude.
 
-===word:漂白剤===
+===word: 漂白剤===
 Example1: 白いシャツの黄ばみを取るために、漂白剤を使いました。
 Example1_EN: I used bleach to remove the yellowing from my white shirt.
 Example2: 漂白剤を使うときは、必ず換気をしてください。
@@ -142,7 +142,7 @@ Example2_EN: Please be sure to ventilate the area when using bleach.
 Example3: この漂白剤は、色柄物には使えないので注意が必要です。
 Example3_EN: This bleach cannot be used on colored items, so caution is necessary.
 
-===word:一度だけならまだしも、二度も失敗してしまった===
+===word: 一度だけならまだしも、二度も失敗してしまった===
 Example1: 一度だけならまだしも、二度も同じミスをしてしまい、上司に怒られました。
 Example1_EN: Once might have been forgivable, but I made the same mistake twice and got scolded by my boss.
 Example2: 一度だけならまだしも、二度も試験に落ちて、さすがに落ち込みました。
@@ -150,7 +150,7 @@ Example2_EN: Once might have been acceptable, but failing the exam twice really 
 Example3: 一度だけならまだしも、二度も遅刻してしまい、信用を失いました。
 Example3_EN: Once might have been overlooked, but being late twice cost me their trust.
 
-===word:放任主義===
+===word: 放任主義===
 Example1: 彼の両親は放任主義で、子供のやりたいことを自由にさせていました。
 Example1_EN: His parents followed a laissez-faire approach and let their child do whatever he wanted.
 Example2: 放任主義の教育は、子供の自主性を育てる一方で、弊害もあります。

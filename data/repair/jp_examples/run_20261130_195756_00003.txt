@@ -1,0 +1,135 @@
+===word: いつにするかはともかく、どこにしましょうか？===
+Example1: 日程はともかく、まずは場所を決めましょう。
+Example1_EN: Regardless of the schedule, let's first decide on the location.
+Example2: いつにするかはともかく、どこにしましょうか？
+Example2_EN: Setting aside when to do it, where shall we go?
+Example3: 値段はともかく、品質が問題です。
+Example3_EN: Regardless of the price, the quality is the issue.
+
+===word: 住所がわからないことには、連絡しようがありません。===
+Example1: 住所がわからないことには、連絡しようがありません。
+Example1_EN: Unless we know the address, there's no way to contact them.
+Example2: 彼の考えがわからないことには、協力できません。
+Example2_EN: Unless we understand his thoughts, we cannot cooperate.
+Example3: 原因がわからないことには、対策を立てられません。
+Example3_EN: Unless we know the cause, we cannot devise a countermeasure.
+
+===word: にかかわらず===
+Example1: 曜日にかかわらず、この図書館は利用できます。
+Example1_EN: Regardless of the day of the week, you can use this library.
+Example2: 経験にかかわらず、誰でも応募できます。
+Example2_EN: Regardless of experience, anyone can apply.
+Example3: 天候にかかわらず、試合は行われます。
+Example3_EN: Regardless of the weather, the match will be held.
+
+===word: にもかかわらず===
+Example1: 雨にもかかわらず、彼は出かけました。
+Example1_EN: In spite of the rain, he went out.
+Example2: ひどい渋滞にもかかわらず、私は定刻に間に合いました。
+Example2_EN: In spite of the terrible traffic jam, I made it on time.
+Example3: 努力したにもかかわらず、結果は出ませんでした。
+Example3_EN: In spite of my efforts, I didn't get results.
+
+===word: 抜き===
+Example1: 全部食べないとデザート抜きですよ。
+Example1_EN: If you don't eat everything, no dessert for you.
+Example2: 冗談抜きで、ちょっと大切な相談があるんです。
+Example2_EN: Joking aside, I have an important matter to discuss.
+Example3: 挨拶抜きで、本題に入りましょう。
+Example3_EN: Without formalities, let's get to the main topic.
+
+===word: わりに===
+Example1: お金がないと言っているわりに、よく買い物をしますね。
+Example1_EN: Despite saying you have no money, you shop a lot.
+Example2: 彼は年齢のわりに、とても落ち着いています。
+Example2_EN: He is very calm for his age.
+Example3: 値段のわりに、この料理は美味しいです。
+Example3_EN: This dish is delicious considering the price.
+
+===word: やりかねない===
+Example1: 彼はそんなことをやりかねません。
+Example1_EN: He is liable to do something like that.
+Example2: あの会社は約束を破りかねません。
+Example2_EN: That company might break its promise.
+Example3: 彼女は怒って、帰りかねません。
+Example3_EN: She might get angry and leave.
+
+===word: なんということか===
+Example1: なんということか、財布を忘れてしまいました。
+Example1_EN: Oh no, I forgot my wallet.
+Example2: なんということか、彼が事故に遭ったそうです。
+Example2_EN: How terrible, I heard he had an accident.
+Example3: なんということか、試験に合格しました！
+Example3_EN: What a surprise, I passed the exam!
+
+===word: どんなに〜ことか===
+Example1: 合格できたら、どんなにうれしいことか。
+Example1_EN: How happy I would be if I could pass.
+Example2: 彼に会えたら、どんなに幸せなことか。
+Example2_EN: How happy I would be if I could meet him.
+Example3: もう一度やり直せたら、どんなにいいことか。
+Example3_EN: How wonderful it would be if I could start over.
+
+===word: ことだ===
+Example1: 暖かくして、ゆっくり休むことです。
+Example1_EN: You should keep warm and rest slowly.
+Example2: 失敗したら、もう一度挑戦することです。
+Example2_EN: If you fail, you should try again.
+Example3: 健康のためには、早寝早起きすることです。
+Example3_EN: For your health, you should go to bed early and wake up early.
+
+===word: 次第===
+Example1: わたしがご一緒するかどうかはすべてあなた次第ですよ。
+Example1_EN: Whether I accompany you or not depends entirely on you.
+Example2: 成功するかどうかは努力次第です。
+Example2_EN: Whether you succeed depends on your effort.
+Example3: 結果はあなたの行動次第です。
+Example3_EN: The result depends on your actions.
+
+===word: ないことはない===
+Example1: 新聞を読めないことはないんですが、時間がありません。
+Example1_EN: It's not that I can't read the newspaper, but I don't have time.
+Example2: 彼の意見に賛成できないことはありません。
+Example2_EN: It's not that I can't agree with his opinion.
+Example3: この料理が食べられないことはないですが、好きではありません。
+Example3_EN: It's not that I can't eat this dish, but I don't like it.
+
+===word: ないではいられない===
+Example1: 彼の話を聞くと、笑わないではいられません。
+Example1_EN: When I hear his story, I can't help but laugh.
+Example2: 感動して、涙を流さないではいられませんでした。
+Example2_EN: I was so moved that I couldn't help but shed tears.
+Example3: そのニュースを知って、驚かないではいられません。
+Example3_EN: Upon hearing that news, I couldn't help but be surprised.
+
+===word: 権威===
+Example1: 博士はその道の権威です。
+Example1_EN: The doctor is an authority in that field.
+Example2: 彼は経済学の権威として知られています。
+Example2_EN: He is known as an authority in economics.
+Example3: その教授は医学の権威です。
+Example3_EN: That professor is an authority in medicine.
+
+===word: 荒れる===
+Example1: 台風で山も海も荒れています。
+Example1_EN: The mountains and sea are rough due to the typhoon.
+Example2: 天気が荒れて、外出できません。
+Example2_EN: The weather is stormy, so I can't go out.
+Example3: 彼の心は荒れていて、落ち着きません。
+Example3_EN: His heart is turbulent and he can't calm down.
+
+===word: 過ち===
+Example1: 彼は大きな過ちを犯しています。
+Example1_EN: He is making a big mistake.
+Example2: 過去の過ちを繰り返さないようにしましょう。
+Example2_EN: Let's not repeat past mistakes.
+Example3: 自分の過ちを認めることは大切です。
+Example3_EN: It is important to admit one's own mistakes.
+
+===word: 鑑賞===
+Example1: 今夜はオペラ鑑賞に行きます。
+Example1_EN: Tonight I am going to watch an opera.
+Example2: 美術館で絵画を鑑賞するのが好きです。
+Example2_EN: I enjoy appreciating paintings at art museums.
+Example3: 音楽鑑賞は私の趣味の一つです。
+Example3_EN: Listening to music is one of my hobbies.

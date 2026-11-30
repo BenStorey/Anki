@@ -1,4 +1,4 @@
-===word:善意で何事かを行わんとすると、必ずそれに水を差す人間がいる。===
+===word: 善意で何事かを行わんとすると、必ずそれに水を差す人間がいる。===
 Example1: 善意で何かをしようとすると、必ずそれを邪魔する人が現れるものです。
 Example1_EN: When you try to do something with good intentions, someone always appears to spoil it.
 Example2: 善意で行動しても、必ず水を差す人がいるので、がっかりします。
@@ -6,7 +6,7 @@ Example2_EN: Even if you act with good intentions, there is always someone who u
 Example3: 善意でプロジェクトを始めましたが、水を差す人がいて難航しています。
 Example3_EN: I started the project with good intentions, but it is struggling because someone is sabotaging it.
 
-===word:のめり込む===
+===word: のめり込む===
 Example1: 彼は新しい趣味にのめり込んで、毎日練習しています。
 Example1_EN: He is deeply absorbed in his new hobby and practices every day.
 Example2: 仕事にのめり込みすぎて、睡眠時間が減ってしまいました。
@@ -14,7 +14,7 @@ Example2_EN: I got so engrossed in my work that my sleep time decreased.
 Example3: ゲームにのめり込むあまり、勉強を怠ってしまいました。
 Example3_EN: I neglected my studies because I was too absorbed in the game.
 
-===word:溜め込む===
+===word: 溜め込む===
 Example1: 彼女はお金を溜め込むのが趣味で、節約に励んでいます。
 Example1_EN: Her hobby is saving up money, and she is diligent about economizing.
 Example2: 不要なものを溜め込まないように、定期的に整理しています。
@@ -22,7 +22,7 @@ Example2_EN: I regularly organize things to avoid hoarding unnecessary items.
 Example3: ストレスを溜め込むと体に悪いので、適度に発散しましょう。
 Example3_EN: Holding in stress is bad for your health, so let it out moderately.
 
-===word:～というところだ Grammar===
+===word: ～というところだ Grammar===
 Example1: 今回の旅行の予算は、一人あたり五万円というところだと思います。
 Example1_EN: I think the budget for this trip is around 50,000 yen per person.
 Example2: 彼の実力は、中級レベルというところだと言えるでしょう。
@@ -30,7 +30,7 @@ Example2_EN: His ability can be said to be at an intermediate level.
 Example3: 完成までには、あと一週間というところだと思います。
 Example3_EN: I think it will take about another week to complete.
 
-===word:いくら高いコンピューターを買っても、使わなければそれまでだ===
+===word: いくら高いコンピューターを買っても、使わなければそれまでだ===
 Example1: いくら高性能なカメラを買っても、使い方を学ばなければそれまでです。
 Example1_EN: No matter how high-performance a camera you buy, it's useless if you don't learn how to use it.
 Example2: いくら良い参考書を持っていても、勉強しなければそれまでですね。
@@ -38,7 +38,7 @@ Example2_EN: Even if you have a good reference book, it's pointless if you don't
 Example3: いくらお金があっても、健康を失えばそれまでだと思います。
 Example3_EN: No matter how much money you have, it's all over if you lose your health.
 
-===word:母は体を壊してまでも、朝から晩まで働き続けた===
+===word: 母は体を壊してまでも、朝から晩まで働き続けた===
 Example1: 父は体を壊してまでも、会社のために働き続けました。
 Example1_EN: My father kept working for the company even at the cost of his health.
 Example2: 彼女は健康を損なってまでも、夢を追い続けています。
@@ -46,7 +46,7 @@ Example2_EN: She continues to pursue her dream even at the expense of her health
 Example3: 選手は怪我をしてまでも、試合に出場しようとしました。
 Example3_EN: The athlete tried to play in the game even though he was injured.
 
-===word:～もさることながら===
+===word: ～もさることながら===
 Example1: 彼の実力もさることながら、人柄の良さが魅力的です。
 Example1_EN: Not only his ability, but also his good personality is attractive.
 Example2: 料理の味もさることながら、盛り付けの美しさに感動しました。
@@ -54,7 +54,7 @@ Example2_EN: Not only the taste of the food, but also the beauty of the presenta
 Example3: 値段もさることながら、品質の良さがこの商品の魅力です。
 Example3_EN: Not only the price, but also the high quality is the appeal of this product.
 
-===word:美さもさることながら、彼女の魅力は何と言ってもその人柄にある。===
+===word: 美さもさることながら、彼女の魅力は何と言ってもその人柄にある。===
 Example1: 彼女の容姿もさることながら、何と言ってもその優しさが魅力です。
 Example1_EN: Not only her appearance, but above all, her kindness is her charm.
 Example2: この町の景色もさることながら、何と言っても人々の温かさが素晴らしいです。
@@ -62,7 +62,7 @@ Example2_EN: Not only the scenery of this town, but above all, the warmth of the
 Example3: 彼の知識もさることながら、何と言っても行動力が際立っています。
 Example3_EN: Not only his knowledge, but above all, his ability to take action stands out.
 
-===word:見るに耐えない===
+===word: 見るに耐えない===
 Example1: その事故現場は、見るに耐えない悲惨な状態でした。
 Example1_EN: The accident scene was in a miserable state that was unbearable to look at.
 Example2: 彼の下手な演奏は、見るに耐えないほどひどかったです。
@@ -70,7 +70,7 @@ Example2_EN: His poor performance was so bad that it was unbearable to watch.
 Example3: その映画の暴力シーンは、見るに耐えないものでした。
 Example3_EN: The violent scenes in that movie were unbearable to watch.
 
-===word:～もなんともない Grammar===
+===word: ～もなんともない Grammar===
 Example1: この程度の仕事は、私にはなんともありません。
 Example1_EN: This kind of work is nothing to me.
 Example2: 彼の冗談は、もう慣れたのでなんともありません。
@@ -78,7 +78,7 @@ Example2_EN: I'm used to his jokes, so they don't bother me at all.
 Example3: 失敗しても、次に活かせばなんともないですよ。
 Example3_EN: Even if you fail, it's nothing if you use it for the next time.
 
-===word:千秋は良いやつでも何ともない。===
+===word: 千秋は良いやつでも何ともない。===
 Example1: 彼は良い人ですが、私にとっては何とも思いません。
 Example1_EN: He is a good person, but I don't feel anything special for him.
 Example2: その映画は評判が良いですが、私は何とも感じませんでした。
@@ -86,7 +86,7 @@ Example2_EN: That movie has a good reputation, but I didn't feel anything about 
 Example3: 彼女の料理は美味しいですが、何とも特別なものではありません。
 Example3_EN: Her cooking is delicious, but it's nothing special.
 
-===word:塵も積もれば山となる===
+===word: 塵も積もれば山となる===
 Example1: 毎日少しずつ貯金すれば、塵も積もれば山となるで、大きな額になります。
 Example1_EN: If you save a little every day, many a little makes a mickle, and it becomes a large amount.
 Example2: 塵も積もれば山となるで、小さな努力の積み重ねが大切です。
@@ -94,7 +94,7 @@ Example2_EN: Many a little makes a mickle, so accumulating small efforts is impo
 Example3: 毎日単語を一つ覚えれば、塵も積もれば山となるで、一年後にはかなりの語彙力になります。
 Example3_EN: If you learn one word a day, many a little makes a mickle, and you'll have considerable vocabulary in a year.
 
-===word:峰===
+===word: 峰===
 Example1: この山の峰からは、美しい景色が見えます。
 Example1_EN: From the peak of this mountain, you can see a beautiful view.
 Example2: 彼は研究の峰を極めるために、日夜努力しています。
@@ -102,7 +102,7 @@ Example2_EN: He is working day and night to reach the peak of his research.
 Example3: 峰を越えると、急な下り坂が待っていました。
 Example3_EN: After crossing the peak, a steep downhill slope awaited us.
 
-===word:購買意欲をかきたてる===
+===word: 購買意欲をかきたてる===
 Example1: この広告は、消費者の購買意欲をかきたてる工夫がされています。
 Example1_EN: This advertisement is designed to stimulate consumers' desire to purchase.
 Example2: 新製品のデモンストレーションが、購買意欲をかきたてました。
@@ -110,7 +110,7 @@ Example2_EN: The demonstration of the new product stimulated my desire to buy.
 Example3: 限定セールは、購買意欲をかきたてる効果があります。
 Example3_EN: Limited-time sales have the effect of stimulating the desire to purchase.
 
-===word:還元===
+===word: 還元===
 Example1: この会社は利益を社会に還元する活動をしています。
 Example1_EN: This company engages in activities to return profits to society.
 Example2: 酸化した金属は、還元反応で元に戻せます。
@@ -118,7 +118,7 @@ Example2_EN: Oxidized metal can be restored through a reduction reaction.
 Example3: ポイントを現金に還元してもらいました。
 Example3_EN: I had my points converted back into cash.
 
-===word:破れないように袋を二重にしておきました===
+===word: 破れないように袋を二重にしておきました===
 Example1: 大切な書類は、破れないように封筒を二重にしておきました。
 Example1_EN: I double-layered the envelope for important documents so they wouldn't tear.
 Example2: 液体が漏れないように、袋を二重にして入れました。
@@ -126,7 +126,7 @@ Example2_EN: I put the bag in a double layer so the liquid wouldn't leak.
 Example3: 重い荷物は、破れないように二重の袋に入れてください。
 Example3_EN: Please put heavy luggage in a double bag so it doesn't tear.
 
-===word:この授業は必修です===
+===word: この授業は必修です===
 Example1: この授業は必修なので、必ず履修しなければなりません。
 Example1_EN: This class is required, so you must take it.
 Example2: 必修の授業を落とすと、卒業が遅れる可能性があります。
@@ -134,7 +134,7 @@ Example2_EN: If you fail a required course, it may delay your graduation.
 Example3: この科目は必修ですが、とても面白いです。
 Example3_EN: This subject is required, but it's very interesting.
 
-===word:必修===
+===word: 必修===
 Example1: 英語はこの学科の必修科目です。
 Example1_EN: English is a required subject in this department.
 Example2: 必修の単位を全て取らないと、卒業できません。
@@ -142,7 +142,7 @@ Example2_EN: You cannot graduate unless you earn all the required credits.
 Example3: この大学では、体育も必修になっています。
 Example3_EN: At this university, physical education is also required.
 
-===word:株主に利益が配当された===
+===word: 株主に利益が配当された===
 Example1: 今年の決算で、株主に利益が配当されました。
 Example1_EN: Profits were distributed to shareholders in this year's financial settlement.
 Example2: 会社は好業績により、株主に高い配当をしました。
@@ -150,7 +150,7 @@ Example2_EN: The company paid high dividends to shareholders due to strong perfo
 Example3: 株主に利益が配当されるのは、年に一度です。
 Example3_EN: Profits are distributed to shareholders once a year.
 
-===word:アラスカは寒冷な土地です===
+===word: アラスカは寒冷な土地です===
 Example1: アラスカは寒冷な土地ですが、美しいオーロラが見られます。
 Example1_EN: Alaska is a cold region, but you can see beautiful auroras there.
 Example2: 寒冷な土地では、暖房設備が欠かせません。

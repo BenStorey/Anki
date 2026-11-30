@@ -1,4 +1,4 @@
-===word:所行===
+===word: 所行===
 Example1: 彼の所行は周囲から非難されました。
 Example1_EN: His conduct was criticized by those around him.
 Example2: その所行は社会のルールに反しています。
@@ -6,7 +6,7 @@ Example2_EN: That behavior goes against social rules.
 Example3: 彼女の所行には驚かされました。
 Example3_EN: I was surprised by her actions.
 
-===word:書房===
+===word: 書房===
 Example1: この書房では古い本も扱っています。
 Example1_EN: This bookstore also deals in old books.
 Example2: 駅前に小さな書房を見つけました。
@@ -14,7 +14,7 @@ Example2_EN: I found a small bookstore in front of the station.
 Example3: 書房で専門書を注文しました。
 Example3_EN: I ordered a specialized book at the bookstore.
 
-===word:背表紙===
+===word: 背表紙===
 Example1: 本の背表紙にはタイトルが書いてあります。
 Example1_EN: The title is written on the spine of the book.
 Example2: 背表紙が破れてしまいました。
@@ -22,7 +22,7 @@ Example2_EN: The spine of the book got torn.
 Example3: 背表紙のデザインがとても美しいです。
 Example3_EN: The design on the spine is very beautiful.
 
-===word:炬燵===
+===word: 炬燵===
 Example1: 冬は炬燵でみかんを食べるのが楽しみです。
 Example1_EN: In winter, I look forward to eating mandarins under the kotatsu.
 Example2: 炬燵から出るのがとても辛いです。
@@ -30,7 +30,7 @@ Example2_EN: It's very hard to get out from under the kotatsu.
 Example3: 炬燵で寝てしまうと風邪を引きますよ。
 Example3_EN: If you fall asleep under the kotatsu, you'll catch a cold.
 
-===word:木漏れ日===
+===word: 木漏れ日===
 Example1: 森の中を歩くと、木漏れ日がとても美しかったです。
 Example1_EN: When I walked through the forest, the sunlight filtering through the trees was very beautiful.
 Example2: 木漏れ日の中で本を読むのが好きです。
@@ -38,7 +38,7 @@ Example2_EN: I like reading books in the dappled sunlight.
 Example3: あの公園の木漏れ日は特に素晴らしいです。
 Example3_EN: The sunlight filtering through the trees in that park is especially wonderful.
 
-===word:特異的===
+===word: 特異的===
 Example1: この病気には特異的な症状があります。
 Example1_EN: This disease has specific symptoms.
 Example2: その反応は特異的で、他の物質では起こりません。
@@ -46,7 +46,7 @@ Example2_EN: That reaction is specific and does not occur with other substances.
 Example3: 特異的な遺伝子の発現が確認されました。
 Example3_EN: The specific expression of a gene was confirmed.
 
-===word:逆行===
+===word: 逆行===
 Example1: 時代の流れに逆行するような政策は避けるべきです。
 Example1_EN: We should avoid policies that go against the tide of the times.
 Example2: その考えは現代の価値観に逆行しています。
@@ -54,7 +54,7 @@ Example2_EN: That idea runs counter to modern values.
 Example3: 彼の行動は会社の方針に逆行していました。
 Example3_EN: His actions went against company policy.
 
-===word:仲睦まじい===
+===word: 仲睦まじい===
 Example1: あの夫婦はいつ見ても仲睦まじいです。
 Example1_EN: That couple always looks affectionate with each other.
 Example2: 仲睦まじい家族の姿にほっこりしました。
@@ -62,7 +62,7 @@ Example2_EN: I felt warm-hearted seeing the harmonious family.
 Example3: 彼らは仲睦まじく会話を交わしていました。
 Example3_EN: They were having a friendly conversation with each other.
 
-===word:一国二制度===
+===word: 一国二制度===
 Example1: 一国二制度は香港に適用されています。
 Example1_EN: The "one country, two systems" policy is applied to Hong Kong.
 Example2: 一国二制度の下で、香港は独自の法律を持っています。
@@ -70,7 +70,7 @@ Example2_EN: Under "one country, two systems," Hong Kong has its own laws.
 Example3: 一国二制度は長期的に維持されるべきだと考えられています。
 Example3_EN: It is believed that the "one country, two systems" policy should be maintained long-term.
 
-===word:平素===
+===word: 平素===
 Example1: 平素よりお世話になっております。
 Example1_EN: Thank you for your continued support.
 Example2: 平素の行いが大切です。
@@ -78,7 +78,7 @@ Example2_EN: One's daily conduct is important.
 Example3: 平素から健康に気をつけています。
 Example3_EN: I always take care of my health.
 
-===word:中傷合戦===
+===word: 中傷合戦===
 Example1: 選挙期間中、候補者同士の中傷合戦が激しくなりました。
 Example1_EN: During the election period, the mudslinging between candidates intensified.
 Example2: あの中傷合戦は見ていて気分が悪くなりました。
@@ -86,7 +86,7 @@ Example2_EN: Watching that exchange of slander made me feel sick.
 Example3: 中傷合戦は民主主義にとって有害です。
 Example3_EN: Mud-slinging campaigns are harmful to democracy.
 
-===word:蟷螂===
+===word: 蟷螂===
 Example1: 庭で蟷螂を見つけました。
 Example1_EN: I found a praying mantis in the garden.
 Example2: 蟷螂は前足で獲物を捕まえます。
@@ -94,7 +94,7 @@ Example2_EN: The praying mantis catches its prey with its front legs.
 Example3: 蟷螂の緑色が草に溶け込んでいます。
 Example3_EN: The green color of the praying mantis blends into the grass.
 
-===word:サバゲ===
+===word: サバゲ===
 Example1: 週末に友達とサバゲを楽しみました。
 Example1_EN: I enjoyed playing airsoft with my friends on the weekend.
 Example2: サバゲの装備を新調しました。
@@ -102,7 +102,7 @@ Example2_EN: I got new gear for airsoft.
 Example3: サバゲは戦略を考えるのが面白いです。
 Example3_EN: Airsoft is interesting because you have to think about strategy.
 
-===word:彼は我々からすたこら逃げた。===
+===word: 彼は我々からすたこら逃げた。===
 Example1: 彼は我々からすたこら逃げたので、追いかけることができませんでした。
 Example1_EN: He scurried away from us, so we couldn't chase him.
 Example2: 泥棒はすたこら逃げていきました。
@@ -110,7 +110,7 @@ Example2_EN: The thief ran away in a hurry.
 Example3: 彼はすたこらとその場を立ち去りました。
 Example3_EN: He quickly left the scene.
 
-===word:張子 / 張り抜き / 張りぼて===
+===word: 張子 / 張り抜き / 張りぼて===
 Example1: 張子の虎は縁起物として人気があります。
 Example1_EN: Papier-mâché tigers are popular as lucky charms.
 Example2: この置物は張りぼてでできています。
@@ -118,7 +118,7 @@ Example2_EN: This figurine is made of papier-mâché.
 Example3: 張り抜きの技法で作られた人形です。
 Example3_EN: This doll is made using the papier-mâché technique.
 
-===word:追いすがる===
+===word: 追いすがる===
 Example1: 彼女は去っていく彼に追いすがりました。
 Example1_EN: She clung to him as he was leaving.
 Example2: 子供が母親に追いすがって泣いていました。
@@ -126,7 +126,7 @@ Example2_EN: The child clung to his mother and cried.
 Example3: 彼はチャンスに追いすがって必死でした。
 Example3_EN: He desperately clung to the opportunity.
 
-===word:おすそ分け===
+===word: おすそ分け===
 Example1: お菓子をおすそ分けしていただきました。
 Example1_EN: I was given a share of the sweets.
 Example2: 畑で採れた野菜をおすそ分けします。
@@ -134,7 +134,7 @@ Example2_EN: I'll share some vegetables from my garden.
 Example3: おすそ分けの習慣は素晴らしいです。
 Example3_EN: The custom of sharing is wonderful.
 
-===word:轢く===
+===word: 轢く===
 Example1: 車で猫を轢きそうになってひやっとしました。
 Example1_EN: I almost ran over a cat with my car and got a fright.
 Example2: 自転車で人を轢かないように気をつけてください。
@@ -142,7 +142,7 @@ Example2_EN: Please be careful not to hit someone with your bicycle.
 Example3: 線路に落ちていた物を電車が轢きました。
 Example3_EN: The train ran over something that had fallen on the tracks.
 
-===word:擦り合い===
+===word: 擦り合い===
 Example1: 彼らの間で意見の擦り合いが続いています。
 Example1_EN: There is an ongoing clash of opinions between them.
 Example2: 擦り合いを避けるために、事前に話し合いました。
@@ -150,7 +150,7 @@ Example2_EN: We discussed it in advance to avoid friction.
 Example3: 肩の擦り合いで生地が傷んでしまいました。
 Example3_EN: The fabric got damaged from the rubbing of the shoulders.
 
-===word:言い諭す===
+===word: 言い諭す===
 Example1: 先生は生徒を優しく言い諭しました。
 Example1_EN: The teacher gently admonished the student.
 Example2: 親は子供に危険を言い諭しました。

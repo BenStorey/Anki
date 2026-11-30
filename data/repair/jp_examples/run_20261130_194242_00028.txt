@@ -1,4 +1,4 @@
-===word:所用===
+===word: 所用===
 Example1: 所用があって、本日は午後からお休みをいただきます。
 Example1_EN: I have some business to attend to, so I will take the afternoon off today.
 Example2: 所用で外出しておりますので、後ほど折り返しご連絡いたします。
@@ -6,7 +6,7 @@ Example2_EN: I am out on an errand, so I will return your call later.
 Example3: 所用を済ませてから、会議に参加いたします。
 Example3_EN: I will attend the meeting after taking care of my business.
 
-===word:二人目===
+===word: 二人目===
 Example1: 二人目のお客様がお見えになりました。
 Example1_EN: The second customer has arrived.
 Example2: 二人目の候補者について、ご意見をお聞かせください。
@@ -14,7 +14,7 @@ Example2_EN: Please share your opinion on the second candidate.
 Example3: 二人目の子供が生まれて、家族がさらに賑やかになりました。
 Example3_EN: With the birth of our second child, our family has become even livelier.
 
-===word:線画===
+===word: 線画===
 Example1: この線画は、細かい部分まで丁寧に描かれています。
 Example1_EN: This line drawing is carefully detailed down to the smallest parts.
 Example2: 線画に色を塗ると、作品が一層引き立ちます。
@@ -22,7 +22,7 @@ Example2_EN: Coloring the line drawing makes the artwork stand out even more.
 Example3: 線画の練習を毎日続けています。
 Example3_EN: I practice line drawing every day.
 
-===word:偏に===
+===word: 偏に===
 Example1: この成功は、偏に皆様のご支援の賜物です。
 Example1_EN: This success is solely due to everyone’s support.
 Example2: 偏に努力の結果、目標を達成することができました。
@@ -30,7 +30,7 @@ Example2_EN: It was solely through effort that I was able to achieve my goal.
 Example3: 偏に先生のご指導のおかげで、ここまで成長できました。
 Example3_EN: I have grown this much solely thanks to my teacher’s guidance.
 
-===word:悪鬼===
+===word: 悪鬼===
 Example1: その映画では、悪鬼が村を襲う恐ろしい場面がありました。
 Example1_EN: In that movie, there was a terrifying scene where demons attacked the village.
 Example2: 悪鬼のような表情で彼は怒りを露わにしました。
@@ -38,7 +38,7 @@ Example2_EN: He showed his anger with a demon-like expression.
 Example3: 悪鬼を退治するために、僧侶が祈りを捧げました。
 Example3_EN: A monk offered prayers to vanquish the evil spirits.
 
-===word:死霊===
+===word: 死霊===
 Example1: 古い城には死霊が出るという噂があります。
 Example1_EN: There is a rumor that the old castle is haunted by spirits of the dead.
 Example2: 死霊を鎮めるための儀式が行われました。
@@ -46,7 +46,7 @@ Example2_EN: A ritual was performed to appease the spirits of the dead.
 Example3: その物語では、死霊が主人公に助言を与えます。
 Example3_EN: In that story, the spirits of the dead give advice to the protagonist.
 
-===word:剥離===
+===word: 剥離===
 Example1: 壁紙の剥離が進んでいるので、修理が必要です。
 Example1_EN: The wallpaper is peeling off, so repairs are needed.
 Example2: 皮膚の剥離を防ぐために、保湿クリームを使っています。
@@ -54,7 +54,7 @@ Example2_EN: I use moisturizing cream to prevent skin peeling.
 Example3: 塗装の剥離が見られたため、再塗装を依頼しました。
 Example3_EN: Since peeling of the paint was observed, I requested a repaint.
 
-===word:携行===
+===word: 携行===
 Example1: 非常時には、水と食料を必ず携行してください。
 Example1_EN: In an emergency, please be sure to carry water and food with you.
 Example2: この薬は旅行中も携行するように言われました。
@@ -62,7 +62,7 @@ Example2_EN: I was told to carry this medicine with me even during the trip.
 Example3: 携行品には貴重品を入れないようにご注意ください。
 Example3_EN: Please be careful not to put valuables in your carry-on items.
 
-===word:狩人===
+===word: 狩人===
 Example1: 狩人は森の中で鹿を追いかけていました。
 Example1_EN: The hunter was chasing a deer in the forest.
 Example2: 昔話に出てくる狩人は、いつも勇敢です。
@@ -70,7 +70,7 @@ Example2_EN: The hunters in old tales are always brave.
 Example3: 狩人の技術は、代々受け継がれています。
 Example3_EN: The hunter’s skills have been passed down through generations.
 
-===word:無茶苦茶===
+===word: 無茶苦茶===
 Example1: 彼の説明は無茶苦茶で、全く理解できませんでした。
 Example1_EN: His explanation was completely chaotic, and I couldn’t understand it at all.
 Example2: 昨日は無茶苦茶に忙しくて、休む暇もありませんでした。
@@ -78,7 +78,7 @@ Example2_EN: Yesterday was insanely busy, and I had no time to rest.
 Example3: 無茶苦茶な要求をされて、困っています。
 Example3_EN: I’m troubled because I’ve been given an unreasonable demand.
 
-===word:撃墜===
+===word: 撃墜===
 Example1: 戦闘機が敵機を撃墜したというニュースが入りました。
 Example1_EN: News came in that a fighter jet shot down an enemy plane.
 Example2: ゲームで敵のドローンを撃墜するミッションがあります。
@@ -86,7 +86,7 @@ Example2_EN: There is a mission in the game to shoot down enemy drones.
 Example3: 撃墜された飛行機の残骸が発見されました。
 Example3_EN: The wreckage of the shot-down plane was discovered.
 
-===word:通算===
+===word: 通算===
 Example1: 通算で10年間、この会社で働いています。
 Example1_EN: I have worked at this company for a total of 10 years.
 Example2: 彼は通算勝利数が100勝を超えました。
@@ -94,7 +94,7 @@ Example2_EN: His total number of wins has exceeded 100.
 Example3: 通算の売上高を計算してみました。
 Example3_EN: I calculated the total sales amount.
 
-===word:末路===
+===word: 末路===
 Example1: 彼の傲慢な態度が、悲惨な末路を招きました。
 Example1_EN: His arrogant attitude led to a miserable end.
 Example2: 悪事を働けば、最後は哀れな末路をたどるものです。
@@ -102,7 +102,7 @@ Example2_EN: If you commit evil deeds, you will end up in a pitiful state.
 Example3: その物語の主人公は、孤独な末路を迎えました。
 Example3_EN: The protagonist of that story met a lonely end.
 
-===word:御越し===
+===word: 御越し===
 Example1: 本日は御越しいただき、誠にありがとうございます。
 Example1_EN: Thank you very much for coming today.
 Example2: 御越しの際は、お気をつけてお越しください。
@@ -110,7 +110,7 @@ Example2_EN: When you come, please be careful on your way.
 Example3: 御越しになる前に、ご連絡いただけますか？
 Example3_EN: Could you please contact us before you come?
 
-===word:ながらに===
+===word: ながらに===
 Example1: 彼は涙ながらに謝罪の言葉を述べました。
 Example1_EN: He apologized with tears streaming down his face.
 Example2: 昔ながらの伝統を守り続けています。
@@ -118,7 +118,7 @@ Example2_EN: We continue to uphold the traditions of old.
 Example3: 彼女は生まれながらにして音楽の才能を持っていました。
 Example3_EN: She had a natural talent for music from birth.
 
-===word:~てかなわない===
+===word: ~てかなわない===
 Example1: 隣の部屋の騒音がうるさくてかなわない。
 Example1_EN: The noise from the next room is so loud that I can’t stand it.
 Example2: このところ忙しくてかなわない。
@@ -126,7 +126,7 @@ Example2_EN: I’ve been so busy lately that I can’t bear it.
 Example3: 彼の自慢話が長くてかなわない。
 Example3_EN: His boasting is so long-winded that I can’t put up with it.
 
-===word:毎日こう寒くてはかなわない===
+===word: 毎日こう寒くてはかなわない===
 Example1: 毎日こう寒くてはかなわないので、暖房を強くしました。
 Example1_EN: I can’t stand it being this cold every day, so I turned up the heater.
 Example2: 毎日こう寒くてはかなわないと、同僚と愚痴を言い合っています。
@@ -134,7 +134,7 @@ Example2_EN: I’m complaining with my colleagues that I can’t stand this cold
 Example3: 毎日こう寒くてはかなわないので、早く春が来てほしいです。
 Example3_EN: I can’t stand this cold every day, so I hope spring comes soon.
 
-===word:~てもはじまらない===
+===word: ~てもはじまらない===
 Example1: 過去の失敗を悔やんでもはじまらない。
 Example1_EN: Regretting past failures won’t get you anywhere.
 Example2: 今さら愚痴を言ってもはじまらないので、前向きに考えましょう。
@@ -142,7 +142,7 @@ Example2_EN: Complaining now won’t help, so let’s think positively.
 Example3: 待っていてもはじまらないので、自分で行動を起こしました。
 Example3_EN: Waiting won’t accomplish anything, so I took action myself.
 
-===word:いまさら担当者を責めてもはじまらない===
+===word: いまさら担当者を責めてもはじまらない===
 Example1: いまさら担当者を責めてもはじまらないので、改善策を考えましょう。
 Example1_EN: Blaming the person in charge now won’t help, so let’s think of improvements.
 Example2: いまさら担当者を責めてもはじまらないと、上司が言いました。
@@ -150,7 +150,7 @@ Example2_EN: My boss said that blaming the person in charge now is pointless.
 Example3: いまさら担当者を責めてもはじまらないから、次に活かそう。
 Example3_EN: Blaming the person in charge now won’t get us anywhere, so let’s use this for next time.
 
-===word:幾星霜===
+===word: 幾星霜===
 Example1: 幾星霜を経て、この街は大きく変わりました。
 Example1_EN: After many long years, this town has changed greatly.
 Example2: 幾星霜の努力が実り、ついに夢を叶えました。

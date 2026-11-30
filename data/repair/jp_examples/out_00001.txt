@@ -1,4 +1,4 @@
-===word:ぐっすり眠ている===
+===word: ぐっすり眠ている===
 Example1: 昨夜はぐっすり眠っていました。
 Example1_EN: I slept soundly last night.
 Example2: 赤ちゃんがぐっすり眠っています。
@@ -6,7 +6,7 @@ Example2_EN: The baby is sleeping soundly.
 Example3: ぐっすり眠れましたか。
 Example3_EN: Did you sleep well?
 
-===word:石炭===
+===word: 石炭===
 Example1: 石炭は昔の重要なエネルギー源でした。
 Example1_EN: Coal was an important energy source in the past.
 Example2: この地域では石炭の採掘が行われています。
@@ -14,7 +14,7 @@ Example2_EN: Coal mining is carried out in this region.
 Example3: 石炭火力発電所の話題が出ました。
 Example3_EN: The topic of coal-fired power plants came up.
 
-===word:騒々しい===
+===word: 騒々しい===
 Example1: 工事の音が騒々しくて、勉強に集中できません。
 Example1_EN: The construction noise is so loud that I can't concentrate on studying.
 Example2: 隣の部屋が騒々しいので、注意しました。
@@ -22,7 +22,7 @@ Example2_EN: The next room was noisy, so I warned them.
 Example3: この通りは夜になると騒々しくなります。
 Example3_EN: This street gets noisy at night.
 
-===word:無愛想===
+===word: 無愛想===
 Example1: あの店員は無愛想で、少し怖かったです。
 Example1_EN: That clerk was unfriendly and a bit intimidating.
 Example2: 彼は無愛想に見えますが、実は優しい人です。
@@ -30,7 +30,7 @@ Example2_EN: He seems unfriendly, but he's actually a kind person.
 Example3: 無愛想な返事をしてしまい、後悔しています。
 Example3_EN: I regret giving a curt reply.
 
-===word:炭鉱===
+===word: 炭鉱===
 Example1: この町はかつて炭鉱で栄えていました。
 Example1_EN: This town once prospered due to its coal mines.
 Example2: 炭鉱労働者の生活はとても過酷でした。
@@ -38,7 +38,7 @@ Example2_EN: The lives of coal miners were very harsh.
 Example3: 炭鉱跡地が公園として整備されました。
 Example3_EN: The former coal mine site was developed into a park.
 
-===word:のぞくなよ。===
+===word: のぞくなよ。===
 Example1: これは秘密だから、のぞくなよ。
 Example1_EN: This is a secret, so don't peek.
 Example2: 窓からのぞくなよ、危ないから。
@@ -46,7 +46,7 @@ Example2_EN: Don't look out the window, it's dangerous.
 Example3: 人の日記をのぞくなよ。
 Example3_EN: Don't peek at other people's diaries.
 
-===word:元々先生のものだったから===
+===word: 元々先生のものだったから===
 Example1: この本は元々先生のものだったから、大切に使います。
 Example1_EN: This book originally belonged to my teacher, so I'll use it carefully.
 Example2: その机は元々先生のものだったから、返すことにしました。
@@ -54,7 +54,7 @@ Example2_EN: That desk originally belonged to the teacher, so I decided to retur
 Example3: 元々先生のものだったから、私がもらうのは失礼ですね。
 Example3_EN: Since it originally belonged to the teacher, it would be rude for me to take it.
 
-===word:あなたにまで迷惑が及んでごめんなさい。===
+===word: あなたにまで迷惑が及んでごめんなさい。===
 Example1: あなたにまで迷惑が及んでごめんなさい、私のせいです。
 Example1_EN: I'm sorry for causing trouble even for you; it's my fault.
 Example2: あなたにまで迷惑が及んでごめんなさい、気をつけます。
@@ -62,7 +62,7 @@ Example2_EN: I'm sorry for inconveniencing you as well; I'll be careful.
 Example3: あなたにまで迷惑が及んでごめんなさい、もうしません。
 Example3_EN: I'm sorry for involving you in the trouble; I won't do it again.
 
-===word:火傷===
+===word: 火傷===
 Example1: 料理中に手を火傷してしまいました。
 Example1_EN: I burned my hand while cooking.
 Example2: 火傷には冷やすのが一番です。
@@ -70,7 +70,7 @@ Example2_EN: Cooling is the best treatment for burns.
 Example3: 彼女は火傷の跡が残ってしまいました。
 Example3_EN: She ended up with a scar from the burn.
 
-===word:結成===
+===word: 結成===
 Example1: このバンドは去年結成されました。
 Example1_EN: This band was formed last year.
 Example2: 新しいプロジェクトチームを結成しました。
@@ -78,7 +78,7 @@ Example2_EN: We formed a new project team.
 Example3: 結成から十年が経ちました。
 Example3_EN: Ten years have passed since its formation.
 
-===word:意欲===
+===word: 意欲===
 Example1: 彼は新しい仕事に意欲を持っています。
 Example1_EN: He is motivated for his new job.
 Example2: 学生たちの学習意欲が高まっています。
@@ -86,7 +86,7 @@ Example2_EN: The students' motivation to learn is increasing.
 Example3: 意欲的に取り組む姿勢が大切です。
 Example3_EN: A proactive attitude is important.
 
-===word:彼は仕事に意欲を燃やしています。===
+===word: 彼は仕事に意欲を燃やしています。===
 Example1: 彼は仕事に意欲を燃やしていますが、休むことも大事です。
 Example1_EN: He is burning with enthusiasm for work, but taking breaks is also important.
 Example2: 彼は仕事に意欲を燃やしています、本当に立派です。
@@ -94,7 +94,7 @@ Example2_EN: He is passionately engaged in his work; it's truly admirable.
 Example3: 彼は仕事に意欲を燃やしています、その成果が楽しみです。
 Example3_EN: He is fervently dedicated to his work; I look forward to the results.
 
-===word:うずうず　している===
+===word: うずうず　している===
 Example1: 旅行の準備ができて、うずうずしています。
 Example1_EN: I'm all set for the trip and itching to go.
 Example2: 彼は話したくてうずうずしているようです。
@@ -102,7 +102,7 @@ Example2_EN: He seems eager to speak.
 Example3: 新しいゲームをやりたくてうずうずしています。
 Example3_EN: I'm itching to play the new game.
 
-===word:彼はお金をだいぶ稼いだらしいよ。===
+===word: 彼はお金をだいぶ稼いだらしいよ。===
 Example1: 彼はお金をだいぶ稼いだらしいよ、新しい車を買ったそうです。
 Example1_EN: I heard he earned a lot of money; he bought a new car.
 Example2: 彼はお金をだいぶ稼いだらしいよ、でも使いすぎに注意してね。
@@ -110,7 +110,7 @@ Example2_EN: I hear he made quite a bit of money, but be careful not to overspen
 Example3: 彼はお金をだいぶ稼いだらしいよ、投資を始めたそうです。
 Example3_EN: Apparently, he earned a substantial amount of money and started investing.
 
-===word:ボールが速過ぎて受け止められなかったの。===
+===word: ボールが速過ぎて受け止められなかったの。===
 Example1: ボールが速過ぎて受け止められなかったの、すみません。
 Example1_EN: The ball was too fast for me to catch; I'm sorry.
 Example2: ボールが速過ぎて受け止められなかったの、もう一度お願いします。
@@ -118,7 +118,7 @@ Example2_EN: I couldn't catch the ball because it was too fast; please try again
 Example3: ボールが速過ぎて受け止められなかったの、練習が必要です。
 Example3_EN: The ball was too fast for me to catch; I need more practice.
 
-===word:博士はその道の権威です。===
+===word: 博士はその道の権威です。===
 Example1: 博士はその道の権威ですから、意見を聞く価値があります。
 Example1_EN: The doctor is an authority in that field, so it's worth listening to his opinion.
 Example2: 博士はその道の権威です、多くの論文を発表しています。
@@ -126,7 +126,7 @@ Example2_EN: The professor is a leading authority in that area; he has published
 Example3: 博士はその道の権威です、講演会に参加しましょう。
 Example3_EN: The doctor is an expert in that field; let's attend his lecture.
 
-===word:台風で山も海も荒れています。===
+===word: 台風で山も海も荒れています。===
 Example1: 台風で山も海も荒れていますから、外出は控えましょう。
 Example1_EN: The typhoon is making both the mountains and the sea rough, so let's avoid going out.
 Example2: 台風で山も海も荒れています、安全な場所にいてください。
@@ -134,7 +134,7 @@ Example2_EN: The typhoon is causing rough conditions in the mountains and sea; p
 Example3: 台風で山も海も荒れています、ニュースを確認しましょう。
 Example3_EN: The typhoon is making the mountains and sea turbulent; let's check the news.
 
-===word:彼は大きな過ちを犯している。===
+===word: 彼は大きな過ちを犯している。===
 Example1: 彼は大きな過ちを犯しているので、謝るべきです。
 Example1_EN: He has made a big mistake, so he should apologize.
 Example2: 彼は大きな過ちを犯している、早く気づいてほしいです。
@@ -142,7 +142,7 @@ Example2_EN: He is committing a serious error; I hope he realizes it soon.
 Example3: 彼は大きな過ちを犯している、助けてあげましょう。
 Example3_EN: He has made a grave mistake; let's help him.
 
-===word:今夜はオペラ鑑賞に行きます。===
+===word: 今夜はオペラ鑑賞に行きます。===
 Example1: 今夜はオペラ鑑賞に行きます、とても楽しみです。
 Example1_EN: I'm going to watch an opera tonight; I'm really looking forward to it.
 Example2: 今夜はオペラ鑑賞に行きます、一緒にいかがですか。
@@ -150,7 +150,7 @@ Example2_EN: I'm going to see an opera tonight; would you like to join me?
 Example3: 今夜はオペラ鑑賞に行きます、チケットを予約しました。
 Example3_EN: I'm going to an opera tonight; I've reserved tickets.
 
-===word:行進===
+===word: 行進===
 Example1: パレードで行進するのは楽しかったです。
 Example1_EN: Marching in the parade was fun.
 Example2: 行進の練習を毎日しています。

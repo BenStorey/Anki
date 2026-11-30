@@ -1,0 +1,159 @@
+===word: ほこりを吸い込んじゃった。===
+Example1: 掃除のときにほこりを吸い込んじゃったので、くしゃみが止まりません。
+Example1_EN: I accidentally inhaled dust while cleaning, so I can't stop sneezing.
+Example2: 古い倉庫でほこりを吸い込んじゃったみたいで、喉が痛いです。
+Example2_EN: It seems I inhaled dust in the old warehouse, and my throat hurts.
+Example3: ほこりを吸い込んじゃった時は、すぐにうがいをしてください。
+Example3_EN: When you accidentally inhale dust, please gargle immediately.
+
+===word: フロアはパーティションで区切られています。===
+Example1: このオフィスでは、フロアはパーティションで区切られています。
+Example1_EN: In this office, the floor is divided by partitions.
+Example2: 展示会場では、フロアはパーティションで区切られています。
+Example2_EN: At the exhibition hall, the floor is separated by partitions.
+Example3: 図書館では、フロアはパーティションで区切られています。
+Example3_EN: In the library, the floor is partitioned off.
+
+===word: 彼は騙されたと思い込んでいるようです。===
+Example1: 彼は騙されたと思い込んでいるようですから、説明が必要ですね。
+Example1_EN: He seems to be convinced that he was deceived, so an explanation is necessary.
+Example2: 彼は騙されたと思い込んでいるようです。でも、それは誤解です。
+Example2_EN: He seems to be under the impression that he was tricked, but that is a misunderstanding.
+Example3: 彼は騙されたと思い込んでいるようです。話し合ってみましょう。
+Example3_EN: He appears to believe he was cheated. Let's talk it over.
+
+===word: 姉は大学に在学しています。===
+Example1: 姉は大学に在学していますが、来年卒業する予定です。
+Example1_EN: My older sister is enrolled at university and plans to graduate next year.
+Example2: 姉は大学に在学しています。専攻は経済学です。
+Example2_EN: My older sister is attending university. Her major is economics.
+Example3: 姉は大学に在学しています。アルバイトも頑張っています。
+Example3_EN: My older sister is a university student. She is also working hard at her part-time job.
+
+===word: 古いお寿司を食べて下痢をしてしまったんだ。===
+Example1: 古いお寿司を食べて下痢をしてしまったんだ。病院に行きました。
+Example1_EN: I ate old sushi and ended up with diarrhea. I went to the hospital.
+Example2: 古いお寿司を食べて下痢をしてしまったんだ。皆さんも気をつけてください。
+Example2_EN: I got diarrhea from eating old sushi. Please be careful, everyone.
+Example3: 古いお寿司を食べて下痢をしてしまったんだ。もう二度としません。
+Example3_EN: I had diarrhea after eating old sushi. I won't do that again.
+
+===word: 機長の放送があったの。===
+Example1: 機長の放送があったの。もうすぐ着陸するそうです。
+Example1_EN: There was an announcement from the captain. It seems we'll be landing soon.
+Example2: 機長の放送があったの。乱気流に注意してくださいとのことです。
+Example2_EN: The captain made an announcement. He said to be careful of turbulence.
+Example3: 機長の放送があったの。遅延のお詫びでした。
+Example3_EN: There was a message from the captain. It was an apology for the delay.
+
+===word: 月末までに申込書を送ってください。===
+Example1: 月末までに申込書を送ってください。締切は厳守です。
+Example1_EN: Please send the application form by the end of the month. The deadline is strict.
+Example2: 月末までに申込書を送ってください。書類に不備がないか確認しましょう。
+Example2_EN: Please mail the application form by the end of the month. Let's check for any errors in the documents.
+Example3: 月末までに申込書を送ってください。郵送でもメールでも結構です。
+Example3_EN: Please submit the application form by the end of the month. Either by mail or email is fine.
+
+===word: 服に墨がついちゃった。===
+Example1: 服に墨がついちゃった。すぐに洗わないと落ちません。
+Example1_EN: I got ink on my clothes. If I don't wash it right away, it won't come out.
+Example2: 服に墨がついちゃった。クリーニングに出したほうがいいですか。
+Example2_EN: I accidentally got ink on my clothes. Should I take them to the cleaner's?
+Example3: 服に墨がついちゃった。気をつけて扱わなければいけませんね。
+Example3_EN: I got ink stains on my clothes. I need to handle them carefully.
+
+===word: ぐずぐずしないで服を着なさい！===
+Example1: ぐずぐずしないで服を着なさい！学校に遅れますよ。
+Example1_EN: Don't dawdle and get dressed! You'll be late for school.
+Example2: ぐずぐずしないで服を着なさい！朝ごはんが冷めてしまいます。
+Example2_EN: Stop taking your time and put your clothes on! Your breakfast will get cold.
+Example3: ぐずぐずしないで服を着なさい！もう出発の時間です。
+Example3_EN: Don't be slow, get dressed! It's already time to leave.
+
+===word: 間違いに印を付けておきました。===
+Example1: 間違いに印を付けておきました。後で確認してください。
+Example1_EN: I've marked the mistakes. Please check them later.
+Example2: 間違いに印を付けておきました。修正をお願いします。
+Example2_EN: I've put marks on the errors. Please correct them.
+Example3: 間違いに印を付けておきました。これで大丈夫だと思います。
+Example3_EN: I've noted the mistakes. I think it should be fine now.
+
+===word: 梅の花が咲きました。===
+Example1: 梅の花が咲きました。春の訪れを感じます。
+Example1_EN: The plum blossoms have bloomed. I feel the arrival of spring.
+Example2: 梅の花が咲きました。とても良い香りがします。
+Example2_EN: The plum flowers have opened. They have a lovely fragrance.
+Example3: 梅の花が咲きました。公園に散歩に行きませんか。
+Example3_EN: The plum blossoms are out. Would you like to go for a walk in the park?
+
+===word: 生臭い===
+Example1: この魚は生臭いので、下処理をしっかりしてください。
+Example1_EN: This fish smells fishy, so please prepare it thoroughly.
+Example2: 生臭い匂いがするので、換気扇を回しましょう。
+Example2_EN: There's a fishy smell, so let's turn on the ventilation fan.
+Example3: 生臭い食材には、生姜を使うと良いですよ。
+Example3_EN: It's good to use ginger with fishy ingredients.
+
+===word: 今、野菜をゆでています。===
+Example1: 今、野菜をゆでています。サラダにします。
+Example1_EN: I'm boiling vegetables now. I'll make a salad.
+Example2: 今、野菜をゆでています。もうすぐできますよ。
+Example2_EN: I'm currently boiling vegetables. They'll be ready soon.
+Example3: 今、野菜をゆでています。ゆで加減はどうですか。
+Example3_EN: I'm boiling vegetables now. How is the doneness?
+
+===word: 公開される===
+Example1: この映画は来月公開される予定です。
+Example1_EN: This movie is scheduled to be released next month.
+Example2: 新製品の詳細は来週公開されます。
+Example2_EN: The details of the new product will be made public next week.
+Example3: その情報はまだ公開されていません。
+Example3_EN: That information has not been released yet.
+
+===word: 言わずもがな===
+Example1: 彼の成功は言わずもがな、家族も誇りに思っています。
+Example1_EN: Needless to say about his success, his family is also proud.
+Example2: 安全は言わずもがな、品質にもこだわりましょう。
+Example2_EN: Safety goes without saying, but let's also focus on quality.
+Example3: 言わずもがなのことですが、約束は守ってください。
+Example3_EN: It goes without saying, but please keep your promises.
+
+===word: 革新===
+Example1: この会社は技術革新に力を入れています。
+Example1_EN: This company focuses on technological innovation.
+Example2: 社会の革新には、新しいアイデアが必要です。
+Example2_EN: Innovation in society requires new ideas.
+Example3: 医療の革新によって、多くの命が救われています。
+Example3_EN: Many lives are being saved through medical innovation.
+
+===word: みんなが彼の指差す方を見たんだ。===
+Example1: みんなが彼の指差す方を見たんだ。そこに大きな虹がありました。
+Example1_EN: Everyone looked in the direction he was pointing. There was a big rainbow there.
+Example2: みんなが彼の指差す方を見たんだ。でも何も見えませんでした。
+Example2_EN: Everyone looked where he was pointing, but they couldn't see anything.
+Example3: みんなが彼の指差す方を見たんだ。驚いた顔をしていました。
+Example3_EN: Everyone looked at the direction he indicated. They had surprised expressions.
+
+===word: 赤ちゃんをベッドに寝かせた。===
+Example1: 赤ちゃんをベッドに寝かせた。今は静かに眠っています。
+Example1_EN: I put the baby to bed. He is sleeping quietly now.
+Example2: 赤ちゃんをベッドに寝かせた。泣かないでほしいです。
+Example2_EN: I laid the baby down in the bed. I hope he doesn't cry.
+Example3: 赤ちゃんをベッドに寝かせた。そっと布団をかけました。
+Example3_EN: I put the baby in the bed. I gently covered him with a blanket.
+
+===word: 肩を揉んでください。===
+Example1: 肩を揉んでください。とても凝っています。
+Example1_EN: Please massage my shoulders. They are very stiff.
+Example2: 肩を揉んでください。疲れが取れます。
+Example2_EN: Please rub my shoulders. It will relieve my fatigue.
+Example3: 肩を揉んでください。強すぎないようにお願いします。
+Example3_EN: Please knead my shoulders. Please don't do it too hard.
+
+===word: 花は長さを揃えて花瓶にさしましょう。===
+Example1: 花は長さを揃えて花瓶にさしましょう。きれいに見えますよ。
+Example1_EN: Let's arrange the flowers by trimming them to the same length and putting them in a vase. They'll look beautiful.
+Example2: 花は長さを揃えて花瓶にさしましょう。バランスが大事です。
+Example2_EN: Let's even out the lengths of the flowers and place them in the vase. Balance is important.
+Example3: 花は長さを揃えて花瓶にさしましょう。そうすると、まとまりが良くなります。
+Example3_EN: Let's cut the stems to the same length and put the flowers in the vase. That will make them look more cohesive.

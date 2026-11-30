@@ -1,4 +1,4 @@
-===word:蝶番===
+===word: 蝶番===
 Example1: この扉の蝶番が錆びてしまって、開け閉めするたびに音が鳴ります。
 Example1_EN: The hinge on this door has rusted, and it makes a noise every time I open or close it.
 Example2: 蝶番を交換するために、工具を買ってきました。
@@ -6,7 +6,7 @@ Example2_EN: I bought some tools to replace the hinge.
 Example3: 蝶番の部分に油をさしたら、スムーズに動くようになりました。
 Example3_EN: After oiling the hinge part, it started moving smoothly.
 
-===word:塚===
+===word: 塚===
 Example1: この古墳は、小さな塚のような形をしています。
 Example1_EN: This ancient tomb has the shape of a small mound.
 Example2: 山道を歩いていると、石でできた塚を見つけました。
@@ -14,7 +14,7 @@ Example2_EN: While walking on the mountain path, I found a stone mound.
 Example3: 塚の周りには、昔の人が供えた花が飾ってありました。
 Example3_EN: Around the mound, flowers offered by people long ago were placed.
 
-===word:散弾===
+===word: 散弾===
 Example1: 猟師は散弾銃を使って、鳥を撃ちました。
 Example1_EN: The hunter shot birds using a shotgun.
 Example2: 散弾は広範囲に飛び散るので、注意が必要です。
@@ -22,7 +22,7 @@ Example2_EN: Shotgun pellets scatter over a wide area, so caution is necessary.
 Example3: 警察は散弾銃の所持許可を厳しく審査しています。
 Example3_EN: The police strictly review permits for owning shotguns.
 
-===word:積ん読===
+===word: 積ん読===
 Example1: 本を買ってもなかなか読まず、積ん読が増えてしまいました。
 Example1_EN: I buy books but rarely read them, so my pile of unread books keeps growing.
 Example2: 積ん読を解消するために、毎日少しずつ読むことにしました。
@@ -30,7 +30,7 @@ Example2_EN: To reduce my pile of unread books, I decided to read a little every
 Example3: 彼女の部屋には、積ん読の本が山のように積んであります。
 Example3_EN: In her room, there is a mountain of books piled up unread.
 
-===word:～思いきや===
+===word: ～思いきや===
 Example1: 簡単に終わると思いきや、予想以上に時間がかかりました。
 Example1_EN: I thought it would end easily, but it took much longer than expected.
 Example2: 彼は賛成すると思いきや、反対の意見を述べました。
@@ -38,7 +38,7 @@ Example2_EN: I thought he would agree, but he expressed an opposing opinion.
 Example3: 晴れると思いきや、急に雨が降り出しました。
 Example3_EN: I thought it would clear up, but suddenly it started raining.
 
-===word:共々===
+===word: 共々===
 Example1: 家族共々、お世話になりました。
 Example1_EN: My family and I have been very grateful for your kindness.
 Example2: 社員共々、新しいプロジェクトに全力で取り組みます。
@@ -46,7 +46,7 @@ Example2_EN: Together with all employees, I will devote myself to the new projec
 Example3: 友人共々、楽しい時間を過ごせました。
 Example3_EN: My friend and I had a wonderful time together.
 
-===word:恩給===
+===word: 恩給===
 Example1: 祖父は退職後、恩給で生活しています。
 Example1_EN: My grandfather lives on a pension after retirement.
 Example2: 恩給の額は、勤続年数によって決まります。
@@ -54,7 +54,7 @@ Example2_EN: The amount of the pension is determined by the years of service.
 Example3: 恩給を受け取るために、必要な書類を提出しました。
 Example3_EN: I submitted the necessary documents to receive the pension.
 
-===word:迂闊千万===
+===word: 迂闊千万===
 Example1: パスワードを忘れるなんて、迂闊千万なミスをしてしまいました。
 Example1_EN: Forgetting my password was an extremely careless mistake.
 Example2: 彼の迂闊千万な発言で、会議が台無しになりました。
@@ -62,7 +62,7 @@ Example2_EN: His extremely careless remark ruined the meeting.
 Example3: 書類を置き忘れるとは、迂闊千万なことです。
 Example3_EN: Leaving the documents behind is an extremely careless thing to do.
 
-===word:始末書===
+===word: 始末書===
 Example1: 遅刻の理由を説明するために、始末書を書かなければなりませんでした。
 Example1_EN: I had to write a letter of apology to explain the reason for my lateness.
 Example2: ミスを犯した社員は、始末書を提出しました。
@@ -70,7 +70,7 @@ Example2_EN: The employee who made a mistake submitted a written apology.
 Example3: 始末書を書くことで、反省の気持ちを示しました。
 Example3_EN: By writing a letter of apology, I showed my remorse.
 
-===word:忠言逆耳===
+===word: 忠言逆耳===
 Example1: 忠言逆耳と言いますが、厳しいアドバイスこそ成長につながります。
 Example1_EN: As they say, "Honest advice is unpleasant to the ear," but harsh advice leads to growth.
 Example2: 彼の忠告は忠言逆耳で、最初は嫌でしたが、後で役立ちました。
@@ -78,7 +78,7 @@ Example2_EN: His advice was like "honest advice is unpleasant to the ear"; I dis
 Example3: 忠言逆耳の言葉を素直に受け入れられる人になりたいです。
 Example3_EN: I want to become a person who can humbly accept words that are "honest advice unpleasant to the ear."
 
-===word:所用===
+===word: 所用===
 Example1: 所用で午後は外出しますので、ご連絡は明日お願いします。
 Example1_EN: I will be out this afternoon on some business, so please contact me tomorrow.
 Example2: 所用がありまして、会議に出席できません。
@@ -86,7 +86,7 @@ Example2_EN: I have some business to attend to, so I cannot attend the meeting.
 Example3: 所用を済ませてから、お店に伺います。
 Example3_EN: After taking care of some business, I will visit your store.
 
-===word:二人目===
+===word: 二人目===
 Example1: 二人目の子供が生まれて、家族が賑やかになりました。
 Example1_EN: With the birth of our second child, our family has become livelier.
 Example2: 試験に合格したのは、クラスで二人目でした。
@@ -94,7 +94,7 @@ Example2_EN: I was the second person in the class to pass the exam.
 Example3: 二人目の候補者が、素晴らしいプレゼンテーションをしました。
 Example3_EN: The second candidate gave an excellent presentation.
 
-===word:線画===
+===word: 線画===
 Example1: このイラストは、シンプルな線画で描かれています。
 Example1_EN: This illustration is drawn with simple line art.
 Example2: 線画に色を塗ると、作品が一層引き立ちます。
@@ -102,7 +102,7 @@ Example2_EN: Coloring the line art makes the work stand out even more.
 Example3: 彼女は線画の技術を磨くために、毎日練習しています。
 Example3_EN: She practices every day to improve her line art skills.
 
-===word:偏に===
+===word: 偏に===
 Example1: 成功したのは、偏に皆様のご支援のおかげです。
 Example1_EN: My success is solely thanks to everyone's support.
 Example2: 偏に努力の結果、この賞を受賞できました。
@@ -110,7 +110,7 @@ Example2_EN: It is solely as a result of my efforts that I received this award.
 Example3: 偏にあなたの優しさに救われました。
 Example3_EN: I was saved solely by your kindness.
 
-===word:悪鬼===
+===word: 悪鬼===
 Example1: その映画には、恐ろしい悪鬼が登場します。
 Example1_EN: A terrifying demon appears in that movie.
 Example2: 悪鬼のような表情で、彼は怒りをあらわにしました。
@@ -118,7 +118,7 @@ Example2_EN: With a demonic expression, he showed his anger openly.
 Example3: 伝説では、悪鬼を退治した勇者の話が語り継がれています。
 Example3_EN: In the legend, the story of a hero who defeated a demon is passed down.
 
-===word:死霊===
+===word: 死霊===
 Example1: 古い城には、死霊が出るという噂があります。
 Example1_EN: There is a rumor that ghosts appear in the old castle.
 Example2: 彼は死霊を鎮めるために、お経を唱えました。
@@ -126,7 +126,7 @@ Example2_EN: He chanted sutras to appease the spirits of the dead.
 Example3: 死霊の存在を信じるかどうかは、人それぞれです。
 Example3_EN: Whether or not to believe in spirits of the dead depends on the person.
 
-===word:剥離===
+===word: 剥離===
 Example1: 壁の塗装が剥離して、下地が見えています。
 Example1_EN: The paint on the wall has peeled off, revealing the base underneath.
 Example2: 皮膚が剥離する病気は、治療が難しいです。
@@ -134,7 +134,7 @@ Example2_EN: Diseases where the skin peels off are difficult to treat.
 Example3: 剥離した部分を修復するために、専門家に依頼しました。
 Example3_EN: I hired a specialist to repair the peeled area.
 
-===word:携行===
+===word: 携行===
 Example1: 登山の際は、必ず水を携行してください。
 Example1_EN: When climbing a mountain, please be sure to carry water with you.
 Example2: パスポートは常に携行するようにしています。
@@ -142,7 +142,7 @@ Example2_EN: I make it a habit to always carry my passport with me.
 Example3: 緊急時に備えて、携行品を確認しましょう。
 Example3_EN: Let's check the items we carry in preparation for emergencies.
 
-===word:狩人===
+===word: 狩人===
 Example1: 狩人は森の中で鹿を追いかけていました。
 Example1_EN: The hunter was chasing a deer in the forest.
 Example2: 昔、この地域には多くの狩人が住んでいました。
@@ -150,7 +150,7 @@ Example2_EN: Long ago, many hunters lived in this area.
 Example3: 狩人は獲物を仕留めるために、弓を使いました。
 Example3_EN: The hunter used a bow to bring down his prey.
 
-===word:無茶苦茶===
+===word: 無茶苦茶===
 Example1: 彼の説明は無茶苦茶で、全く理解できませんでした。
 Example1_EN: His explanation was completely chaotic, and I couldn't understand it at all.
 Example2: 昨日は無茶苦茶に遊んで、今日は疲れています。

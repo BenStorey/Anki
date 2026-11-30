@@ -1,116 +1,116 @@
-===word:印===
+===word: 印===
 Example1: この書類に印を押してください。
 Example1_EN: Please stamp this document.
 Example2: 彼の言葉に印が残りました。
 Example2_EN: His words left a mark.
 Example3: 印を確認してから送りましょう。
 Example3_EN: Let's check the mark before sending it.
-===word:差す===
+===word: 差す===
 Example1: 傘を差して出かけましょう。
 Example1_EN: Let's go out with an umbrella.
 Example2: 日が差してきましたね。
 Example2_EN: The sun is shining through now.
 Example3: 彼に酒を差すのは失礼です。
 Example3_EN: It's rude to pour sake for him.
-===word:後戻り===
+===word: 後戻り===
 Example1: この計画は後戻りできません。
 Example1_EN: This plan cannot be reversed.
 Example2: 後戻りしない決意が必要です。
 Example2_EN: You need a determination not to go back.
 Example3: 後戻りする時間はありません。
 Example3_EN: There's no time to turn back.
-===word:柄===
+===word: 柄===
 Example1: この傘の柄はとても丈夫です。
 Example1_EN: The handle of this umbrella is very sturdy.
 Example2: 彼は柄の良い人ですね。
 Example2_EN: He is a person of good character.
 Example3: 柄が気に入って買いました。
 Example3_EN: I bought it because I liked the pattern.
-===word:旧===
+===word: 旧===
 Example1: 旧市街は観光客で賑わっています。
 Example1_EN: The old town is bustling with tourists.
 Example2: 旧姓を使い続けています。
 Example2_EN: I continue to use my maiden name.
 Example3: 旧友に久しぶりに会いました。
 Example3_EN: I met an old friend after a long time.
-===word:サボる===
+===word: サボる===
 Example1: また仕事をサボっていますね。
 Example1_EN: You're slacking off at work again.
 Example2: 授業をサボるのは良くないですよ。
 Example2_EN: It's not good to skip class.
 Example3: サボると後で大変になります。
 Example3_EN: If you slack off, it'll be tough later.
-===word:威張る===
+===word: 威張る===
 Example1: 彼は威張ってなんかいません。
 Example1_EN: He is not being arrogant at all.
 Example2: 威張る人は嫌われます。
 Example2_EN: Arrogant people are disliked.
 Example3: 威張らずに謙虚でいましょう。
 Example3_EN: Let's stay humble without being arrogant.
-===word:脅かす===
+===word: 脅かす===
 Example1: 脅かさないでください。
 Example1_EN: Please don't threaten me.
 Example2: 彼は部下を脅かすようなことを言いました。
 Example2_EN: He said something that threatened his subordinates.
 Example3: 脅かす行為は許されません。
 Example3_EN: Threatening behavior is not tolerated.
-===word:木枯らし===
+===word: 木枯らし===
 Example1: 外は木枯らしが吹いています。
 Example1_EN: A cold winter wind is blowing outside.
 Example2: 木枯らしで落ち葉が舞っています。
 Example2_EN: Leaves are swirling in the winter wind.
 Example3: 木枯らしが身にしみますね。
 Example3_EN: The cold wind cuts through you, doesn't it?
-===word:であれ===
+===word: であれ===
 Example1: 平日であれ、週末であれ、彼は働いています。
 Example1_EN: Whether it's a weekday or weekend, he is working.
 Example2: 雨であれ、雪であれ、出かけます。
 Example2_EN: Whether it's rain or snow, I'll go out.
 Example3: 結果であれ、過程であれ、大切です。
 Example3_EN: Whether it's the result or the process, it's important.
-===word:そのもの===
+===word: そのもの===
 Example1: 彼は誠実そのものです。
 Example1_EN: He is sincerity itself.
 Example2: この料理は味そのものが素晴らしいです。
 Example2_EN: The taste itself of this dish is wonderful.
 Example3: 彼女は美しさそのものですね。
 Example3_EN: She is beauty itself.
-===word:弱める===
+===word: 弱める===
 Example1: 火力を弱めないと肉がこげますよ。
 Example1_EN: If you don't lower the heat, the meat will burn.
 Example2: 薬で痛みを弱めましょう。
 Example2_EN: Let's reduce the pain with medicine.
 Example3: 速度を弱めてください。
 Example3_EN: Please slow down the speed.
-===word:謙遜===
+===word: 謙遜===
 Example1: そんなに謙遜しなくてもいいですよ。
 Example1_EN: You don't have to be so modest.
 Example2: 謙遜は美徳ですが、過ぎると損です。
 Example2_EN: Modesty is a virtue, but too much can be a loss.
 Example3: 彼の謙遜は偽りではありません。
 Example3_EN: His modesty is not fake.
-===word:行楽===
+===word: 行楽===
 Example1: 行楽シーズンが始まりましたね。
 Example1_EN: The outing season has started.
 Example2: 行楽地は混雑しています。
 Example2_EN: The resort areas are crowded.
 Example3: 行楽に最適な場所を教えてください。
 Example3_EN: Please tell me the best place for an outing.
-===word:主観===
+===word: 主観===
 Example1: 主観だけで判断してはいけません。
 Example1_EN: You shouldn't judge only by subjectivity.
 Example2: 主観と客観のバランスが大事です。
 Example2_EN: The balance between subjectivity and objectivity is important.
 Example3: 彼の意見は主観的すぎます。
 Example3_EN: His opinion is too subjective.
-===word:からから===
+===word: からから===
 Example1: 彼はからからと笑いました。
 Example1_EN: He laughed heartily.
 Example2: のどがからからに乾いています。
 Example2_EN: My throat is parched.
 Example3: 缶がからからと鳴っています。
 Example3_EN: The can is rattling.
-===word:追い付く===
+===word: 追い付く===
 Example1: 駅でようやく彼に追い付きました。
 Example1_EN: I finally caught up with him at the station.
 Example2: 仕事に追い付くのに必死です。

@@ -1,4 +1,4 @@
-===word:平復===
+===word: 平復===
 Example1: 彼の傷がようやく平復しました。
 Example1_EN: His wound has finally healed.
 Example2: 騒動が平復するまで、静かに待ちましょう。
@@ -6,7 +6,7 @@ Example2_EN: Let's wait quietly until the disturbance subsides.
 Example3: この薬を飲めば、症状はすぐに平復します。
 Example3_EN: If you take this medicine, your symptoms will recover quickly.
 
-===word:罰点===
+===word: 罰点===
 Example1: 試験で罰点をもらってしまいました。
 Example1_EN: I received a penalty point on the exam.
 Example2: 罰点が多すぎると、単位が取れません。
@@ -14,7 +14,7 @@ Example2_EN: If you have too many penalty points, you won't get the credit.
 Example3: 先生は私の答案に罰点をつけました。
 Example3_EN: The teacher put a penalty mark on my answer sheet.
 
-===word:専守防衛===
+===word: 専守防衛===
 Example1: この国は専守防衛の立場をとっています。
 Example1_EN: This country maintains a stance of exclusive defense.
 Example2: 専守防衛の政策は、他国を攻撃しないことを意味します。
@@ -22,7 +22,7 @@ Example2_EN: The policy of exclusive defense means not attacking other countries
 Example3: 私たちは専守防衛の原則を守るべきです。
 Example3_EN: We should uphold the principle of exclusive defense.
 
-===word:潜伏先===
+===word: 潜伏先===
 Example1: 犯人の潜伏先がついに特定されました。
 Example1_EN: The hiding place of the criminal has finally been identified.
 Example2: 彼は潜伏先から一歩も出ませんでした。
@@ -30,7 +30,7 @@ Example2_EN: He didn't step out of his hiding place at all.
 Example3: 潜伏先を変える必要があるかもしれません。
 Example3_EN: We may need to change the hiding place.
 
-===word:ずらっと===
+===word: ずらっと===
 Example1: 本がずらっと棚に並んでいます。
 Example1_EN: Books are lined up in a row on the shelf.
 Example2: 店の前に人がずらっと並んでいました。
@@ -38,7 +38,7 @@ Example2_EN: People were lined up in a row in front of the store.
 Example3: ずらっと展示された作品に圧倒されました。
 Example3_EN: I was overwhelmed by the works displayed in a line.
 
-===word:無酸素運動===
+===word: 無酸素運動===
 Example1: 無酸素運動は短時間で高い効果が得られます。
 Example1_EN: Anaerobic exercise can yield high results in a short time.
 Example2: 無酸素運動の代表例は筋力トレーニングです。
@@ -46,7 +46,7 @@ Example2_EN: A typical example of anaerobic exercise is strength training.
 Example3: 無酸素運動をするときは、十分な準備運動が必要です。
 Example3_EN: When doing anaerobic exercise, you need a proper warm-up.
 
-===word:Nを + おいて===
+===word: Nを + おいて===
 Example1: 彼をおいて、この仕事を任せられる人はいません。
 Example1_EN: There is no one other than him who can be entrusted with this job.
 Example2: この問題を解決できる人は、あなたをおいてほかにいません。
@@ -54,7 +54,7 @@ Example2_EN: There is no one other than you who can solve this problem.
 Example3: 彼女をおいて、適任者はいないでしょう。
 Example3_EN: There is no suitable person other than her, I think.
 
-===word:ところが===
+===word: ところが===
 Example1: 今日は晴れると思っていました。ところが、急に雨が降り出しました。
 Example1_EN: I thought it would be sunny today. However, it suddenly started raining.
 Example2: 彼はやさしそうに見えます。ところが、実はとても厳しい人です。
@@ -62,7 +62,7 @@ Example2_EN: He looks kind. However, he is actually a very strict person.
 Example3: 安いレストランを探しました。ところが、どこも満席でした。
 Example3_EN: I looked for a cheap restaurant. However, every place was full.
 
-===word:ひんやり===
+===word: ひんやり===
 Example1: この部屋はひんやりしていて気持ちがいいです。
 Example1_EN: This room is cool and feels nice.
 Example2: ひんやりした飲み物が欲しくなりました。
@@ -70,7 +70,7 @@ Example2_EN: I felt like having a cool drink.
 Example3: 夜になると空気がひんやりと感じられます。
 Example3_EN: At night, the air feels cool.
 
-===word:三時間ばかり歩いてから、彼らは一休みした。よく晴れてひんやりした、星の降るような夜だった===
+===word: 三時間ばかり歩いてから、彼らは一休みした。よく晴れてひんやりした、星の降るような夜だった===
 Example1: 三時間ばかり歩いてから、彼らは一休みしました。よく晴れてひんやりした、星の降るような夜でした。
 Example1_EN: After walking for about three hours, they took a break. It was a clear, cool night with stars falling.
 Example2: 三時間ばかり歩いてから、彼らは一休みしました。その夜はよく晴れてひんやりしていました。
@@ -78,7 +78,7 @@ Example2_EN: After walking for about three hours, they took a break. That night 
 Example3: 三時間ばかり歩いてから、彼らは一休みしました。星が降るような、ひんやりした夜でした。
 Example3_EN: After walking for about three hours, they took a break. It was a cool night with stars falling.
 
-===word:あなたは仕事があるだけましだよ。わたしはくびになってしまった===
+===word: あなたは仕事があるだけましだよ。わたしはくびになってしまった===
 Example1: あなたは仕事があるだけましですよ。私は首になってしまいました。
 Example1_EN: You're better off just having a job. I got fired.
 Example2: あなたは仕事があるだけましです。私は失業してしまいました。
@@ -86,7 +86,7 @@ Example2_EN: You're better off just having a job. I became unemployed.
 Example3: あなたは仕事があるだけましだと思います。私は解雇されました。
 Example3_EN: I think you're better off just having a job. I was dismissed.
 
-===word:できるからといってやるべきだということにはならない===
+===word: できるからといってやるべきだということにはならない===
 Example1: できるからといってやるべきだということにはなりません。
 Example1_EN: Just because you can do something doesn't mean you should do it.
 Example2: できるからといってやるべきだということにはならないと思います。
@@ -94,7 +94,7 @@ Example2_EN: I don't think that just because you can do something, you should do
 Example3: できるからといってやるべきだということにはならないと教えられました。
 Example3_EN: I was taught that just because you can do something doesn't mean you should do it.
 
-===word:いいにつけ悪いにつけ、子は親に似る===
+===word: いいにつけ悪いにつけ、子は親に似る===
 Example1: いいにつけ悪いにつけ、子は親に似るものですね。
 Example1_EN: For better or worse, children resemble their parents.
 Example2: いいにつけ悪いにつけ、子は親に似ると言われています。
@@ -102,7 +102,7 @@ Example2_EN: It is said that for better or worse, children resemble their parent
 Example3: いいにつけ悪いにつけ、子は親に似るというのは本当です。
 Example3_EN: It's true that for better or worse, children resemble their parents.
 
-===word:会議中につき中に入ってはいけない===
+===word: 会議中につき中に入ってはいけない===
 Example1: 会議中につき、中に入ってはいけません。
 Example1_EN: Because the meeting is in progress, you must not enter.
 Example2: 会議中につき、この部屋に入ってはいけないことになっています。
@@ -110,7 +110,7 @@ Example2_EN: It is forbidden to enter this room because the meeting is in progre
 Example3: 会議中につき、中に入ってはいけないと書いてあります。
 Example3_EN: It says you must not enter because the meeting is in progress.
 
-===word:ていては grammar===
+===word: ていては grammar===
 Example1: そんなに遅くまで起きていては、体に良くありません。
 Example1_EN: If you stay up that late, it's not good for your health.
 Example2: いつも同じことばかり言っていては、進歩しません。
@@ -118,7 +118,7 @@ Example2_EN: If you always say the same things, you won't make progress.
 Example3: 遊んでばかりいていては、試験に合格できません。
 Example3_EN: If you just play around, you won't pass the exam.
 
-===word:~てはいられない grammar===
+===word: ~てはいられない grammar===
 Example1: のんびり休んではいられません。仕事が山積みです。
 Example1_EN: I can't afford to relax. I have a mountain of work.
 Example2: 今は喜んではいられない状況です。
@@ -126,7 +126,7 @@ Example2_EN: This is a situation where I can't be happy right now.
 Example3: 彼を待ってはいられません。先に行きましょう。
 Example3_EN: I can't wait for him. Let's go ahead.
 
-===word:僕は、特にこんなことを聞いたあとでは、落ち着いてはいられないんです===
+===word: 僕は、特にこんなことを聞いたあとでは、落ち着いてはいられないんです===
 Example1: 僕は、特にこんなことを聞いたあとでは、落ち着いてはいられないんです。
 Example1_EN: Especially after hearing something like this, I can't stay calm.
 Example2: 僕は、特にこんな話を聞いた後では、落ち着いてはいられません。
@@ -134,7 +134,7 @@ Example2_EN: Especially after hearing this story, I can't stay calm.
 Example3: 僕は、特にこんなことを聞いた後では、落ち着いていられないんです。
 Example3_EN: Especially after hearing something like this, I can't remain calm.
 
-===word:~てはならない grammar===
+===word: ~てはならない grammar===
 Example1: この規則を破ってはなりません。
 Example1_EN: You must not break this rule.
 Example2: 他人の秘密を漏らしてはならないと思います。
@@ -142,7 +142,7 @@ Example2_EN: I think you must not reveal others' secrets.
 Example3: ここで写真を撮ってはならないと書いてあります。
 Example3_EN: It says you must not take photos here.
 
-===word:決断を延期してはならない===
+===word: 決断を延期してはならない===
 Example1: 決断を延期してはなりません。
 Example1_EN: You must not postpone the decision.
 Example2: 重要な決断を延期してはならないと思います。
@@ -150,7 +150,7 @@ Example2_EN: I think you must not postpone an important decision.
 Example3: 決断を延期してはならないと上司に言われました。
 Example3_EN: My boss told me that I must not postpone the decision.
 
-===word:~かいもなく grammar===
+===word: ~かいもなく grammar===
 Example1: 努力したかいもなく、試験に落ちてしまいました。
 Example1_EN: Despite my efforts, I failed the exam.
 Example2: 待ったかいもなく、彼は来ませんでした。

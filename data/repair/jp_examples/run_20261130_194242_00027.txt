@@ -1,4 +1,4 @@
-===word:ウカウカせぬ===
+===word: ウカウカせぬ===
 Example1: ウカウカせぬよう、周囲に気を配って行動してください。
 Example1_EN: Please act with caution and be aware of your surroundings, so as not to be careless.
 Example2: 彼はウカウカせぬ性格で、どんな時も冷静です。
@@ -6,7 +6,7 @@ Example2_EN: He has a cautious personality and remains calm at all times.
 Example3: ウカウカせぬ態度が、この仕事では求められます。
 Example3_EN: A vigilant attitude is required in this job.
 
-===word:仕事をほったらかしておいた===
+===word: 仕事をほったらかしておいた===
 Example1: 仕事をほったらかしておいたので、上司に叱られてしまいました。
 Example1_EN: I left my work unattended, so I got scolded by my boss.
 Example2: 彼は仕事をほったらかしておいて、遊びに行ってしまいました。
@@ -14,7 +14,7 @@ Example2_EN: He neglected his work and went out to play.
 Example3: 仕事をほったらかしておいた結果、締め切りに間に合いませんでした。
 Example3_EN: As a result of leaving my work undone, I couldn't meet the deadline.
 
-===word:痛快な文章===
+===word: 痛快な文章===
 Example1: この小説の痛快な文章に、読者は皆魅了されました。
 Example1_EN: All readers were captivated by the exhilarating prose of this novel.
 Example2: 彼の痛快な文章は、読む人に爽快感を与えます。
@@ -22,7 +22,7 @@ Example2_EN: His exhilarating writing gives readers a refreshing feeling.
 Example3: 痛快な文章を書くには、明確なテーマが必要です。
 Example3_EN: To write exhilarating prose, a clear theme is necessary.
 
-===word:まんざら夢ではない===
+===word: まんざら夢ではない===
 Example1: プロの選手になるのも、まんざら夢ではないと思います。
 Example1_EN: I think becoming a professional athlete is not entirely a dream.
 Example2: 彼の提案はまんざら夢ではなく、実現可能な計画です。
@@ -30,7 +30,7 @@ Example2_EN: His proposal is not entirely a dream; it's a feasible plan.
 Example3: 海外で暮らすことは、まんざら夢ではないと感じています。
 Example3_EN: I feel that living abroad is not entirely out of reach.
 
-===word:彼の失敗に鑑みて, 我々は新たな方法を案出しなければなるまい===
+===word: 彼の失敗に鑑みて, 我々は新たな方法を案出しなければなるまい===
 Example1: 彼の失敗に鑑みて、我々は新たな方法を案出しなければなるまいと考えています。
 Example1_EN: In light of his failure, we must devise a new method, I believe.
 Example2: 彼の失敗に鑑みて、我々は新たな方法を案出しなければなるまいと話し合いました。
@@ -38,7 +38,7 @@ Example2_EN: We discussed that, considering his failure, we should come up with 
 Example3: 彼の失敗に鑑みて、我々は新たな方法を案出しなければなるまいと決意しました。
 Example3_EN: We resolved that, in view of his mistake, we must invent a new method.
 
-===word:君が固執していると===
+===word: 君が固執していると===
 Example1: 君が固執していると、新しいアイデアを受け入れられなくなりますよ。
 Example1_EN: If you persist stubbornly, you won't be able to accept new ideas.
 Example2: 君が固執していると、周囲との関係が悪化するかもしれません。
@@ -46,7 +46,7 @@ Example2_EN: If you cling to your opinion, your relationships with others might 
 Example3: 君が固執していると、問題解決が遅れてしまいます。
 Example3_EN: If you are obstinate, it will delay solving the problem.
 
-===word:風がさっと吹いて来た===
+===word: 風がさっと吹いて来た===
 Example1: 風がさっと吹いて来たので、帽子が飛ばされそうになりました。
 Example1_EN: A gust of wind suddenly blew, so my hat almost flew off.
 Example2: 風がさっと吹いて来て、木の葉が舞い上がりました。
@@ -54,7 +54,7 @@ Example2_EN: The wind blew swiftly, and the leaves swirled up.
 Example3: 風がさっと吹いて来た瞬間、寒気を感じました。
 Example3_EN: The moment a gust of wind came, I felt a chill.
 
-===word:貫き通す===
+===word: 貫き通す===
 Example1: 自分の信念を貫き通すことは、とても難しいことです。
 Example1_EN: Sticking to one's beliefs is a very difficult thing.
 Example2: 彼は計画を貫き通して、見事に成功しました。
@@ -62,7 +62,7 @@ Example2_EN: He carried through his plan and succeeded splendidly.
 Example3: 最後までやり抜く意志を貫き通すことが大切です。
 Example3_EN: It is important to persevere with the will to see things through to the end.
 
-===word:卑下してはいけない===
+===word: 卑下してはいけない===
 Example1: 自分の能力を卑下してはいけません。自信を持ってください。
 Example1_EN: You must not belittle your own abilities. Have confidence.
 Example2: 卑下してはいけないと分かっていても、つい比べてしまいます。
@@ -70,7 +70,7 @@ Example2_EN: Even though I know I shouldn't disparage myself, I end up comparing
 Example3: 他人と比べて卑下してはいけないと、先生が教えてくれました。
 Example3_EN: My teacher taught me not to humble myself by comparing with others.
 
-===word:元も子もない===
+===word: 元も子もない===
 Example1: そんな無茶な投資をすれば、元も子もなくなりますよ。
 Example1_EN: If you make such a reckless investment, you'll lose everything.
 Example2: 彼のやり方はリスクが高く、元も子もない結果になりかねません。
@@ -78,7 +78,7 @@ Example2_EN: His approach is high-risk and could result in losing everything.
 Example3: 元も子もない状況になる前に、計画を見直しましょう。
 Example3_EN: Let's review the plan before we end up losing everything.
 
-===word:蝶番===
+===word: 蝶番===
 Example1: この扉の蝶番が錆びて、開け閉めがスムーズにできません。
 Example1_EN: The hinge on this door is rusty, so it doesn't open and close smoothly.
 Example2: 蝶番を交換すれば、引き出しの動きが良くなりますよ。
@@ -86,7 +86,7 @@ Example2_EN: If you replace the hinge, the drawer will move better.
 Example3: 蝶番の部分に油を差すと、音が静かになりました。
 Example3_EN: After oiling the hinge part, the noise became quieter.
 
-===word:塚===
+===word: 塚===
 Example1: 古墳の塚の周りには、多くの史跡が残っています。
 Example1_EN: Around the ancient burial mound, many historical sites remain.
 Example2: 山道の途中に、小さな塚がありました。
@@ -94,7 +94,7 @@ Example2_EN: There was a small mound along the mountain path.
 Example3: この塚は、昔の戦いの記念として建てられたそうです。
 Example3_EN: I heard this mound was built as a memorial of an ancient battle.
 
-===word:散弾===
+===word: 散弾===
 Example1: 散弾銃は、狩猟に使われることが多いです。
 Example1_EN: Shotguns are often used for hunting.
 Example2: 散弾が広範囲に飛散するため、注意が必要です。
@@ -102,7 +102,7 @@ Example2_EN: Because the shot scatters over a wide area, caution is necessary.
 Example3: 彼は散弾を使った射撃の練習をしています。
 Example3_EN: He is practicing shooting with buckshot.
 
-===word:積ん読===
+===word: 積ん読===
 Example1: 本を買っても読まずに積ん読してしまう癖があります。
 Example1_EN: I have a habit of buying books and leaving them unread in a pile.
 Example2: 積ん読の山が増えて、部屋が狭くなってしまいました。
@@ -110,7 +110,7 @@ Example2_EN: The pile of unread books has grown, making my room smaller.
 Example3: 積ん読を解消するために、毎日少しずつ読むことにしました。
 Example3_EN: I decided to read a little each day to clear my backlog of books.
 
-===word:～思いきや===
+===word: ～思いきや===
 Example1: 簡単に終わると思いきや、予想以上に時間がかかりました。
 Example1_EN: I thought it would end easily, but it took more time than expected.
 Example2: 彼が賛成すると思いきや、反対されて驚きました。
@@ -118,7 +118,7 @@ Example2_EN: I thought he would agree, but he opposed it, and I was surprised.
 Example3: 晴れると思いきや、急に雨が降り出しました。
 Example3_EN: I thought it would clear up, but suddenly it started raining.
 
-===word:共々===
+===word: 共々===
 Example1: 家族共々、お世話になっております。
 Example1_EN: My family and I are grateful for your kindness.
 Example2: 社員共々、新しいプロジェクトに取り組んでいます。
@@ -126,7 +126,7 @@ Example2_EN: Together with all employees, we are working on a new project.
 Example3: 友人共々、楽しい時間を過ごしました。
 Example3_EN: I had a good time together with my friends.
 
-===word:恩給===
+===word: 恩給===
 Example1: 祖父は退職後、恩給を受け取っています。
 Example1_EN: My grandfather receives a pension after retirement.
 Example2: 恩給の制度は、長年勤めた人を支えるものです。
@@ -134,7 +134,7 @@ Example2_EN: The pension system supports those who have worked for many years.
 Example3: 恩給の額は、勤続年数によって決まります。
 Example3_EN: The amount of the pension is determined by the years of service.
 
-===word:迂闊千万===
+===word: 迂闊千万===
 Example1: そんなミスをするとは、迂闊千万な話です。
 Example1_EN: Making such a mistake is extremely careless.
 Example2: 彼の迂闊千万な行動に、皆が呆れました。
@@ -142,7 +142,7 @@ Example2_EN: Everyone was dismayed by his extremely careless behavior.
 Example3: 迂闊千万な発言で、信用を失ってしまいました。
 Example3_EN: I lost trust due to an extremely careless remark.
 
-===word:始末書===
+===word: 始末書===
 Example1: 遅刻が続いたので、始末書を書かされました。
 Example1_EN: I was made to write a letter of apology because I was late repeatedly.
 Example2: 始末書を提出すれば、今回は見逃してもらえるそうです。
@@ -150,7 +150,7 @@ Example2_EN: I heard that if I submit a written apology, they will overlook it t
 Example3: 始末書の書き方が分からず、上司に相談しました。
 Example3_EN: I didn't know how to write a letter of apology, so I consulted my boss.
 
-===word:忠言逆耳===
+===word: 忠言逆耳===
 Example1: 忠言逆耳とは言いますが、厳しい助言も大切です。
 Example1_EN: As the saying goes, "Good advice is harsh to the ear," but strict advice is also important.
 Example2: 忠言逆耳を覚えておくと、批判も受け入れやすくなります。

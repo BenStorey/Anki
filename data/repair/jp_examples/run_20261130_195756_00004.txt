@@ -1,0 +1,47 @@
+===word: 行進===
+Example1: 毎年、この通りでパレードの行進が行われます。
+Example1_EN: Every year, a parade march is held on this street.
+Example2: 彼らは行進をしながら国歌を歌いました。
+Example2_EN: They sang the national anthem while marching.
+Example3: 行進の練習は毎朝行われています。
+Example3_EN: March practice is held every morning.
+
+===word: 寒気===
+Example1: 急に寒気がして、風邪を引いたかもしれません。
+Example1_EN: I suddenly felt a chill, so I might have caught a cold.
+Example2: 寒気を感じたら、すぐに暖かくしてください。
+Example2_EN: If you feel a chill, please warm up immediately.
+Example3: 彼女は寒気で震えていました。
+Example3_EN: She was shivering from the cold.
+
+===word: 柄===
+Example1: この包丁の柄は木でできています。
+Example1_EN: The handle of this knife is made of wood.
+Example2: 傘の柄が壊れてしまいました。
+Example2_EN: The handle of the umbrella broke.
+Example3: 彼はナイフの柄をしっかり握りました。
+Example3_EN: He gripped the handle of the knife firmly.
+
+===word: 印===
+Example1: 間違いに印を付けておきました。
+Example1_EN: I marked the mistakes.
+Example2: 彼は地図に印を付けました。
+Example2_EN: He put a mark on the map.
+Example3: 重要な箇所には印をしておいてください。
+Example3_EN: Please mark the important points.
+
+===word: 差す===
+Example1: 日が差して暖かくなりました。
+Example1_EN: The sun came out and it became warm.
+Example2: 彼女は傘を差して歩いています。
+Example2_EN: She is walking with an umbrella up.
+Example3: 窓から明かりが差しています。
+Example3_EN: Light is shining through the window.
+
+===word: 後戻り===
+Example1: この計画は後戻りできません。
+Example1_EN: This plan cannot be undone.
+Example2: 彼は途中で後戻りしました。
+Example2_EN: He turned back halfway.
+Example3: 後戻りしないで前に進みましょう。
+Example3_EN: Let's move forward without going back.

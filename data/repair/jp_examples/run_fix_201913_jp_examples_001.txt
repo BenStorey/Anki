@@ -1,0 +1,15 @@
+===word: にかかわらず===
+Example1: 曜日にかかわらず、この図書館は利用することができます。
+Example1_EN: Regardless of the day of the week, you can use this library.
+Example2: 経験にかかわらず、やる気のある方を募集しています。
+Example2_EN: Regardless of experience, we are recruiting motivated people.
+Example3: 性別にかかわらず、誰でもこの大会に参加できます。
+Example3_EN: Regardless of gender, anyone can participate in this tournament.
+
+===word: にもかかわらず===
+Example1: 雨にもかかわらず、多くの人がお祭りに来ていました。
+Example1_EN: In spite of the rain, many people came to the festival.
+Example2: 彼は体調が悪いにもかかわらず、最後まで仕事をやり遂げました。
+Example2_EN: In spite of feeling unwell, he completed the work to the end.
+Example3: 厳しい状況にもかかわらず、チームは見事な勝利を収めました。
+Example3_EN: In spite of the difficult situation, the team achieved a splendid victory.

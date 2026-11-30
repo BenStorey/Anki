@@ -1,4 +1,4 @@
-===word:あなたがどんなに謝ろうとも、今回は許さない===
+===word: あなたがどんなに謝ろうとも、今回は許さない===
 Example1: あなたがどんなに謝ろうとも、今回は許しません。
 Example1_EN: No matter how much you apologize, I will not forgive you this time.
 Example2: どんなに努力しようとも、結果が出なければ評価されません。
@@ -6,7 +6,7 @@ Example2_EN: No matter how hard you try, if you don't get results, you won't be 
 Example3: どんなに説明しようとも、彼には理解してもらえませんでした。
 Example3_EN: No matter how much I explained, he couldn't understand me.
 
-===word:今から急いだとしたって間に合わないだろう。===
+===word: 今から急いだとしたって間に合わないだろう。===
 Example1: 今から急いだとしたって、終電には間に合わないでしょう。
 Example1_EN: Even if you hurry now, you probably won't make the last train.
 Example2: 今から勉強を始めたとしたって、試験に合格するのは難しいです。
@@ -14,7 +14,7 @@ Example2_EN: Even if you start studying now, it will be difficult to pass the ex
 Example3: 今から予約をしたとしたって、人気のレストランは満席でしょう。
 Example3_EN: Even if you make a reservation now, the popular restaurant is probably fully booked.
 
-===word:～ならいざ知らず===
+===word: ～ならいざ知らず===
 Example1: 学生ならいざ知らず、社会人としてそんな態度は許されません。
 Example1_EN: It might be understandable for a student, but as a working adult, such an attitude is unacceptable.
 Example2: 初心者ならいざ知らず、ベテランのあなたがそんなミスをするなんて驚きです。
@@ -22,7 +22,7 @@ Example2_EN: It might be understandable for a beginner, but for an experienced p
 Example3: 子供ならいざ知らず、大人がそんな簡単な問題が解けないのは問題です。
 Example3_EN: It might be acceptable for a child, but it's a problem for an adult not to solve such a simple problem.
 
-===word:子供が子供なら、親も親だ。===
+===word: 子供が子供なら、親も親だ。===
 Example1: 子供が子供なら、親も親ですね。一緒に騒いでいるなんて。
 Example1_EN: Like child, like parent. They're both making a racket together.
 Example2: あの家庭は子供が子供なら、親も親で、全く教育が行き届いていません。
@@ -30,7 +30,7 @@ Example2_EN: In that family, the children are unruly and the parents are irrespo
 Example3: 子供が子供なら、親も親だ。親が先に謝るべきでしょう。
 Example3_EN: Like child, like parent. The parent should apologize first.
 
-===word:～もしないで　Grammar===
+===word: ～もしないで　Grammar===
 Example1: 確認もしないで、勝手に判断するのは危険です。
 Example1_EN: It's dangerous to make a judgment without even checking.
 Example2: 挨拶もしないで、部屋に入ってくるのは失礼です。
@@ -38,7 +38,7 @@ Example2_EN: It's rude to enter a room without even greeting.
 Example3: 計画も立てないで、旅行に出かけるのは無謀です。
 Example3_EN: It's reckless to go on a trip without even making a plan.
 
-===word:N という N &nbsp; &nbsp;Grammar===
+===word: N という N &nbsp; &nbsp;Grammar===
 Example1: 東京という都市は、常に新しい情報であふれています。
 Example1_EN: The city of Tokyo is always overflowing with new information.
 Example2: 友情というものは、簡単に壊れてしまうこともあります。
@@ -46,7 +46,7 @@ Example2_EN: The thing called friendship can sometimes be easily broken.
 Example3: 彼は医者という職業に誇りを持っています。
 Example3_EN: He takes pride in the profession of being a doctor.
 
-===word:彼はお金をもうけんがために、すいぶんひどいことをやってきた。===
+===word: 彼はお金をもうけんがために、すいぶんひどいことをやってきた。===
 Example1: 彼はお金をもうけんがために、同僚を裏切るようなことをしました。
 Example1_EN: He betrayed his colleagues for the sake of making money.
 Example2: 彼は名声を得んがために、真実を隠しています。
@@ -54,7 +54,7 @@ Example2_EN: He is hiding the truth for the sake of gaining fame.
 Example3: 彼女は夢を実現せんがために、日夜努力を続けています。
 Example3_EN: She continues to work day and night for the sake of realizing her dream.
 
-===word:～ようにも　。。　ない===
+===word: ～ようにも　。。　ない===
 Example1: 電話したくても、番号がわからなくて連絡しようにもできません。
 Example1_EN: Even if I want to call, I can't contact him because I don't know the number.
 Example2: 助けたくても、手が離せなくて助けようにも助けられませんでした。
@@ -62,7 +62,7 @@ Example2_EN: Even though I wanted to help, I couldn't because my hands were full
 Example3: 帰りたくても、雨がひどくて帰ろうにも帰れません。
 Example3_EN: Even if I want to go home, I can't because the rain is too heavy.
 
-===word:～そばから　Grammar===
+===word: ～そばから　Grammar===
 Example1: 子供が部屋を片付けるそばから、また散らかしてしまいます。
 Example1_EN: As soon as the child cleans the room, he messes it up again.
 Example2: 覚えたそばから新しい単語を忘れてしまって、困っています。
@@ -70,7 +70,7 @@ Example2_EN: I forget new words as soon as I learn them, and it's troubling.
 Example3: 洗濯したそばから、子供が服を汚してしまいます。
 Example3_EN: As soon as I do the laundry, my child gets the clothes dirty.
 
-===word:～くらいなら　Grammar===
+===word: ～くらいなら　Grammar===
 Example1: 彼に頼むくらいなら、自分でやったほうがましです。
 Example1_EN: Rather than asking him, I'd rather do it myself.
 Example2: あんなレストランに行くくらいなら、家で食べたほうがいいです。
@@ -78,7 +78,7 @@ Example2_EN: Rather than going to that kind of restaurant, it's better to eat at
 Example3: 借金してまで旅行するくらいなら、行かないほうがいいです。
 Example3_EN: Rather than traveling even by going into debt, it's better not to go.
 
-===word:庭があったらあったで、草むしりが大変だ。===
+===word: 庭があったらあったで、草むしりが大変だ。===
 Example1: 庭があったらあったで、草むしりや手入れが大変です。
 Example1_EN: If you have a garden, then you have to deal with the trouble of weeding and maintenance.
 Example2: 子供がいたらいたで、自由な時間がなくなります。
@@ -86,7 +86,7 @@ Example2_EN: If you have children, then you lose your free time.
 Example3: 車があったらあったで、維持費がかかります。
 Example3_EN: If you have a car, then you have to pay for maintenance costs.
 
-===word:に限ったことではない===
+===word: に限ったことではない===
 Example1: この問題は日本に限ったことではなく、世界中で起きています。
 Example1_EN: This problem is not limited to Japan; it's happening all over the world.
 Example2: ストレスを感じるのは大人に限ったことではなく、子供も同じです。
@@ -94,7 +94,7 @@ Example2_EN: Feeling stress is not limited to adults; children feel it too.
 Example3: この傾向は都会に限ったことではなく、地方でも見られます。
 Example3_EN: This trend is not limited to cities; it can also be seen in rural areas.
 
-===word:～ぐるみ　Grammar===
+===word: ～ぐるみ　Grammar===
 Example1: このイベントは地域ぐるみで開催されています。
 Example1_EN: This event is held with the participation of the entire community.
 Example2: 会社ぐるみで不正を行っていたことが発覚しました。
@@ -102,7 +102,7 @@ Example2_EN: It was discovered that the entire company was involved in fraud.
 Example3: 家族ぐるみでお世話になっています。
 Example3_EN: Our whole family is indebted to you.
 
-===word:彼とは長年家族ぐるみの付き合いをしている。===
+===word: 彼とは長年家族ぐるみの付き合いをしている。===
 Example1: 彼とは長年家族ぐるみの付き合いをしています。
 Example1_EN: I have been friends with him and his family for many years.
 Example2: 隣の家族とは家族ぐるみでキャンプに行きます。
@@ -110,7 +110,7 @@ Example2_EN: We go camping with the whole family of our neighbors.
 Example3: 彼女とは家族ぐるみの交流が続いています。
 Example3_EN: I have continued to interact with her and her family.
 
-===word:子どもたちの非行を減らすために、町ぐるみで行動をしている。===
+===word: 子どもたちの非行を減らすために、町ぐるみで行動をしている。===
 Example1: 子どもたちの非行を減らすために、町ぐるみで行動をしています。
 Example1_EN: The whole town is taking action to reduce juvenile delinquency.
 Example2: 地域の安全を守るために、町ぐるみでパトロールを行っています。
@@ -118,7 +118,7 @@ Example2_EN: The whole town conducts patrols to protect the safety of the area.
 Example3: 環境問題に取り組むために、町ぐるみでリサイクル活動をしています。
 Example3_EN: The whole town is engaging in recycling activities to address environmental issues.
 
-===word:～んばかりに　Grammar===
+===word: ～んばかりに　Grammar===
 Example1: 彼は今にも泣き出さんばかりの表情をしていました。
 Example1_EN: He looked as if he was about to cry at any moment.
 Example2: その犬は飛びかからんばかりに吠えていました。
@@ -126,7 +126,7 @@ Example2_EN: The dog was barking as if it was about to jump on me.
 Example3: 彼女は怒りで爆発せんばかりに、拳を握りしめていました。
 Example3_EN: She clenched her fists as if she was about to explode with anger.
 
-===word:彼は力強く頷いた。任せろといわんばかりだった。===
+===word: 彼は力強く頷いた。任せろといわんばかりだった。===
 Example1: 彼は力強く頷きました。任せろと言わんばかりの態度でした。
 Example1_EN: He nodded firmly, as if to say "Leave it to me."
 Example2: 彼女は自信満々に微笑みました。問題ないと言わんばかりでした。
@@ -134,7 +134,7 @@ Example2_EN: She smiled confidently, as if to say "No problem."
 Example3: 彼は手を振りました。もういいと言わんばかりの仕草でした。
 Example3_EN: He waved his hand, a gesture as if to say "That's enough."
 
-===word:～からする　Grammar===
+===word: ～からする　Grammar===
 Example1: この時計は100万円からする高級品です。
 Example1_EN: This watch is a luxury item costing from one million yen.
 Example2: あのレストランのコース料理は、一人1万円からします。
@@ -142,7 +142,7 @@ Example2_EN: The course meal at that restaurant costs from 10,000 yen per person
 Example3: このダイヤモンドの指輪は、50万円からするそうです。
 Example3_EN: I heard this diamond ring costs from 500,000 yen.
 
-===word:7キロからある道を歩いて帰った。===
+===word: 7キロからある道を歩いて帰った。===
 Example1: 7キロからある道を歩いて帰りました。
 Example1_EN: I walked home along a road that was at least seven kilometers long.
 Example2: この荷物は10キロからあるので、一人では運べません。
@@ -150,7 +150,7 @@ Example2_EN: This luggage weighs at least ten kilograms, so I can't carry it alo
 Example3: 彼は身長が180センチからあるので、とても目立ちます。
 Example3_EN: He is at least 180 centimeters tall, so he stands out a lot.
 
-===word:涼しくなって、ずいぶん秋めいてきましたね。===
+===word: 涼しくなって、ずいぶん秋めいてきましたね。===
 Example1: 涼しくなって、ずいぶん秋めいてきましたね。
 Example1_EN: It's gotten cooler and really feels like autumn now, doesn't it?
 Example2: 日が短くなって、ずいぶん冬めいてきましたね。

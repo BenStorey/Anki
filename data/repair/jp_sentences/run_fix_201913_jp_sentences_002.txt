@@ -1,0 +1,59 @@
+===sentence: 日本は列島です。===
+Translation: Japan is an archipelago.
+
+===sentence: この町は山と海が隣り合っています。===
+Translation: In this town, the mountains and the sea are right next to each other.
+
+===sentence: 彼女はとても勇敢でした。===
+Translation: She was very brave.
+
+===sentence: シーツを取り替えました。===
+Translation: I changed the sheets.
+
+===sentence: 冗談にも程がある。===
+Translation: There's a limit to jokes.
+
+===sentence: バツが三つあるので85点です。===
+Translation: There are three wrong marks, so it's 85 points.
+
+===sentence: 彼は車にはねられたけど無事だったの。===
+Translation: He was hit by a car, but he was safe.
+
+===sentence: クローバーの原でピクニックをしたよ。===
+Translation: We had a picnic in the clover field.
+
+===sentence: 今朝は目が腫れています。===
+Translation: My eyes are swollen this morning.
+
+===sentence: 今日は私が皿を洗う番ですね。===
+Translation: It's my turn to wash the dishes today.
+
+===sentence: 車にひかれないよう、気をつけなさい。===
+Translation: Be careful not to get hit by a car.
+
+===sentence: 彼女の誕生日パーティーを密かに計画しています。===
+Translation: I am secretly planning her birthday party.
+
+===sentence: 私の息子は左利きです。===
+Translation: My son is left-handed.
+
+===sentence: その選手はハードルに足を引っ掛けたんだ。===
+Translation: That athlete caught his foot on the hurdle.
+
+===sentence: ミーティングの日にちを間違えました。===
+Translation: I got the meeting date wrong.
+
+===sentence: 手と手が触れてどきどきしたよ。===
+Translation: Our hands touched, and my heart raced.
+
+===sentence: 彼は山の麓に住んでいるよ。===
+Translation: He lives at the foot of the mountain.
+
+===sentence: 彼女はほおを赤く染めたわ。===
+Translation: Her cheeks turned red.
+
+===sentence: ほうきで庭を掃除しました。===
+Translation: I swept the yard with a broom.
+
+===sentence: 解く （NOT とく）===
+Translation: Untie (not "toku")

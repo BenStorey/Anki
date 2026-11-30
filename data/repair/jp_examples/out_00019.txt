@@ -1,4 +1,4 @@
-===word:武力衝突===
+===word: 武力衝突===
 Example1: 両国の間で武力衝突が発生し、国際社会が懸念を表明しました。
 Example1_EN: An armed conflict broke out between the two countries, and the international community expressed concern.
 Example2: 武力衝突を避けるためには、対話が不可欠です。
@@ -6,7 +6,7 @@ Example2_EN: Dialogue is essential to avoid armed conflict.
 Example3: その地域では長年にわたる武力衝突が続いています。
 Example3_EN: Armed conflict has continued in that region for many years.
 
-===word:下等===
+===word: 下等===
 Example1: この生物は下等な構造を持っていると考えられています。
 Example1_EN: This organism is considered to have a primitive structure.
 Example2: 下等な仕事と見なされることもありますが、大切な役割です。
@@ -14,7 +14,7 @@ Example2_EN: It is sometimes regarded as menial work, but it plays an important 
 Example3: 人間を下等と見なすような考え方は避けるべきです。
 Example3_EN: We should avoid thinking that regards people as inferior.
 
-===word:調合===
+===word: 調合===
 Example1: 薬剤師が正確に薬を調合してくれました。
 Example1_EN: The pharmacist accurately compounded the medicine.
 Example2: この香水は何種類もの精油を調合して作られています。
@@ -22,7 +22,7 @@ Example2_EN: This perfume is made by blending several kinds of essential oils.
 Example3: 彼は独自のスパイスを調合して、新しい料理を開発しました。
 Example3_EN: He developed a new dish by blending his own spices.
 
-===word:食い逃げ する===
+===word: 食い逃げ する===
 Example1: あの客は食事の代金を払わずに食い逃げしました。
 Example1_EN: That customer did a dine-and-dash without paying for the meal.
 Example2: 食い逃げは犯罪行為ですので、絶対にしてはいけません。
@@ -30,7 +30,7 @@ Example2_EN: Dine-and-dash is a criminal act, so you must never do it.
 Example3: 警察は食い逃げをした男性の行方を追っています。
 Example3_EN: The police are tracking the whereabouts of the man who did a dine-and-dash.
 
-===word:私は数学ではとても彼にかなわない===
+===word: 私は数学ではとても彼にかなわない===
 Example1: 私は数学ではとても彼にかなわないので、もっと勉強しなければなりません。
 Example1_EN: I am no match for him in math, so I have to study more.
 Example2: 彼女は語学力では私にかなわないと言っていました。
@@ -38,7 +38,7 @@ Example2_EN: She said she is no match for me in language ability.
 Example3: この分野では、彼にかなう者はいないでしょう。
 Example3_EN: No one can match him in this field.
 
-===word:これはまたとない機会だ===
+===word: これはまたとない機会だ===
 Example1: これはまたとない機会ですから、ぜひ参加してください。
 Example1_EN: This is a once-in-a-lifetime opportunity, so please do participate.
 Example2: 彼にとって、これはまたとないチャンスだと思います。
@@ -46,7 +46,7 @@ Example2_EN: I think this is a once-in-a-lifetime chance for him.
 Example3: またとない機会を逃さないように、準備を整えましょう。
 Example3_EN: Let's prepare so we don't miss this unique opportunity.
 
-===word:症例===
+===word: 症例===
 Example1: この症例は非常に珍しく、医師たちの注目を集めています。
 Example1_EN: This case is very rare and is attracting the attention of doctors.
 Example2: 新しい治療法の効果を確認するために、多くの症例を調査しました。
@@ -54,7 +54,7 @@ Example2_EN: We investigated many cases to confirm the effectiveness of the new 
 Example3: この病院では、過去に類似した症例が報告されています。
 Example3_EN: Similar cases have been reported at this hospital in the past.
 
-===word:美貌===
+===word: 美貌===
 Example1: 彼女は美貌だけでなく、知性も兼ね備えています。
 Example1_EN: She possesses not only beauty but also intelligence.
 Example2: 美貌に自信がある人は多いですが、内面も大切です。
@@ -62,7 +62,7 @@ Example2_EN: Many people are confident in their beauty, but inner qualities are 
 Example3: その女優の美貌は多くの人を魅了しています。
 Example3_EN: The actress's beauty captivates many people.
 
-===word:法務省===
+===word: 法務省===
 Example1: 法務省は新しい法律の改正案を発表しました。
 Example1_EN: The Ministry of Justice announced a new bill to amend the law.
 Example2: 法務省の職員として、公正な判断が求められます。
@@ -70,7 +70,7 @@ Example2_EN: As an employee of the Ministry of Justice, fair judgment is require
 Example3: 法務省のウェブサイトで最新の情報を確認できます。
 Example3_EN: You can check the latest information on the Ministry of Justice website.
 
-===word:感触===
+===word: 感触===
 Example1: この布の感触はとても柔らかくて気持ちがいいです。
 Example1_EN: The feel of this cloth is very soft and pleasant.
 Example2: 彼と話してみて、良い感触を得ました。
@@ -78,7 +78,7 @@ Example2_EN: I got a good feeling after talking with him.
 Example3: 新しいスマートフォンの操作感触は滑らかです。
 Example3_EN: The touch response of the new smartphone is smooth.
 
-===word:反旗===
+===word: 反旗===
 Example1: 一部の社員が経営陣に対して反旗を翻しました。
 Example1_EN: Some employees raised the banner of revolt against management.
 Example2: 彼は党の決定に反旗を翻して、独自の活動を始めました。
@@ -86,7 +86,7 @@ Example2_EN: He rebelled against the party's decision and started his own activi
 Example3: 反旗を翻す勇気を持つことは時に必要です。
 Example3_EN: Having the courage to revolt is sometimes necessary.
 
-===word:上腕二頭筋===
+===word: 上腕二頭筋===
 Example1: 上腕二頭筋を鍛えるには、ダンベルカールが効果的です。
 Example1_EN: Dumbbell curls are effective for training the biceps brachii.
 Example2: 彼の上腕二頭筋はとても発達しています。
@@ -94,7 +94,7 @@ Example2_EN: His biceps brachii are very developed.
 Example3: 上腕二頭筋を痛めないように、ウォーミングアップをしっかり行いましょう。
 Example3_EN: Let's warm up thoroughly to avoid injuring the biceps brachii.
 
-===word:売り込む===
+===word: 売り込む===
 Example1: 彼は新製品を顧客に積極的に売り込みました。
 Example1_EN: He actively pitched the new product to customers.
 Example2: 自分のアイデアを上司に売り込むのは難しいです。
@@ -102,7 +102,7 @@ Example2_EN: It is difficult to sell your ideas to your boss.
 Example3: この地域を観光地として売り込む計画があります。
 Example3_EN: There is a plan to promote this area as a tourist destination.
 
-===word:野心===
+===word: 野心===
 Example1: 彼は大きな野心を持って、新しい事業を始めました。
 Example1_EN: He started a new business with great ambition.
 Example2: 野心を持つことは成功への第一歩です。
@@ -110,7 +110,7 @@ Example2_EN: Having ambition is the first step toward success.
 Example3: 彼女の野心は、いつか社長になることです。
 Example3_EN: Her ambition is to become president someday.
 
-===word:雑貨===
+===word: 雑貨===
 Example1: この店ではかわいい雑貨をたくさん扱っています。
 Example1_EN: This store carries a lot of cute miscellaneous goods.
 Example2: 雑貨を集めるのが私の趣味です。
@@ -118,7 +118,7 @@ Example2_EN: Collecting miscellaneous goods is my hobby.
 Example3: 雑貨店でプレゼント用の小物を探しました。
 Example3_EN: I looked for small gifts at a general merchandise store.
 
-===word:雑貨店を経営するには資金が不十分だ。===
+===word: 雑貨店を経営するには資金が不十分だ。===
 Example1: 雑貨店を経営するには資金が不十分だと思うので、融資を検討しています。
 Example1_EN: I think the funds are insufficient to run a general store, so I am considering a loan.
 Example2: 彼は雑貨店を経営するには資金が不十分だと嘆いていました。
@@ -126,7 +126,7 @@ Example2_EN: He lamented that the funds were insufficient to run a general store
 Example3: 雑貨店を経営するには資金が不十分だという理由で、計画を断念しました。
 Example3_EN: He gave up the plan because the funds were insufficient to run a general store.
 
-===word:鈍る===
+===word: 鈍る===
 Example1: 長い休みの後は、運動能力が鈍ることがあります。
 Example1_EN: After a long break, your athletic ability may become dull.
 Example2: 刃物の切れ味が鈍ったので、研ぎ直しました。
@@ -134,7 +134,7 @@ Example2_EN: The blade became dull, so I sharpened it again.
 Example3: 年を取ると、記憶力が鈍ると言われています。
 Example3_EN: It is said that memory dulls as you age.
 
-===word:飲めば飲むほど注意力が鈍る。===
+===word: 飲めば飲むほど注意力が鈍る。===
 Example1: お酒は飲めば飲むほど注意力が鈍るので、運転は絶対に避けてください。
 Example1_EN: The more you drink, the more your attention dulls, so absolutely avoid driving.
 Example2: 彼は飲めば飲むほど注意力が鈍ることを自覚していませんでした。
@@ -142,7 +142,7 @@ Example2_EN: He was not aware that the more he drank, the more his attention dul
 Example3: 飲めば飲むほど注意力が鈍るというデータがあります。
 Example3_EN: There is data showing that the more you drink, the more your attention dulls.
 
-===word:結合===
+===word: 結合===
 Example1: 水素と酸素が結合して水ができます。
 Example1_EN: Hydrogen and oxygen combine to form water.
 Example2: 二つの会社が結合して、新しい企業が誕生しました。
@@ -150,7 +150,7 @@ Example2_EN: The two companies merged, and a new corporation was born.
 Example3: この理論は複数の要素が結合して成り立っています。
 Example3_EN: This theory is composed of multiple elements combined.
 
-===word:水素と酸素が結合して水になる。===
+===word: 水素と酸素が結合して水になる。===
 Example1: 水素と酸素が結合して水になる反応は、よく知られています。
 Example1_EN: The reaction in which hydrogen and oxygen combine to form water is well known.
 Example2: 実験で、水素と酸素が結合して水になることを確認しました。

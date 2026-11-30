@@ -1,4 +1,4 @@
-===word:撃墜===
+===word: 撃墜===
 Example1: その戦闘機は敵機を撃墜しました。
 Example1_EN: The fighter jet shot down an enemy aircraft.
 Example2: 彼はゲームで三機連続撃墜を達成しました。
@@ -6,7 +6,7 @@ Example2_EN: He achieved three consecutive shoot-downs in the game.
 Example3: 撃墜されたパイロットは無事に脱出しました。
 Example3_EN: The pilot who was shot down escaped safely.
 
-===word:通算===
+===word: 通算===
 Example1: 彼の通算打率は三割を超えています。
 Example1_EN: His career batting average exceeds .300.
 Example2: 通算勝利数が百勝に達しました。
@@ -14,7 +14,7 @@ Example2_EN: The total number of wins has reached 100.
 Example3: この小説は通算で百万部売れました。
 Example3_EN: This novel has sold a total of one million copies.
 
-===word:末路===
+===word: 末路===
 Example1: 彼の傲慢な態度が悲惨な末路を招きました。
 Example1_EN: His arrogant attitude led to a tragic end.
 Example2: 悪事を重ねた者の末路は哀れなものです。
@@ -22,7 +22,7 @@ Example2_EN: The end of those who commit repeated evil deeds is pitiful.
 Example3: あの有名な画家の末路は孤独だったそうです。
 Example3_EN: I heard that famous painter ended up alone.
 
-===word:御越し===
+===word: 御越し===
 Example1: 本日は御越しいただき、ありがとうございます。
 Example1_EN: Thank you for coming today.
 Example2: お忙しい中、御越しくださいまして恐れ入ります。
@@ -30,7 +30,7 @@ Example2_EN: We appreciate your visit despite your busy schedule.
 Example3: 御越しの際は、お気をつけてお越しください。
 Example3_EN: Please take care when you come to visit.
 
-===word:ながらに===
+===word: ながらに===
 Example1: 彼は涙ながらに謝罪の言葉を述べました。
 Example1_EN: He apologized with tears in his eyes.
 Example2: 昔ながらの伝統を守り続けています。
@@ -38,7 +38,7 @@ Example2_EN: We continue to preserve the traditions of old.
 Example3: 彼女は生まれながらにして音楽の才能を持っていました。
 Example3_EN: She had a natural talent for music from birth.
 
-===word:~てかなわない===
+===word: ~てかなわない===
 Example1: この暑さはかなわないですね。
 Example1_EN: This heat is unbearable, isn't it?
 Example2: 隣の部屋の騒音がうるさくてかなわない。
@@ -46,7 +46,7 @@ Example2_EN: The noise from the next room is so loud I can't stand it.
 Example3: 彼の自慢話が長くてかなわない。
 Example3_EN: His bragging is so long-winded I can't bear it.
 
-===word:毎日こう寒くてはかなわない===
+===word: 毎日こう寒くてはかなわない===
 Example1: 毎日こう寒くてはかなわないので、暖房を強くしました。
 Example1_EN: I can't stand it being this cold every day, so I turned up the heater.
 Example2: 毎日こう寒くてはかなわないと、みんな愚痴をこぼしています。
@@ -54,7 +54,7 @@ Example2_EN: Everyone is complaining that they can't stand this cold weather eve
 Example3: 毎日こう寒くてはかなわないから、早く春が来てほしいです。
 Example3_EN: I can't stand this cold every day, so I hope spring comes soon.
 
-===word:~てもはじまらない===
+===word: ~てもはじまらない===
 Example1: 今さら後悔してもはじまらないので、前を向きましょう。
 Example1_EN: Regretting it now won't get us anywhere, so let's look forward.
 Example2: 文句を言ってもはじまらないから、行動に移しましょう。
@@ -62,7 +62,7 @@ Example2_EN: Complaining won't help, so let's take action.
 Example3: 過去を悔やんでもはじまらないと彼は言いました。
 Example3_EN: He said that regretting the past won't do any good.
 
-===word:いまさら担当者を責めてもはじまらない===
+===word: いまさら担当者を責めてもはじまらない===
 Example1: いまさら担当者を責めてもはじまらないので、解決策を考えましょう。
 Example1_EN: Blaming the person in charge now won't help, so let's think of a solution.
 Example2: いまさら担当者を責めてもはじまらないと、上司が注意しました。
@@ -70,7 +70,7 @@ Example2_EN: The boss warned that blaming the person in charge now is pointless.
 Example3: いまさら担当者を責めてもはじまらないから、協力して改善しよう。
 Example3_EN: Since blaming the person in charge now won't get us anywhere, let's cooperate and improve things.
 
-===word:幾星霜===
+===word: 幾星霜===
 Example1: 幾星霜を経て、その城は廃墟となりました。
 Example1_EN: After many years, the castle became ruins.
 Example2: 彼は幾星霜もの間、研究を続けてきました。
@@ -78,7 +78,7 @@ Example2_EN: He has continued his research for many long years.
 Example3: 幾星霜の歳月が流れ、町の様子は一変しました。
 Example3_EN: After many years passed, the town's appearance changed completely.
 
-===word:動物愛護===
+===word: 動物愛護===
 Example1: 動物愛護の精神を子供たちに教えています。
 Example1_EN: We teach children the spirit of animal protection.
 Example2: 動物愛護団体が野良猫の保護活動を行っています。
@@ -86,7 +86,7 @@ Example2_EN: An animal welfare organization is conducting rescue activities for 
 Example3: 動物愛護の観点から、ペットショップでの生体販売に反対します。
 Example3_EN: From an animal protection perspective, I oppose the sale of live animals in pet shops.
 
-===word:というところ===
+===word: というところ===
 Example1: 今のところ、予定は来週の金曜日というところです。
 Example1_EN: As of now, the schedule is tentatively set for next Friday.
 Example2: 彼の実力は中級というところでしょうか。
@@ -94,7 +94,7 @@ Example2_EN: His skill level is around intermediate, I'd say.
 Example3: 費用は十万円前後というところです。
 Example3_EN: The cost is around 100,000 yen or so.
 
-===word:礎===
+===word: 礎===
 Example1: この会社の礎は創業者の努力によって築かれました。
 Example1_EN: The foundation of this company was built by the founder's efforts.
 Example2: 教育は社会の礎です。
@@ -102,7 +102,7 @@ Example2_EN: Education is the foundation of society.
 Example3: 彼の研究が新しい技術の礎となりました。
 Example3_EN: His research became the cornerstone of new technology.
 
-===word:厚顔===
+===word: 厚顔===
 Example1: 彼の厚顔な態度には呆れてしまいました。
 Example1_EN: I was appalled by his brazen attitude.
 Example2: 厚顔にも平気で嘘をつく人がいます。
@@ -110,7 +110,7 @@ Example2_EN: There are people who shamelessly tell lies without hesitation.
 Example3: そんな厚顔な要求をするとは信じられません。
 Example3_EN: I can't believe he would make such an audacious request.
 
-===word:段違い===
+===word: 段違い===
 Example1: 彼の実力は私とは段違いです。
 Example1_EN: His ability is on a completely different level from mine.
 Example2: このレストランの料理の質は段違いに良いです。
@@ -118,7 +118,7 @@ Example2_EN: The quality of the food at this restaurant is incomparably good.
 Example3: 値段が段違いなので、手が出ません。
 Example3_EN: The price is so vastly different that I can't afford it.
 
-===word:あっけらかん===
+===word: あっけらかん===
 Example1: 彼は叱られてもあっけらかんとしていました。
 Example1_EN: He looked completely unconcerned even when scolded.
 Example2: 彼女はあっけらかんとした顔で嘘をつきました。
@@ -126,7 +126,7 @@ Example2_EN: She told a lie with a completely innocent face.
 Example3: 失敗したのに、あっけらかんと笑っていました。
 Example3_EN: Even though he failed, he laughed as if nothing had happened.
 
-===word:遠く及ばない===
+===word: 遠く及ばない===
 Example1: 彼の語学力は私の遠く及ばないところです。
 Example1_EN: His language ability is far beyond mine.
 Example2: この作品はオリジナルには遠く及ばない出来です。
@@ -134,7 +134,7 @@ Example2_EN: This work is far inferior to the original.
 Example3: 彼女の才能には遠く及ばないと認めざるを得ません。
 Example3_EN: I have to admit that I am nowhere near her talent.
 
-===word:舌っ足らず===
+===word: 舌っ足らず===
 Example1: 彼女の舌っ足らずな話し方が可愛らしいです。
 Example1_EN: Her lisping way of speaking is endearing.
 Example2: 緊張して舌っ足らずになってしまいました。
@@ -142,7 +142,7 @@ Example2_EN: I was so nervous that I started to lisp.
 Example3: 子供の舌っ足らずな発音が微笑ましかったです。
 Example3_EN: The child's lisping pronunciation was heartwarming.
 
-===word:誰何===
+===word: 誰何===
 Example1: 警備員が不審者を誰何しました。
 Example1_EN: The security guard challenged the suspicious person.
 Example2: 彼は警官に誰何されて身分証明書を提示しました。
@@ -150,7 +150,7 @@ Example2_EN: He was challenged by a police officer and presented his ID.
 Example3: 夜道で見知らぬ人に誰何されて怖かったです。
 Example3_EN: I was scared when a stranger challenged me on the night road.
 
-===word:引き立てる===
+===word: 引き立てる===
 Example1: このスパイスが料理の味を引き立てます。
 Example1_EN: This spice enhances the flavor of the dish.
 Example2: 彼は後輩を引き立てるのが上手な先輩です。

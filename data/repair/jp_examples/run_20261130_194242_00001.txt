@@ -1,4 +1,4 @@
-===word:明日から来なくていい===
+===word: 明日から来なくていい===
 Example1: 明日から来なくていいと言われて、少しほっとしました。
 Example1_EN: I was told I don't need to come from tomorrow, and I felt a bit relieved.
 Example2: この仕事はもう大丈夫ですから、明日から来なくていいですよ。
@@ -6,7 +6,7 @@ Example2_EN: This work is fine now, so you don't need to come from tomorrow.
 Example3: 先生が明日から来なくていいとおっしゃいました。
 Example3_EN: The teacher said that I don't need to come from tomorrow.
 
-===word:雨が降らないといいですね===
+===word: 雨が降らないといいですね===
 Example1: 明日の運動会、雨が降らないといいですね。
 Example1_EN: I hope it doesn't rain for tomorrow's sports day.
 Example2: 旅行の間、ずっと雨が降らないといいですね。
@@ -14,7 +14,7 @@ Example2_EN: I hope it doesn't rain at all during the trip.
 Example3: 雨が降らないといいですね、洗濯物が乾きませんから。
 Example3_EN: I hope it doesn't rain, because the laundry won't dry.
 
-===word:スーさんが来てくれるといいんです===
+===word: スーさんが来てくれるといいんです===
 Example1: スーさんが来てくれるといいんですが、まだ返事をもらっていません。
 Example1_EN: I hope Ms. Su will come, but I haven't received a reply yet.
 Example2: パーティーにスーさんが来てくれるといいんです。
@@ -22,7 +22,7 @@ Example2_EN: I hope Ms. Su will come to the party.
 Example3: スーさんが来てくれるといいんです、彼女がいると盛り上がりますから。
 Example3_EN: I hope Ms. Su will come, because the party gets lively when she's here.
 
-===word:ロンドンにいた時、ビサを取りました===
+===word: ロンドンにいた時、ビサを取りました===
 Example1: ロンドンにいた時、ビサを取りましたが、手続きが大変でした。
 Example1_EN: When I was in London, I got a visa, but the procedure was tough.
 Example2: ロンドンにいた時、ビサを取りました。それで長く滞在できました。
@@ -30,7 +30,7 @@ Example2_EN: When I was in London, I got a visa, so I could stay longer.
 Example3: ロンドンにいた時、ビサを取りましたが、もう期限が切れました。
 Example3_EN: When I was in London, I got a visa, but it has already expired.
 
-===word:疲れた時、ゆっくりお風呂に入る===
+===word: 疲れた時、ゆっくりお風呂に入る===
 Example1: 疲れた時、ゆっくりお風呂に入ると、とてもリラックスできます。
 Example1_EN: When I'm tired, taking a long bath helps me relax a lot.
 Example2: 疲れた時、ゆっくりお風呂に入るのが私の習慣です。
@@ -38,7 +38,7 @@ Example2_EN: It's my habit to take a long bath when I'm tired.
 Example3: 疲れた時、ゆっくりお風呂に入ることをおすすめします。
 Example3_EN: I recommend taking a long bath when you're tired.
 
-===word:そういうことか？===
+===word: そういうことか？===
 Example1: そういうことか？もう少し詳しく説明してください。
 Example1_EN: Is that so? Please explain a bit more in detail.
 Example2: そういうことか？それなら納得しました。
@@ -46,7 +46,7 @@ Example2_EN: Is that it? Then I understand now.
 Example3: そういうことか？つまり、あなたは行かないんですね。
 Example3_EN: Is that what you mean? So you're not going, right?
 
-===word:放置===
+===word: 放置===
 Example1: この問題を放置すると、もっと悪化する恐れがあります。
 Example1_EN: If we leave this problem unattended, it might get worse.
 Example2: 放置された自転車が駐輪場にたくさんあります。
@@ -54,7 +54,7 @@ Example2_EN: There are many abandoned bicycles in the bicycle parking lot.
 Example3: 放置すると、機械が故障する可能性があります。
 Example3_EN: If you leave it unattended, the machine may break down.
 
-===word:靴を脱がなくてもいい===
+===word: 靴を脱がなくてもいい===
 Example1: この部屋では靴を脱がなくてもいいですよ。
 Example1_EN: You don't have to take off your shoes in this room.
 Example2: 靴を脱がなくてもいいと言われましたが、失礼にならないでしょうか。
@@ -62,7 +62,7 @@ Example2_EN: I was told I don't need to take off my shoes, but I wonder if it's 
 Example3: 靴を脱がなくてもいいので、そのままお入りください。
 Example3_EN: You don't need to take off your shoes, so please come in as you are.
 
-===word:明日来ないみたいですね===
+===word: 明日来ないみたいですね===
 Example1: 田中さんは明日来ないみたいですね、体調が悪いそうです。
 Example1_EN: It seems Mr. Tanaka won't come tomorrow; I heard he's not feeling well.
 Example2: 明日来ないみたいですね、連絡がありましたか？
@@ -70,7 +70,7 @@ Example2_EN: It seems they won't come tomorrow; did you get any message?
 Example3: 明日来ないみたいですね、じゃあ予定を変更しましょう。
 Example3_EN: It seems they won't come tomorrow, so let's change the plan.
 
-===word:いい友達でいてくれてありがとう===
+===word: いい友達でいてくれてありがとう===
 Example1: いい友達でいてくれてありがとう、あなたのおかげで頑張れました。
 Example1_EN: Thank you for being such a good friend; thanks to you, I could do my best.
 Example2: いい友達でいてくれてありがとう、これからもよろしくね。
@@ -78,7 +78,7 @@ Example2_EN: Thank you for being a good friend; I look forward to our continued 
 Example3: いい友達でいてくれてありがとう、本当に感謝しています。
 Example3_EN: Thank you for being a good friend; I truly appreciate it.
 
-===word:美樹がどこに住んでいるか知っている？===
+===word: 美樹がどこに住んでいるか知っている？===
 Example1: 美樹がどこに住んでいるか知っている？引っ越したと聞いたんだけど。
 Example1_EN: Do you know where Miki lives? I heard she moved.
 Example2: 美樹がどこに住んでいるか知っている？手紙を送りたいんです。
@@ -86,7 +86,7 @@ Example2_EN: Do you know where Miki lives? I want to send her a letter.
 Example3: 美樹がどこに住んでいるか知っている？教えてくれますか？
 Example3_EN: Do you know where Miki lives? Could you tell me?
 
-===word:ルームメートがコンピューターを使っている間、私は本を読んで待ちました===
+===word: ルームメートがコンピューターを使っている間、私は本を読んで待ちました===
 Example1: ルームメートがコンピューターを使っている間、私は本を読んで待ちました。
 Example1_EN: While my roommate was using the computer, I read a book and waited.
 Example2: ルームメートがコンピューターを使っている間、私は本を読んで待ちましたが、とても長く感じました。
@@ -94,7 +94,7 @@ Example2_EN: While my roommate was using the computer, I read a book and waited,
 Example3: ルームメートがコンピューターを使っている間、私は本を読んで待ちました。その後、一緒に夕食を食べました。
 Example3_EN: While my roommate was using the computer, I read a book and waited. After that, we had dinner together.
 
-===word:お父さんは子供に野菜を食べさせた===
+===word: お父さんは子供に野菜を食べさせた===
 Example1: お父さんは子供に野菜を食べさせましたが、子供は嫌がっていました。
 Example1_EN: The father made his child eat vegetables, but the child disliked it.
 Example2: お父さんは子供に野菜を食べさせた後、デザートをあげました。
@@ -102,7 +102,7 @@ Example2_EN: After the father made his child eat vegetables, he gave him dessert
 Example3: お父さんは子供に野菜を食べさせたので、子供は泣いてしまいました。
 Example3_EN: The father made his child eat vegetables, so the child started crying.
 
-===word:お母さんは子供に本を読ませました===
+===word: お母さんは子供に本を読ませました===
 Example1: お母さんは子供に本を読ませましたが、子供はすぐに飽きてしまいました。
 Example1_EN: The mother made her child read a book, but the child got bored quickly.
 Example2: お母さんは子供に本を読ませました。それはとても良い習慣だと思います。
@@ -110,7 +110,7 @@ Example2_EN: The mother made her child read a book. I think that's a very good h
 Example3: お母さんは子供に本を読ませましたが、難しい言葉が多かったようです。
 Example3_EN: The mother made her child read a book, but it seemed there were many difficult words.
 
-===word:生活になくてはならない===
+===word: 生活になくてはならない===
 Example1: スマートフォンは現代の生活になくてはならないものです。
 Example1_EN: Smartphones are indispensable in modern life.
 Example2: 水は私たちの生活になくてはならない資源です。
@@ -118,7 +118,7 @@ Example2_EN: Water is an essential resource for our lives.
 Example3: インターネットは今や生活になくてはならない存在です。
 Example3_EN: The internet is now an indispensable part of our lives.
 
-===word:暑くても、エアコンをつけない===
+===word: 暑くても、エアコンをつけない===
 Example1: 暑くても、エアコンをつけないと決めている人がいます。
 Example1_EN: Some people decide not to turn on the air conditioner even when it's hot.
 Example2: 暑くても、エアコンをつけない方が体にいいと言われています。
@@ -126,7 +126,7 @@ Example2_EN: It is said that not turning on the air conditioner even when it's h
 Example3: 暑くても、エアコンをつけないで扇風機だけで過ごしています。
 Example3_EN: Even when it's hot, I don't turn on the air conditioner and just use a fan.
 
-===word:ステーキは、おはしでは食べにくい===
+===word: ステーキは、おはしでは食べにくい===
 Example1: ステーキは、おはしでは食べにくいので、ナイフとフォークをお願いします。
 Example1_EN: Steak is hard to eat with chopsticks, so please give me a knife and fork.
 Example2: ステーキは、おはしでは食べにくいですが、練習すればできるかもしれません。
@@ -134,7 +134,7 @@ Example2_EN: Steak is hard to eat with chopsticks, but you might be able to do i
 Example3: ステーキは、おはしでは食べにくいと感じる人が多いです。
 Example3_EN: Many people find steak difficult to eat with chopsticks.
 
-===word:コーヒーを飲んだので、なかなか眠られなかった===
+===word: コーヒーを飲んだので、なかなか眠られなかった===
 Example1: コーヒーを飲んだので、なかなか眠られなかったです。
 Example1_EN: I drank coffee, so I had trouble falling asleep.
 Example2: コーヒーを飲んだので、なかなか眠られなかった経験があります。
@@ -142,7 +142,7 @@ Example2_EN: I have had the experience of having trouble sleeping because I dran
 Example3: コーヒーを飲んだので、なかなか眠られなかったので、次は飲まないようにします。
 Example3_EN: I had trouble sleeping because I drank coffee, so next time I'll avoid it.
 
-===word:いいレストランであればあるほど高い===
+===word: いいレストランであればあるほど高い===
 Example1: いいレストランであればあるほど高いというのは、必ずしも正しくありません。
 Example1_EN: It's not necessarily true that the better the restaurant, the more expensive it is.
 Example2: いいレストランであればあるほど高い傾向がありますが、例外もあります。
@@ -150,7 +150,7 @@ Example2_EN: There is a tendency for better restaurants to be more expensive, bu
 Example3: いいレストランであればあるほど高いので、予算を考えて選びましょう。
 Example3_EN: The better the restaurant, the more expensive it is, so let's choose based on our budget.
 
-===word:説明は簡単であればあるほどいい===
+===word: 説明は簡単であればあるほどいい===
 Example1: 説明は簡単であればあるほどいいと、多くの人が言います。
 Example1_EN: Many people say that the simpler the explanation, the better.
 Example2: 説明は簡単であればあるほどいいですが、内容が正確であることも大切です。
