@@ -96,6 +96,8 @@ def main():
             p[3] = f'[sound:{speak}.mp3]'
             cur.execute('UPDATE notes SET flds = ?, usn = -1 WHERE id = ?',
                         ('\x1f'.join(p[:15]), nid))
+        if i % 100 == 0 and i:
+            con.commit()  # periodic: crash-safe
         if i % 50 == 0 and i:
             rate = i / max(time.time() - t0, 1)
             eta = (len(todo) - i) / max(rate, 0.01) / 60
