@@ -78,15 +78,19 @@ def call_llm(body, max_tokens=1000):
     return None
 
 
-VERIFY_PROMPT = """Second opinion: a note was flagged as contaminated.
-EXPRESSION: {expr}
-CURRENT MEANING: {meaning}
-EXAMPLE SENTENCE: {example}
+VERIFY_PROMPT = """First, state in one short line what this Japanese word means:
 
-Is the MEANING a correct definition of the EXPRESSION? Answer YES or NO
-only. Consider inflections and compounds. The example sentence was written
-by a language model using the expression — if the meaning fits how the
-expression is used in the example, answer YES."""
+EXPRESSION: {expr}
+
+Then compare with this proposed dictionary gloss:
+
+CURRENT MEANING: {meaning}
+
+Then give your final answer on the last line as exactly: VERDICT: CORRECT
+or VERDICT: WRONG. The gloss is WRONG if it defines a different word (e.g.
+one sharing a single kanji, or the negation/compound of it) even if loosely
+related. Correct inflections and compounds of the expression itself count
+as CORRECT. Judge the headword, not the example sentence."""
 
 
 def verify_flagged():
@@ -127,14 +131,16 @@ def verify_flagged():
             try:
                 r = json.loads(urllib.request.urlopen(
                     req, timeout=120).read().decode())
-                answer = r['choices'][0]['message']['content'].strip().upper()[:3]
+                content = r['choices'][0]['message']['content'] or ''
+                m = re.search(r'VERDICT:\s*(WRONG|CORRECT)', content.upper())
+                answer = m.group(1) if m else ''
                 break
             except Exception as e:
                 time.sleep(min(15 * (2 ** attempt), 120))
-        if not answer.startswith('NO'):
-            dropped.append(f)   # YES = meaning correct = false positive
+        if answer == 'WRONG':
+            kept.append(f)      # confirmed contaminated
         else:
-            kept.append(f)      # NO = confirmed contaminated
+            dropped.append(f)   # CORRECT or unparsable → false positive
         time.sleep(0.2)
     con.close()
     print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} '
