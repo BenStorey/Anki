@@ -107,8 +107,12 @@ def verify_flagged():
         print('no flagged file')
         return
     flagged = json.load(open(flagged_path))
-    kept = []
+    kept_path = ROOT / 'output/contamination_confirmed.json'
+    kept = json.load(open(kept_path)) if kept_path.exists() else []
+    confirmed_ids = {f['id'] for f in kept}
+    flagged = [f for f in flagged if f['id'] not in confirmed_ids]
     dropped = []
+    api_fails = []
     con = sqlite3.connect(f'file:{COLLECTION}?mode=ro', uri=True)
     for f in flagged:
         row = con.execute('SELECT flds FROM notes WHERE id = ?',
@@ -139,14 +143,20 @@ def verify_flagged():
                 time.sleep(min(15 * (2 ** attempt), 120))
         if answer == 'WRONG':
             kept.append(f)      # confirmed contaminated
+        elif answer == 'CORRECT':
+            dropped.append(f)   # verified correct
         else:
-            dropped.append(f)   # CORRECT or unparsable → false positive
+            api_fails.append(f)  # API error — retry later, NOT a verdict
         time.sleep(0.2)
     con.close()
-    print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} '
-          'false positives', flush=True)
+    print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} false '
+          f'positives, {len(api_fails)} API-failed (retry)', flush=True)
+    (ROOT / 'output/contamination_apifails.json').write_text(
+        json.dumps(api_fails, ensure_ascii=False), encoding='utf-8')
+    all_kept = json.load(open(kept_path)) if kept_path.exists() else []
+    all_kept.extend(kept)
     (ROOT / 'output/contamination_confirmed.json').write_text(
-        json.dumps(kept, ensure_ascii=False, indent=1), encoding='utf-8')
+        json.dumps(all_kept, ensure_ascii=False, indent=1), encoding='utf-8')
     (ROOT / 'output/contamination_dropped.json').write_text(
         json.dumps([d['expr'] for d in dropped], ensure_ascii=False),
         encoding='utf-8')
