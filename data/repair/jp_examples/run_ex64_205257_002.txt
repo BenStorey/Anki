@@ -1,0 +1,159 @@
+===word:見えるか===
+Example1: この距離からでもあの看板の文字が見えるか確認してください。
+Example1_EN: Please check if you can see the letters on that sign even from this distance.
+Example2: 彼の表情が暗くて、本心が見えるかどうか分かりません。
+Example2_EN: His expression was dark, so I couldn’t tell if I could see his true feelings.
+Example3: 望遠鏡を使えば、遠くの星もはっきり見えるかと思います。
+Example3_EN: I think you can see distant stars clearly if you use a telescope.
+
+===word:～がらみ===
+Example1: あの事件がらみの噂は、まだ町で流れています。
+Example1_EN: Rumors related to that incident are still circulating in town.
+Example2: 彼女は政治がらみの仕事をしているので、いつも忙しいそうです。
+Example2_EN: She works in a job involving politics, so she’s always busy.
+Example3: この問題はお金がらみで、簡単には解決できません。
+Example3_EN: This problem is money-related and cannot be solved easily.
+
+===word:滝壺===
+Example1: 滝壺の水はとても冷たくて、夏でも気持ちがいいです。
+Example1_EN: The water in the waterfall basin is very cold and feels nice even in summer.
+Example2: 彼は滝壺に飛び込んで、泳ぐのが大好きだと言っていました。
+Example2_EN: He said he loves jumping into the waterfall basin and swimming.
+Example3: 滝壺の周りには苔が生えていて、とても幻想的な景色でした。
+Example3_EN: Moss grew around the waterfall basin, creating a very magical scene.
+
+===word:絆される===
+Example1: 彼の誠実な態度に絆されて、つい協力してしまいました。
+Example1_EN: I was swayed by his sincere attitude and ended up cooperating.
+Example2: 子供の笑顔に絆されて、厳しい態度を取れなくなりました。
+Example2_EN: I was moved by the child’s smile and couldn’t maintain a strict attitude.
+Example3: 彼女の涙に絆されて、約束を破ってしまいました。
+Example3_EN: I was swayed by her tears and broke my promise.
+
+===word:鯔背だね===
+Example1: 彼の着物姿はとても鯔背だねと、皆が褒めていました。
+Example1_EN: Everyone praised his kimono style, saying it was very stylish and dashing.
+Example2: あの若者の立ち振る舞いは鯔背だね、昔気質の粋を感じます。
+Example2_EN: That young man’s demeanor is so gallant; it feels like the old-fashioned elegance.
+Example3: 鯔背だねと言われるように、彼はいつも身だしなみに気をつけています。
+Example3_EN: To be called stylish, he always pays attention to his appearance.
+
+===word:徒労に終わる===
+Example1: 何度も交渉しましたが、結局徒労に終わってしまいました。
+Example1_EN: We negotiated many times, but it ended in vain in the end.
+Example2: 彼の努力は徒労に終わったようで、とても残念です。
+Example2_EN: His efforts seemed to have been in vain, which is very regrettable.
+Example3: 準備に時間をかけましたが、計画は徒労に終わりました。
+Example3_EN: We spent a lot of time preparing, but the plan ended in futility.
+
+===word:～逸れる===
+Example1: 話が本題から逸れてしまい、時間が足りなくなりました。
+Example1_EN: The conversation strayed from the main topic, and we ran out of time.
+Example2: 彼の質問は的を逸れていて、答えにくかったです。
+Example2_EN: His question was off the mark and hard to answer.
+Example3: 道に逸れないように、地図をしっかり確認してください。
+Example3_EN: Please check the map carefully so you don’t stray from the path.
+
+===word:身を引く===
+Example1: 彼は後輩に道を譲るために、自ら身を引く決断をしました。
+Example1_EN: He decided to step aside to make way for his junior.
+Example2: 恋愛では、相手の幸せを願って身を引くことも大切です。
+Example2_EN: In love, it’s important to step back for the other person’s happiness.
+Example3: 社長は健康上の理由で、身を引くことを考えているそうです。
+Example3_EN: The president is reportedly considering stepping down for health reasons.
+
+===word:血祭り===
+Example1: そのチームは前回の試合で、相手を血祭りに上げて勝ちました。
+Example1_EN: That team won the last match by thoroughly defeating their opponents.
+Example2: 暴徒たちは無実の市民を血祭りに上げて、恐ろしい事件を起こしました。
+Example2_EN: The mob made innocent citizens their victims, causing a terrible incident.
+Example3: 彼はライバルを血祭りに上げるつもりで、試合に臨みました。
+Example3_EN: He entered the match intending to make a brutal example of his rival.
+
+===word:取り零す===
+Example1: 大事な書類を取り零してしまい、上司に叱られました。
+Example1_EN: I dropped and lost an important document, and my boss scolded me.
+Example2: 彼はチャンスを取り零さないように、いつも準備をしています。
+Example2_EN: He always prepares so as not to miss any opportunities.
+Example3: 荷物を取り零さないように、しっかり持ちましょう。
+Example3_EN: Let’s hold onto our luggage tightly so we don’t drop it.
+
+===word:街宣車===
+Example1: 選挙期間中、街宣車が町中を回って演説をしていました。
+Example1_EN: During the election period, campaign cars drove around town giving speeches.
+Example2: あの街宣車の音がうるさくて、勉強に集中できません。
+Example2_EN: The noise from that campaign car is so loud that I can’t concentrate on studying.
+Example3: 街宣車は政治活動に欠かせないものですが、騒音問題もあります。
+Example3_EN: Campaign cars are essential for political activities, but they also cause noise issues.
+
+===word:御尤も===
+Example1: 御尤もなご意見です、その通りに改善いたします。
+Example1_EN: That’s a very reasonable opinion; I will make improvements accordingly.
+Example2: 彼の言うことは御尤もで、反論できませんでした。
+Example2_EN: What he said was perfectly reasonable, and I couldn’t argue.
+Example3: 御尤もなお叱りを受け、私は深く反省しました。
+Example3_EN: I received a well-justified scolding and reflected deeply.
+
+===word:げろ(でる)===
+Example1: 船酔いでげろが出そうになり、必死にこらえました。
+Example1_EN: I almost vomited from seasickness and held it in desperately.
+Example2: 彼は食べ過ぎて、げろが出るほど気分が悪くなったそうです。
+Example2_EN: He ate too much and felt so sick that he nearly threw up.
+Example3: げろが出る前に、早めに休んだほうがいいですよ。
+Example3_EN: You should rest soon before you vomit.
+
+===word:誓いを立てる===
+Example1: 彼は成功するまで故郷に帰らないと誓いを立てました。
+Example1_EN: He made a vow not to return to his hometown until he succeeded.
+Example2: 二人は永遠の愛を誓いを立てて、結婚式を挙げました。
+Example2_EN: The two made a vow of eternal love and held their wedding ceremony.
+Example3: 彼女はダイエットをすると誓いを立てたのに、すぐに破ってしまいました。
+Example3_EN: She made a vow to go on a diet, but broke it right away.
+
+===word:女心と秋の空===
+Example1: 彼女の気持ちは変わりやすくて、まさに女心と秋の空ですね。
+Example1_EN: Her feelings change easily, truly like a woman’s heart and autumn skies.
+Example2: 女心と秋の空と言いますが、彼の態度もよく変わります。
+Example2_EN: They say women’s hearts are like autumn skies, but his attitude changes often too.
+Example3: あの人の考えは読めなくて、女心と秋の空を実感します。
+Example3_EN: I can’t read that person’s thoughts, and I truly feel it’s like a woman’s heart and autumn skies.
+
+===word:大詰を迎える===
+Example1: プロジェクトは大詰を迎え、皆で最終確認をしています。
+Example1_EN: The project is reaching its final stage, and we are all doing final checks.
+Example2: 交渉は大詰を迎え、合意できるかどうかの瀬戸際です。
+Example2_EN: The negotiations are at a critical point, on the verge of reaching an agreement.
+Example3: 試合は大詰を迎え、観客は固唾を飲んで見守りました。
+Example3_EN: The game reached its climax, and the audience watched with bated breath.
+
+===word:思い出話===
+Example1: 彼と昔の思い出話に花を咲かせて、楽しい時間を過ごしました。
+Example1_EN: I had a great time reminiscing with him about old memories.
+Example2: 祖母はいつも思い出話をして、若い頃の話を聞かせてくれます。
+Example2_EN: My grandmother always tells me stories from her youth.
+Example3: 思い出話に夢中になって、気づいたら夜遅くなっていました。
+Example3_EN: I got so absorbed in reminiscing that I noticed it was late at night.
+
+===word:構うものか===
+Example1: 周りの目なんて構うものか、自分の道を進みます。
+Example1_EN: I don’t care about others’ opinions; I’ll follow my own path.
+Example2: 失敗なんて構うものか、もう一度挑戦してみます。
+Example2_EN: I don’t care about failure; I’ll try again.
+Example3: 彼は何を言われても構うものかという態度で、平然としていました。
+Example3_EN: He remained calm with an attitude of not caring what anyone said.
+
+===word:木陰で憩う===
+Example1: 暑い日は、公園の木陰で憩うのが一番です。
+Example1_EN: On hot days, resting in the shade of a tree in the park is the best.
+Example2: 彼らは木陰で憩いながら、冷たいお茶を飲んでいました。
+Example2_EN: They were resting in the shade of a tree while drinking cold tea.
+Example3: 木陰で憩う小鳥のさえずりが、とても心地よかったです。
+Example3_EN: The chirping of birds resting in the shade was very soothing.
+
+===word:衆人環視===
+Example1: 衆人環視の中で、彼は堂々とスピーチをしました。
+Example1_EN: He gave a speech confidently in front of a large crowd.
+Example2: 衆人環視の場で恥をかかないように、準備をしっかりしましょう。
+Example2_EN: Let’s prepare well so we don’t embarrass ourselves in public.
+Example3: 彼女は衆人環視の中でも、全く動じませんでした。
+Example3_EN: She was completely unfazed even under the watchful eyes of the crowd.
