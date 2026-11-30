@@ -1,0 +1,135 @@
+===word: 貝殻===
+Example1: 子供たちは浜辺で美しい貝殻をたくさん拾いました。
+Example1_EN: The children picked up many beautiful seashells on the beach.
+Example2: 貝殻を使ってアクセサリーを作るのが趣味です。
+Example2_EN: Making accessories using seashells is my hobby.
+Example3: この貝殻はとても珍しい種類のものだそうです。
+Example3_EN: I heard this seashell is from a very rare species.
+
+===word: 伝来===
+Example1: このお寺には平安時代に伝来した仏像が安置されています。
+Example1_EN: This temple houses a Buddhist statue that was introduced during the Heian period.
+Example2: その技術は中国から日本に伝来したと言われています。
+Example2_EN: It is said that this technique was transmitted from China to Japan.
+Example3: この地域には古くから伝来する独特の文化があります。
+Example3_EN: This region has a unique culture that has been handed down since ancient times.
+
+===word: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束された。===
+Example1: 悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束されました。
+Example1_EN: The infamous rebel soldier was finally captured and detained in the detention center.
+Example2: その悪名高い反乱兵は長い逃亡生活の末に逮捕されました。
+Example2_EN: That notorious rebel soldier was arrested after a long life on the run.
+Example3: 警察は悪名高い反乱兵の身柄を拘束し、拘置所へ移送しました。
+Example3_EN: The police detained the infamous rebel soldier and transferred him to the detention center.
+
+===word: 顎===
+Example1: 彼は驚いて顎が外れそうになりました。
+Example1_EN: He was so surprised that his jaw nearly dropped.
+Example2: このスープは熱すぎて顎を火傷しそうです。
+Example2_EN: This soup is so hot that I might burn my chin.
+Example3: 顎を支えながら考え込む癖があります。
+Example3_EN: I have a habit of resting my chin on my hand while thinking.
+
+===word: 差し引く===
+Example1: 給料から税金が差し引かれます。
+Example1_EN: Taxes are deducted from your salary.
+Example2: １０から２を差し引くと８です。
+Example2_EN: If you subtract 2 from 10, you get 8.
+Example3: 経費を差し引いた後の利益を計算してください。
+Example3_EN: Please calculate the profit after deducting expenses.
+
+===word: 意気消沈===
+Example1: 試験に落ちて、彼はすっかり意気消沈していました。
+Example1_EN: He was completely disheartened after failing the exam.
+Example2: 彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していました。
+Example2_EN: They were disheartened because the project didn't generate the expected profits.
+Example3: 長雨で試合が中止になり、選手たちは意気消沈しました。
+Example3_EN: The players were disheartened when the match was canceled due to prolonged rain.
+
+===word: からなる===
+Example1: この委員会は十人の専門家からなります。
+Example1_EN: This committee consists of ten experts.
+Example2: 日本は多くの島々からなる国です。
+Example2_EN: Japan is a country made up of many islands.
+Example3: この曲は三つの楽章からなっています。
+Example3_EN: This piece of music consists of three movements.
+
+===word: までもない===
+Example1: そんな簡単なこと、説明するまでもありません。
+Example1_EN: There's no need to explain something so simple.
+Example2: 彼の実力は周知の事実で、今さら証明するまでもないでしょう。
+Example2_EN: His ability is well-known, so there's no need to prove it now.
+Example3: この本は有名なので、紹介するまでもないと思います。
+Example3_EN: This book is famous, so I think it doesn't need an introduction.
+
+===word: きらいがある===
+Example1: 彼の文章は長くなるきらいがあります。
+Example1_EN: His writing tends to become too long.
+Example2: 最近の若者は忍耐力に欠けるきらいがあると言われています。
+Example2_EN: It is said that young people today tend to lack patience.
+Example3: この製品はデザインは良いですが、値段が高すぎるきらいがあります。
+Example3_EN: This product has good design, but it tends to be too expensive.
+
+===word: べからざる===
+Example1: これは絶対に欠くべからざる重要な資料です。
+Example1_EN: This is an absolutely indispensable important document.
+Example2: 現代社会において、情報技術は欠くべからざるものとなっています。
+Example2_EN: In modern society, information technology has become indispensable.
+Example3: 彼はこのプロジェクトに欠くべからざる人材です。
+Example3_EN: He is an indispensable person for this project.
+
+===word: ともなると===
+Example1: 一流のシェフともなると、食材の選び方にもこだわります。
+Example1_EN: When it comes to a top-class chef, they are particular about how they select ingredients.
+Example2: ベテランともなると、トラブルにも冷静に対処できます。
+Example2_EN: When you become a veteran, you can handle troubles calmly.
+Example3: プロの選手ともなると、練習量が全く違います。
+Example3_EN: When it comes to professional athletes, the amount of practice is completely different.
+
+===word: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ない===
+Example1: 大統領の声明は、せっかく第一歩を踏み出した両国の平和統一の動きに水を差すのではないかという疑問を禁じ得ません。
+Example1_EN: I cannot help but wonder if the president's statement might spoil the peace unification efforts that the two countries have finally taken the first step toward.
+Example2: その発言は、和平交渉の進展に水を差す結果になりました。
+Example2_EN: That remark ended up spoiling the progress of the peace negotiations.
+Example3: 彼の行動は、チームの士気に水を差すものだったと批判されました。
+Example3_EN: His actions were criticized as dampening the team's morale.
+
+===word: 被写体===
+Example1: このカメラは動いている被写体も綺麗に撮影できます。
+Example1_EN: This camera can capture moving subjects beautifully.
+Example2: 彼女はプロのモデルなので、被写体としてとても撮りやすいです。
+Example2_EN: Since she is a professional model, she is very easy to photograph as a subject.
+Example3: 自然の風景を被写体にした写真展が開かれています。
+Example3_EN: A photo exhibition featuring natural landscapes as subjects is being held.
+
+===word: 秀でる===
+Example1: 彼は数学の分野で特に才能が秀でています。
+Example1_EN: He particularly excels in the field of mathematics.
+Example2: 彼女は語学力が秀でているため、通訳として活躍しています。
+Example2_EN: Because she excels in language skills, she works actively as an interpreter.
+Example3: この大学は研究力が他大学に秀でています。
+Example3_EN: This university excels over other universities in research capabilities.
+
+===word: 両腕にとどまらず、体全身に火傷した。===
+Example1: 彼は両腕にとどまらず、体全身に火傷を負いました。
+Example1_EN: He suffered burns not only on both arms but all over his body.
+Example2: 被害は一部の地域にとどまらず、全国に広がりました。
+Example2_EN: The damage spread not only to some regions but across the entire country.
+Example3: 彼女の影響力は学内にとどまらず、社会全体に及んでいます。
+Example3_EN: Her influence extends not only within the school but to society as a whole.
+
+===word: 彼ははずっと運動していないだけにやっぱり太った===
+Example1: 彼は長い間運動していなかっただけに、やっぱり太ってしまいました。
+Example1_EN: Precisely because he hadn't exercised for a long time, he ended up gaining weight after all.
+Example2: 彼は努力しただけに、結果が出ずに悔しがっています。
+Example2_EN: Precisely because he worked hard, he is frustrated that he didn't get results.
+Example3: 彼女は真面目なだけに、ちょっとしたミスも気にする傾向があります。
+Example3_EN: Precisely because she is serious, she tends to worry about even small mistakes.
+
+===word: でなくてなんだろう===
+Example1: このケーキが世界一でなくてなんだろう。
+Example1_EN: If this cake isn't the best in the world, what is?
+Example2: 彼の成功は努力の結果でなくてなんだろう。
+Example2_EN: If his success isn't the result of hard work, what is it?
+Example3: この美しい景色が自然の芸術でなくてなんだろう。
+Example3_EN: If this beautiful scenery isn't nature's art, what is?

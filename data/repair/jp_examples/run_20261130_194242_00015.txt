@@ -1,0 +1,159 @@
+===word: 租借する===
+Example1: この土地を国から租借する手続きを進めています。
+Example1_EN: We are proceeding with the procedures to lease this land from the government.
+Example2: 彼らはその施設を長期で租借する契約を結びました。
+Example2_EN: They signed a contract to lease the facility on a long-term basis.
+Example3: 租借する際には、契約内容をよく確認してください。
+Example3_EN: Please carefully check the contract terms when leasing.
+
+===word: 癒着===
+Example1: この事件では、政治家と業者の癒着が問題になりました。
+Example1_EN: In this case, the collusion between politicians and contractors became an issue.
+Example2: 癒着を防ぐために、透明性のある運営が必要です。
+Example2_EN: Transparent management is necessary to prevent collusion.
+Example3: 彼は組織内の癒着を告発する決意をしました。
+Example3_EN: He decided to expose the collusion within the organization.
+
+===word: 男児===
+Example1: 先日、近所で元気な男児が生まれました。
+Example1_EN: A healthy baby boy was born in the neighborhood the other day.
+Example2: その男児は三歳で字を読めるようになりました。
+Example2_EN: That boy was able to read at the age of three.
+Example3: 男児の成長を見守るのは楽しいものです。
+Example3_EN: Watching a boy grow up is a joyful experience.
+
+===word: 非合理===
+Example1: その決定は非合理だと多くの人が批判しました。
+Example1_EN: Many people criticized that decision as irrational.
+Example2: 非合理なルールを変えるよう、上司に提案しました。
+Example2_EN: I proposed to my boss that we change the irrational rule.
+Example3: 彼の行動は非合理に見えますが、理由があるのでしょう。
+Example3_EN: His behavior seems irrational, but there must be a reason for it.
+
+===word: 非の打ちどころのない===
+Example1: 彼女のプレゼンテーションは非の打ちどころのない出来でした。
+Example1_EN: Her presentation was flawless.
+Example2: この作品は非の打ちどころのない完成度を誇っています。
+Example2_EN: This work boasts an impeccable level of perfection.
+Example3: 非の打ちどころのないサービスを提供するのが私たちの目標です。
+Example3_EN: Our goal is to provide impeccable service.
+
+===word: 気功===
+Example1: 毎朝、公園で気功の練習をしている人がいます。
+Example1_EN: There are people practicing qigong in the park every morning.
+Example2: 気功は心身の健康に良いと言われています。
+Example2_EN: Qigong is said to be good for both mental and physical health.
+Example3: 彼女は気功の先生から基本的な動きを教わりました。
+Example3_EN: She learned the basic movements from a qigong instructor.
+
+===word: 手なずける===
+Example1: 彼は贈り物で同僚を手なずけようとしました。
+Example1_EN: He tried to win over his colleague with gifts.
+Example2: 犬を手なずけるには、根気と優しさが必要です。
+Example2_EN: It takes patience and kindness to tame a dog.
+Example3: あの政治家は有権者を手なずけるのが上手です。
+Example3_EN: That politician is good at winning over voters.
+
+===word: 足し===
+Example1: このアルバイトは生活費の足しになります。
+Example1_EN: This part-time job helps supplement my living expenses.
+Example2: 貯金の足しに、不要なものを売りました。
+Example2_EN: I sold some unnecessary items to add to my savings.
+Example3: 少しでも収入の足しになればと思っています。
+Example3_EN: I hope it will at least supplement my income.
+
+===word: 手間賃===
+Example1: 修理の手間賃として五千円いただきました。
+Example1_EN: I received five thousand yen as labor charges for the repair.
+Example2: 手間賃を払う代わりに、自分でやることにしました。
+Example2_EN: I decided to do it myself instead of paying labor costs.
+Example3: 彼は手間賃が安すぎると不満を言っていました。
+Example3_EN: He complained that the labor fee was too low.
+
+===word: 閑静===
+Example1: この辺りは閑静な住宅街で、住みやすいです。
+Example1_EN: This area is a quiet residential neighborhood and is easy to live in.
+Example2: 閑静な環境で勉強に集中したいです。
+Example2_EN: I want to concentrate on my studies in a quiet environment.
+Example3: ホテルは閑静な場所にあり、ゆっくり休めました。
+Example3_EN: The hotel was in a quiet location, and I was able to rest well.
+
+===word: 課す===
+Example1: 政府は新しい税を国民に課すことを検討しています。
+Example1_EN: The government is considering imposing a new tax on citizens.
+Example2: 先生は生徒に厳しいルールを課しました。
+Example2_EN: The teacher imposed strict rules on the students.
+Example3: 会社は従業員に残業を課すことがあります。
+Example3_EN: The company sometimes imposes overtime on employees.
+
+===word: 移植性===
+Example1: このソフトウェアは移植性が高く、様々な環境で使えます。
+Example1_EN: This software has high portability and can be used in various environments.
+Example2: 移植性を考慮して、コードを書く必要があります。
+Example2_EN: You need to write code with portability in mind.
+Example3: このアプリの移植性は低いので、別のOSでは動きません。
+Example3_EN: This app has low portability, so it won't run on other operating systems.
+
+===word: 乗算===
+Example1: コンピューターは乗算を高速に処理できます。
+Example1_EN: Computers can process multiplication at high speed.
+Example2: この計算では、まず乗算を行ってください。
+Example2_EN: In this calculation, please perform multiplication first.
+Example3: 乗算の結果を確認してから、次のステップに進みましょう。
+Example3_EN: Let's proceed to the next step after checking the multiplication result.
+
+===word: 来たす===
+Example1: その発言が誤解を来たす恐れがあります。
+Example1_EN: That remark may lead to misunderstanding.
+Example2: 無理な計画は混乱を来たす可能性があります。
+Example2_EN: An unrealistic plan could cause confusion.
+Example3: 彼の行動は周囲に悪影響を来たしました。
+Example3_EN: His behavior brought about a negative impact on those around him.
+
+===word: 準拠===
+Example1: このマニュアルは国際規格に準拠して作成されました。
+Example1_EN: This manual was created in accordance with international standards.
+Example2: 法律に準拠した手続きを踏む必要があります。
+Example2_EN: We need to follow procedures that comply with the law.
+Example3: 当社の製品は安全基準に準拠しています。
+Example3_EN: Our products comply with safety standards.
+
+===word: 醍醐味===
+Example1: 旅行の醍醐味は、現地の料理を味わうことです。
+Example1_EN: The real pleasure of traveling is tasting local cuisine.
+Example2: このゲームの醍醐味は、仲間と協力することです。
+Example2_EN: The best part of this game is cooperating with teammates.
+Example3: 読書の醍醐味は、新しい世界に出会えることです。
+Example3_EN: The joy of reading is encountering new worlds.
+
+===word: 彩り===
+Example1: サラダに彩りを加えるために、トマトを入れました。
+Example1_EN: I added tomatoes to the salad to add color.
+Example2: 庭の花が彩りを添えて、とても華やかです。
+Example2_EN: The garden flowers add color and make it very vibrant.
+Example3: 彼女のスピーチはユーモアが彩りを加えていました。
+Example3_EN: Her speech was enriched with humor.
+
+===word: 船賃===
+Example1: 船賃は距離によって変わります。
+Example1_EN: The ferry fare varies depending on the distance.
+Example2: 船賃を払ってから、乗船券を受け取ってください。
+Example2_EN: Please pay the fare and then receive your boarding ticket.
+Example3: この航路の船賃は比較的安いです。
+Example3_EN: The fare for this route is relatively cheap.
+
+===word: 統括===
+Example1: 彼はプロジェクト全体を統括する責任者です。
+Example1_EN: He is the person in charge of overseeing the entire project.
+Example2: 各部署の活動を統括する部門が必要です。
+Example2_EN: A department is needed to coordinate the activities of each division.
+Example3: 統括役として、彼はチームをまとめています。
+Example3_EN: As the coordinator, he is uniting the team.
+
+===word: 調達===
+Example1: 必要な資材を海外から調達しています。
+Example1_EN: We are procuring the necessary materials from overseas.
+Example2: 資金調達のために、銀行と交渉しています。
+Example2_EN: We are negotiating with the bank to raise funds.
+Example3: 地元の農家から新鮮な野菜を調達しています。
+Example3_EN: We procure fresh vegetables from local farmers.

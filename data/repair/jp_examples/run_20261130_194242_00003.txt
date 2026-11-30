@@ -1,0 +1,151 @@
+===word: 首相にかわり、外相がアメリカを訪問した===
+Example1: 首相にかわり、外相がアメリカを訪問しました。
+Example1_EN: The foreign minister visited the United States in place of the prime minister.
+Example2: 社長にかわり、副社長が会議に出席しました。
+Example2_EN: The vice president attended the meeting in place of the president.
+Example3: 彼にかわり、私がその仕事を引き継ぎます。
+Example3_EN: I will take over that work in place of him.
+
+===word: 子供だからといって許せない===
+Example1: 子供だからといって、すべてを許せるわけではありません。
+Example1_EN: Just because they are children doesn't mean we can forgive everything.
+Example2: 初心者だからといって、ミスを繰り返すのは許せません。
+Example2_EN: Just because you're a beginner doesn't mean repeated mistakes are acceptable.
+Example3: 忙しいだからといって、約束を破るのは許せないと思います。
+Example3_EN: I think it's unforgivable to break a promise just because you're busy.
+
+===word: 感じるからといって、本当にある訳じゃない===
+Example1: 感じるからといって、それが本当にあるわけではありません。
+Example1_EN: Just because you feel it doesn't mean it actually exists.
+Example2: 怖いと感じるからといって、危険があるわけではありません。
+Example2_EN: Just because you feel scared doesn't mean there is danger.
+Example3: 愛していると感じるからといって、それが永遠に続くわけじゃないです。
+Example3_EN: Just because you feel love doesn't mean it will last forever.
+
+===word: 家が海に近いおかげで、新鮮な魚が食べられる===
+Example1: 家が海に近いおかげで、新鮮な魚が食べられます。
+Example1_EN: Thanks to my house being near the sea, I can eat fresh fish.
+Example2: 先生のおかげで、日本語が上手になりました。
+Example2_EN: Thanks to my teacher, I have become good at Japanese.
+Example3: 友達の助けのおかげで、仕事が早く終わりました。
+Example3_EN: Thanks to my friend's help, I finished the work quickly.
+
+===word: だれかご用を承っておりましょうか？===
+Example1: だれかご用を承っておりましょうか？
+Example1_EN: May I take your order? (lit. May someone take your request?)
+Example2: お客様、ご用を承りますが、何かお探しですか？
+Example2_EN: Sir/Madam, I can assist you—are you looking for something?
+Example3: ご用があれば、いつでも承ります。
+Example3_EN: If you have any requests, I am happy to assist at any time.
+
+===word: 加勢===
+Example1: 彼の加勢のおかげで、プロジェクトが成功しました。
+Example1_EN: Thanks to his support, the project succeeded.
+Example2: 試合に加勢するために、友達が来てくれました。
+Example2_EN: My friend came to support me in the match.
+Example3: 加勢を頼む前に、自分でできることを確認してください。
+Example3_EN: Before asking for support, please check what you can do yourself.
+
+===word: 討論する===
+Example1: クラスで環境問題について討論しました。
+Example1_EN: We discussed environmental issues in class.
+Example2: 会議で新しい計画を討論する予定です。
+Example2_EN: We plan to discuss the new plan at the meeting.
+Example3: 討論の結果、意見がまとまりました。
+Example3_EN: As a result of the discussion, opinions were consolidated.
+
+===word: ゲームをやりこなしました===
+Example1: このゲームをやりこなしましたので、もう飽きました。
+Example1_EN: I have mastered this game, so I am bored with it now.
+Example2: 彼は難しいソフトウェアをやりこなしました。
+Example2_EN: He has mastered the difficult software.
+Example3: 新しい楽器をやりこなすには、時間がかかります。
+Example3_EN: It takes time to master a new musical instrument.
+
+===word: それにしても最近雨ばかり。===
+Example1: それにしても最近雨ばかりですね。
+Example1_EN: Even so, it's been nothing but rain lately.
+Example2: それにしても、彼は遅すぎますね。
+Example2_EN: Even so, he is too late.
+Example3: それにしても、この料理は辛いですね。
+Example3_EN: Even so, this dish is spicy.
+
+===word: 新しい住所が決まり次第、連絡します===
+Example1: 新しい住所が決まり次第、連絡します。
+Example1_EN: I will contact you as soon as my new address is decided.
+Example2: 資料が準備でき次第、お送りします。
+Example2_EN: I will send the documents as soon as they are ready.
+Example3: 天候が回復し次第、出発します。
+Example3_EN: We will depart as soon as the weather improves.
+
+===word: 説明書にかいてあるとうりにやってみてください===
+Example1: 説明書に書いてある通りにやってみてください。
+Example1_EN: Please try doing it exactly as written in the manual.
+Example2: レシピに書いてある通りに作れば、失敗しません。
+Example2_EN: If you cook exactly as written in the recipe, you won't fail.
+Example3: 先生の言う通りに練習してください。
+Example3_EN: Please practice exactly as the teacher says.
+
+===word: いいところへ来ましたね===
+Example1: いいところへ来ましたね。
+Example1_EN: You've come at a good time.
+Example2: いいところへ来ましたね、ちょうどお茶を入れたところです。
+Example2_EN: You've come at a good time—I just made tea.
+Example3: いいところへ来ましたね、今から会議が始まります。
+Example3_EN: You've come at a good time—the meeting is about to start.
+
+===word: お金がないばかりに大学に進学できなかった===
+Example1: お金がないばかりに大学に進学できませんでした。
+Example1_EN: Just because I didn't have money, I couldn't go to university.
+Example2: 時間がないばかりに、準備が十分にできませんでした。
+Example2_EN: Just because I had no time, I couldn't prepare enough.
+Example3: 経験がないばかりに、その仕事を断られました。
+Example3_EN: Just because I had no experience, I was turned down for that job.
+
+===word: 幼稚園===
+Example1: 娘は毎日幼稚園に通っています。
+Example1_EN: My daughter goes to kindergarten every day.
+Example2: 幼稚園で友達と遊ぶのが楽しいそうです。
+Example2_EN: She says playing with friends at kindergarten is fun.
+Example3: 幼稚園の先生はとても優しいです。
+Example3_EN: The kindergarten teacher is very kind.
+
+===word: 捨て値===
+Example1: この商品は捨て値で売られています。
+Example1_EN: This product is being sold at a rock-bottom price.
+Example2: 捨て値で買った古本が、実は貴重なものでした。
+Example2_EN: The used book I bought for a pittance turned out to be valuable.
+Example3: 捨て値で売るのはもったいないと思います。
+Example3_EN: I think it's a waste to sell it at such a low price.
+
+===word: 襲う===
+Example1: 昨夜、町を台風が襲いました。
+Example1_EN: A typhoon struck the town last night.
+Example2: 不意に眠気が私を襲いました。
+Example2_EN: Drowsiness suddenly overcame me.
+Example3: 強盗が彼を後ろから襲いました。
+Example3_EN: The robber attacked him from behind.
+
+===word: ということだ　ー＞　そうだ===
+Example1: 彼は来月留学するということです。
+Example1_EN: I heard that he will study abroad next month.
+Example2: 天気予報によると、明日は雨だそうです。
+Example2_EN: According to the weather forecast, it will rain tomorrow.
+Example3: 彼女は結婚するということだ。
+Example3_EN: I hear that she is getting married.
+
+===word: まい　ー＞　NOT===
+Example1: こんなまずいレストランへは二度と来るまい。
+Example1_EN: I will never come to such a bad restaurant again.
+Example2: 彼はもう二度と嘘をつくまいと誓いました。
+Example2_EN: He swore he would never lie again.
+Example3: こんな危険な場所には近づくまいと思います。
+Example3_EN: I think I will avoid approaching such a dangerous place.
+
+===word: こんなまずいレストランへは二度と来るまい！===
+Example1: こんなまずいレストランへは二度と来るまい！
+Example1_EN: I will never come to such a bad restaurant again!
+Example2: あんな失礼な店には二度と行くまいと決めました。
+Example2_EN: I decided I will never go to such a rude shop again.
+Example3: もう二度と彼に頼むまいと思っています。
+Example3_EN: I think I will never ask him for help again.

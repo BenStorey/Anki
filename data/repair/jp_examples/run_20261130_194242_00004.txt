@@ -1,0 +1,159 @@
+===word: ケーキは買うまいと思っても、見るとつい買ってしまう===
+Example1: ケーキは買うまいと思っても、見るとつい買ってしまいます。
+Example1_EN: Even if I think I won't buy cake, when I see it, I end up buying it.
+Example2: 彼はダイエット中ですが、ケーキは買うまいと思っても、見るとつい買ってしまうそうです。
+Example2_EN: He is on a diet, but even if he thinks he won't buy cake, he says he ends up buying it when he sees it.
+Example3: 私は節約しようと決めても、ケーキは買うまいと思っても、見るとつい買ってしまうんです。
+Example3_EN: Even if I decide to save money, even if I think I won't buy cake, when I see it, I end up buying it.
+
+===word: 台風は毎日、夏から秋にかけて日本を襲う===
+Example1: 台風は毎年、夏から秋にかけて日本を襲います。
+Example1_EN: Typhoons hit Japan every year from summer to autumn.
+Example2: この地域では、台風は毎年、夏から秋にかけて日本を襲うことが知られています。
+Example2_EN: In this region, it is known that typhoons hit Japan every year from summer to autumn.
+Example3: 気象予報士によると、台風は毎年、夏から秋にかけて日本を襲うそうです。
+Example3_EN: According to the weather forecaster, typhoons hit Japan every year from summer to autumn.
+
+===word: 代名詞===
+Example1: 「彼」は三人称の代名詞です。
+Example1_EN: "Kare" is a third-person pronoun.
+Example2: この文章では、代名詞を正しく使うことが重要です。
+Example2_EN: In this sentence, it is important to use pronouns correctly.
+Example3: 代名詞には人称代名詞や指示代名詞などがあります。
+Example3_EN: Pronouns include personal pronouns and demonstrative pronouns.
+
+===word: これは正解ではないが、間違っているとも言いがたい。===
+Example1: これは正解ではないが、間違っているとも言いがたいです。
+Example1_EN: This is not the correct answer, but it is hard to say it is wrong.
+Example2: 彼の意見は、これは正解ではないが、間違っているとも言いがたいと思います。
+Example2_EN: I think his opinion is not the correct answer, but it is hard to say it is wrong.
+Example3: この解答は、これは正解ではないが、間違っているとも言いがたいですね。
+Example3_EN: This answer is not the correct one, but it is hard to say it is wrong, isn't it?
+
+===word: ４２．１９５キロを走り切るのは大変なことだ===
+Example1: ４２．１９５キロを走り切るのは大変なことです。
+Example1_EN: Running 42.195 kilometers is a tough thing.
+Example2: 初心者にとって、４２．１９５キロを走り切るのは大変なことだと思います。
+Example2_EN: For beginners, I think running 42.195 kilometers is a tough thing.
+Example3: マラソンで４２．１９５キロを走り切るのは大変なことですが、達成感があります。
+Example3_EN: Running 42.195 kilometers in a marathon is a tough thing, but there is a sense of accomplishment.
+
+===word: ぬく　〜　- you do something completely/ till the end, but it takes great pain, effort, sacrifice to comlplete the action ｛→せっかく｝===
+Example1: この仕事を最後までやりぬくのは大変ですが、頑張ります。
+Example1_EN: It is tough to complete this work to the end, but I will do my best.
+Example2: 彼は困難を乗り越えて、マラソンを走りぬきました。
+Example2_EN: He overcame difficulties and ran the marathon to the end.
+Example3: 長い研究をやりぬいた結果、素晴らしい発見がありました。
+Example3_EN: As a result of seeing the long research through to the end, there was a wonderful discovery.
+
+===word: 頑張りぬいたが結局できなかった。===
+Example1: 頑張りぬいたが結局できませんでした。
+Example1_EN: I persevered to the end, but in the end I couldn't do it.
+Example2: 彼は試験に合格しようと頑張りぬいたが結局できなかったそうです。
+Example2_EN: He persevered to the end to pass the exam, but in the end he couldn't do it.
+Example3: プロジェクトを完成させようと頑張りぬいたが結局できなかったのは残念です。
+Example3_EN: It is a pity that I persevered to the end to complete the project, but in the end I couldn't.
+
+===word: に関して　ー　 a more formal について===
+Example1: この問題に関して、ご意見をお聞かせください。
+Example1_EN: Please share your opinion regarding this issue.
+Example2: 新しい規則に関して、説明会が開かれます。
+Example2_EN: A briefing session will be held regarding the new regulations.
+Example3: その件に関しては、後ほどメールでお知らせします。
+Example3_EN: Regarding that matter, I will inform you later by email.
+
+===word: 彼は川に沿って歩いた。===
+Example1: 彼は川に沿って歩きました。
+Example1_EN: He walked along the river.
+Example2: 散歩のとき、彼は川に沿って歩くのが好きです。
+Example2_EN: When taking a walk, he likes to walk along the river.
+Example3: 彼は川に沿って歩いた後、橋を渡りました。
+Example3_EN: After walking along the river, he crossed the bridge.
+
+===word: 順延になる===
+Example1: 明日の試合は雨で順延になります。
+Example1_EN: Tomorrow's game will be postponed due to rain.
+Example2: イベントが順延になる場合、参加者に連絡します。
+Example2_EN: If the event is postponed, we will contact the participants.
+Example3: 台風のため、式典は順延になるそうです。
+Example3_EN: It seems the ceremony will be postponed due to the typhoon.
+
+===word: にわたって　ー　Over / Spanning (ten years.... なんとか)===
+Example1: この研究は10年にわたって続けられました。
+Example1_EN: This research was continued over a period of 10 years.
+Example2: 広い地域にわたって大雨が降りました。
+Example2_EN: Heavy rain fell over a wide area.
+Example3: 彼は長期間にわたってそのプロジェクトに携わりました。
+Example3_EN: He was involved in that project over a long period.
+
+===word: ばかりか [ばかりか] <br> Meaning: not just, but also<br> Example: not just people, but also pets can go to the spa nowadays===
+Example1: 彼は英語ばかりか、フランス語も話せます。
+Example1_EN: He can speak not only English but also French.
+Example2: このレストランは味が良いばかりか、サービスも素晴らしいです。
+Example2_EN: This restaurant has not only good taste but also excellent service.
+Example3: 彼女は優しいばかりか、とても賢いです。
+Example3_EN: She is not only kind but also very smart.
+
+===word: 心を込めて祈りなさい===
+Example1: 心を込めて祈りなさい。
+Example1_EN: Pray with all your heart.
+Example2: 先生は生徒に「心を込めて祈りなさい」と言いました。
+Example2_EN: The teacher told the students, "Pray with all your heart."
+Example3: 大切な人のために、心を込めて祈りなさい。
+Example3_EN: For the sake of your loved ones, pray with all your heart.
+
+===word: あなたは静かにしているかぎりここにいてもよい。===
+Example1: あなたは静かにしているかぎりここにいてもよいです。
+Example1_EN: You may stay here as long as you are quiet.
+Example2: 子供たちは静かにしているかぎりここにいてもよいと言われました。
+Example2_EN: The children were told they could stay here as long as they were quiet.
+Example3: あなたは静かにしているかぎりここにいてもよいですが、騒ぐと出ていってください。
+Example3_EN: You may stay here as long as you are quiet, but if you make noise, please leave.
+
+===word: からいうと ー "Judging From" - This is a bit like "point of view" but more based on an angle of the problem than the viewer.===
+Example1: 経験からいうと、この方法が一番効果的です。
+Example1_EN: Judging from experience, this method is the most effective.
+Example2: 彼の立場からいうと、その提案は受け入れられないでしょう。
+Example2_EN: Judging from his position, that proposal would probably be unacceptable.
+Example3: コストからいうと、このプランが最適です。
+Example3_EN: Judging from cost, this plan is optimal.
+
+===word: 今朝コーヒーを飲んだきりで、何も食べてない。===
+Example1: 今朝コーヒーを飲んだきりで、何も食べていません。
+Example1_EN: I haven't eaten anything since I had coffee this morning.
+Example2: 彼は今朝コーヒーを飲んだきりで、何も食べていないそうです。
+Example2_EN: He says he hasn't eaten anything since he had coffee this morning.
+Example3: 今朝コーヒーを飲んだきりで、何も食べていないので、お腹が空きました。
+Example3_EN: I haven't eaten anything since I had coffee this morning, so I am hungry.
+
+===word: 信じられないことに===
+Example1: 信じられないことに、彼は試験に合格しました。
+Example1_EN: Unbelievably, he passed the exam.
+Example2: 信じられないことに、そのニュースは本当でした。
+Example2_EN: Unbelievably, that news was true.
+Example3: 信じられないことに、彼女はたった一日でこの本を読んでしまいました。
+Example3_EN: Unbelievably, she finished reading this book in just one day.
+
+===word: ついでに。。。===
+Example1: 買い物のついでに、郵便局に寄ります。
+Example1_EN: I will stop by the post office while I am out shopping.
+Example2: 散歩のついでに、本屋に立ち寄りました。
+Example2_EN: I stopped by the bookstore while I was out for a walk.
+Example3: 出張のついでに、観光もしました。
+Example3_EN: I did some sightseeing while I was on the business trip.
+
+===word: スイスというと何をイメージしますか？===
+Example1: スイスというと何をイメージしますか？
+Example1_EN: What do you imagine when you think of Switzerland?
+Example2: スイスというと何をイメージしますか？私は時計を思い浮かべます。
+Example2_EN: What do you imagine when you think of Switzerland? I think of watches.
+Example3: スイスというと何をイメージしますか？山やチョコレートを連想する人が多いです。
+Example3_EN: What do you imagine when you think of Switzerland? Many people associate it with mountains and chocolate.
+
+===word: というと　ー＞　 Speaking of===
+Example1: 日本というと、富士山を思い浮かべる人が多いです。
+Example1_EN: Speaking of Japan, many people imagine Mount Fuji.
+Example2: 夏というと、海や花火を連想します。
+Example2_EN: Speaking of summer, I associate it with the sea and fireworks.
+Example3: 彼というと、いつも笑顔が素敵な人です。
+Example3_EN: Speaking of him, he is always a person with a wonderful smile.

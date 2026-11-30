@@ -1,0 +1,159 @@
+===word: 淀み無く===
+Example1: 彼は淀みなくスピーチを終えました。
+Example1_EN: He finished his speech without any hesitation.
+Example2: 淀みなく意見を述べられるように練習しています。
+Example2_EN: I am practicing so that I can state my opinions fluently.
+Example3: この作家の文章は淀みなく読めます。
+Example3_EN: This writer's prose flows smoothly without any awkwardness.
+
+===word: 土瓶蒸し===
+Example1: 今夜は土瓶蒸しをいただきました。
+Example1_EN: I had a clay pot steamed dish tonight.
+Example2: 土瓶蒸しは香りがとても良いです。
+Example2_EN: The clay pot steamed dish has a wonderful aroma.
+Example3: 料亭で土瓶蒸しを注文しました。
+Example3_EN: I ordered a clay pot steamed dish at the Japanese restaurant.
+
+===word: 彼は強健どころか実に虚弱だった。===
+Example1: 彼は強健どころか実に虚弱だったので、すぐに病気になりました。
+Example1_EN: Far from being robust, he was actually so frail that he fell ill easily.
+Example2: 彼は強健どころか実に虚弱だったことが、検査で判明しました。
+Example2_EN: The examination revealed that he was not robust at all but actually very weak.
+Example3: 彼は強健どころか実に虚弱だったため、無理をさせないようにしました。
+Example3_EN: Since he was far from healthy and actually quite frail, I made sure not to overwork him.
+
+===word: 教誨===
+Example1: 先生は生徒に教誨を与えました。
+Example1_EN: The teacher gave admonition to the students.
+Example2: 彼の教誨はいつも心に響きます。
+Example2_EN: His words of admonition always resonate in my heart.
+Example3: 教誨を受けて、自分の過ちに気づきました。
+Example3_EN: After receiving the admonition, I realized my mistake.
+
+===word: 対抗馬===
+Example1: 今回の選挙では有力な対抗馬が現れました。
+Example1_EN: A strong rival candidate has emerged in this election.
+Example2: 彼には対抗馬がいないので、当選は確実です。
+Example2_EN: Since he has no opponent, his victory is certain.
+Example3: 対抗馬の政策を詳しく調べました。
+Example3_EN: I thoroughly examined the policies of the opposing candidate.
+
+===word: 輪をかける===
+Example1: 彼の話は誇張に輪をかけて、全く信じられません。
+Example1_EN: His story is so exaggerated that it's completely unbelievable.
+Example2: その冗談はさらに輪をかけて面白くなりました。
+Example2_EN: The joke became even funnier with an extra twist.
+Example3: 彼女の怒りは輪をかけて激しくなりました。
+Example3_EN: Her anger intensified even further.
+
+===word: 屈伸===
+Example1: 運動前に屈伸をして体をほぐしました。
+Example1_EN: I did bending and stretching exercises to loosen up before working out.
+Example2: 屈伸運動は膝に負担がかからないように行います。
+Example2_EN: You should perform bending and stretching exercises so as not to strain your knees.
+Example3: 毎朝屈伸をすると、体が軽くなります。
+Example3_EN: Doing bending and stretching every morning makes your body feel lighter.
+
+===word: 懐柔===
+Example1: 彼は相手を懐柔して味方につけました。
+Example1_EN: He won over the opponent and made him an ally.
+Example2: その会社は社員を懐柔するために福利厚生を充実させました。
+Example2_EN: That company improved its benefits to appease its employees.
+Example3: 懐柔策として、彼に特別な待遇を約束しました。
+Example3_EN: As a conciliatory measure, I promised him special treatment.
+
+===word: 足取り===
+Example1: 彼の足取りは重く、疲れているようでした。
+Example1_EN: His footsteps were heavy, and he seemed tired.
+Example2: 警察は事件の足取りを追っています。
+Example2_EN: The police are tracking the movements related to the case.
+Example3: 彼女の軽やかな足取りを見ると、良い知らせがあったのでしょう。
+Example3_EN: Seeing her light footsteps, she must have received good news.
+
+===word: 鞘===
+Example1: 刀を鞘に納めました。
+Example1_EN: I sheathed the sword.
+Example2: この鞘は古いものですが、美しい装飾が施されています。
+Example2_EN: This scabbard is old, but it has beautiful decorations.
+Example3: 鞘から刀を抜く音が響きました。
+Example3_EN: The sound of drawing the sword from its sheath echoed.
+
+===word: 雹===
+Example1: 昨日の夕方、突然雹が降りました。
+Example1_EN: Yesterday evening, hail suddenly fell.
+Example2: 雹で農作物が大きな被害を受けました。
+Example2_EN: The crops suffered great damage from the hail.
+Example3: 雹が降るときは、車を屋根のある場所に停めます。
+Example3_EN: When hail falls, I park the car under a roof.
+
+===word: 馬上槍試合===
+Example1: 馬上槍試合は中世ヨーロッパの騎士の競技でした。
+Example1_EN: Jousting was a sport for medieval European knights.
+Example2: 馬上槍試合の再現イベントを見に行きました。
+Example2_EN: I went to see a reenactment of a jousting tournament.
+Example3: 馬上槍試合では、騎手の技量が勝敗を分けます。
+Example3_EN: In jousting, the skill of the rider determines the outcome.
+
+===word: 飾り立てる===
+Example1: 部屋を花で飾り立てました。
+Example1_EN: I decorated the room lavishly with flowers.
+Example2: 彼女は派手に飾り立てるのが好きです。
+Example2_EN: She likes to dress up in a flashy way.
+Example3: クリスマスツリーを飾り立てるのは楽しいです。
+Example3_EN: It's fun to deck out the Christmas tree.
+
+===word: 解明===
+Example1: 科学者たちはその謎を解明しました。
+Example1_EN: The scientists solved the mystery.
+Example2: 事件の真相解明が待たれます。
+Example2_EN: The clarification of the truth behind the incident is awaited.
+Example3: この現象の解明には時間がかかりました。
+Example3_EN: It took time to elucidate this phenomenon.
+
+===word: 試しに===
+Example1: 試しにこの料理を作ってみました。
+Example1_EN: I tried making this dish as a test.
+Example2: 試しに新しい方法を導入してみます。
+Example2_EN: I will try introducing a new method on a trial basis.
+Example3: 試しに彼に連絡してみましたが、返事はありませんでした。
+Example3_EN: I tried contacting him, but there was no reply.
+
+===word: 明晰===
+Example1: 彼の説明は明晰で、すぐに理解できました。
+Example1_EN: His explanation was clear and I understood it immediately.
+Example2: 明晰な頭脳を持つ彼は、問題を素早く解決します。
+Example2_EN: With his lucid mind, he solves problems quickly.
+Example3: この論文は明晰な論理で書かれています。
+Example3_EN: This paper is written with clear logic.
+
+===word: ほくほく===
+Example1: 彼は賞金をもらってほくほくしています。
+Example1_EN: He is beaming with joy after receiving the prize money.
+Example2: 焼き芋がほくほくで美味しいです。
+Example2_EN: The baked sweet potato is fluffy and delicious.
+Example3: 彼女はほくほくした顔で報告に来ました。
+Example3_EN: She came to report with a delighted expression.
+
+===word: 看破===
+Example1: 彼は相手の策略を看破しました。
+Example1_EN: He saw through the opponent's scheme.
+Example2: 真実を看破する力が必要です。
+Example2_EN: The ability to discern the truth is necessary.
+Example3: 彼女は嘘をすぐに看破します。
+Example3_EN: She quickly sees through lies.
+
+===word: 引けを取る===
+Example1: 彼は語学力では誰にも引けを取りません。
+Example1_EN: He is second to none in language ability.
+Example2: この製品は品質で他社に引けを取りません。
+Example2_EN: This product is not inferior to others in quality.
+Example3: 彼女の料理の腕前はプロに引けを取りません。
+Example3_EN: Her cooking skills are on par with professionals.
+
+===word: 硬木===
+Example1: この机は硬木で作られています。
+Example1_EN: This desk is made of hardwood.
+Example2: 硬木は耐久性が高く、家具に適しています。
+Example2_EN: Hardwood is highly durable and suitable for furniture.
+Example3: 硬木の床は高級感があります。
+Example3_EN: Hardwood flooring has a luxurious feel.

@@ -1,0 +1,111 @@
+===word: 冗談はともかく。。===
+Example1: 冗談はともかく、本当の話をしましょう。
+Example1_EN: Joking aside, let's talk about the real story.
+Example2: 冗談はともかく、この問題は真剣に考えなければなりません。
+Example2_EN: Joking aside, we must think seriously about this problem.
+Example3: 冗談はともかく、彼の提案には一理ありますよ。
+Example3_EN: Joking aside, his proposal has some merit.
+
+===word: どころか　ー＞　Far from!===
+Example1: 彼は親切どころか、とても失礼な人でした。
+Example1_EN: Far from being kind, he was a very rude person.
+Example2: 雨がやむどころか、ますます強くなってきました。
+Example2_EN: Far from stopping, the rain has gotten even stronger.
+Example3: 彼女は料理が上手どころか、卵も割れません。
+Example3_EN: Far from being good at cooking, she can't even crack an egg.
+
+===word: ないことには　ー＞　なければ　＝　同じ===
+Example1: 本人の許可がないことには、この情報は公開できません。
+Example1_EN: Unless we have the person's permission, we cannot release this information.
+Example2: 予算が確保されないことには、プロジェクトは始められません。
+Example2_EN: Unless the budget is secured, we cannot start the project.
+Example3: まずは事実を確認しないことには、何とも言えません。
+Example3_EN: Unless we first confirm the facts, we can't say anything.
+
+===word: にかかわらず - Regardless of===
+Example1: 経験にかかわらず、やる気のある方を募集しています。
+Example1_EN: Regardless of experience, we are looking for motivated people.
+Example2: 天候にかかわらず、イベントは予定通り行われます。
+Example2_EN: Regardless of the weather, the event will be held as scheduled.
+Example3: 年齢にかかわらず、誰でもこの講座に参加できます。
+Example3_EN: Regardless of age, anyone can participate in this course.
+
+===word: にもかかわらず - In spite of===
+Example1: 雨にもかかわらず、多くの人が集まりました。
+Example1_EN: In spite of the rain, many people gathered.
+Example2: 彼は病気にもかかわらず、最後まで走り抜きました。
+Example2_EN: In spite of his illness, he ran all the way to the end.
+Example3: 厳しい状況にもかかわらず、彼女は笑顔を絶やしませんでした。
+Example3_EN: In spite of the difficult situation, she never stopped smiling.
+
+===word: 抜き===
+Example1: 冗談抜きで、本当に困っているんです。
+Example1_EN: No joking, I'm really in trouble.
+Example2: 今日は挨拶抜きで、本題に入りましょう。
+Example2_EN: Let's skip the greetings and get straight to the point today.
+Example3: 説明抜きで、この書類にサインしてください。
+Example3_EN: Please sign this document without any explanation.
+
+===word: わりに===
+Example1: このレストランは値段のわりに、料理がとても美味しいです。
+Example1_EN: For the price, the food at this restaurant is very delicious.
+Example2: 彼は忙しいわりに、いつも余裕のある顔をしています。
+Example2_EN: For someone who is busy, he always looks relaxed.
+Example3: 勉強したわりに、テストの点数が悪かったです。
+Example3_EN: For all the studying I did, my test score was bad.
+
+===word: かねない===
+Example1: 彼は約束を破りかねないので、注意してください。
+Example1_EN: He might break his promise, so please be careful.
+Example2: そんな無理をすると、体を壊しかねませんよ。
+Example2_EN: If you push yourself that hard, you could ruin your health.
+Example3: このままでは、プロジェクトは失敗しかねない。
+Example3_EN: At this rate, the project could very well fail.
+
+===word: ことか　ー＞　Wow!===
+Example1: 何度、彼に注意したことか。
+Example1_EN: How many times have I warned him!
+Example2: 合格の知らせを聞いた時、どんなに嬉しかったことか。
+Example2_EN: How happy I was when I heard the news of passing!
+Example3: 彼女の努力が実って、どんなに素晴らしいことか。
+Example3_EN: How wonderful it is that her efforts have paid off!
+
+===word: ことだ　ー＞　Like ベき, though more like advise from a senior===
+Example1: 健康が一番ですから、無理をしないことです。
+Example1_EN: Since health is the most important thing, you should not overdo it.
+Example2: 後悔しないように、今できることをしっかりやることだ。
+Example2_EN: To avoid regret, you should do what you can now.
+Example3: 困った時は、一人で悩まずに相談することです。
+Example3_EN: When you're in trouble, you should consult someone instead of worrying alone.
+
+===word: 次第===
+Example1: 結果はあなたの努力次第です。
+Example1_EN: The result depends on your effort.
+Example2: 参加するかどうかは、私の気分次第です。
+Example2_EN: Whether I participate depends on my mood.
+Example3: 詳細が決まり次第、ご連絡いたします。
+Example3_EN: As soon as the details are decided, I will contact you.
+
+===word: っこない　＝　わけがない===
+Example1: そんな難しい問題、私に解けるっこない。
+Example1_EN: There's no way I can solve such a difficult problem.
+Example2: 彼がそんなことをするっこない。絶対に信じられません。
+Example2_EN: There's no way he would do something like that. I absolutely can't believe it.
+Example3: こんなに忙しいのに、休みが取れるっこない。
+Example3_EN: There's no way I can take a day off when I'm this busy.
+
+===word: ないことはない===
+Example1: お酒が全く飲めないことはないんですが、あまり強くありません。
+Example1_EN: It's not that I can't drink alcohol at all, but I'm not very strong with it.
+Example2: 彼の意見に賛成できないことはないですが、少し疑問があります。
+Example2_EN: It's not that I can't agree with his opinion, but I have some doubts.
+Example3: 時間があれば手伝えないことはないですよ。
+Example3_EN: It's not that I can't help if I have time.
+
+===word: ないではいられない===
+Example1: そんな悲しい話を聞いて、泣かないではいられませんでした。
+Example1_EN: Hearing such a sad story, I couldn't help but cry.
+Example2: 彼の行動を見ると、怒らないではいられない。
+Example2_EN: Seeing his behavior, I can't help but get angry.
+Example3: この美しい景色を見たら、写真を撮らないではいられないでしょう。
+Example3_EN: Seeing this beautiful scenery, you can't help but take a picture.

@@ -1,0 +1,127 @@
+===word: 今から急いだとしたって間に合わないだろう===
+Example1: 今から急いだとしたって、始発の電車にはもう間に合わないでしょう。
+Example1_EN: Even if we hurry now, we probably won't make it for the first train anymore.
+Example2: どんなに努力したとしたって、彼の実力には敵わないと思います。
+Example2_EN: Even if you try your hardest, I think you can't match his ability.
+Example3: 今から準備したとしたって、明日の発表には間に合わないだろう。
+Example3_EN: Even if we start preparing now, we probably won't be ready for tomorrow's presentation.
+
+===word: ～ならいざ知らず===
+Example1: 学生ならいざ知らず、社会人がそんな基本的なマナーを知らないのは驚きです。
+Example1_EN: It would be one thing if you were a student, but it's surprising that a working adult doesn't know such basic manners.
+Example2: 初心者ならいざ知らず、プロの選手がこんなミスをするはずがありません。
+Example2_EN: It might be understandable for a beginner, but there's no way a professional player would make such a mistake.
+Example3: 子供ならいざ知らず、大人がそんな無責任な行動をとるのは許せません。
+Example3_EN: It might be excusable for a child, but I can't forgive an adult for acting so irresponsibly.
+
+===word: 子供が子供なら、親も親だ===
+Example1: 子供が子供なら、親も親だ。親が率先してルールを破っているようでは、子供が従うはずがありません。
+Example1_EN: Like child, like parent. If the parents themselves break the rules, there's no way the children will follow them.
+Example2: あの家庭は子供が子供なら、親も親だ。親が夜遅くまで騒いでいるので、子供も同じように振る舞っています。
+Example2_EN: In that family, like child, like parent. Since the parents stay up late making noise, the children behave the same way.
+Example3: 子供が子供なら、親も親だと言いますが、本当にその通りで、親の態度が子供に影響しています。
+Example3_EN: They say like child, like parent, and it's truly the case—the parents' attitude influences the children.
+
+===word: ～もしないで===
+Example1: 確認もしないで、彼の言うことを信じてしまったのは失敗でした。
+Example1_EN: It was a mistake to believe what he said without even checking.
+Example2: 挨拶もしないで部屋に入ってくるなんて、失礼な人ですね。
+Example2_EN: It's rude to enter a room without even greeting anyone.
+Example3: 計画も立てないで旅行に出かけるのは、危険だと思います。
+Example3_EN: I think it's dangerous to go on a trip without even making a plan.
+
+===word: NというN===
+Example1: 東京という東京は、どこも人で溢れかえっていました。
+Example1_EN: Every part of Tokyo, I mean every part, was overflowing with people.
+Example2: 彼は休日という休日を、すべて勉強に費やしています。
+Example2_EN: He spends every single holiday, without exception, on studying.
+Example3: この地域では、家という家に防犯カメラが設置されています。
+Example3_EN: In this area, every single house has a security camera installed.
+
+===word: 彼はお金をもうけんがために、すいぶんひどいことをやってきた===
+Example1: 彼はお金をもうけんがために、同僚を裏切るようなひどいことをやってきたそうです。
+Example1_EN: I heard he has done terrible things, like betraying his colleagues, just to make money.
+Example2: あの会社は利益を得んがために、環境破壊も厭わない方針をとっています。
+Example2_EN: That company adopts a policy that doesn't hesitate to destroy the environment just to gain profits.
+Example3: 彼女は出世せんがために、周りの人を蹴落とすような行動をとっています。
+Example3_EN: She is taking actions like stepping on others just to get promoted.
+
+===word: ～ようにも。。ない===
+Example1: 電話をしたくても、番号がわからなくてかけようにもかけられません。
+Example1_EN: Even if I want to call, I don't know the number, so I can't call even if I try.
+Example2: 疲れすぎて、起きようにも起きられませんでした。
+Example2_EN: I was so tired that I couldn't get up even if I tried.
+Example3: 鍵を忘れて、家に入ろうにも入れません。
+Example3_EN: I forgot my key, so I can't enter the house even if I try.
+
+===word: ～そばから===
+Example1: 子供が片付けたそばから、またおもちゃを散らかしてしまいます。
+Example1_EN: As soon as the child cleans up, he scatters the toys again.
+Example2: 覚えたそばから新しい単語を忘れてしまい、なかなか上達しません。
+Example2_EN: I forget new words as soon as I learn them, so I'm not improving easily.
+Example3: 掃除したそばから、猫が毛を落とすので、いつも同じ場所を掃除しています。
+Example3_EN: As soon as I clean, the cat sheds fur, so I'm always cleaning the same spot.
+
+===word: ～くらいなら===
+Example1: そんなに嫌な仕事を続けるくらいなら、いっそ転職したほうがいいと思います。
+Example1_EN: If you're going to continue such a hated job, I think you'd be better off changing jobs altogether.
+Example2: 友達に嘘をつくくらいなら、最初から何も言わないほうがましです。
+Example2_EN: If I have to lie to my friend, I'd rather say nothing from the beginning.
+Example3: お金を借りてまで旅行に行くくらいなら、行かないほうがいいでしょう。
+Example3_EN: If you're going to go on a trip even by borrowing money, you'd better not go.
+
+===word: 庭があったらあったで、草むしりが大変だ===
+Example1: 庭があったらあったで、草むしりが大変ですが、ないとないで物足りなさを感じます。
+Example1_EN: If you have a garden, weeding is tough, but if you don't have one, you feel something is missing.
+Example2: 子供がいたらいたで、騒がしくて大変ですが、いないといないで寂しいものです。
+Example2_EN: If you have children, it's noisy and tough, but if you don't, it's lonely.
+Example3: 車があったらあったで、維持費がかかりますが、ないとないで不便です。
+Example3_EN: If you have a car, maintenance costs add up, but if you don't, it's inconvenient.
+
+===word: に限ったことではない===
+Example1: この問題は日本に限ったことではなく、世界中で起きている現象です。
+Example1_EN: This problem is not limited to Japan; it's a phenomenon occurring worldwide.
+Example2: 勉強が苦手なのはあなたに限ったことではなく、多くの人が同じ悩みを持っています。
+Example2_EN: Struggling with studying is not unique to you; many people have the same concern.
+Example3: 残業が多いのはこの会社に限ったことではなく、日本の多くの企業で見られます。
+Example3_EN: Long working hours are not limited to this company; they are seen in many Japanese companies.
+
+===word: ～ぐるみ===
+Example1: 彼とは長年家族ぐるみの付き合いをしているので、とても信頼しています。
+Example1_EN: I've been friends with him and his family for years, so I trust them deeply.
+Example2: 町ぐるみで防犯活動に取り組んだ結果、犯罪が大幅に減りました。
+Example2_EN: As a result of the whole town working together on crime prevention activities, crime has decreased significantly.
+Example3: 会社ぐるみで不正を行っていたことが発覚し、大きなニュースになりました。
+Example3_EN: It was discovered that the company as a whole was involved in fraud, and it became big news.
+
+===word: ～んばかりに===
+Example1: 彼は力強く頷いた。任せろといわんばかりだった。
+Example1_EN: He nodded firmly, as if to say, "Leave it to me."
+Example2: 彼女は今にも泣き出さんばかりの表情で、私を見つめていました。
+Example2_EN: She looked at me with an expression as if she was about to burst into tears.
+Example3: その犬は飛びかからんばかりに、激しく吠えていました。
+Example3_EN: The dog barked fiercely, as if it was about to pounce.
+
+===word: ～からする===
+Example1: 7キロからある道を歩いて帰ったので、足がとても痛いです。
+Example1_EN: I walked home on a road that's at least 7 kilometers long, so my feet really hurt.
+Example2: このダイヤモンドの指輪は、100万円からする高級品です。
+Example2_EN: This diamond ring is a luxury item that costs at least one million yen.
+Example3: 彼は毎日5時間からする勉強を続けて、見事に合格しました。
+Example3_EN: He continued studying for at least five hours every day and passed brilliantly.
+
+===word: 涼しくなって、ずいぶん秋めいてきましたね===
+Example1: 涼しくなって、ずいぶん秋めいてきましたね。紅葉が楽しみです。
+Example1_EN: It's gotten cooler and really feels like autumn now. I'm looking forward to the autumn leaves.
+Example2: 日が短くなり、空気も澄んできて、すっかり秋めいてきました。
+Example2_EN: The days are getting shorter and the air is clearer; it's completely feeling like autumn.
+Example3: 街路樹の葉が色づき始め、だんだん秋めいてきましたね。
+Example3_EN: The leaves on the street trees are starting to change color, and it's gradually feeling like autumn.
+
+===word: ～たところで～ない===
+Example1: 今さら謝ったところで、彼女の気持ちは戻らないでしょう。
+Example1_EN: Even if you apologize now, her feelings probably won't return.
+Example2: 急いで準備したところで、完璧にはできないと思います。
+Example2_EN: Even if you prepare in a hurry, I don't think you can do it perfectly.
+Example3: たくさんお金を稼いだところで、幸せになれるとは限りません。
+Example3_EN: Even if you earn a lot of money, it doesn't necessarily mean you'll be happy.

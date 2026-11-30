@@ -1,0 +1,159 @@
+===word: あなたは仕事があるだけましだよ。わたしはくびになってしまった===
+Example1: あなたは仕事があるだけましですよ。私は首になってしまいました。
+Example1_EN: You're better off just having a job; I ended up getting fired.
+Example2: 彼は給料が低いと言いますが、仕事があるだけましだと思います。
+Example2_EN: He complains about the low salary, but I think he's lucky just to have a job.
+Example3: 失業した友達を見ると、今の仕事があるだけましだと感じます。
+Example3_EN: Seeing my unemployed friend, I feel that just having my current job is good enough.
+
+===word: できるからといってやるべきだということにはならない===
+Example1: できるからといってやるべきだということにはなりません。責任を考えてください。
+Example1_EN: Just because you can do something doesn't mean you should; please consider the responsibility.
+Example2: 彼は能力があるからといってやるべきだということにはならないと主張しました。
+Example2_EN: He argued that having the ability doesn't necessarily mean it should be done.
+Example3: できるからといってやるべきだということにはならない例は、社会にたくさんあります。
+Example3_EN: There are many examples in society where being able to do something doesn't mean it should be done.
+
+===word: いいにつけ悪いにつけ、子は親に似る===
+Example1: いいにつけ悪いにつけ、子は親に似るものですね。
+Example1_EN: For better or worse, children resemble their parents.
+Example2: 彼の行動を見ると、いいにつけ悪いにつけ、子は親に似ると実感します。
+Example2_EN: Seeing his behavior, I truly feel that for better or worse, children take after their parents.
+Example3: いいにつけ悪いにつけ、子は親に似るという言葉は、家庭環境の影響を表しています。
+Example3_EN: The saying "for better or worse, children resemble their parents" reflects the influence of the home environment.
+
+===word: 会議中につき中に入ってはいけない===
+Example1: 会議中につき、中に入ってはいけません。
+Example1_EN: You must not enter because a meeting is in progress.
+Example2: この部屋は会議中につき、中に入ってはいけないと書いてありました。
+Example2_EN: It was written that you must not enter this room because a meeting is underway.
+Example3: 会議中につき中に入ってはいけないというルールは、厳守してください。
+Example3_EN: Please strictly follow the rule that you must not enter during a meeting.
+
+===word: ていては grammar===
+Example1: そんなに遅くまで起きていては、明日の仕事に影響しますよ。
+Example1_EN: If you stay up that late, it will affect your work tomorrow.
+Example2: いつも文句を言っていては、周りの人に嫌われます。
+Example2_EN: If you always complain, you'll be disliked by those around you.
+Example3: 勉強しないで遊んでいては、試験に合格できません。
+Example3_EN: If you play around without studying, you won't pass the exam.
+
+===word: ~てはいられない grammar===
+Example1: 時間がないので、ゆっくり休んではいられません。
+Example1_EN: Since there's no time, I can't afford to rest leisurely.
+Example2: 問題が山積みで、のんびりしてはいられない状況です。
+Example2_EN: With so many problems piling up, I can't afford to take it easy.
+Example3: 彼の成功を見て、私も負けてはいられないと思いました。
+Example3_EN: Seeing his success, I felt I couldn't afford to lose either.
+
+===word: 僕は、特にこんなことを聞いたあとでは、落ち着いてはいられないんです===
+Example1: 僕は、特にこんなことを聞いたあとでは、落ち着いてはいられないんです。
+Example1_EN: Especially after hearing something like this, I can't stay calm.
+Example2: 彼女の話を聞いた後では、何もせずにはいられませんでした。
+Example2_EN: After hearing her story, I couldn't help but do something.
+Example3: 衝撃的なニュースを見た後では、冷静ではいられないでしょう。
+Example3_EN: After seeing such shocking news, you probably can't remain calm.
+
+===word: ~てはならない grammar===
+Example1: この書類を外部に漏らしてはなりません。
+Example1_EN: You must not leak this document to outsiders.
+Example2: 約束を破ってはならないと、彼は強く言いました。
+Example2_EN: He strongly said that you must not break a promise.
+Example3: 安全規則を無視してはならないというのが、会社の方針です。
+Example3_EN: It is company policy that you must not ignore safety regulations.
+
+===word: 決断を延期してはならない===
+Example1: 決断を延期してはなりません。今すぐ行動してください。
+Example1_EN: You must not postpone the decision; please act now.
+Example2: 重要な問題だからこそ、決断を延期してはならないと思います。
+Example2_EN: Precisely because it's an important issue, I think you must not delay the decision.
+Example3: リーダーは、決断を延期してはならない責任があります。
+Example3_EN: A leader has the responsibility not to postpone decisions.
+
+===word: ~かいもなく grammar===
+Example1: 努力したかいもなく、試験に落ちてしまいました。
+Example1_EN: Despite my efforts, I ended up failing the exam.
+Example2: 彼は説明したかいもなく、誤解を解けませんでした。
+Example2_EN: His explanation was in vain, and he couldn't clear up the misunderstanding.
+Example3: 早起きしたかいもなく、電車が遅れて遅刻しました。
+Example3_EN: Waking up early was to no avail, as the train was delayed and I was late.
+
+===word: 所行===
+Example1: 彼の所行は、周囲に大きな迷惑をかけました。
+Example1_EN: His conduct caused great trouble to those around him.
+Example2: そのような所行は、社会人として恥ずかしいです。
+Example2_EN: Such behavior is shameful for a working adult.
+Example3: 彼の所行を注意したところ、逆ギレされてしまいました。
+Example3_EN: When I pointed out his conduct, he got defensive and angry.
+
+===word: 書房===
+Example1: この書房では、古い文学書を専門に扱っています。
+Example1_EN: This bookstore specializes in old literary works.
+Example2: 駅前の書房で、参考書を購入しました。
+Example2_EN: I bought a reference book at the bookstore in front of the station.
+Example3: あの書房は、品揃えが豊富で有名です。
+Example3_EN: That bookstore is famous for its wide selection.
+
+===word: 背表紙===
+Example1: 本の背表紙には、タイトルと著者名が書いてあります。
+Example1_EN: The title and author's name are written on the book's spine.
+Example2: 彼は背表紙を頼りに、目的の本を探しました。
+Example2_EN: He searched for the desired book by looking at the spines.
+Example3: 背表紙が傷んでいたので、図書館で修理してもらいました。
+Example3_EN: Since the spine was damaged, I had it repaired at the library.
+
+===word: 炬燵===
+Example1: 冬は炬燵に入って、みかんを食べながらテレビを見るのが幸せです。
+Example1_EN: In winter, I'm happy sitting in the kotatsu, eating mandarins and watching TV.
+Example2: 炬燵でうたた寝をすると、風邪を引きやすいので注意してください。
+Example2_EN: Please be careful, as dozing off in the kotatsu can easily lead to catching a cold.
+Example3: この部屋には炬燵があるので、冬も暖かく過ごせます。
+Example3_EN: This room has a kotatsu, so we can spend winter warmly.
+
+===word: 木漏れ日===
+Example1: 公園の木漏れ日がとても美しく、写真を撮りました。
+Example1_EN: The sunlight filtering through the trees in the park was so beautiful that I took a photo.
+Example2: 木漏れ日の中を散歩すると、心が落ち着きます。
+Example2_EN: Walking in the dappled sunlight calms my mind.
+Example3: 朝の木漏れ日は、一日の始まりにぴったりの風景です。
+Example3_EN: The morning sunlight through the trees is a perfect scene for the start of the day.
+
+===word: 特異的===
+Example1: この病気には特異的な症状が現れます。
+Example1_EN: This disease presents specific symptoms.
+Example2: 彼の反応は、その状況に特異的なものでした。
+Example2_EN: His reaction was specific to that situation.
+Example3: この薬は、がん細胞に特異的に作用します。
+Example3_EN: This drug acts specifically on cancer cells.
+
+===word: 逆行===
+Example1: 時代の流れに逆行するような政策は、支持されません。
+Example1_EN: Policies that go against the tide of the times are not supported.
+Example2: 彼の行動は、会社の方針に逆行しています。
+Example2_EN: His actions are contrary to company policy.
+Example3: 環境保護に逆行する開発は、避けるべきです。
+Example3_EN: Development that goes against environmental protection should be avoided.
+
+===word: 仲睦まじい===
+Example1: あの老夫婦は、いつ見ても仲睦まじいです。
+Example1_EN: That elderly couple always looks so affectionate with each other.
+Example2: 仲睦まじい家族の姿に、ほっこりしました。
+Example2_EN: I felt warm-hearted seeing the harmonious family.
+Example3: 彼らは結婚して30年経っても、仲睦まじい関係を保っています。
+Example3_EN: Even after 30 years of marriage, they maintain a close and loving relationship.
+
+===word: 一国二制度===
+Example1: 一国二制度は、中国の重要な政策の一つです。
+Example1_EN: One country, two systems is one of China's important policies.
+Example2: 香港は一国二制度の下で運営されています。
+Example2_EN: Hong Kong operates under the "one country, two systems" framework.
+Example3: 一国二制度の将来について、様々な議論があります。
+Example3_EN: There are various discussions about the future of "one country, two systems."
+
+===word: 平素===
+Example1: 平素よりお世話になっております。
+Example1_EN: Thank you for your continued support.
+Example2: 平素の行いが、緊急時に現れます。
+Example2_EN: One's usual behavior shows in times of emergency.
+Example3: 平素から健康に気をつけて生活しています。
+Example3_EN: I live my daily life paying attention to my health.

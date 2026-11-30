@@ -1,0 +1,159 @@
+===word: たくさん歩いてくたびれました。===
+Example1: たくさん歩いてくたびれましたが、いい運動になりました。
+Example1_EN: I got tired from walking a lot, but it was good exercise.
+Example2: 彼女もたくさん歩いてくたびれましたと言っていました。
+Example2_EN: She also said she got tired from walking a lot.
+Example3: 今日はたくさん歩いてくたびれましたので、早めに休みます。
+Example3_EN: I got tired from walking a lot today, so I will rest early.
+
+===word: うちでは、朝食には必ず梅干しが出ます。===
+Example1: うちでは、朝食には必ず梅干しが出ますが、それは健康に良いからです。
+Example1_EN: At home, pickled plum always comes out for breakfast because it is good for health.
+Example2: 彼のうちでは、朝食には必ず梅干しが出ますかと聞いてみました。
+Example2_EN: I asked if at his home pickled plum always comes out for breakfast.
+Example3: 私のうちでは、朝食には必ず梅干しが出ます。とても伝統的な習慣です。
+Example3_EN: At my home, pickled plum always comes out for breakfast. It is a very traditional custom.
+
+===word: 次に、野菜を炒めてください。===
+Example1: 次に、野菜を炒めてください。その後、醤油を加えます。
+Example1_EN: Next, please stir-fry the vegetables. After that, add soy sauce.
+Example2: レシピによると、次に、野菜を炒めてくださいと書いてあります。
+Example2_EN: According to the recipe, it says "next, please stir-fry the vegetables."
+Example3: 次に、野菜を炒めてください。焦がさないように注意してください。
+Example3_EN: Next, please stir-fry the vegetables. Be careful not to burn them.
+
+===word: 池がかちかちに凍っています。===
+Example1: 池がかちかちに凍っていますので、スケートができます。
+Example1_EN: The pond is frozen solid, so we can skate.
+Example2: 冬になると、池がかちかちに凍っています。
+Example2_EN: In winter, the pond is frozen solid.
+Example3: 池がかちかちに凍っていますが、もうすぐ溶けるでしょう。
+Example3_EN: The pond is frozen solid, but it will melt soon.
+
+===word: 彼らは交代でボートを漕いだんだ。===
+Example1: 彼らは交代でボートを漕いだんだそうです。
+Example1_EN: I heard that they took turns rowing the boat.
+Example2: 彼らは交代でボートを漕いだんだので、疲れませんでした。
+Example2_EN: Because they took turns rowing the boat, they did not get tired.
+Example3: 彼らは交代でボートを漕いだんだと話していました。
+Example3_EN: They were talking about how they took turns rowing the boat.
+
+===word: お日様が西に傾きましたね。===
+Example1: お日様が西に傾きましたね。そろそろ帰りましょう。
+Example1_EN: The sun has tilted to the west. Let us go home soon.
+Example2: お日様が西に傾きましたね。夕方になりました。
+Example2_EN: The sun has tilted to the west. It has become evening.
+Example3: お日様が西に傾きましたね。美しい夕日です。
+Example3_EN: The sun has tilted to the west. It is a beautiful sunset.
+
+===word: 長いこと御無沙汰いたしました。===
+Example1: 長いこと御無沙汰いたしましたが、お元気でいらっしゃいますか。
+Example1_EN: I have been remiss in writing for a long time, but how have you been?
+Example2: 長いこと御無沙汰いたしました。またお会いできて嬉しいです。
+Example2_EN: I have been remiss in writing for a long time. I am glad to see you again.
+Example3: 長いこと御無沙汰いたしました。これからはこまめに連絡します。
+Example3_EN: I have been remiss in writing for a long time. I will contact you frequently from now on.
+
+===word: あいつはずるがしこい顔をしているね。===
+Example1: あいつはずるがしこい顔をしているね。信用できないよ。
+Example1_EN: He has a cunning face. I cannot trust him.
+Example2: あいつはずるがしこい顔をしているね。でも、実は優しいんだ。
+Example2_EN: He has a cunning face, but actually he is kind.
+Example3: あいつはずるがしこい顔をしているね。何を考えているのか分からない。
+Example3_EN: He has a cunning face. I do not know what he is thinking.
+
+===word: 第一子御出産の由、心からお祝い申し上げます。===
+Example1: 第一子御出産の由、心からお祝い申し上げます。お体を大切に。
+Example1_EN: I sincerely congratulate you on the birth of your first child. Please take care of yourself.
+Example2: 第一子御出産の由、心からお祝い申し上げます。お子様の健やかな成長をお祈りします。
+Example2_EN: I sincerely congratulate you on the birth of your first child. I pray for the healthy growth of your child.
+Example3: 第一子御出産の由、心からお祝い申し上げます。ご家族皆様でお幸せにお過ごしください。
+Example3_EN: I sincerely congratulate you on the birth of your first child. May your family be happy.
+
+===word: 廃案===
+Example1: その法案は廃案になりました。
+Example1_EN: That bill was abandoned.
+Example2: 廃案となった計画を再検討する必要があります。
+Example2_EN: We need to reconsider the plan that was rejected.
+Example3: 多くの議論の末、その提案は廃案とされました。
+Example3_EN: After much discussion, the proposal was abandoned.
+
+===word: 先行する===
+Example1: この研究は他に先行するものがない。
+Example1_EN: This research has no precedent.
+Example2: 彼の考えは時代に先行していた。
+Example2_EN: His ideas were ahead of their time.
+Example3: プロジェクトの成功には、先行する準備が重要です。
+Example3_EN: For the success of the project, preparatory work that goes ahead is important.
+
+===word: ぐる===
+Example1: 彼らはぐるになって悪事を働いた。
+Example1_EN: They conspired together and committed a crime.
+Example2: あの二人はぐるだという噂がある。
+Example2_EN: There is a rumor that those two are in cahoots.
+Example3: ぐるになれば、大きな力になる。
+Example3_EN: If we become allies, we can have great power.
+
+===word: 茨城県===
+Example1: 茨城県は関東地方に位置しています。
+Example1_EN: Ibaraki Prefecture is located in the Kanto region.
+Example2: 私は茨城県出身です。
+Example2_EN: I am from Ibaraki Prefecture.
+Example3: 茨城県には有名な神社があります。
+Example3_EN: There is a famous shrine in Ibaraki Prefecture.
+
+===word: 印象に残る===
+Example1: その映画は強く印象に残る作品でした。
+Example1_EN: That movie was a work that left a strong impression.
+Example2: 彼の言葉が今でも印象に残っています。
+Example2_EN: His words still remain in my memory.
+Example3: 印象に残る出来事でした。
+Example3_EN: It was a memorable event.
+
+===word: 気難しい===
+Example1: 彼は気難しい人で、なかなか満足してくれません。
+Example1_EN: He is a hard-to-please person and rarely satisfied.
+Example2: 気難しいお客様には丁寧に対応しましょう。
+Example2_EN: Let us deal politely with difficult customers.
+Example3: 彼女は気難しい性格ですが、良いところもあります。
+Example3_EN: She has a touchy personality, but she also has good points.
+
+===word: 卑怯者===
+Example1: 卑怯者と呼ばれるのは嫌です。
+Example1_EN: I do not like being called a coward.
+Example2: 彼は卑怯者だから、直接言わない。
+Example2_EN: He is a coward, so he does not say it directly.
+Example3: 卑怯者にはなりたくない。
+Example3_EN: I do not want to become a coward.
+
+===word: 彼はテレビゲームにはまっている===
+Example1: 彼はテレビゲームにはまっているので、勉強しません。
+Example1_EN: He is addicted to video games, so he does not study.
+Example2: 彼はテレビゲームにはまっているようですね。
+Example2_EN: It seems he is addicted to video games.
+Example3: 彼はテレビゲームにはまっているが、仕事はきちんとしています。
+Example3_EN: He is addicted to video games, but he does his work properly.
+
+===word: なんてざまだ！===
+Example1: 失敗してなんてざまだ！
+Example1_EN: What a mess after failing!
+Example2: 彼はなんてざまだ！全部失った。
+Example2_EN: How pathetic he is! He lost everything.
+Example3: なんてざまだ！計画は完全に失敗だ。
+Example3_EN: What a mess! The plan is a complete failure.
+
+===word: 厄介(な)===
+Example1: 厄介な問題が発生しました。
+Example1_EN: A troublesome problem has occurred.
+Example2: 彼は厄介な人だと思われています。
+Example2_EN: He is considered a troublesome person.
+Example3: 厄介な仕事は避けたいです。
+Example3_EN: I want to avoid troublesome work.
+
+===word: 不憫（な）===
+Example1: 不憫な子供たちを見て、助けたくなりました。
+Example1_EN: Seeing the pitiful children, I wanted to help them.
+Example2: 彼の状況は不憫でなりません。
+Example2_EN: I cannot help feeling sorry for his situation.
+Example3: 不憫な話を聞いて、涙が出ました。
+Example3_EN: Hearing the pitiful story, I shed tears.

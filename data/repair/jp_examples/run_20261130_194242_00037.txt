@@ -1,0 +1,105 @@
+===word: 白羽の矢が立つ===
+Example1: 今回のプロジェクトでは、田中さんに白羽の矢が立ちました。
+Example1_EN: For this project, Mr. Tanaka was chosen.
+Example2: 彼女は難しい役割に白羽の矢が立ったそうです。
+Example2_EN: I heard she was chosen for a difficult role.
+Example3: 新製品の開発責任者に白羽の矢が立ったのは、佐藤さんです。
+Example3_EN: It is Mr. Sato who was chosen as the head of new product development.
+===word: 菱形===
+Example1: この模様は菱形です。
+Example1_EN: This pattern is a diamond.
+Example2: 菱形の形をしたクッキーを作りました。
+Example2_EN: I made cookies in the shape of diamonds.
+Example3: 彼女は菱形のネックレスをしていました。
+Example3_EN: She was wearing a diamond-shaped necklace.
+===word: 悶死===
+Example1: その事故で一人が悶死しました。
+Example1_EN: One person died of suffocation in the accident.
+Example2: 彼は暑さで悶死しそうでした。
+Example2_EN: He almost died from the heat.
+Example3: 彼女は恥ずかしさで悶死しそうでした。
+Example3_EN: She almost died of embarrassment.
+===word: 修辞法===
+Example1: 彼のスピーチは修辞法を巧みに使っています。
+Example1_EN: His speech skillfully uses rhetorical devices.
+Example2: 修辞法を学ぶことは表現力を高めます。
+Example2_EN: Learning rhetoric improves your expressive ability.
+Example3: この詩には様々な修辞法が用いられています。
+Example3_EN: Various figures of speech are used in this poem.
+===word: 伯仲===
+Example1: 両者の実力は伯仲しています。
+Example1_EN: The two are evenly matched in ability.
+Example2: この二人の棋士は伯仲の勝負を繰り広げました。
+Example2_EN: These two chess players had a closely matched game.
+Example3: 彼らの成績は伯仲しており、どちらが上か判断できません。
+Example3_EN: Their grades are comparable, and it's hard to tell which is better.
+===word: 持ち家===
+Example1: 彼は持ち家を購入しました。
+Example1_EN: He purchased an owned home.
+Example2: 持ち家の方が賃貸より長期的には安くなります。
+Example2_EN: In the long run, owning a home is cheaper than renting.
+Example3: 私は持ち家を持っていますが、維持費がかかります。
+Example3_EN: I have an owned home, but it costs maintenance.
+===word: 温情===
+Example1: 彼女はいつも温情をもって接してくれます。
+Example1_EN: She always treats me with kindness.
+Example2: その判決には温情が考慮されました。
+Example2_EN: Leniency was considered in the verdict.
+Example3: 温情ある対応に感謝しています。
+Example3_EN: I appreciate the warm-hearted response.
+===word: 手刀===
+Example1: 彼は手刀で板を割りました。
+Example1_EN: He broke a board with a hand blade.
+Example2: 空手では手刀の技が重要です。
+Example2_EN: In karate, the hand blade technique is important.
+Example3: 手刀の打ち方を練習しています。
+Example3_EN: I am practicing how to strike with a hand blade.
+===word: 持続可能===
+Example1: 持続可能な社会を目指しています。
+Example1_EN: We aim for a sustainable society.
+Example2: このエネルギーは持続可能です。
+Example2_EN: This energy is sustainable.
+Example3: 持続可能な農業が注目されています。
+Example3_EN: Sustainable agriculture is attracting attention.
+===word: 春巻き===
+Example1: 春巻きは中華料理の一品です。
+Example1_EN: Spring rolls are a Chinese dish.
+Example2: 私は春巻きが大好きです。
+Example2_EN: I love spring rolls.
+Example3: 今日の夕食に春巻きを作りました。
+Example3_EN: I made spring rolls for dinner today.
+===word: 血清===
+Example1: 血液から血清を分離しました。
+Example1_EN: We separated serum from blood.
+Example2: 血清には抗体が含まれています。
+Example2_EN: Serum contains antibodies.
+Example3: 血清療法が行われました。
+Example3_EN: Serum therapy was performed.
+===word: 絞りたて===
+Example1: 絞りたてのジュースをいただきました。
+Example1_EN: I had freshly squeezed juice.
+Example2: このレモネードは絞りたてです。
+Example2_EN: This lemonade is freshly squeezed.
+Example3: 絞りたてのグレープフルーツジュースを飲みました。
+Example3_EN: I drank freshly squeezed grapefruit juice.
+===word: 意味深===
+Example1: その映画のラストシーンは意味深でした。
+Example1_EN: The last scene of the movie was meaningful.
+Example2: 彼女の微笑みは意味深でした。
+Example2_EN: Her smile was suggestive.
+Example3: 意味深な沈黙が続きました。
+Example3_EN: A meaningful silence continued.
+===word: 盗作===
+Example1: その小説は盗作だと判明しました。
+Example1_EN: The novel was found to be plagiarism.
+Example2: 盗作は厳しく罰せられます。
+Example2_EN: Plagiarism is severely punished.
+Example3: 彼は盗作の疑いをかけられました。
+Example3_EN: He was suspected of plagiarism.
+===word: キュンキュン===
+Example1: 彼の笑顔に胸がキュンキュンしました。
+Example1_EN: My heart throbbed at his smile.
+Example2: その映画のシーンにキュンキュンしました。
+Example2_EN: I was thrilled by the scene in that movie.
+Example3: 彼女の可愛い仕草にキュンキュンします。
+Example3_EN: I get excited by her cute gestures.

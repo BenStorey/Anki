@@ -1,0 +1,140 @@
+===word: あなたの言葉で報われました===
+Example1: あなたの温かい言葉で報われました。
+Example1_EN: I was rewarded by your kind words.
+Example2: 彼の励ましの言葉で報われた気がします。
+Example2_EN: I feel that I was rewarded by his encouraging words.
+Example3: 先輩の言葉で報われて、頑張ろうと思いました。
+Example3_EN: I was rewarded by my senior's words and decided to do my best.
+===word: 子供が親におもちゃをねだっている===
+Example1: 子供が親におもちゃをねだっています。
+Example1_EN: The child is begging his parents for a toy.
+Example2: あの子はいつも親にお菓子をねだっています。
+Example2_EN: That child is always begging his parents for sweets.
+Example3: 彼女は父親に新しいスマホをねだっていました。
+Example3_EN: She was begging her father for a new smartphone.
+===word: 彼は心が歪んでいる===
+Example1: 彼は心が歪んでいるように見えます。
+Example1_EN: He seems to have a twisted heart.
+Example2: あの人の考え方は心が歪んでいると思います。
+Example2_EN: I think that person's way of thinking is twisted.
+Example3: 彼の心が歪んでいるのは、幼い頃の経験が原因かもしれません。
+Example3_EN: The reason his heart is twisted may be due to his childhood experiences.
+===word: 校長先生は子供たちに慕われています===
+Example1: 校長先生は子供たちに慕われています。
+Example1_EN: The principal is loved and respected by the children.
+Example2: あの先生は生徒たちに慕われている良い先生です。
+Example2_EN: That teacher is a good teacher who is adored by the students.
+Example3: 彼女は後輩たちに慕われている先輩です。
+Example3_EN: She is a senior who is looked up to by her juniors.
+===word: 暑くて汗がたらたら流れてきた===
+Example1: 暑くて汗がたらたら流れてきました。
+Example1_EN: It was so hot that sweat dripped down.
+Example2: 運動した後、汗がたらたら流れていました。
+Example2_EN: After exercising, sweat was dripping down.
+Example3: 夏の日差しの下で、汗がたらたら流れてきました。
+Example3_EN: Under the summer sun, sweat dripped down.
+===word: 彼は均整がとれた顔立ちをしている===
+Example1: 彼は均整がとれた顔立ちをしています。
+Example1_EN: He has well-proportioned facial features.
+Example2: あの女優は均整のとれた美しい顔立ちをしています。
+Example2_EN: That actress has beautifully balanced facial features.
+Example3: 彼女は均整がとれた顔立ちで、とても魅力的です。
+Example3_EN: She has well-proportioned facial features and is very attractive.
+===word: 水溜りを跨いだ===
+Example1: 水溜りを跨いで通りました。
+Example1_EN: I stepped over the puddle and passed by.
+Example2: 彼は大きな水溜りを跨ぎました。
+Example2_EN: He stepped over the big puddle.
+Example3: 子供が水溜りを跨ごうとして転びました。
+Example3_EN: The child tried to step over the puddle and fell.
+===word: みんな口々に意見を言った===
+Example1: みんな口々に意見を言いました。
+Example1_EN: Everyone expressed their opinions one after another.
+Example2: 会議では、参加者が口々に意見を言っていました。
+Example2_EN: At the meeting, the participants were voicing their opinions.
+Example3: 彼らは口々に不満を言いました。
+Example3_EN: They voiced their complaints one after another.
+===word: 彼はぶっきらぼうな性格です===
+Example1: 彼はぶっきらぼうな性格です。
+Example1_EN: He has a brusque personality.
+Example2: あの店員はぶっきらぼうな態度でした。
+Example2_EN: That store clerk had a brusque attitude.
+Example3: 彼女はぶっきらぼうですが、実は優しい人です。
+Example3_EN: She is brusque, but actually a kind person.
+===word: 私たちを見捨てないでください===
+Example1: 私たちを見捨てないでください。
+Example1_EN: Please don't abandon us.
+Example2: 困った時には、友達を見捨てないでください。
+Example2_EN: When in trouble, please don't abandon your friends.
+Example3: 彼は会社を見捨てないで最後まで働きました。
+Example3_EN: He didn't abandon the company and worked until the end.
+===word: ここにうつぶせになってください===
+Example1: ここにうつぶせになってください。
+Example1_EN: Please lie face down here.
+Example2: 治療の時は、ベッドにうつぶせになってください。
+Example2_EN: During treatment, please lie face down on the bed.
+Example3: 彼はうつぶせになって本を読んでいました。
+Example3_EN: He was reading a book while lying face down.
+===word: 間借り===
+Example1: 友達の家に間借りしています。
+Example1_EN: I am renting a room in my friend's house.
+Example2: 彼はアパートの一部を間借りしています。
+Example2_EN: He is renting a part of an apartment.
+Example3: 間借り生活はもう三年目になります。
+Example3_EN: It's already the third year of my room-renting life.
+===word: お体をいたわってください===
+Example1: お体をいたわってください。
+Example1_EN: Please take care of your health.
+Example2: 疲れた時は、しっかりお体をいたわってください。
+Example2_EN: When you're tired, please take good care of your body.
+Example3: お母さんに、お体をいたわるように伝えてください。
+Example3_EN: Please tell your mother to take care of herself.
+===word: 水入らず===
+Example1: 家族水入らずで過ごしました。
+Example1_EN: We spent time together as a family, just us.
+Example2: 恋人同士水入らずで旅行に行きたいです。
+Example2_EN: I want to go on a trip with just my partner.
+Example3: 水入らずの時間を楽しみました。
+Example3_EN: We enjoyed some private time together.
+===word: 夫婦水入らずで旅行に行った===
+Example1: 夫婦水入らずで旅行に行きました。
+Example1_EN: We went on a trip just the two of us as a married couple.
+Example2: 子供が大きくなったので、夫婦水入らずで食事に行きました。
+Example2_EN: Since the children grew up, we went out for a meal just the two of us.
+Example3: 彼らは夫婦水入らずで海外旅行に行きました。
+Example3_EN: They went on an overseas trip just the two of them.
+===word: よそ行き===
+Example1: よそ行きの服を着て出かけました。
+Example1_EN: I went out wearing my best clothes.
+Example2: 彼女はよそ行きの態度で接してきました。
+Example2_EN: She treated me with a formal attitude.
+Example3: これはよそ行きの言葉遣いです。
+Example3_EN: This is a formal way of speaking.
+===word: 警察は川を浚って遺体を捜している===
+Example1: 警察は川を浚って遺体を捜しています。
+Example1_EN: The police are dredging the river to search for the body.
+Example2: 捜索隊は湖を浚って行方不明者を捜しています。
+Example2_EN: The search team is dredging the lake to look for the missing person.
+Example3: 彼らは川底を浚って証拠を探しました。
+Example3_EN: They dredged the riverbed to look for evidence.
+===word: 仲買===
+Example1: 彼は魚の仲買をしています。
+Example1_EN: He works as a fish broker.
+Example2: 仲買人を通じて商品を仕入れました。
+Example2_EN: I purchased goods through a broker.
+Example3: 不動産の仲買で生計を立てています。
+Example3_EN: He makes a living as a real estate broker.
+===word: 姉は彼ができて浮かれています===
+Example1: 姉は彼ができて浮かれています。
+Example1_EN: My sister is elated because she got a boyfriend.
+Example2: 彼女は合格して浮かれていました。
+Example2_EN: She was elated because she passed the exam.
+Example3: 彼は宝くじに当たって浮かれています。
+Example3_EN: He is elated because he won the lottery.
+===word: 彼は新しい車を友達に見せびらかした===
+Example1: 彼は新しい車を友達に見せびらかしました。
+Example1_EN: He showed off his new car to his friends.
+Example2: 彼女は高級バッグを見せびらかしていました。
+Example2_EN: She was showing off her luxury bag.
+Example3: あの人はいつも自分の成功を見せびらかします。
+Example3_EN: That person always shows off his success.

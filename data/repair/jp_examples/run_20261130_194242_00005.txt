@@ -1,0 +1,159 @@
+===word:候補（になる）===
+Example1: 彼女は社長の候補になりました。
+Example1_EN: She became a candidate for president.
+Example2: このプロジェクトの候補に選ばれました。
+Example2_EN: I was selected as a candidate for this project.
+Example3: 候補になるためには、経験が必要です。
+Example3_EN: Experience is necessary to become a candidate.
+
+===word:純情===
+Example1: 彼女は純情な心を持っています。
+Example1_EN: She has a pure heart.
+Example2: 純情な恋愛をしたいと思います。
+Example2_EN: I want to experience a pure love.
+Example3: あの小説は純情な主人公が魅力的です。
+Example3_EN: The protagonist of that novel is charming with their innocence.
+
+===word:適度な運動が体にいい===
+Example1: 適度な運動が体にいいと医者が言いました。
+Example1_EN: The doctor said that moderate exercise is good for the body.
+Example2: 毎日適度な運動が体にいいので、散歩をしています。
+Example2_EN: Since moderate exercise is good for the body every day, I take walks.
+Example3: 適度な運動が体にいいことはよく知られています。
+Example3_EN: It is well known that moderate exercise is good for the body.
+
+===word:大学に合格して、うれしくてたまらない===
+Example1: 大学に合格して、うれしくてたまらないです。
+Example1_EN: I passed the university exam and I'm overjoyed.
+Example2: 彼女は大学に合格して、うれしくてたまらない様子でした。
+Example2_EN: She looked like she was overjoyed after passing the university exam.
+Example3: 大学に合格して、うれしくてたまらない気持ちでいっぱいです。
+Example3_EN: I'm filled with an indescribable joy after passing the university exam.
+
+===word:ビデオカメラが欲しくてしょうがない===
+Example1: 新しいビデオカメラが欲しくてしょうがないです。
+Example1_EN: I really want a new video camera.
+Example2: 旅行に行くので、ビデオカメラが欲しくてしょうがないです。
+Example2_EN: Since I'm going on a trip, I really want a video camera.
+Example3: 彼はビデオカメラが欲しくてしょうがないと言っていました。
+Example3_EN: He said he really wants a video camera.
+
+===word:嬉しくてならない===
+Example1: 友達から手紙が来て、嬉しくてならないです。
+Example1_EN: I received a letter from a friend and I can't help but feel happy.
+Example2: 試験に合格して、嬉しくてならない気持ちです。
+Example2_EN: I passed the exam and I'm filled with uncontrollable joy.
+Example3: 彼女の笑顔を見ると、嬉しくてならないです。
+Example3_EN: When I see her smile, I can't help but feel happy.
+
+===word:彼は負けるに決まっている===
+Example1: 彼は負けるに決まっているので、応援しません。
+Example1_EN: Since he is sure to lose, I won't cheer for him.
+Example2: 実力から見て、彼は負けるに決まっていると思います。
+Example2_EN: Looking at his ability, I think he is sure to lose.
+Example3: 彼は負けるに決まっていると誰もが言っていました。
+Example3_EN: Everyone said that he is sure to lose.
+
+===word:実力から見て、勝つに決まっている===
+Example1: 実力から見て、彼は勝つに決まっています。
+Example1_EN: Looking at his ability, he is sure to win.
+Example2: 実力から見て、このチームが勝つに決まっているでしょう。
+Example2_EN: Looking at their ability, this team is sure to win.
+Example3: 実力から見て、彼女が勝つに決まっていると確信しています。
+Example3_EN: Looking at her ability, I am confident she is sure to win.
+
+===word:それは夢に過ぎない===
+Example1: それは夢に過ぎないと彼は言いました。
+Example1_EN: He said that it is nothing but a dream.
+Example2: 成功した話は、それは夢に過ぎないと思っています。
+Example2_EN: I think that story of success is nothing but a dream.
+Example3: それは夢に過ぎないと分かっていても、信じたいです。
+Example3_EN: Even though I know it is nothing but a dream, I want to believe it.
+
+===word:噂にすぎない!===
+Example1: その話は噂にすぎないです。
+Example1_EN: That story is nothing but a rumor.
+Example2: 彼の噂にすぎないと信じています。
+Example2_EN: I believe it is nothing but a rumor about him.
+Example3: それは単なる噂にすぎないので、気にしないでください。
+Example3_EN: Since it is just a rumor, please don't worry about it.
+
+===word:子供向けに　　targeted at kids<br><br> 子供向きに　　suitable for kids===
+Example1: この本は子供向けに書かれています。
+Example1_EN: This book is written targeted at kids.
+Example2: この遊具は子供向きに設計されています。
+Example2_EN: This playground equipment is designed suitable for kids.
+Example3: 子供向けに作られた映画は大人も楽しめます。
+Example3_EN: Movies targeted at kids can also be enjoyed by adults.
+
+===word:ひらがなからして読めない。もちろん漢字も読めない。===
+Example1: ひらがなからして読めないので、もちろん漢字も読めません。
+Example1_EN: I can't even read hiragana, so of course I can't read kanji either.
+Example2: 彼はひらがなからして読めないので、漢字も読めないでしょう。
+Example2_EN: Since he can't even read hiragana, he probably can't read kanji either.
+Example3: ひらがなからして読めないと、日本語の勉強は難しいです。
+Example3_EN: If you can't even read hiragana, studying Japanese is difficult.
+
+===word:知っている側からすると ..===
+Example1: 知っている側からすると、彼の話は少し違います。
+Example1_EN: From the perspective of someone who knows, his story is a bit different.
+Example2: 知っている側からすると、その情報は古いです。
+Example2_EN: From the perspective of someone who knows, that information is outdated.
+Example3: 知っている側からすると、彼の行動は理解できません。
+Example3_EN: From the perspective of someone who knows, I can't understand his behavior.
+
+===word:やると決めたからには最後までやれ===
+Example1: やると決めたからには最後までやりなさい。
+Example1_EN: Since you decided to do it, see it through to the end.
+Example2: やると決めたからには最後までやるべきです。
+Example2_EN: Since you decided to do it, you should see it through to the end.
+Example3: やると決めたからには最後までやると約束しました。
+Example3_EN: I promised that since I decided to do it, I will see it through to the end.
+
+===word:〜ことだから===
+Example1: 真面目な彼のことだから、約束は守るでしょう。
+Example1_EN: Being a serious person, he will probably keep his promise.
+Example2: 彼女のことだから、きっと手伝ってくれます。
+Example2_EN: Being who she is, she will surely help us.
+Example3: あの先生のことだから、厳しいですが親切です。
+Example3_EN: Being that teacher, he is strict but kind.
+
+===word:もし困った事があればユーザーズガイドにあたってください。===
+Example1: もし困った事があれば、ユーザーズガイドにあたってください。
+Example1_EN: If you have any trouble, please refer to the user guide.
+Example2: もし困った事があれば、ユーザーズガイドにあたってみてください。
+Example2_EN: If you have any trouble, please try referring to the user guide.
+Example3: もし困った事があれば、ユーザーズガイドにあたって解決できます。
+Example3_EN: If you have any trouble, you can solve it by referring to the user guide.
+
+===word:走ることにかけては、誰にも負けないつもりだ===
+Example1: 走ることにかけては、誰にも負けないつもりです。
+Example1_EN: When it comes to running, I intend to lose to no one.
+Example2: 彼は走ることにかけては、誰にも負けないつもりだと言いました。
+Example2_EN: He said that when it comes to running, he intends to lose to no one.
+Example3: 走ることにかけては、誰にも負けないつもりで練習しています。
+Example3_EN: I am practicing with the intention of losing to no one when it comes to running.
+
+===word:冷房中につき、ドアをお閉めください。===
+Example1: 冷房中につき、ドアをお閉めください。
+Example1_EN: The air conditioning is on, so please close the door.
+Example2: 冷房中につき、ドアをお閉めくださいますようお願いします。
+Example2_EN: The air conditioning is on, so we kindly ask you to close the door.
+Example3: 冷房中につき、ドアをお閉めくださいと書いてあります。
+Example3_EN: It says that the air conditioning is on, so please close the door.
+
+===word:彼を見るにつけ、私の兄を思い出す===
+Example1: 彼を見るにつけ、私の兄を思い出します。
+Example1_EN: Whenever I see him, I remember my older brother.
+Example2: 彼を見るにつけ、私の兄を思い出して懐かしくなります。
+Example2_EN: Whenever I see him, I remember my older brother and feel nostalgic.
+Example3: 彼を見るにつけ、私の兄を思い出すので、親しみを感じます。
+Example3_EN: Whenever I see him, I remember my older brother, so I feel a sense of familiarity.
+
+===word:いつにするかはともかく、どこにしましょうか？===
+Example1: いつにするかはともかく、どこにしましょうか？
+Example1_EN: Regardless of when we do it, where shall we do it?
+Example2: いつにするかはともかく、場所を決めましょう。
+Example2_EN: Regardless of when we do it, let's decide the location.
+Example3: いつにするかはともかく、まずはどこに行くか決めたいです。
+Example3_EN: Regardless of when we do it, I want to first decide where to go.
