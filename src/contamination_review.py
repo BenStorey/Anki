@@ -217,4 +217,7 @@ def review():
 
 
 if __name__ == '__main__':
-    review()
+    if '--verify' in sys.argv:
+        verify_flagged()
+    else:
+        review()
