@@ -38,6 +38,11 @@ NUANCE (English nuance note).
 
 Decide: does the MEANING correctly describe the EXPRESSION?
 
+Be suspicious: contamination means the MEANING is a real definition of a
+DIFFERENT Japanese word (e.g. 衝動 glossed as "Sexual Urge" — that is 性的衝動,
+not 衝動 "impulse"; 可もなく不可もなし glossed as "Die / Pass away" — that is
+死ぬ). Cross-check the expression's kanji against the meaning's content.
+
 Answer with ONLY the numbers of entries whose MEANING is wrong or describes
 a different word — one number per line, nothing else. If every entry is
 correct, output exactly: ALL-CORRECT
