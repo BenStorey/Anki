@@ -305,12 +305,19 @@ def main():
                   d.get('Nuance_EN', ''), d.get('Nuance_JP', ''),
                   '', '']  # Furigana, Image
         if not dry:
+            import hashlib
+            import secrets
             now = int(time.time() * 1000)
             new_nid = cur.execute(
                 'SELECT max(id) + 1 FROM notes').fetchone()[0] or now
+            guid = secrets.token_hex(5)  # 10-char, Anki-style
+            sfld = re.sub(r'<[^>]+>', '', fields[0]).strip()
+            csum = int(hashlib.sha1(sfld.encode('utf-8')).hexdigest()[:8], 16)
             cur.execute(
-                'INSERT INTO notes (id, mid, flds, tags, usn) VALUES (?,?,?,?, -1)',
-                (new_nid, JP_ENHANCED_MID, '\x1f'.join(fields), '', -1))
+                'INSERT INTO notes (id, guid, mid, mod, usn, tags, flds, '
+                'sfld, csum, flags, data) VALUES (?,?,?,?,?,?,?,?,?,?,?)',
+                (new_nid, guid, JP_ENHANCED_MID, now // 1000, -1, '',
+                 '\x1f'.join(fields), sfld, csum, 0, ''))
             # move existing cards to the new note
             for (cid,) in cur.execute(
                     'SELECT id FROM cards WHERE nid = ?', (nid,)).fetchall():
