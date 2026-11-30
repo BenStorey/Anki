@@ -1,0 +1,59 @@
+===sentence: 授業料を学校に払い込みました。
+Translation: I paid the tuition to the school.
+
+===sentence: 警察が飲酒運転を取り締まっていますよ。
+Translation: The police are cracking down on drunk driving.
+
+===sentence: 疲れた体を休めてください。
+Translation: Please rest your tired body.
+
+===sentence: 彼はヒゲを生やしています。
+Translation: He is growing a beard.
+
+===sentence: 彼は首にカメラをぶら下げているね。
+Translation: He has a camera hanging around his neck.
+
+===sentence: 入学式が待ち遠しいです。
+Translation: I can't wait for the entrance ceremony.
+
+===sentence: 紙を細かくちぎってください。
+Translation: Please tear the paper into small pieces.
+
+===sentence: 彼らは和やかに食事をした。
+Translation: They had a meal in a harmonious atmosphere.
+
+===sentence: 彼は大阪府に住んでいます。
+Translation: He lives in Osaka Prefecture.
+
+===sentence: 今日、医者に診てもらいました。
+Translation: I saw the doctor today.
+
+===sentence: 私も交ぜてください。
+Translation: Please include me too.
+
+===sentence: 作文は縦書きで書いてください。
+Translation: Please write the essay in vertical writing.
+
+===sentence: 私は風呂場で歯を磨きます。
+Translation: I brush my teeth in the bathroom.
+
+===sentence: 今日は寄り道してから帰ります。
+Translation: I'll go home after making a detour today.
+
+===sentence: 部屋を散らかさないでください。
+Translation: Please don't mess up the room.
+
+===sentence: 昨日、たんすを買いました。
+Translation: I bought a chest of drawers yesterday.
+
+===sentence: 湖に鶴がいますよ。
+Translation: There are cranes at the lake.
+
+===sentence: 猫が屋根から飛び下りました。
+Translation: The cat jumped down from the roof.
+
+===sentence: 彼は見かけによらず優しいね。
+Translation: He is kind despite his appearance.
+
+===sentence: 彼は世界で最も早い男です。
+Translation: He is the fastest man in the world.

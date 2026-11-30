@@ -84,10 +84,14 @@ def parse_blocks(path, header_pattern):
         for block in re.split(r'===\w+: ', text)[1:]:
             he = block.find('===')
             if he == -1:
-                continue
-            key_raw = block[:he].strip()
-            key = AGGR(key_raw)
-            body = block[he + 3:]
+                # header without closing === (LLM drift): whole block is body
+                key_raw, body = block, ''
+                nl = key_raw.find('\n')
+                if nl == -1:
+                    continue
+                key_raw, body = key_raw[:nl], key_raw[nl + 1:]
+            else:
+                key_raw, body = block[:he], block[he + 3:]
             fields = {}
             current = None
             for line in body.split('\n'):
@@ -108,7 +112,7 @@ def parse_blocks(path, header_pattern):
                     # continuation lines for ko trios: first non-numbered line
                     # after a numbered line is the JP translation, then EN
                     pass
-            result.setdefault(key, {}).update(fields)
+            result.setdefault(AGGR(key_raw), {}).update(fields)
     return result
 
 
@@ -231,14 +235,20 @@ def main():
     ex_data = parse_blocks(REPAIR / 'jp_examples', None)
     sent_data = parse_blocks(REPAIR / 'jp_sentences', None)
     n_ex = n_sent = fail_ex = fail_sent = 0
-    for (nid, flds) in cur.execute(
-            'SELECT id, flds FROM notes WHERE mid = ?', (JP_ENHANCED_MID,)).fetchall():
+    for (nid, flds, tags) in cur.execute(
+            'SELECT id, flds, tags FROM notes WHERE mid = ?',
+            (JP_ENHANCED_MID,)).fetchall():
+        if 'grammar-note' in (tags or ''):
+            continue  # grammar cards: no example sets by design
         p = flds.split('\x1f')
         expr = p[0].strip()
-        if len(p) > 4 and p[4].strip():
-            continue  # has examples
+        f1_junk = '(No specific meaning)' in (p[1] if len(p) > 1 else '')
+        if len(p) > 4 and p[4].strip() and not f1_junk:
+            continue  # has examples (and a real meaning)
         aggr = AGGR(expr)
         d_ex = ex_data.get(aggr)
+        if not d_ex:
+            d_ex = words_data.get(aggr)  # cross-job fallback
         sentence_like = (nid in victims and len(expr) > 6) \
             or len(expr) > 8 or '。' in expr or '？' in expr
         d_sent = sent_data.get(aggr) if sentence_like else None
@@ -278,8 +288,22 @@ def main():
     print(f'4. jp_sentences: {n_sent} rescued, {fail_sent} without translation')
 
     # ── 5+6. legacy promotion (words + grammar) ────────────────────
-    did_old = cur.execute(
-        "SELECT id FROM decks WHERE name = 'Japanese (Old)'").fetchone()[0]
+    row_old = cur.execute(
+        "SELECT id FROM decks WHERE name = 'Japanese (Old)' OR "
+        "name = 'Japanese Sentences'").fetchone()
+    if row_old is None:
+        print('5. jp_legacy: deck gone (already promoted) — skipping')
+        con.close()
+        return
+    did_old = row_old[0]
+    # legacy promotion only applies to old-model notes still present
+    legacy_count = cur.execute(
+        'SELECT count(*) FROM cards c JOIN notes n ON c.nid = n.id '
+        'WHERE c.did = ? AND n.mid = ?', (did_old, LEGACY_JP_MID)).fetchone()[0]
+    if legacy_count == 0:
+        print('5. jp_legacy: no old-model notes left (all promoted) — skipping')
+        con.close()
+        return
     legacy = cur.execute(
         'SELECT n.id, n.flds FROM cards c JOIN notes n ON c.nid = n.id '
         'WHERE c.did = ? AND n.mid = ?', (did_old, LEGACY_JP_MID)).fetchall()
