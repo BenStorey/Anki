@@ -1,0 +1,7 @@
+===word: 叙述===
+Example1: この小説は、主人公の心情を詳細に叙述しています。
+Example1_EN: This novel describes the protagonist's emotions in detail.
+Example2: 彼は事件の経緯を冷静に叙述しました。
+Example2_EN: He calmly narrated the sequence of events.
+Example3: レポートでは、実験結果を客観的に叙述する必要があります。
+Example3_EN: In the report, it is necessary to describe the experimental results objectively.
