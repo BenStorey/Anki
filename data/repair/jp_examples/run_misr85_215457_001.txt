@@ -1,0 +1,151 @@
+===word: 練り直す===
+Example1: 今回の企画はもう一度練り直す必要があります。
+Example1_EN: We need to rework this plan once again.
+Example2: 彼の提案を聞いて、戦略を練り直すことにしました。
+Example2_EN: After hearing his proposal, I decided to rethink the strategy.
+Example3: この文章は表現が不十分なので、練り直してください。
+Example3_EN: This sentence has insufficient expression, so please revise it.
+
+===word: 三乗根===
+Example1: 27の三乗根は3です。
+Example1_EN: The cube root of 27 is 3.
+Example2: この方程式では、三乗根を求める必要があります。
+Example2_EN: In this equation, we need to find the cube root.
+Example3: 三乗根の計算は、最初は難しいと感じるかもしれません。
+Example3_EN: Calculating cube roots may feel difficult at first.
+
+===word: 降格圏===
+Example1: そのチームは今シーズン、降格圏に位置しています。
+Example1_EN: That team is currently in the relegation zone this season.
+Example2: 降格圏から脱出するために、残りの試合で勝点を積み上げなければなりません。
+Example2_EN: To escape the relegation zone, we must accumulate points in the remaining matches.
+Example3: 彼らは降格圏に落ちるのを避けるため、必死に戦っています。
+Example3_EN: They are fighting desperately to avoid falling into the relegation zone.
+
+===word: ほんわか===
+Example1: このカフェの雰囲気はほんわかしていて、とても落ち着きます。
+Example1_EN: The atmosphere of this café is warm and gentle, and it's very relaxing.
+Example2: 彼女のほんわかした笑顔に、周りの人も自然と笑顔になります。
+Example2_EN: Her gentle smile naturally makes those around her smile too.
+Example3: この映画はほんわかとしたストーリーで、心が温まります。
+Example3_EN: This movie has a heartwarming story that warms the heart.
+
+===word: ～にして===
+Example1: 彼は天才にして努力家でもあります。
+Example1_EN: He is a genius and also a hard worker.
+Example2: この作品は、初心者にしては完成度が高いです。
+Example2_EN: Considering he is a beginner, this work has a high level of completion.
+Example3: 彼女は30歳にして、すでに世界的なピアニストです。
+Example3_EN: At just 30 years old, she is already a world-renowned pianist.
+
+===word: ～だに===
+Example1: そんな恐ろしいことは想像だにしませんでした。
+Example1_EN: I never even imagined such a terrifying thing.
+Example2: 彼の成功は、夢だに思っていなかった結果です。
+Example2_EN: His success is a result he never even dreamed of.
+Example3: その知らせを聞いて、彼は一驚だにしなかった。
+Example3_EN: Upon hearing the news, he didn't show even a hint of surprise.
+
+===word: ～てこそ===
+Example1: 努力してこそ、本当の成果が得られるのです。
+Example1_EN: Only through effort can you achieve true results.
+Example2: 家族の支えがあってこそ、今の自分があります。
+Example2_EN: It is only because of my family's support that I am who I am today.
+Example3: この仕事は、経験を積んでこそ一人前と言えます。
+Example3_EN: This job can only be considered professional after gaining experience.
+
+===word: ～たが最後===
+Example1: あのゲームを始めたが最後、やめられなくなります。
+Example1_EN: Once you start that game, you won't be able to stop.
+Example2: 彼に秘密を話したが最後、すぐにみんなに知られてしまいます。
+Example2_EN: Once you tell him a secret, everyone will find out immediately.
+Example3: あの店に行ったが最後、つい買いすぎてしまいます。
+Example3_EN: Once I go to that store, I end up buying too much.
+
+===word: ～に至って===
+Example1: 事態がここに至って、ようやく彼も反省し始めました。
+Example1_EN: Now that things have come to this, he has finally begun to reflect.
+Example2: 交渉が決裂に至って、初めて問題の深刻さに気づきました。
+Example2_EN: Only when the negotiations broke down did we realize the seriousness of the problem.
+Example3: 彼は辞任に至って、初めて自らの過ちを認めました。
+Example3_EN: Only upon resigning did he finally admit his own mistakes.
+
+===word: ～を以て===
+Example1: 本日を以て、このプロジェクトは終了いたします。
+Example1_EN: This project will conclude as of today.
+Example2: 彼の努力を以てしても、その難問は解けませんでした。
+Example2_EN: Even with his efforts, he could not solve that difficult problem.
+Example3: この度の受賞を以て、彼の長年の功績が認められました。
+Example3_EN: With this award, his many years of achievements have been recognized.
+
+===word: ～つ～つ===
+Example1: 両者は押しつ押されつの激しい攻防を繰り広げました。
+Example1_EN: The two sides engaged in a fierce back-and-forth battle.
+Example2: 彼らは行きつ戻りつしながら、ようやく合意に達しました。
+Example2_EN: They went back and forth and finally reached an agreement.
+Example3: この道は、車がすれ違いつつあるので注意してください。
+Example3_EN: Please be careful, as cars are passing each other on this road.
+
+===word: ～ぶり===
+Example1: 彼は久しぶりに会った友達と、楽しそうに話していました。
+Example1_EN: He was happily talking with a friend he hadn't seen in a while.
+Example2: 彼女の仕事ぶりは、いつも真剣で感心します。
+Example2_EN: I admire how seriously she always works.
+Example3: この料理は、彼の母の手料理を思い出させる味わいぶりです。
+Example3_EN: This dish has a flavor that reminds me of his mother's home cooking.
+
+===word: ～始末だ===
+Example1: 彼は約束を忘れる始末で、本当に困っています。
+Example1_EN: He ended up forgetting the promise, and I'm really troubled.
+Example2: あの店はサービスが悪く、客が怒って帰る始末です。
+Example2_EN: The service at that store is so bad that customers end up leaving angry.
+Example3: 彼女は大事な書類をなくす始末で、上司に叱られました。
+Example3_EN: She ended up losing important documents and got scolded by her boss.
+
+===word: ～んがために===
+Example1: 彼は夢を実現せんがために、日夜努力を続けています。
+Example1_EN: He continues to work day and night in order to realize his dream.
+Example2: 真実を明らかにせんがために、彼女は調査を始めました。
+Example2_EN: She began her investigation in order to uncover the truth.
+Example3: この計画を成功させんがために、全員で協力しましょう。
+Example3_EN: Let's all cooperate in order to make this plan a success.
+
+===word: ～に先駆けて===
+Example1: この新製品は、他社に先駆けて来月発売されます。
+Example1_EN: This new product will be released next month, ahead of other companies.
+Example2: 彼は時代に先駆けて、新しいビジネスモデルを考案しました。
+Example2_EN: He devised a new business model, ahead of his time.
+Example3: 桜の開花は、平年に先駆けて今週末になりそうです。
+Example3_EN: The cherry blossoms are likely to bloom this weekend, earlier than usual.
+
+===word: ～を機に===
+Example1: 転職を機に、新しい趣味を始めました。
+Example1_EN: I took the opportunity of changing jobs to start a new hobby.
+Example2: 結婚を機に、都会から田舎に引っ越しました。
+Example2_EN: With marriage as a turning point, I moved from the city to the countryside.
+Example3: この失敗を機に、もっと計画的に行動しようと思います。
+Example3_EN: Taking this failure as an opportunity, I will try to act more systematically.
+
+===word: ～がる===
+Example1: うちの猫は、知らない人が来ると怖がります。
+Example1_EN: Our cat gets scared when strangers come.
+Example2: 彼はいつも新しいものを欲しがります。
+Example2_EN: He always wants new things.
+Example3: 子供たちは遊園地に行くのをとても楽しがっていました。
+Example3_EN: The children were very excited about going to the amusement park.
+
+===word: ～ざる===
+Example1: これは避けて通れざる問題です。
+Example1_EN: This is an unavoidable problem.
+Example2: 彼の行動は、許しがざるものでした。
+Example2_EN: His actions were unforgivable.
+Example3: この状況は、看過しがざる重大な事態です。
+Example3_EN: This situation is a serious matter that cannot be overlooked.
+
+===word: ～こそ…が===
+Example1: 彼の提案は良いこそすれ、予算の面で問題があります。
+Example1_EN: His proposal is good, but there is a problem with the budget.
+Example2: この料理は美味しいこそすれ、少し塩辛いです。
+Example2_EN: This dish is delicious, but it is a little salty.
+Example3: 彼女は親切なこそすれ、時々厳しすぎることがあります。
+Example3_EN: She is kind, but she can sometimes be too strict.
