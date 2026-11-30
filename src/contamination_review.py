@@ -131,16 +131,17 @@ def verify_flagged():
             'Authorization': 'Bearer ' + API_KEY,
             'Content-Type': 'application/json'})
         answer = ''
-        for attempt in range(3):
-            try:
-                r = json.loads(urllib.request.urlopen(
-                    req, timeout=120).read().decode())
-                content = r['choices'][0]['message']['content'] or ''
-                m = re.search(r'VERDICT:\s*(WRONG|CORRECT)', content.upper())
-                answer = m.group(1) if m else ''
-                break
-            except Exception as e:
-                time.sleep(min(60 * (2 ** attempt), 600))
+        # FAIL-FAST: single attempt, no retry ladder. Failed notes are
+        # retried by re-running the whole verify (resumable); the 60s-base
+        # ladder here burned 3.6h sleeping through provider bursts.
+        try:
+            r = json.loads(urllib.request.urlopen(
+                req, timeout=120).read().decode())
+            content = r['choices'][0]['message']['content'] or ''
+            m = re.search(r'VERDICT:\s*(WRONG|CORRECT)', content.upper())
+            answer = m.group(1) if m else ''
+        except Exception:
+            answer = ''
         if answer == 'WRONG':
             kept.append(f)      # confirmed contaminated
         elif answer == 'CORRECT':
