@@ -1,4 +1,4 @@
-===word:ほこりを吸い込んじゃった。===
+===word: ほこりを吸い込んじゃった。===
 Example1: 掃除中にほこりを吸い込んじゃったので、くしゃみが止まりません。
 Example1_EN: I inhaled dust while cleaning, so I can't stop sneezing.
 Example2: 古い倉庫でほこりを吸い込んじゃったみたいで、喉が痛いです。
@@ -6,7 +6,7 @@ Example2_EN: It seems I inhaled dust in the old warehouse, and my throat hurts.
 Example3: ほこりを吸い込んじゃった時は、すぐにうがいをしてください。
 Example3_EN: When you inhale dust, please gargle immediately.
 
-===word:フロアはパーティションで区切られています。===
+===word: フロアはパーティションで区切られています。===
 Example1: このオフィスでは、フロアはパーティションで区切られています。
 Example1_EN: In this office, the floor is divided by partitions.
 Example2: 会議室のフロアはパーティションで区切られていますので、静かにしてください。
@@ -14,7 +14,7 @@ Example2_EN: The floor of the conference room is divided by partitions, so pleas
 Example3: 展示会場では、フロアはパーティションで区切られています。
 Example3_EN: At the exhibition hall, the floor is divided by partitions.
 
-===word:彼は騙されたと思い込んでいるようです。===
+===word: 彼は騙されたと思い込んでいるようです。===
 Example1: 彼は騙されたと思い込んでいるようですから、説明が必要ですね。
 Example1_EN: He seems to be convinced that he was deceived, so an explanation is necessary.
 Example2: 彼は騙されたと思い込んでいるようです。本当は誤解なんですけどね。
@@ -22,7 +22,7 @@ Example2_EN: He seems to be convinced that he was deceived, but it's actually a 
 Example3: 彼は騙されたと思い込んでいるようです。証拠を見せてあげてください。
 Example3_EN: He seems to be convinced that he was deceived. Please show him the evidence.
 
-===word:姉は大学に在学しています。===
+===word: 姉は大学に在学しています。===
 Example1: 姉は大学に在学していますが、もうすぐ卒業します。
 Example1_EN: My older sister is enrolled in university, but she will graduate soon.
 Example2: 姉は大学に在学しています。経済学部で勉強しています。
@@ -30,7 +30,7 @@ Example2_EN: My older sister is enrolled in university. She is studying in the F
 Example3: 姉は大学に在学していますので、今は実家にいません。
 Example3_EN: My older sister is enrolled in university, so she is not at our parents' house now.
 
-===word:古いお寿司を食べて下痢をしてしまったんだ。===
+===word: 古いお寿司を食べて下痢をしてしまったんだ。===
 Example1: 古いお寿司を食べて下痢をしてしまったんだ。本当に気をつけなければ。
 Example1_EN: I ate old sushi and ended up with diarrhea. I really have to be careful.
 Example2: 古いお寿司を食べて下痢をしてしまったんだ。病院に行ったほうがいいですか。
@@ -38,7 +38,7 @@ Example2_EN: I ate old sushi and ended up with diarrhea. Should I go to the hosp
 Example3: 古いお寿司を食べて下痢をしてしまったんだ。もう二度と食べません。
 Example3_EN: I ate old sushi and ended up with diarrhea. I'll never eat it again.
 
-===word:機長の放送があったの。===
+===word: 機長の放送があったの。===
 Example1: 機長の放送があったの。もうすぐ着陸するそうです。
 Example1_EN: There was an announcement from the captain. It seems we will land soon.
 Example2: 機長の放送があったの。天候が悪いので遅れるそうです。
@@ -46,7 +46,7 @@ Example2_EN: There was an announcement from the captain. It seems we will be del
 Example3: 機長の放送があったの。安全のためにシートベルトを締めてくださいと言っていました。
 Example3_EN: There was an announcement from the captain. He said to fasten your seatbelts for safety.
 
-===word:月末までに申込書を送ってください。===
+===word: 月末までに申込書を送ってください。===
 Example1: 月末までに申込書を送ってください。期限を過ぎると受け付けられません。
 Example1_EN: Please send the application form by the end of the month. Applications after the deadline will not be accepted.
 Example2: 月末までに申込書を送ってください。郵送でも構いません。
@@ -54,7 +54,7 @@ Example2_EN: Please send the application form by the end of the month. Mailing i
 Example3: 月末までに申込書を送ってください。記入漏れがないか確認してください。
 Example3_EN: Please send the application form by the end of the month. Please check that there are no omissions.
 
-===word:服に墨がついちゃった。===
+===word: 服に墨がついちゃった。===
 Example1: 服に墨がついちゃった。すぐに洗わないと落ちませんよ。
 Example1_EN: Ink got on my clothes. If I don't wash it right away, it won't come off.
 Example2: 服に墨がついちゃった。どうやって落とせばいいですか。
@@ -62,7 +62,7 @@ Example2_EN: Ink got on my clothes. How should I remove it?
 Example3: 服に墨がついちゃった。新しい服だったのに残念です。
 Example3_EN: Ink got on my clothes. It was new, so it's a shame.
 
-===word:ぐずぐずしないで服を着なさい！===
+===word: ぐずぐずしないで服を着なさい！===
 Example1: ぐずぐずしないで服を着なさい！学校に遅れますよ。
 Example1_EN: Don't dawdle and get dressed! You'll be late for school.
 Example2: ぐずぐずしないで服を着なさい！もう準備はできていますか。
@@ -70,7 +70,7 @@ Example2_EN: Don't dawdle and get dressed! Are you ready yet?
 Example3: ぐずぐずしないで服を着なさい！出かける時間です。
 Example3_EN: Don't dawdle and get dressed! It's time to go out.
 
-===word:間違いに印を付けておきました。===
+===word: 間違いに印を付けておきました。===
 Example1: 間違いに印を付けておきましたので、後で確認してください。
 Example1_EN: I have marked the mistakes, so please check them later.
 Example2: 間違いに印を付けておきました。赤ペンで丸をしてあります。
@@ -78,7 +78,7 @@ Example2_EN: I have marked the mistakes. They are circled in red pen.
 Example3: 間違いに印を付けておきました。修正が必要な箇所です。
 Example3_EN: I have marked the mistakes. These are the parts that need correction.
 
-===word:梅の花が咲きました。===
+===word: 梅の花が咲きました。===
 Example1: 梅の花が咲きました。春が近づいていますね。
 Example1_EN: The plum blossoms have bloomed. Spring is approaching.
 Example2: 梅の花が咲きました。とても良い香りがします。
@@ -86,7 +86,7 @@ Example2_EN: The plum blossoms have bloomed. They smell wonderful.
 Example3: 梅の花が咲きました。公園に観に行きませんか。
 Example3_EN: The plum blossoms have bloomed. Shall we go see them at the park?
 
-===word:生臭い===
+===word: 生臭い===
 Example1: この魚は生臭いので、下処理をしっかりしてください。
 Example1_EN: This fish smells fishy, so please prepare it thoroughly.
 Example2: 生臭い匂いがするので、換気扇を回しましょう。
@@ -94,7 +94,7 @@ Example2_EN: There's a fishy smell, so let's turn on the ventilation fan.
 Example3: 生臭い料理は苦手です。もっとさっぱりした味がいいです。
 Example3_EN: I don't like dishes with a fishy smell. I prefer a lighter flavor.
 
-===word:今、野菜をゆでています。===
+===word: 今、野菜をゆでています。===
 Example1: 今、野菜をゆでています。サラダにしますか。
 Example1_EN: I'm boiling vegetables now. Shall I make a salad?
 Example2: 今、野菜をゆでています。もう少しでできますよ。
@@ -102,7 +102,7 @@ Example2_EN: I'm boiling vegetables now. It will be done soon.
 Example3: 今、野菜をゆでています。ゆで上がったら冷ましてください。
 Example3_EN: I'm boiling vegetables now. Please cool them after they are done.
 
-===word:公開される===
+===word: 公開される===
 Example1: この映画は来月公開されます。楽しみですね。
 Example1_EN: This movie will be released next month. I'm looking forward to it.
 Example2: 新製品の詳細は来週公開されます。
@@ -110,7 +110,7 @@ Example2_EN: The details of the new product will be released next week.
 Example3: その情報はまだ公開されていませんので、ご注意ください。
 Example3_EN: That information has not been released yet, so please be careful.
 
-===word:言わずもがな===
+===word: 言わずもがな===
 Example1: 彼の努力は言わずもがな、結果も素晴らしかったです。
 Example1_EN: Needless to say about his effort, the result was also excellent.
 Example2: 安全第一は言わずもがな、品質管理も徹底してください。
@@ -118,7 +118,7 @@ Example2_EN: Needless to say, safety first, but please also thoroughly manage qu
 Example3: 言わずもがなですが、約束は守ってくださいね。
 Example3_EN: It goes without saying, but please keep your promises.
 
-===word:革新===
+===word: 革新===
 Example1: この会社は技術革新で有名です。
 Example1_EN: This company is famous for technological innovation.
 Example2: 社会の革新には若い力が必要です。
@@ -126,7 +126,7 @@ Example2_EN: Young energy is necessary for social innovation.
 Example3: 革新を起こすためには、新しいアイデアが不可欠です。
 Example3_EN: New ideas are essential to bring about innovation.
 
-===word:みんなが彼の指差す方を見たんだ。===
+===word: みんなが彼の指差す方を見たんだ。===
 Example1: みんなが彼の指差す方を見たんだ。そこに珍しい鳥がいました。
 Example1_EN: Everyone looked in the direction he was pointing. There was a rare bird there.
 Example2: みんなが彼の指差す方を見たんだ。でも何も見えませんでした。
@@ -134,7 +134,7 @@ Example2_EN: Everyone looked in the direction he was pointing. But nothing was v
 Example3: みんなが彼の指差す方を見たんだ。すると、虹が出ていました。
 Example3_EN: Everyone looked in the direction he was pointing. Then, a rainbow appeared.
 
-===word:赤ちゃんをベッドに寝かせた。===
+===word: 赤ちゃんをベッドに寝かせた。===
 Example1: 赤ちゃんをベッドに寝かせた。今は静かに眠っています。
 Example1_EN: I put the baby to bed. He is sleeping quietly now.
 Example2: 赤ちゃんをベッドに寝かせた後、私は夕食の準備をしました。
@@ -142,7 +142,7 @@ Example2_EN: After putting the baby to bed, I prepared dinner.
 Example3: 赤ちゃんをベッドに寝かせたので、静かにしてください。
 Example3_EN: I put the baby to bed, so please be quiet.
 
-===word:肩を揉んでください。===
+===word: 肩を揉んでください。===
 Example1: 肩を揉んでください。とても凝っています。
 Example1_EN: Please massage my shoulders. They are very stiff.
 Example2: 肩を揉んでください。疲れが取れます。
@@ -150,7 +150,7 @@ Example2_EN: Please massage my shoulders. It will relieve my fatigue.
 Example3: 肩を揉んでください。強すぎないようにお願いします。
 Example3_EN: Please massage my shoulders. Please don't do it too hard.
 
-===word:花は長さを揃えて花瓶にさしましょう。===
+===word: 花は長さを揃えて花瓶にさしましょう。===
 Example1: 花は長さを揃えて花瓶にさしましょう。見た目がきれいになります。
 Example1_EN: Let's arrange the flowers in the vase after trimming them to the same length. It will look prettier.
 Example2: 花は長さを揃えて花瓶にさしましょう。バランスが良くなります。

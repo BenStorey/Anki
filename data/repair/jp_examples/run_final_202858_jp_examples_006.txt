@@ -1,4 +1,4 @@
-===word:卑下してはいけない===
+===word: 卑下してはいけない===
 Example1: 自分の能力を卑下してはいけません。
 Example1_EN: You must not belittle your own abilities.
 Example2: 彼はいつも自分を卑下してはいけないと言われています。
@@ -6,7 +6,7 @@ Example2_EN: He is always told that he should not disparage himself.
 Example3: 他人と比べて卑下してはいけないと先生が教えてくれました。
 Example3_EN: My teacher taught me that I should not undervalue myself compared to others.
 
-===word:元も子もない===
+===word: 元も子もない===
 Example1: そんな無謀な計画では元も子もありませんよ。
 Example1_EN: With such a reckless plan, you'll lose everything.
 Example2: 彼の提案はリスクが高くて元も子もない結果になりました。
@@ -14,7 +14,7 @@ Example2_EN: His proposal was so high-risk that it ended up costing everything.
 Example3: 急いで決断すると元も子もなくなる可能性があります。
 Example3_EN: If you make a hasty decision, you might lose everything.
 
-===word:蝶番===
+===word: 蝶番===
 Example1: この扉の蝶番が古くなってきしんでいます。
 Example1_EN: The hinge on this door is old and creaking.
 Example2: 蝶番を交換するために工具を用意してください。
@@ -22,7 +22,7 @@ Example2_EN: Please prepare tools to replace the hinge.
 Example3: 蝶番のネジが緩んでいたので締め直しました。
 Example3_EN: The screw on the hinge was loose, so I tightened it again.
 
-===word:塚===
+===word: 塚===
 Example1: 公園の隅に小さな古墳の塚があります。
 Example1_EN: There is a small burial mound in the corner of the park.
 Example2: この塚は歴史的に重要な遺跡だと言われています。
@@ -30,7 +30,7 @@ Example2_EN: This mound is said to be a historically important site.
 Example3: 塚の周りには石が積まれていて、昔の風習を感じさせます。
 Example3_EN: Stones are piled around the mound, evoking ancient customs.
 
-===word:散弾===
+===word: 散弾===
 Example1: 猟師は散弾銃を使って鳥を撃ちました。
 Example1_EN: The hunter shot birds using a shotgun.
 Example2: 散弾は広範囲に飛散するため注意が必要です。
@@ -38,7 +38,7 @@ Example2_EN: Shotgun pellets scatter over a wide area, so caution is necessary.
 Example3: 彼は散弾の装填方法を丁寧に教えてくれました。
 Example3_EN: He carefully taught me how to load shotgun shells.
 
-===word:積ん読===
+===word: 積ん読===
 Example1: 本を買ったまま積ん読にしてしまう癖があります。
 Example1_EN: I have a habit of buying books and leaving them unread in a pile.
 Example2: 積ん読の山が増えて、部屋が狭くなりました。
@@ -46,7 +46,7 @@ Example2_EN: The pile of unread books has grown, making the room smaller.
 Example3: 積ん読を減らすために、毎月一冊は読むようにしています。
 Example3_EN: To reduce my unread book pile, I try to read at least one book each month.
 
-===word:～思いきや===
+===word: ～思いきや===
 Example1: 彼が成功すると思いきや、途中で諦めてしまいました。
 Example1_EN: I thought he would succeed, but he gave up halfway.
 Example2: 簡単に解決できると思いきや、予想以上に時間がかかりました。
@@ -54,7 +54,7 @@ Example2_EN: I thought it could be solved easily, but it took more time than exp
 Example3: 彼女は静かだと思いきや、実はとても話し好きでした。
 Example3_EN: I thought she was quiet, but actually she loves to talk.
 
-===word:共々===
+===word: 共々===
 Example1: 家族共々、楽しい時間を過ごしました。
 Example1_EN: We enjoyed a pleasant time together with the whole family.
 Example2: 社員共々、新しいプロジェクトに取り組んでいます。
@@ -62,7 +62,7 @@ Example2_EN: Together with all employees, we are working on a new project.
 Example3: 友人共々、旅行の計画を立てています。
 Example3_EN: Along with my friends, I am planning a trip.
 
-===word:恩給===
+===word: 恩給===
 Example1: 祖父は年金に加えて恩給を受け取っています。
 Example1_EN: My grandfather receives a pension plus a government annuity.
 Example2: 恩給の制度は戦後に大きく変わりました。
@@ -70,7 +70,7 @@ Example2_EN: The annuity system changed significantly after the war.
 Example3: 彼は長年の公務に対して恩給が支給されました。
 Example3_EN: He was granted an annuity for his many years of public service.
 
-===word:ながらに noun or verb stem before===
+===word: ながらに noun or verb stem before===
 Example1: 彼は涙ながらに感謝の気持ちを伝えました。
 Example1_EN: He expressed his gratitude while in tears.
 Example2: 昔ながらの伝統を守り続けています。
@@ -78,7 +78,7 @@ Example2_EN: We continue to uphold the traditional ways from long ago.
 Example3: 彼女は生まれながらに音楽の才能を持っています。
 Example3_EN: She has had a natural talent for music since birth.
 
-===word:~てもはじまらない===
+===word: ~てもはじまらない===
 Example1: 今さら後悔してもはじまりません。
 Example1_EN: Regretting it now won't get you anywhere.
 Example2: 過去の失敗をくよくよ考えてもはじまりません。
@@ -86,7 +86,7 @@ Example2_EN: Dwelling on past mistakes won't do any good.
 Example3: 彼を責めてもはじまらないので、前向きに話し合いましょう。
 Example3_EN: Blaming him won't help, so let's discuss this positively.
 
-===word:いまさら担当者を責めてもはじまらない===
+===word: いまさら担当者を責めてもはじまらない===
 Example1: いまさら担当者を責めてもはじまらないので、改善策を考えましょう。
 Example1_EN: Blaming the person in charge now won't help, so let's think of improvements.
 Example2: いまさら担当者を責めてもはじまらないと彼は冷静に言いました。
@@ -94,7 +94,7 @@ Example2_EN: He calmly said that blaming the person in charge at this point is p
 Example3: いまさら担当者を責めてもはじまらないと分かっています。
 Example3_EN: I know that blaming the person in charge now won't accomplish anything.
 
-===word:幾星霜===
+===word: 幾星霜===
 Example1: 幾星霜の歳月を経て、この街は大きく変わりました。
 Example1_EN: After many long years, this town has changed greatly.
 Example2: 彼は幾星霜もの間、研究を続けてきました。
@@ -102,7 +102,7 @@ Example2_EN: He has continued his research for many long years.
 Example3: 幾星霜を経ても、彼女の思いは変わらなかったそうです。
 Example3_EN: It is said that her feelings never changed even after many years.
 
-===word:ていては grammar===
+===word: ていては grammar===
 Example1: いつも遅刻していては、信頼を失いますよ。
 Example1_EN: If you are always late, you will lose trust.
 Example2: 遊んでばかりいては、試験に合格できません。
@@ -110,7 +110,7 @@ Example2_EN: If you just play around, you won't pass the exam.
 Example3: 文句を言っていては、何も始まりません。
 Example3_EN: If you keep complaining, nothing will get started.
 
-===word:中傷合戦===
+===word: 中傷合戦===
 Example1: 政治家たちの中傷合戦が激しくなっています。
 Example1_EN: The mudslinging among politicians is intensifying.
 Example2: ネット上で中傷合戦が繰り広げられています。
@@ -118,7 +118,7 @@ Example2_EN: A war of slander is unfolding online.
 Example3: 中傷合戦はお互いに良い結果をもたらしません。
 Example3_EN: A mudslinging match brings no good results for either side.
 
-===word:蟷螂===
+===word: 蟷螂===
 Example1: 庭で蟷螂が獲物を狙っているのを見ました。
 Example1_EN: I saw a praying mantis stalking its prey in the garden.
 Example2: 蟷螂はその鋭い前脚で昆虫を捕まえます。
@@ -126,7 +126,7 @@ Example2_EN: The mantis catches insects with its sharp forelegs.
 Example3: 蟷螂の生態について図鑑で調べました。
 Example3_EN: I looked up the ecology of the praying mantis in a picture book.
 
-===word:サバゲ===
+===word: サバゲ===
 Example1: 週末に友達とサバゲを楽しみました。
 Example1_EN: I enjoyed playing survival games with friends on the weekend.
 Example2: サバゲの装備を新しく揃えたいと思っています。
@@ -134,7 +134,7 @@ Example2_EN: I'm thinking of getting new equipment for survival games.
 Example3: サバゲのルールを初心者に説明しました。
 Example3_EN: I explained the rules of survival games to a beginner.
 
-===word:彼は我々からすたこら逃げた。===
+===word: 彼は我々からすたこら逃げた。===
 Example1: 彼は我々からすたこら逃げてしまいました。
 Example1_EN: He scurried away from us.
 Example2: 彼は我々からすたこら逃げたので、追いかけることができませんでした。
@@ -142,7 +142,7 @@ Example2_EN: He ran off hastily from us, so we couldn't chase him.
 Example3: 彼は我々からすたこら逃げたと聞いて驚きました。
 Example3_EN: I was surprised to hear that he had fled from us in a hurry.
 
-===word:拠り所===
+===word: 拠り所===
 Example1: 彼の言葉は私の心の拠り所になっています。
 Example1_EN: His words have become a source of emotional support for me.
 Example2: このデータを拠り所にして計画を立てましょう。
@@ -150,7 +150,7 @@ Example2_EN: Let's base our plan on this data.
 Example3: 彼女は家族を拠り所として頑張っています。
 Example3_EN: She is doing her best with her family as her anchor.
 
-===word:首根っこ===
+===word: 首根っこ===
 Example1: 猫の首根っこを優しく掴んで持ち上げました。
 Example1_EN: I gently grabbed the cat by the scruff of its neck and lifted it.
 Example2: 彼は泥棒の首根っこを捕まえました。
