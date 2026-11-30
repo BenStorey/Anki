@@ -78,6 +78,74 @@ def call_llm(body, max_tokens=1000):
     return None
 
 
+VERIFY_PROMPT = """Second opinion: a note was flagged as contaminated.
+EXPRESSION: {expr}
+CURRENT MEANING: {meaning}
+EXAMPLE SENTENCE: {example}
+
+Is the MEANING a correct definition of the EXPRESSION? Answer YES or NO
+only. Consider inflections and compounds. The example sentence was written
+by a language model using the expression — if the meaning fits how the
+expression is used in the example, answer YES."""
+
+
+def verify_flagged():
+    """Stage 2: strict re-verify of flagged notes; keep only double-flagged.
+
+    Stage 1 (the batch review) is deliberately broad — it flagged ~50%
+    false positives in the first 2,520 notes (水牛 "Water buffalo" etc are
+    correct glosses). This stage asks a focused YES/NO per flagged note
+    with the example sentence as evidence; only double-flagged notes
+    advance to regeneration.
+    """
+    flagged_path = ROOT / 'output/contamination_flagged.json'
+    if not flagged_path.exists():
+        print('no flagged file')
+        return
+    flagged = json.load(open(flagged_path))
+    kept = []
+    dropped = []
+    con = sqlite3.connect(f'file:{COLLECTION}?mode=ro', uri=True)
+    for f in flagged:
+        row = con.execute('SELECT flds FROM notes WHERE id = ?',
+                          (f['id'],)).fetchone()
+        if not row:
+            continue
+        p = row[0].split('\x1f')
+        ex1 = p[4][:100] if len(p) > 4 else ''
+        prompt = VERIFY_PROMPT.format(expr=strip_html(p[0]),
+                                      meaning=strip_html(p[1]),
+                                      example=strip_html(ex1))
+        payload = json.dumps({'model': MODEL, 'messages': [
+            {'role': 'user', 'content': prompt}],
+            'max_tokens': 10, 'temperature': 0.0}).encode()
+        req = urllib.request.Request(URL, data=payload, headers={
+            'Authorization': 'Bearer ' + API_KEY,
+            'Content-Type': 'application/json'})
+        answer = ''
+        for attempt in range(3):
+            try:
+                r = json.loads(urllib.request.urlopen(
+                    req, timeout=120).read().decode())
+                answer = r['choices'][0]['message']['content'].strip().upper()[:3]
+                break
+            except Exception as e:
+                time.sleep(min(15 * (2 ** attempt), 120))
+        if not answer.startswith('NO'):
+            dropped.append(f)   # YES = meaning correct = false positive
+        else:
+            kept.append(f)      # NO = confirmed contaminated
+        time.sleep(0.2)
+    con.close()
+    print(f'verify: confirmed {len(kept)}, cleared {len(dropped)} '
+          'false positives', flush=True)
+    (ROOT / 'output/contamination_confirmed.json').write_text(
+        json.dumps(kept, ensure_ascii=False, indent=1), encoding='utf-8')
+    (ROOT / 'output/contamination_dropped.json').write_text(
+        json.dumps([d['expr'] for d in dropped], ensure_ascii=False),
+        encoding='utf-8')
+
+
 def review():
     try:
         con = sqlite3.connect(str(COLLECTION), timeout=3)
