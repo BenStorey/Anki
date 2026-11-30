@@ -1,0 +1,219 @@
+===word: 収まる===
+Meaning: To be contained/restored; to settle down; to subside; to fit into; to be satisfied.
+Nuance_EN: This intransitive verb describes a natural or passive return to a proper, stable, or contained state. It can refer to objects fitting into a space, conflicts calming down, emotions subsiding, or a person being content with their position. The nuance is one of things "settling" into place without strong external force.
+Nuance_JP: 「収まる」は、物事が自然に適切な状態や場所に落ち着くことを表す自動詞です。物理的に容器に「入る」、争いや騒ぎが「治まる」、感情や症状が「おさまる」、ある地位に「満足する」といった意味があり、いずれも受動的で自然な変化を強調します。
+Example1: その書類はこの引き出しに収まる。
+Example1_EN: Those documents will fit into this drawer.
+Example2: ようやく争いが収まった。
+Example2_EN: The dispute has finally settled down.
+Example3: 彼は課長の地位に収まっている。
+Example3_EN: He is content with his position as section chief.
+
+===word: 類する===
+Meaning: to be similar to
+Nuance_EN: A formal verb used to indicate that something belongs to the same category, type, or class as something else. It often appears in written or academic contexts and implies a comparison based on shared characteristics rather than exact identity.
+Nuance_JP: 「類する」は、ある物事が他の物事と同じ種類や範疇に属することを示す、やや硬い表現です。類似点に焦点を当て、完全に同一ではないが共通する性質を持つ場合に使われます。文章や学術的な文脈でよく用いられます。
+Example1: この症状はインフルエンザに類するものです。
+Example1_EN: This symptom is similar to influenza.
+Example2: 彼の作品は古典芸術に類する風格がある。
+Example2_EN: His work has a style akin to classical art.
+Example3: その事件は過去の事例に類するものではない。
+Example3_EN: That incident is not comparable to past cases.
+
+===word: 修飾子===
+Meaning: Modifier / Qualifier (readonly keyword in C#)
+Nuance_EN: In programming, this term refers to a keyword that modifies the declaration or behavior of a type or member, such as "readonly" in C#. In general linguistics, it can also mean a grammatical modifier (e.g., an adjective or adverb). The nuance is technical and context-dependent.
+Nuance_JP: プログラミングでは、型やメンバーの動作や宣言を変更するキーワードを指します（例：C#の「readonly」）。言語学では、名詞や動詞を修飾する語（形容詞や副詞など）を意味します。専門用語であり、文脈によって意味が異なります。
+Example1: C#では、フィールドにreadonly修飾子を付けると、初期化後に変更できなくなります。
+Example1_EN: In C#, applying the readonly modifier to a field makes it immutable after initialization.
+Example2: この修飾子はクラスの継承を禁止します。
+Example2_EN: This modifier prohibits class inheritance.
+Example3: 日本語の文法では、形容詞は名詞の修飾子として機能します。
+Example3_EN: In Japanese grammar, adjectives function as modifiers of nouns.
+
+===word: 卍 / 万字===
+Meaning: Swastika
+Nuance_EN: In Japanese, this symbol (manji) has a long history as a Buddhist and Shinto emblem representing good fortune, eternity, or the temple mark on maps. However, due to its appropriation by Nazi Germany, it carries strong negative connotations in Western contexts. Use with cultural awareness.
+Nuance_JP: 日本では「卍」（まんじ）は仏教や神道で使われる吉祥のシンボルであり、寺院の地図記号としても一般的です。しかし、西洋ではナチスによる悪用の影響で強い否定的なイメージがあります。文化的な背景を理解して使用する必要があります。
+Example1: このお寺の地図には卍の記号が使われています。
+Example1_EN: This temple is marked with a swastika symbol on the map.
+Example2: 仏教では卍は幸運の象徴とされています。
+Example2_EN: In Buddhism, the swastika is considered a symbol of good fortune.
+Example3: 彼は卍の本来の意味を説明した。
+Example3_EN: He explained the original meaning of the manji symbol.
+
+===word: ~ 尽く===
+Meaning: The suffix 「〜尽くす」 (〜つくす) means "to do something completely," "to exhaust," or "to use up all of." It attaches to the masu-stem of verbs (連用形) to indicate that an action is performed thoroughly until nothing remains.
+Nuance_EN: This suffix adds a sense of totality, finality, or thoroughness. It can refer to depleting a resource (e.g., money, energy), completing an action to the fullest extent (e.g., searching everywhere), or experiencing something fully (e.g., enjoying all aspects).
+Nuance_JP: 「〜尽くす」は、動作を徹底的に行い、何も残らない状態にすることを表す接尾語です。資源を使い果たす、徹底的に探す、ある体験を余すところなく味わうなど、完全性や最終性を強調します。
+Example1: 家中を探し尽くしたが、鍵は見つからなかった。
+Example1_EN: I searched the entire house thoroughly, but couldn't find the keys.
+Example2: その小説は一晩で読み尽くした。
+Example2_EN: I read that novel cover to cover in one night.
+Example3: 彼は自分の可能性を使い尽くした感じだ。
+Example3_EN: He seems to have exhausted all his potential.
+
+===word: 文法：　がてら===
+Meaning: While doing something (grammar, used more in writing, same as ついでに)
+Nuance_EN: This grammatical structure indicates doing two actions simultaneously, where the main action is performed while taking the opportunity to do a secondary action. It is more formal and literary than ついでに, often used in written language or polite speech.
+Nuance_JP: 「〜がてら」は、ある動作をするついでに別の動作も行うことを表す文法的な表現です。「ついでに」よりも文語的で、書き言葉や改まった場面で使われます。主な動作をしながら、副次的な動作を自然に行うニュアンスがあります。
+Example1: 散歩がてら、駅前の本屋に寄りました。
+Example1_EN: While taking a walk, I stopped by the bookstore near the station.
+Example2: 買い物がてら、友達の家に立ち寄った。
+Example2_EN: I dropped by my friend's house while I was out shopping.
+Example3: ドライブがてら、新しいカフェに行ってみよう。
+Example3_EN: Let's try going to a new cafe while we're out for a drive.
+
+===word: エステ===
+Meaning: Aesthetic salon; beauty treatment
+Nuance_EN: This loanword from "esthétique" refers to commercial beauty services focused on skin care, body care, and relaxation treatments beyond basic hair or nail care. It carries connotations of luxury, self-care, and professional pampering.
+Nuance_JP: 「エステ」は、美容に関する専門的な施術（スキンケア、ボディケア、リラクゼーションなど）を提供するサロンやそのサービスを指します。美容院（ヘアサロン）とは異なり、より高級で包括的な美の追求や贅沢な自己投資というイメージがあります。
+Example1: 彼女は定期的にエステに通っている。
+Example1_EN: She regularly goes to an aesthetic salon.
+Example2: エステでフェイシャルケアを受けた。
+Example2_EN: I had a facial treatment at the beauty salon.
+Example3: 誕生日プレゼントにエステのギフト券をもらった。
+Example3_EN: I received a gift certificate for aesthetic treatments as a birthday present.
+
+===word: 阻む===
+Meaning: To obstruct; to hinder; to block
+Nuance_EN: This verb describes actively preventing something from progressing, whether physically or abstractly. It implies a stronger, more deliberate interference than similar terms like 邪魔する, often suggesting a determined effort to stop something significant.
+Nuance_JP: 「阻む」は、物理的または抽象的な進行を積極的に妨げることを意味する動詞です。「邪魔する」よりも意図的で強い干渉を表し、重要な物事の達成を阻止しようとするニュアンスがあります。文章でよく使われるやや硬い表現です。
+Example1: 増水した川が行く手を阻んだ。
+Example1_EN: The swollen river blocked our path forward.
+Example2: 官僚主義が改革の進行を阻んでいる。
+Example2_EN: Bureaucracy is hindering the progress of reforms.
+Example3: 彼の決意は、いかなる困難にも阻まれなかった。
+Example3_EN: His determination wasn't thwarted by any difficulties.
+
+===word: 安静する===
+Meaning: To rest / quiet / take it easy? (結婚できない男ー病院で)
+Nuance_EN: This verb means to rest quietly, typically in a medical context such as bed rest or recovery. It implies a state of calm and inactivity prescribed for healing, often used in hospitals or doctor's advice.
+Nuance_JP: 「安静する」は、病気や怪我の回復のために静かに休むことを意味します。特に医療現場で「安静にしてください」という指示として使われ、体を動かさずに静養する状態を指します。
+Example1: 医者から一週間は安静するように言われました。
+Example1_EN: The doctor told me to rest for a week.
+Example2: 手術後は十分に安静してください。
+Example2_EN: Please get plenty of rest after the surgery.
+Example3: 彼は風邪で会社を休んで、家で安静している。
+Example3_EN: He took a day off from work due to a cold and is resting at home.
+
+===word: ガサ===
+Meaning: household search (conducted by the police)
+Nuance_EN: This is a colloquial term for a police raid or search of a premises, often used in crime dramas or news. It implies an official, sometimes forceful, search for evidence or suspects.
+Nuance_JP: 「ガサ」は、警察が容疑者の家などに行う家宅捜索を指す俗語です。犯罪ドラマやニュースなどで使われ、強制的で捜査的なニュアンスがあります。正式な用語は「家宅捜索」です。
+Example1: 警察が麻薬のガサに入った。
+Example1_EN: The police conducted a drug raid.
+Example2: 昨夜、隣の家にガサが入ったらしい。
+Example2_EN: It seems there was a police search at the neighbor's house last night.
+Example3: 容疑者のアパートにガサが入った。
+Example3_EN: A search was conducted at the suspect's apartment.
+
+===word: 搦める　・　搦め捕る===
+Meaning: To arrest
+Nuance_EN: These verbs describe the act of arresting someone, often implying physical restraint or capture. 搦め捕る is more vivid, suggesting subduing and securing a person, while 搦める is a rarer, more literary form.
+Nuance_JP: 「搦め捕る」は、相手を捕まえて動けないようにする、つまり「逮捕する」ことを意味します。物理的な拘束や捕獲のイメージが強く、やや古風または文学的な表現です。「搦める」はその短縮形で、あまり一般的ではありません。
+Example1: 警察は逃走中の犯人を搦め捕った。
+Example1_EN: The police arrested the fleeing criminal.
+Example2: 泥棒は現場で搦め捕られた。
+Example2_EN: The thief was captured at the scene.
+Example3: 彼は巧みに相手を搦めて、取り押さえた。
+Example3_EN: He skillfully subdued and arrested the opponent.
+
+===word: がちゃがちゃ===
+Meaning: capsule toy vending machine
+Nuance_EN: This onomatopoeic word refers to the sound and the vending machine itself that dispenses small toys in plastic capsules. It is a casual, affectionate term for these machines, which are popular in Japan.
+Nuance_JP: 「ガチャガチャ」は、カプセル入りの小さなおもちゃを販売する自動販売機のことを指す、擬音語由来の俗称です。硬貨を入れてハンドルを回すと「ガチャガチャ」という音がすることから名付けられました。子供から大人まで人気があります。
+Example1: 駅前に新しいガチャガチャが設置された。
+Example1_EN: A new capsule toy machine was installed in front of the station.
+Example2: 子供がガチャガチャを回したがって困る。
+Example2_EN: My child keeps wanting to use the gacha machine, and it's a handful.
+Example3: このガチャガチャは限定品が出るらしい。
+Example3_EN: I heard this capsule machine has limited edition items.
+
+===word: クッションを枕に代用する===
+Meaning: Substitute a cushion for a pillow
+Nuance_EN: This phrase describes using a cushion as a makeshift pillow when a proper one is unavailable. It implies a practical, temporary solution.
+Nuance_JP: 「クッションを枕に代用する」は、枕がない時にクッションを代わりに使うことを意味します。一時的な工夫や応急処置としてのニュアンスがあります。
+Example1: 旅先で枕がなかったので、クッションを枕に代用した。
+Example1_EN: Since there was no pillow at my travel destination, I substituted a cushion for one.
+Example2: 来客用に、ソファのクッションを枕に代用できるようにしておいた。
+Example2_EN: I prepared the sofa cushions to be used as pillows for guests.
+Example3: 彼はいつもクッションを枕に代用して寝ている。
+Example3_EN: He always sleeps using a cushion as a substitute for a pillow.
+
+===word: 拘禁　（する）===
+Meaning: Restrain / Detain / Imprison
+Nuance_EN: This verb refers to the act of physically confining or imprisoning someone, often against their will. It is a formal legal or medical term, used in contexts of arrest, incarceration, or involuntary hospitalization.
+Nuance_JP: 「拘禁する」は、人の自由を奪って閉じ込めることを意味する、法律や医療の分野で使われる正式な用語です。逮捕後の拘留や、精神病院への強制入院など、強制的な監禁状態を指します。
+Example1: 容疑者は48時間拘禁された。
+Example1_EN: The suspect was detained for 48 hours.
+Example2: 患者は安全のため拘禁されている。
+Example2_EN: The patient is being restrained for safety reasons.
+Example3: 不当な拘禁は人権侵害にあたる。
+Example3_EN: Unlawful detention constitutes a human rights violation.
+
+===word: 応用 する===
+Meaning: To apply something (a recipe?)
+Nuance_EN: This verb means to apply knowledge, theory, or a method to a practical situation. It implies using something learned in one context to solve a problem or achieve a result in another, often with adaptation.
+Nuance_JP: 「応用する」は、学んだ知識や理論、方法を実際の場面に活用することを意味します。基礎的な原理を別の状況に当てはめて問題解決や成果を目指すニュアンスがあり、創造性や適応力を伴います。
+Example1: この理論を実務に応用する方法を考えよう。
+Example1_EN: Let's think about how to apply this theory to practical work.
+Example2: 彼は数学の知識をプログラミングに応用した。
+Example2_EN: He applied his knowledge of mathematics to programming.
+Example3: このレシピは他の料理にも応用できます。
+Example3_EN: This recipe can be applied to other dishes as well.
+
+===word: 共感 （する）===
+Meaning: To Sympathise
+Nuance_EN: This verb means to share or understand another person's feelings, emotions, or perspective. It implies an emotional resonance or empathy, often used in contexts of support, agreement, or mutual understanding.
+Nuance_JP: 「共感する」は、他人の感情や意見に自分も同じように感じたり理解したりすることを意味します。単なる同情ではなく、相手の立場に立って気持ちを共有するニュアンスが強く、人間関係やコミュニケーションにおいて重要な概念です。
+Example1: 彼の話に深く共感しました。
+Example1_EN: I deeply sympathized with his story.
+Example2: 多くの人がその意見に共感している。
+Example2_EN: Many people empathize with that opinion.
+Example3: 共感を示すことで、信頼関係が築ける。
+Example3_EN: By showing empathy, you can build a relationship of trust.
+
+===word: 蝶著===
+Meaning: Butterfly
+Nuance_EN: This is a rare or literary term for butterfly, combining the characters for "butterfly" (蝶) and "to write/attach" (著). It is not commonly used in modern Japanese; the standard word is 蝶々 (chōchō) or 蝶 (chō).
+Nuance_JP: 「蝶著」は「蝶」を意味する非常に珍しい語で、現代日本語ではほとんど使われません。通常は「蝶々」や「蝶」が使われます。この語は古語や特殊な文脈で見られる可能性があります。
+Example1: この古い文献には「蝶著」という表記が見られる。
+Example1_EN: In this old document, the notation "蝶著" can be found.
+Example2: 蝶著は春の季語として使われることがある。
+Example2_EN: "蝶著" is sometimes used as a seasonal word for spring.
+Example3: 現代では「蝶著」より「蝶々」の方が一般的です。
+Example3_EN: In modern times, "chōchō" is more common than "蝶著".
+
+===word: 挙式　する===
+Meaning: Wedding (ceremony) / Hold a wedding ceremony
+Nuance_EN: This verb specifically refers to holding a wedding ceremony, often in a formal or religious setting. It focuses on the ceremonial aspect of marriage, distinct from the legal registration (入籍) or the reception (披露宴).
+Nuance_JP: 「挙式する」は、結婚式を執り行うことを意味します。特に教会や神社などでの儀式的な部分に焦点を当てた表現で、法的な婚姻届（入籍）や披露宴とは区別されます。
+Example1: 来月、教会で挙式する予定です。
+Example1_EN: We plan to hold our wedding ceremony at a church next month.
+Example2: 二人は神社で挙式した。
+Example2_EN: The two held their wedding ceremony at a shrine.
+Example3: 挙式の後、ホテルで披露宴を行います。
+Example3_EN: After the wedding ceremony, we will hold a reception at a hotel.
+
+===word: 宴　・　宴会===
+Meaning: Banquet / Dinner / Feast / Reception
+Nuance_EN: This term refers to a formal or celebratory gathering where food and drink are served, often with entertainment. It implies a festive, social occasion, ranging from a small dinner party to a large banquet.
+Nuance_JP: 「宴会」は、飲食を伴う祝いの集まりを指します。会社の忘年会や新年会、結婚披露宴など、大人数で賑やかに行われることが多く、社交的な楽しみや祝賀のニュアンスがあります。「宴」はやや詩的で格式高い表現です。
+Example1: 今夜は会社の宴会があります。
+Example1_EN: There is a company banquet tonight.
+Example2: 豪華な宴が催された。
+Example2_EN: A lavish feast was held.
+Example3: 宴会の幹事を任されました。
+Example3_EN: I was put in charge of organizing the banquet.
+
+===word: ちやほや　する===
+Meaning: To dote on / make a fuss over / fall all over
+Nuance_EN: This verb describes treating someone with excessive attention, praise, or flattery, often to the point of spoiling them. It implies a somewhat indulgent or fawning behavior, commonly used for children, pets, or celebrities.
+Nuance_JP: 「ちやほやする」は、人を過剰に甘やかしたり、褒めちぎったり、ちやほやと持て囃すことを意味します。特に子供やペット、有名人などに対して、周りが大げさに可愛がったり注目したりする様子を表し、やや甘やかしすぎのニュアンスを含みます。
+Example1: 彼女は孫をちやほやして甘やかしている。
+Example1_EN: She dotes on her grandchild and spoils him.
+Example2: 芸能人は周りからちやほやされることが多い。
+Example2_EN: Celebrities are often fussed over by people around them.
+Example3: 子供をちやほやしすぎると、わがままになる。
+Example3_EN: If you dote on a child too much, they become spoiled.
