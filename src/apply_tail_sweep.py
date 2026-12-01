@@ -112,17 +112,21 @@ def main():
             con_n.close()
             continue
         p = row[0].split('\x1f')
-        if is_word and 'Example1' in data:
+        if is_word and ('Meaning' in data or 'Example1' in data):
             while len(p) < 14:
                 p.append('')
+            # tw blocks: short phrases got Meaning+Nuance; real words got
+            # full example sets. Apply whichever exists.
+            if 'Meaning' in data and not p[1].strip():
+                p[1] = data['Meaning']
             # jp_words slot map: f4/f5 Ex1, f6/f7 Ex2, f8/f9 Ex3,
             # f10 Nuance_EN, f11 Nuance_JP
-            p[4] = data.get('Example1', '')
-            p[5] = data.get('Example1_EN', '')
-            p[6] = data.get('Example2', '')
-            p[7] = data.get('Example2_EN', '')
-            p[8] = data.get('Example3', '')
-            p[9] = data.get('Example3_EN', '')
+            p[4] = data.get('Example1', p[4] if len(p) > 4 else '')
+            p[5] = data.get('Example1_EN', p[5] if len(p) > 5 else '')
+            p[6] = data.get('Example2', p[6] if len(p) > 6 else '')
+            p[7] = data.get('Example2_EN', p[7] if len(p) > 7 else '')
+            p[8] = data.get('Example3', p[8] if len(p) > 8 else '')
+            p[9] = data.get('Example3_EN', p[9] if len(p) > 9 else '')
             if not p[10].strip():
                 p[10] = data.get('Nuance_EN', '')
             if not p[11].strip():
