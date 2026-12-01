@@ -1,0 +1,59 @@
+===sentence: 円周の長さを求めなさい
+Translation: Find the circumference of a circle.
+
+===sentence: 彼女に礼状を書きました
+Translation: I wrote a thank-you letter to her.
+
+===sentence: 子供でも善悪は区別できる
+Translation: Even a child can distinguish between good and evil.
+
+===sentence: ここは交通の要所です
+Translation: This is a transportation hub.
+
+===sentence: 彼らに血縁関係はない
+Translation: They have no blood relation.
+
+===sentence: 私は択一問題が得意だ
+Translation: I am good at multiple-choice questions.
+
+===sentence: 今日は中秋の名月です
+Translation: Today is the harvest moon of mid-autumn.
+
+===sentence: 猫は縁側で寝ていますよ
+Translation: The cat is sleeping on the veranda.
+
+===sentence: 彼はその国の公使だ
+Translation: He is a minister of that country.
+
+===sentence: 彼は威勢のいい若者です
+Translation: He is a spirited young man.
+
+===sentence: 犬が縄張り争いをしている
+Translation: The dogs are fighting over territory.
+
+===sentence: 日本は昔鎖国をしていた
+Translation: Japan was once in a period of national isolation.
+
+===sentence: 道に人だかりができている
+Translation: A crowd has gathered on the street.
+
+===sentence: 彼は代議士に立候補した
+Translation: He ran for a seat in the Diet.
+
+===sentence: 全ての道はローマに通ずる
+Translation: All roads lead to Rome.
+
+===sentence: 彼はこの会の発起人です
+Translation: He is the founder of this association.
+
+===sentence: 彼は心が歪んでいる
+Translation: His mind is twisted.
+
+===sentence: あの国には徴兵制度がある
+Translation: That country has a conscription system.
+
+===sentence: この靴は爪先が細い
+Translation: These shoes have narrow toes.
+
+===sentence: 彼女はしくしく泣いていた
+Translation: She was sobbing quietly.

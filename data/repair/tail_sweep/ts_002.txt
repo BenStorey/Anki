@@ -1,0 +1,59 @@
+===sentence: これはピッタリだ===
+Translation: This fits perfectly.
+
+===sentence: 彼女はあっさりと答えた===
+Translation: She answered simply.
+
+===sentence: あの人の形相は怖いです===
+Translation: That person's expression is scary.
+
+===sentence: イカサマをする===
+Translation: To cheat.
+
+===sentence: 彼は逆玉を狙っている===
+Translation: He is aiming for a wealthy marriage.
+
+===sentence: その法案は廃案になった===
+Translation: That bill was scrapped.
+
+===sentence: 彼は首をはねられた===
+Translation: He was beheaded.
+
+===sentence: 気のせいですね===
+Translation: It's just my imagination.
+
+===sentence: 自分を名乗る場合===
+Translation: When introducing oneself.
+
+===sentence: 彼女の名を騙る===
+Translation: To impersonate her name.
+
+===sentence: 数秒の沈黙があった===
+Translation: There was a few seconds of silence.
+
+===sentence: 俺は照れる事しかできない===
+Translation: I can only feel embarrassed.
+
+===sentence: 彼はウジ虫みたいなやつだ===
+Translation: He is a maggot-like guy.
+
+===sentence: この笛は竹でできている===
+Translation: This flute is made of bamboo.
+
+===sentence: 風で電線が揺れていますね===
+Translation: The power lines are swaying in the wind.
+
+===sentence: 明日、詳細を通知します===
+Translation: I will notify you of the details tomorrow.
+
+===sentence: 彼女は法学部の学生です===
+Translation: She is a student in the law faculty.
+
+===sentence: 彼女は本国に帰りました===
+Translation: She returned to her home country.
+
+===sentence: 私の家は川に面しています===
+Translation: My house faces the river.
+
+===sentence: 彼は国外に追放されました===
+Translation: He was deported from the country.

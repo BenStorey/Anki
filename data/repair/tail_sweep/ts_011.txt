@@ -1,0 +1,59 @@
+===sentence: 今の元号は「平成」です
+Translation: The current era name is "Heisei".
+
+===sentence: 彼女は盲腸の手術を受けた
+Translation: She underwent an appendectomy.
+
+===sentence: 彼女は彼に凭れた
+Translation: She leaned against him.
+
+===sentence: 二人の話は辻褄があわない
+Translation: Their stories don't match up.
+
+===sentence: 彼は貪るように水を飲んだ
+Translation: He drank water greedily.
+
+===sentence: 彼は仕事が乱雑です
+Translation: His work is messy.
+
+===sentence: 娘がよちよち歩きを始めた
+Translation: My daughter started toddling.
+
+===sentence: 父は横文字が苦手だ
+Translation: My father is not good with Western script.
+
+===sentence: 彼は国を平和に治めました
+Translation: He governed the country peacefully.
+
+===sentence: 彼は毒薬を飲まされた
+Translation: He was forced to drink poison.
+
+===sentence: その患者は危篤状態だった
+Translation: The patient was in critical condition.
+
+===sentence: 彼は本当に無欲です
+Translation: He is truly selfless.
+
+===sentence: 旗が風に靡いている
+Translation: The flag is fluttering in the wind.
+
+===sentence: 先頃の会談の報告書です
+Translation: This is the report of the recent meeting.
+
+===sentence: 彼女はえくぼが可愛い
+Translation: Her dimples are cute.
+
+===sentence: お体をいたわってください
+Translation: Please take care of yourself.
+
+===sentence: 今夜は凍えるほど寒い
+Translation: It's freezing cold tonight.
+
+===sentence: 彼はその店では顔なじみだ
+Translation: He is a regular at that shop.
+
+===sentence: お墓に花を供えました
+Translation: I offered flowers at the grave.
+
+===sentence: 彼は株の仲買をしています
+Translation: He works as a stockbroker.

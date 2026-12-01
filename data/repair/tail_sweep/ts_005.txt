@@ -1,0 +1,59 @@
+===sentence: お医者さんごっこをする===
+Translation: play doctor
+
+===sentence: 彼は頭数に入ってない===
+Translation: He's not counted as part of the headcount.
+
+===sentence: 凝った実装になっています===
+Translation: It has an elaborate implementation.
+
+===sentence: 何が何だか分からない===
+Translation: I have no idea what's what.
+
+===sentence: 道が分かれている===
+Translation: The road splits.
+
+===sentence: 相手の出方を待つ===
+Translation: Wait to see how the other side will act.
+
+===sentence: 彼は棒をまっすぐ立てた===
+Translation: He stood the stick straight up.
+
+===sentence: ～をせずに済まない===
+Translation: Cannot avoid doing ~
+
+===sentence: 結婚しようにも相手がない===
+Translation: Even if I wanted to get married, there's no partner.
+
+===sentence: に限ったことではない===
+Translation: It's not limited to ~
+
+===sentence: 候補者の名前を連呼する===
+Translation: Chant the candidate's name repeatedly.
+
+===sentence: 冬はまめに嗽をする===
+Translation: In winter, gargle frequently.
+
+===sentence: 彼は水道の蛇口を捻った===
+Translation: He turned the faucet.
+
+===sentence: 彼女の人生はばら色だった===
+Translation: Her life was rosy.
+
+===sentence: 彼はチームの要だ===
+Translation: He is the key person of the team.
+
+===sentence: 彼は書道の大家です===
+Translation: He is a master of calligraphy.
+
+===sentence: エンジン本体を取り替えた===
+Translation: Replaced the engine itself.
+
+===sentence: この素材は持ちがよい===
+Translation: This material is durable.
+
+===sentence: この店は付けがきく===
+Translation: This store offers credit.
+
+===sentence: 峰からの景色は最高です===
+Translation: The view from the mountain peak is superb.
