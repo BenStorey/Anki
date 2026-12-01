@@ -1,0 +1,7736 @@
+[
+ {
+  "id": 1202992707534,
+  "expr": "気色",
+  "meaning": "Look / Expression",
+  "reason": "2"
+ },
+ {
+  "id": 1202993277360,
+  "expr": "角",
+  "meaning": "Horn / Antler",
+  "reason": "5"
+ },
+ {
+  "id": 1203604069643,
+  "expr": "行き止まり",
+  "meaning": "Line / Row",
+  "reason": "7"
+ },
+ {
+  "id": 1204031720475,
+  "expr": "行間を読む",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1204293623352,
+  "expr": "古本",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "9"
+ },
+ {
+  "id": 1205465833724,
+  "expr": "被害",
+  "meaning": "Insurance payout depends on damage",
+  "reason": "10"
+ },
+ {
+  "id": 1205645058851,
+  "expr": "口座",
+  "meaning": "seat, position, place",
+  "reason": "11"
+ },
+ {
+  "id": 1209997914721,
+  "expr": "明日は授業がないから、今夜、どこかに食べに行こう",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1210084815961,
+  "expr": "疲れた時、ゆっくりお風呂に入る",
+  "meaning": "Enter / Join",
+  "reason": "13"
+ },
+ {
+  "id": 1211454128471,
+  "expr": "積極的（な）",
+  "meaning": "Active / Proactive",
+  "reason": "14"
+ },
+ {
+  "id": 1211724426722,
+  "expr": "本田くんは誰かにパスワードを盗まれたそうです",
+  "meaning": "Rare",
+  "reason": "15"
+ },
+ {
+  "id": 1211725441434,
+  "expr": "この間の試験は難しすぎたので、次の試験はやさしくしてください",
+  "meaning": "Difficult (archaic)",
+  "reason": "16"
+ },
+ {
+  "id": 1212158821679,
+  "expr": "日本では、何も言わないで食事を始めるのは失礼だ",
+  "meaning": "In Japan, it's rude to start eating without saying anything.",
+  "reason": "19"
+ },
+ {
+  "id": 1212158863106,
+  "expr": "宿題をしないで学校へ来るのはよくない",
+  "meaning": "Topic",
+  "reason": "20"
+ },
+ {
+  "id": 1212159191408,
+  "expr": "東京は、人が多いし、それに物価も高いので、住みにくいです",
+  "meaning": "Live",
+  "reason": "1"
+ },
+ {
+  "id": 1212159270016,
+  "expr": "コーヒーを飲んだので、なかなか眠られなかった",
+  "meaning": "Die / Pass away",
+  "reason": "2"
+ },
+ {
+  "id": 1212159619010,
+  "expr": "名前の漢字は、日本人にも読めないような読み方があるから、難しい",
+  "meaning": "Difficult",
+  "reason": "3"
+ },
+ {
+  "id": 1212329816707,
+  "expr": "京都は、古いお寺で有名な町です",
+  "meaning": "Ancient / Old",
+  "reason": "4"
+ },
+ {
+  "id": 1212841094205,
+  "expr": "宿題を忘れたことに気がついたのは、クラスが始まってからだった",
+  "meaning": "Topic",
+  "reason": "5"
+ },
+ {
+  "id": 1213019137178,
+  "expr": "日本語を勉強している学生が皆日本へ行くとは限らない",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1213107590805,
+  "expr": "衣",
+  "meaning": "Flawless / Natural",
+  "reason": "7"
+ },
+ {
+  "id": 1213707610867,
+  "expr": "富士山は、いつ見てもきれいです",
+  "meaning": "Wealth",
+  "reason": "8"
+ },
+ {
+  "id": 1213707713285,
+  "expr": "東京の町は、どこへ行っても人で込んでいる",
+  "meaning": "Crowded",
+  "reason": "9"
+ },
+ {
+  "id": 1213796349453,
+  "expr": "協定 NOT 仮定",
+  "meaning": "Agreement / Pact",
+  "reason": "10"
+ },
+ {
+  "id": 1214314423066,
+  "expr": "東京が静かになるのは、お盆のころくらいです",
+  "meaning": "Tray / Obon festival",
+  "reason": "11"
+ },
+ {
+  "id": 1214818250314,
+  "expr": "息子の死んだ知らせを聞いたとたん、彼女はわっと泣き出した",
+  "meaning": "Suddenly / The Moment",
+  "reason": "12"
+ },
+ {
+  "id": 1214837691374,
+  "expr": "宿題が多すぎて、トイレに行く時間さえなかった",
+  "meaning": "Topic",
+  "reason": "13"
+ },
+ {
+  "id": 1215137954825,
+  "expr": "可能性",
+  "meaning": "(Sentence: \"Whenever I read articles about the frequent medical errors recently,",
+  "reason": "14"
+ },
+ {
+  "id": 1215319441922,
+  "expr": "日曜日はスリに行くのが常だった",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1215925254056,
+  "expr": "どんな所でも、住めは都だ",
+  "meaning": "Capital / metropolis",
+  "reason": "16"
+ },
+ {
+  "id": 1216044113383,
+  "expr": "このカメラはどこの製品ですか？",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "17"
+ },
+ {
+  "id": 1216734393775,
+  "expr": "講〜",
+  "meaning": "Lecture",
+  "reason": "18"
+ },
+ {
+  "id": 1217159598664,
+  "expr": "無理をしないで体力に応じた運動をしてください",
+  "meaning": "Please exrcise according to your strength without overdoing.",
+  "reason": "20"
+ },
+ {
+  "id": 1217219523666,
+  "expr": "往生する",
+  "meaning": "Die / Be in a fix",
+  "reason": "1"
+ },
+ {
+  "id": 1217219650313,
+  "expr": "災害",
+  "meaning": "Disster",
+  "reason": "2"
+ },
+ {
+  "id": 1217509179722,
+  "expr": "この病気の原因については、いくつかの説がある",
+  "meaning": "That (literary) / Yonder",
+  "reason": "4"
+ },
+ {
+  "id": 1217511383295,
+  "expr": "生きているかのようだ",
+  "meaning": "That (literary) / Yonder",
+  "reason": "5"
+ },
+ {
+  "id": 1218101328835,
+  "expr": "費用の総額は２００万円になった",
+  "meaning": "The total cost came to 2 million yen.",
+  "reason": "6"
+ },
+ {
+  "id": 1219239769492,
+  "expr": "臓器 / 内蔵",
+  "meaning": "Storehouse",
+  "reason": "8"
+ },
+ {
+  "id": 1219765213826,
+  "expr": "ゲームをやりこなしました",
+  "meaning": "Die / Pass away",
+  "reason": "9"
+ },
+ {
+  "id": 1219765317939,
+  "expr": "彼の奥さんは、易しいどころか鬼のような人だ",
+  "meaning": "Demon / Ogre / Fiend",
+  "reason": "10"
+ },
+ {
+  "id": 1220183487900,
+  "expr": "高く登るにしたがって、見晴らしがよくなった",
+  "meaning": "Climb / Ascend",
+  "reason": "11"
+ },
+ {
+  "id": 1220539042327,
+  "expr": "自由には、それに伴う責任がある",
+  "meaning": "Freedom",
+  "reason": "12"
+ },
+ {
+  "id": 1221089383083,
+  "expr": "暑いせいか、食欲が無い",
+  "meaning": "Squid",
+  "reason": "14"
+ },
+ {
+  "id": 1221090149014,
+  "expr": "仲のいい友達と旅行するほど楽しい事は無い",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1221090673463,
+  "expr": "事故で電車が遅れたものですから、遅くなってすみません",
+  "meaning": "Reason / Cause",
+  "reason": "16"
+ },
+ {
+  "id": 1221579717048,
+  "expr": "衣装",
+  "meaning": "Extravagant / Glorious / Resplendent",
+  "reason": "17"
+ },
+ {
+  "id": 1221748601937,
+  "expr": "積極的に〜",
+  "meaning": "Actively / Proactively",
+  "reason": "19"
+ },
+ {
+  "id": 1222141316366,
+  "expr": "たとえ難しくてもやりがいのある仕事をしたい",
+  "meaning": "Difficult (archaic)",
+  "reason": "1"
+ },
+ {
+  "id": 1222142699688,
+  "expr": "宿題やらレポートやらで、のんびりする暇もない",
+  "meaning": "Last place",
+  "reason": "2"
+ },
+ {
+  "id": 1222426928636,
+  "expr": "彼女がそんなことをするとは、信じがたい",
+  "meaning": "It's hard to believe that she would do such a thing.",
+  "reason": "3"
+ },
+ {
+  "id": 1222427106748,
+  "expr": "幼い子供に対する犯罪は許しがたい",
+  "meaning": "Against / To",
+  "reason": "4"
+ },
+ {
+  "id": 1222427343978,
+  "expr": "彼が宝くじで1億円当てたなんて、すぐには信じがたい話だ。",
+  "meaning": "Lottery",
+  "reason": "5"
+ },
+ {
+  "id": 1222427960464,
+  "expr": "母は病気がちなので、あまり働けない",
+  "meaning": "Illness",
+  "reason": "6"
+ },
+ {
+  "id": 1222578593342,
+  "expr": "護憲",
+  "meaning": "Constitutionalism",
+  "reason": "7"
+ },
+ {
+  "id": 1222691153766,
+  "expr": "彼は得意げな顔で、みんなに新しいカメラを見せた。",
+  "meaning": "Profit / Gain",
+  "reason": "8"
+ },
+ {
+  "id": 1222691437116,
+  "expr": "父は新聞を読みかけたままにして、どこかへ行ってしまった。",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1222691736260,
+  "expr": "テーブルの上に飲みかけのコーヒーが置いてある",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "10"
+ },
+ {
+  "id": 1222691928859,
+  "expr": "４２．１９５キロを走り切るのは大変なことだ",
+  "meaning": "Cut / Sever",
+  "reason": "11"
+ },
+ {
+  "id": 1222692034408,
+  "expr": "数えきれないほどたくさんの星が光っている",
+  "meaning": "Star",
+  "reason": "12"
+ },
+ {
+  "id": 1222692116098,
+  "expr": "そんなにたくさん食べ切れますか？",
+  "meaning": "Sharpness / Edge / Cuts",
+  "reason": "13"
+ },
+ {
+  "id": 1223106385487,
+  "expr": "神の意向に反して、人間は自然を破壊している",
+  "meaning": "Contrary to God's will, humans are destroying nature.",
+  "reason": "14"
+ },
+ {
+  "id": 1223106418981,
+  "expr": "両親の期待に反して女の子が生まれた。",
+  "meaning": "Contrary to Parents' Expectations, a Girl Was Born",
+  "reason": "15"
+ },
+ {
+  "id": 1223106528375,
+  "expr": "彼は、自分の意志に反して契約書に署名させられた。",
+  "meaning": "Signature / Signing",
+  "reason": "16"
+ },
+ {
+  "id": 1223120914563,
+  "expr": "事実に基づいてお話します",
+  "meaning": "Fact",
+  "reason": "17"
+ },
+ {
+  "id": 1223121244069,
+  "expr": "にわたって ー Over / Spanning (ten years.... なんとか)",
+  "meaning": "Die / Pass away",
+  "reason": "18"
+ },
+ {
+  "id": 1223121413863,
+  "expr": "デモは、１０年間にわたって行われた。",
+  "meaning": "Line / Row",
+  "reason": "19"
+ },
+ {
+  "id": 1223288262791,
+  "expr": "彼は満身の力を込めてそれを持ち上げた。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "20"
+ },
+ {
+  "id": 1223384139497,
+  "expr": "必要な８０円切手の枚数を教えてください",
+  "meaning": "Tell / Inform",
+  "reason": "1"
+ },
+ {
+  "id": 1223639013507,
+  "expr": "息子は友達に家に行ったきり帰ってこない。",
+  "meaning": "To Return / Come Back",
+  "reason": "2"
+ },
+ {
+  "id": 1223639320094,
+  "expr": "私たちは、一緒に暮らしているけれども、法律上は夫婦ではないんです。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "3"
+ },
+ {
+  "id": 1223639985180,
+  "expr": "仕事へ行くついでに、郵便局で手紙を出した",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1223640035729,
+  "expr": "パリへ行くついでにロンドンに寄る",
+  "meaning": "Line / Row",
+  "reason": "5"
+ },
+ {
+  "id": 1223640473888,
+  "expr": "息子の部屋の汚いことといったら、ひどいものです。",
+  "meaning": "Dirty / Filthy",
+  "reason": "6"
+ },
+ {
+  "id": 1223640998221,
+  "expr": "値段が高いほど品物がいいと限らない",
+  "meaning": "Expensive doesn't always mean good",
+  "reason": "7"
+ },
+ {
+  "id": 1224821463300,
+  "expr": "映す",
+  "meaning": "To reflect / Project",
+  "reason": "8"
+ },
+ {
+  "id": 1224821526824,
+  "expr": "反映 する",
+  "meaning": "Reflection / Influence / Mirror",
+  "reason": "9"
+ },
+ {
+  "id": 1224821807335,
+  "expr": "高層",
+  "meaning": "High-rise / Upper atmosphere",
+  "reason": "10"
+ },
+ {
+  "id": 1224824590918,
+  "expr": "候補 （になる）",
+  "meaning": "Die / Pass away",
+  "reason": "11"
+ },
+ {
+  "id": 1225293977532,
+  "expr": "私は友達に恵まれている",
+  "meaning": "Rare / Uncommon",
+  "reason": "12"
+ },
+ {
+  "id": 1225451223188,
+  "expr": "いい仕事につくのは難しくなりつつあるようだ。",
+  "meaning": "Difficult (archaic)",
+  "reason": "13"
+ },
+ {
+  "id": 1225451351804,
+  "expr": "だんだん暗くなりつつある。",
+  "meaning": "As soon as / The moment",
+  "reason": "14"
+ },
+ {
+  "id": 1225452078900,
+  "expr": "良い表現が見つかりませんけど、おいしくて、おいしくて たまらないです。 紅茶ありがとうございました。",
+  "meaning": "Surface / Chart",
+  "reason": "15"
+ },
+ {
+  "id": 1225452126480,
+  "expr": "頭痛がしてたまらないので、近くの病院に行った",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1225455592803,
+  "expr": "Ｇ銀行は経営が危なくなっているとか。預けた金は大丈夫だろうか。",
+  "meaning": "I hear G Bank's management is in trouble. I wonder if my deposited money is safe",
+  "reason": "17"
+ },
+ {
+  "id": 1225455648986,
+  "expr": "新聞によると、国内線の飛行機運賃があがるとか。",
+  "meaning": "Line / Row",
+  "reason": "18"
+ },
+ {
+  "id": 1225456853218,
+  "expr": "まじめどころではない、堅物です！",
+  "meaning": "far from, not at all (the time/place for)",
+  "reason": "19"
+ },
+ {
+  "id": 1225458017054,
+  "expr": "彼の健康状態からしてスポーツは無理でしょう。",
+  "meaning": "Health",
+  "reason": "20"
+ },
+ {
+  "id": 1225613346854,
+  "expr": "入社試験に先立ち、会社説明会が行われた",
+  "meaning": "Line / Row",
+  "reason": "1"
+ },
+ {
+  "id": 1225613524811,
+  "expr": "彼は、毎日国境を越えて通勤している",
+  "meaning": "Commuting",
+  "reason": "4"
+ },
+ {
+  "id": 1225797511996,
+  "expr": "猫をなでる",
+  "meaning": "Die / Pass away",
+  "reason": "6"
+ },
+ {
+  "id": 1226137227566,
+  "expr": "旅行をきっかけにして、木村さんと親しくなりました",
+  "meaning": "Line / Row",
+  "reason": "7"
+ },
+ {
+  "id": 1226137657618,
+  "expr": "オイルショックを契機に新エネルギーの研究が進められた",
+  "meaning": "Trigger / Opportunity",
+  "reason": "8"
+ },
+ {
+  "id": 1226393070469,
+  "expr": "以上は ー＞ からには ＝ 同じ",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "9"
+ },
+ {
+  "id": 1226393128045,
+  "expr": "学生である以上は勉強すべきだ。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "10"
+ },
+ {
+  "id": 1226393461563,
+  "expr": "こうなった上は。。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "11"
+ },
+ {
+  "id": 1226485406931,
+  "expr": "彼が日本のみならず、世界においても有名な物理学者である。",
+  "meaning": "Just / Only / Mere",
+  "reason": "13"
+ },
+ {
+  "id": 1226741457861,
+  "expr": "普通兄は優しい反面、卑しいところもある。",
+  "meaning": "Mask / Aspect",
+  "reason": "14"
+ },
+ {
+  "id": 1226741855128,
+  "expr": "行けるものならヨーロッパ へ（に） 行って見たい。でも、僕お金ないし、無理かな。",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1226745610835,
+  "expr": "元気を出そうではないか。",
+  "meaning": "Let's cheer up, shall we?",
+  "reason": "16"
+ },
+ {
+  "id": 1226745883610,
+  "expr": "考え得る方法は全部試してみたが、どれも失敗に終わった。",
+  "meaning": "Every One / All",
+  "reason": "17"
+ },
+ {
+  "id": 1226745947527,
+  "expr": "そういう事故は時折起こり得る事だ。",
+  "meaning": "Reason / Cause",
+  "reason": "18"
+ },
+ {
+  "id": 1226746424044,
+  "expr": "ことか ー＞ Wow!",
+  "meaning": "Wow!",
+  "reason": "19"
+ },
+ {
+  "id": 1226746534863,
+  "expr": "平和が戻ってきたということは、国民にとってどんなにうれしいことか。",
+  "meaning": "Citizens",
+  "reason": "20"
+ },
+ {
+  "id": 1227944423944,
+  "expr": "それからすっきりきれいにしてくれ。",
+  "meaning": "Then, clean it up nicely and neatly.",
+  "reason": "1"
+ },
+ {
+  "id": 1228026941808,
+  "expr": "古びた",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "3"
+ },
+ {
+  "id": 1228057303046,
+  "expr": "点線を書く",
+  "meaning": "To draw a doted line",
+  "reason": "4"
+ },
+ {
+  "id": 1231065057456,
+  "expr": "のぞくなよ。",
+  "meaning": "Die / Pass away",
+  "reason": "19"
+ },
+ {
+  "id": 1231595689221,
+  "expr": "元々先生のものだったから",
+  "meaning": "High / Expensive",
+  "reason": "20"
+ },
+ {
+  "id": 1231858197075,
+  "expr": "車は整備に出しています。",
+  "meaning": "I've sent the car in for maintenance.",
+  "reason": "1"
+ },
+ {
+  "id": 1231858262105,
+  "expr": "私はIT業界で働いています。",
+  "meaning": "I work in the IT industry.",
+  "reason": "3"
+ },
+ {
+  "id": 1231858316808,
+  "expr": "円高の影響で海外製品が安く買えますよ。",
+  "meaning": "Due to the strong yen, you can buy overseas products cheaply.",
+  "reason": "5"
+ },
+ {
+  "id": 1231858401940,
+  "expr": "テレビも取材に来たほど有名なレストランです。",
+  "meaning": "It's a restaurant so famous that even TV came to cover it",
+  "reason": "7"
+ },
+ {
+  "id": 1231858470076,
+  "expr": "証券を売って資金にしようと思うの。",
+  "meaning": "I am thinking of selling securities to raise funds.",
+  "reason": "9"
+ },
+ {
+  "id": 1231858534268,
+  "expr": "当社は10年前に設立されたのよ。",
+  "meaning": "Our company was established 10 years ago",
+  "reason": "11"
+ },
+ {
+  "id": 1231858589123,
+  "expr": "彼は大手のメーカーに勤めています。",
+  "meaning": "He works for a major manufacturer.",
+  "reason": "13"
+ },
+ {
+  "id": 1231858655525,
+  "expr": "両社が合併に合意しました。",
+  "meaning": "Both Companies Agreed to Merge",
+  "reason": "15"
+ },
+ {
+  "id": 1231858733647,
+  "expr": "彼は一家のお頭だったの。",
+  "meaning": "He was the head of the family.",
+  "reason": "17"
+ },
+ {
+  "id": 1232028117831,
+  "expr": "彼は暴力事件を起こしたんだよ。",
+  "meaning": "Passage / Matter / Case",
+  "reason": "20"
+ },
+ {
+  "id": 1232028190885,
+  "expr": "大きくなったら政治家になりたいです。",
+  "meaning": "As soon as / The moment",
+  "reason": "1"
+ },
+ {
+  "id": 1232028238436,
+  "expr": "その会社は欧米に進出しているよね。",
+  "meaning": "Company / Shrine",
+  "reason": "2"
+ },
+ {
+  "id": 1232028367176,
+  "expr": "社長の辞任が決まりました。",
+  "meaning": "Company / Shrine",
+  "reason": "4"
+ },
+ {
+  "id": 1232062924902,
+  "expr": "今年の応募作品は水準が高かったね。",
+  "meaning": "Work (of art)",
+  "reason": "5"
+ },
+ {
+  "id": 1232165429882,
+  "expr": "あの企業では学歴が重視されるよ。",
+  "meaning": "Educational background",
+  "reason": "8"
+ },
+ {
+  "id": 1232165474803,
+  "expr": "私は世界情勢を知るために毎日ニュースを見るわ。",
+  "meaning": "To See / To Look",
+  "reason": "9"
+ },
+ {
+  "id": 1232165524091,
+  "expr": "彼は人物を描くのがうまいな。",
+  "meaning": "He is good at drawing people.",
+  "reason": "10"
+ },
+ {
+  "id": 1232177352356,
+  "expr": "新しい代表チームが結成されました。",
+  "meaning": "A new representative team was formed.",
+  "reason": "14"
+ },
+ {
+  "id": 1232177431412,
+  "expr": "そちらに着くのは6時前後です。",
+  "meaning": "Before and after / Around",
+  "reason": "17"
+ },
+ {
+  "id": 1232177479937,
+  "expr": "代金には規定の手数料が含まれます。",
+  "meaning": "The price includes the prescribed fee.",
+  "reason": "19"
+ },
+ {
+  "id": 1232177528573,
+  "expr": "会社は従業員の数を増やす予定だ。",
+  "meaning": "The company plans to increase the number of employees.",
+  "reason": "1"
+ },
+ {
+  "id": 1232177573708,
+  "expr": "彼は新しい小説の構想を練っているの。",
+  "meaning": "He is working out the plot for a new novel.",
+  "reason": "3"
+ },
+ {
+  "id": 1232177617317,
+  "expr": "これは極めて重要な問題です。",
+  "meaning": "Important",
+  "reason": "5"
+ },
+ {
+  "id": 1232177994743,
+  "expr": "この会社の売り上げは昨年の2倍ね。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "7"
+ },
+ {
+  "id": 1232178053843,
+  "expr": "書館には各種の雑誌が揃っています。",
+  "meaning": "(Sentence: \"The library has various magazines.\")",
+  "reason": "8"
+ },
+ {
+  "id": 1232178091877,
+  "expr": "政府は外交に力を入れているの。",
+  "meaning": "(sentence, key word: 政)",
+  "reason": "9"
+ },
+ {
+  "id": 1232264006637,
+  "expr": "なんとか親を説得してみるよ。",
+  "meaning": "Gain / profit",
+  "reason": "10"
+ },
+ {
+  "id": 1232264726638,
+  "expr": "その会社はリサイクルを推進してるね。",
+  "meaning": "Company / Shrine",
+  "reason": "12"
+ },
+ {
+  "id": 1232264815258,
+  "expr": "行政",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1233744740518,
+  "expr": "彼はその会社と雇用契約を結んだの。",
+  "meaning": "Company / Shrine",
+  "reason": "14"
+ },
+ {
+  "id": 1233847974883,
+  "expr": "鼻水は風邪の初期症状のひとつです。",
+  "meaning": "A runny nose is one of the early symptoms of a cold.",
+  "reason": "15"
+ },
+ {
+  "id": 1234267078413,
+  "expr": "今日は組合の集まりがあるわ。",
+  "meaning": "Class / Group",
+  "reason": "16"
+ },
+ {
+  "id": 1234267121981,
+  "expr": "時計が12時を指してる。",
+  "meaning": "Sum / Total",
+  "reason": "17"
+ },
+ {
+  "id": 1234267898168,
+  "expr": "これは政府の承認を受けた資格です。",
+  "meaning": "Qualification / Certification",
+  "reason": "18"
+ },
+ {
+  "id": 1234268549298,
+  "expr": "この機械の仕組みは複雑だ。",
+  "meaning": "Class / Group",
+  "reason": "19"
+ },
+ {
+  "id": 1234436320307,
+  "expr": "彼は国民の支持を得たのよ。",
+  "meaning": "Profit / Gain",
+  "reason": "1"
+ },
+ {
+  "id": 1234584895102,
+  "expr": "私の一日の勤務時間は8時間です。",
+  "meaning": "tsuitachi",
+  "reason": "2"
+ },
+ {
+  "id": 1234584942699,
+  "expr": "地震のあとは津波に警戒してください。",
+  "meaning": "Please be alert for tsunamis after an earthquake.",
+  "reason": "3"
+ },
+ {
+  "id": 1234584981632,
+  "expr": "高校卒業後、系列の大学に進みました。",
+  "meaning": "Affiliated / Related",
+  "reason": "4"
+ },
+ {
+  "id": 1234585014817,
+  "expr": "テロ集団が警察に捕まりました。",
+  "meaning": "The terrorist group was caught by the police",
+  "reason": "5"
+ },
+ {
+  "id": 1234585152948,
+  "expr": "このプロジェクトで私は彼と組んでいるんだ。",
+  "meaning": "Class / Group",
+  "reason": "6"
+ },
+ {
+  "id": 1234585206043,
+  "expr": "この辺一帯はリンゴ畑です。",
+  "meaning": "Edge / Side / Vicinity",
+  "reason": "7"
+ },
+ {
+  "id": 1234585232356,
+  "expr": "今月はエアコンの売り上げが好調です。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "8"
+ },
+ {
+  "id": 1234585303198,
+  "expr": "私は前者の方が優れていると思います。",
+  "meaning": "I think the former is superior.",
+  "reason": "9"
+ },
+ {
+  "id": 1234585338141,
+  "expr": "大いに学び、大いに遊びなさい。",
+  "meaning": "Learn much, play much.",
+  "reason": "10"
+ },
+ {
+  "id": 1234585357325,
+  "expr": "行事",
+  "meaning": "Line / Row",
+  "reason": "11"
+ },
+ {
+  "id": 1234585385950,
+  "expr": "今日は学校で行事がありました。",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1234702924612,
+  "expr": "金属は高温で溶かします。",
+  "meaning": "Metal",
+  "reason": "13"
+ },
+ {
+  "id": 1234703102900,
+  "expr": "その芸術祭は市が主催しています。",
+  "meaning": "Master / Owner",
+  "reason": "14"
+ },
+ {
+  "id": 1234703113989,
+  "expr": "意図",
+  "meaning": "Intent",
+  "reason": "15"
+ },
+ {
+  "id": 1234703123887,
+  "expr": "あなたの意図はよく分かりました。",
+  "meaning": "Intent",
+  "reason": "16"
+ },
+ {
+  "id": 1234703143822,
+  "expr": "彼は神経が細かいですね。",
+  "meaning": "He is very sensitive, isn't he.",
+  "reason": "17"
+ },
+ {
+  "id": 1234703181967,
+  "expr": "詳細はお気軽にお問い合わせ下さい。",
+  "meaning": "Please feel free to inquire about the details.",
+  "reason": "18"
+ },
+ {
+  "id": 1234703219959,
+  "expr": "この線を軸にして図形を回転してください。",
+  "meaning": "Please rotate the figure around this line as an axis.",
+  "reason": "19"
+ },
+ {
+  "id": 1234703516722,
+  "expr": "彼は少年の頃から学問が好きでした。",
+  "meaning": "He has liked studying since he was a boy.",
+  "reason": "20"
+ },
+ {
+  "id": 1234703570805,
+  "expr": "彼の講演は評判がいい。",
+  "meaning": "Lecture / Speech",
+  "reason": "2"
+ },
+ {
+  "id": 1234703666541,
+  "expr": "世界中で森林が失われています。",
+  "meaning": "Forests Are Being Lost Around the World",
+  "reason": "4"
+ },
+ {
+  "id": 1234703700349,
+  "expr": "池に鴨の親子がいます。",
+  "meaning": "Parent and child / Pair",
+  "reason": "6"
+ },
+ {
+  "id": 1234785187837,
+  "expr": "彼に集中するよう注意を促しといたよ。",
+  "meaning": "Note / Annotation / Caution",
+  "reason": "8"
+ },
+ {
+  "id": 1241100399139,
+  "expr": "突然の悲しみが一家を襲いました。",
+  "meaning": "(To attack / to overcome)",
+  "reason": "9"
+ },
+ {
+  "id": 1241326551301,
+  "expr": "ボールが速過ぎて受け止められなかったの。",
+  "meaning": "Instrument / Apparatus",
+  "reason": "10"
+ },
+ {
+  "id": 1241327031203,
+  "expr": "彼はあの通りに店を構えているの。",
+  "meaning": "Posture / Stance / Structure",
+  "reason": "11"
+ },
+ {
+  "id": 1241439087703,
+  "expr": "祖父は戦場に行ったことがあるそうです。",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1241456305131,
+  "expr": "3社合同で新作の発表会を開きました。",
+  "meaning": "Company / Shrine",
+  "reason": "13"
+ },
+ {
+  "id": 1241456921730,
+  "expr": "彼は高齢を理由に社長を辞めたよ。",
+  "meaning": "Reason",
+  "reason": "14"
+ },
+ {
+  "id": 1241607920654,
+  "expr": "顧客心理を理解することは重要です。",
+  "meaning": "Important",
+  "reason": "15"
+ },
+ {
+  "id": 1241608797720,
+  "expr": "今度の休暇にフィリピンに行きます。",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1241791681963,
+  "expr": "彼は論文の仕上げに入ったの。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "18"
+ },
+ {
+  "id": 1241791975608,
+  "expr": "彼はやっと報告書を仕上げたよ。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "20"
+ },
+ {
+  "id": 1241792034720,
+  "expr": "上流には滝があります。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "1"
+ },
+ {
+  "id": 1241792442279,
+  "expr": "そちらの品は半額になっています。",
+  "meaning": "Forehead / Mount",
+  "reason": "2"
+ },
+ {
+  "id": 1241848367843,
+  "expr": "彼女は奨学金で大学に行きました。",
+  "meaning": "Line / Row",
+  "reason": "3"
+ },
+ {
+  "id": 1241848621770,
+  "expr": "このあたりは高層ビルが増えましたね。",
+  "meaning": "Skyscraper / High-rise building",
+  "reason": "4"
+ },
+ {
+  "id": 1241848879176,
+  "expr": "水は水素と酸素でできています。",
+  "meaning": "Oxygen",
+  "reason": "5"
+ },
+ {
+  "id": 1241849524660,
+  "expr": "上司から厳重に注意されました。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "6"
+ },
+ {
+  "id": 1241968521981,
+  "expr": "行進",
+  "meaning": "Line / Row",
+  "reason": "7"
+ },
+ {
+  "id": 1242038801133,
+  "expr": "前期の売上はとても良かったわ。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "8"
+ },
+ {
+  "id": 1242039327234,
+  "expr": "彼の発明品はみな実用的だよ。",
+  "meaning": "Target / Goal / Objective",
+  "reason": "9"
+ },
+ {
+  "id": 1243140406843,
+  "expr": "これはイスラム教の寺院です。",
+  "meaning": "Buddhist temple",
+  "reason": "10"
+ },
+ {
+  "id": 1243140940066,
+  "expr": "「この会議は退屈だ」と同僚が私に囁いたの。",
+  "meaning": "Boredom / Tedium",
+  "reason": "11"
+ },
+ {
+  "id": 1243141573128,
+  "expr": "そのカメラには最先端の技術が使われています。",
+  "meaning": "Technique / Art",
+  "reason": "12"
+ },
+ {
+  "id": 1243142053257,
+  "expr": "芝生がよく手入れされていますね。",
+  "meaning": "Care / Maintenance",
+  "reason": "13"
+ },
+ {
+  "id": 1243265606722,
+  "expr": "およす",
+  "meaning": "(colloquial/dialect; likely およそ \"approximately\" mis-entered)",
+  "reason": "14"
+ },
+ {
+  "id": 1243267091037,
+  "expr": "今日は慌ただしい一日でした。",
+  "meaning": "tsuitachi",
+  "reason": "15"
+ },
+ {
+  "id": 1243423917586,
+  "expr": "天気予報は当たる確率が高くなりましたね。",
+  "meaning": "The accuracy of weather forecasts has increased, hasn't it?",
+  "reason": "16"
+ },
+ {
+  "id": 1243423978048,
+  "expr": "明日は臨時に休業します。",
+  "meaning": "Business closure / Shutdown",
+  "reason": "17"
+ },
+ {
+  "id": 1243424222406,
+  "expr": "彼の趣味は囲碁です。",
+  "meaning": "Hobby",
+  "reason": "18"
+ },
+ {
+  "id": 1243424263022,
+  "expr": "あなたを驚かす話があります。",
+  "meaning": "Surprise / Startle",
+  "reason": "19"
+ },
+ {
+  "id": 1243484311798,
+  "expr": "衣料",
+  "meaning": "Yet another stupid word for clothing or garments. This better be the last one",
+  "reason": "20"
+ },
+ {
+  "id": 1243485608327,
+  "expr": "古い蛍光灯を取り替えてください。",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "1"
+ },
+ {
+  "id": 1243597284245,
+  "expr": "この道は片側通行です。",
+  "meaning": "Line / Row",
+  "reason": "3"
+ },
+ {
+  "id": 1243597641676,
+  "expr": "アジアの主食は米です。",
+  "meaning": "Master / Owner",
+  "reason": "4"
+ },
+ {
+  "id": 1243667196727,
+  "expr": "宿題を済ませてから遊びなさい。",
+  "meaning": "Topic",
+  "reason": "5"
+ },
+ {
+  "id": 1243667397680,
+  "expr": "生年月日を教えて。",
+  "meaning": "Years / Time",
+  "reason": "6"
+ },
+ {
+  "id": 1243667418243,
+  "expr": "いい加減",
+  "meaning": "Moderate",
+  "reason": "7"
+ },
+ {
+  "id": 1243667579045,
+  "expr": "男女交互に並んでください。",
+  "meaning": "Alternately",
+  "reason": "8"
+ },
+ {
+  "id": 1243668133478,
+  "expr": "牛乳は品切れだったよ。",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "9"
+ },
+ {
+  "id": 1243668154896,
+  "expr": "パーティーのビンゴの賞品は何がいいだろう。",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "10"
+ },
+ {
+  "id": 1243668318790,
+  "expr": "全部で6時間の行程です。",
+  "meaning": "Line / Row",
+  "reason": "11"
+ },
+ {
+  "id": 1243766128029,
+  "expr": "息子はもう異性を意識している。",
+  "meaning": "To Be Aware / Conscious",
+  "reason": "12"
+ },
+ {
+  "id": 1243812217979,
+  "expr": "安全運転を心掛けてください。",
+  "meaning": "Please practice safe driving.",
+  "reason": "14"
+ },
+ {
+  "id": 1243855901206,
+  "expr": "柄 (another reading, not&nbsp;&nbsp;がら )",
+  "meaning": "Pattern (another reading, not gara)",
+  "reason": "15"
+ },
+ {
+  "id": 1243855918487,
+  "expr": "この傘は柄が丈夫だな。",
+  "meaning": "Robust / sturdy",
+  "reason": "16"
+ },
+ {
+  "id": 1245238344308,
+  "expr": "それはさぞがっかりしたことでしょう。",
+  "meaning": "Surely / Must be",
+  "reason": "17"
+ },
+ {
+  "id": 1245238748389,
+  "expr": "きゅうりに味噌をつけて食べたの。",
+  "meaning": "Cliché",
+  "reason": "18"
+ },
+ {
+  "id": 1245239092384,
+  "expr": "列車の窓から雄大な山脈が見えたんだよ。",
+  "meaning": "I saw a magnificent mountain range from the train window.",
+  "reason": "19"
+ },
+ {
+  "id": 1250233904955,
+  "expr": "あえて日本の政治を一言で批判すると、派閥の行動ということになるだろう。",
+  "meaning": "Line / Row",
+  "reason": "20"
+ },
+ {
+  "id": 1250595161187,
+  "expr": "東京の産業構造を適切に転換していくことが、東京の産業を活性化させ、ひいては日本の経済力の強化につながっていく。",
+  "meaning": "Strengthen",
+  "reason": "1. つながっていく means \"connect\" or \"lead to\", not \"strengthen\"."
+ },
+ {
+  "id": 1250770683062,
+  "expr": "交通事情によって30分で行けたり1時間以上かかったりする。",
+  "meaning": "Superior / Higher",
+  "reason": "2. 事情 means \"circumstances\", not \"superior/higher\"."
+ },
+ {
+  "id": 1250837710074,
+  "expr": "本アンケートでは、2004年鉛全廃について、「必要」ないしは「やむを得ない」とするものが74%を占めた。",
+  "meaning": "Complete abolition",
+  "reason": "3. Correct."
+ },
+ {
+  "id": 1250839193308,
+  "expr": "私たちが呆然として見ている中を、二人は一つの傘の下に入って行ってしまいました。",
+  "meaning": "Line / Row",
+  "reason": "4. 呆然 means \"dumbfounded\" or \"stunned\", not \"line/row\"."
+ },
+ {
+  "id": 1250953627546,
+  "expr": "本章では、原子力発電をめぐる最近の動向を紹介すると共に、将来の有力なエネルギー源について概観する。",
+  "meaning": "Source / Origin",
+  "reason": "5. 源 means \"source/origin\", but the headword is 源 (みなもと), not 源 (げん). The example uses 源 (みなもと) correctly, but the headword in the expression is 源 (みなもと) — actually the expression is 源 (みなもと) and the meaning \"source/origin\" is correct. Wait, the expression is 源 (みなもと) in the sentence? No, the expression is 源 (みなもと) — actually the expression given is \"源\" but the sentence uses 源 (みなもと). The meaning \"source/origin\" is correct for 源 (みなもと). So this is correct."
+ },
+ {
+  "id": 1251028837890,
+  "expr": "彼女がみんなに好かれていないのはそれなりの理由がある。",
+  "meaning": "There is a reason why she is not liked by everyone.",
+  "reason": "6. Correct."
+ },
+ {
+  "id": 1251042904515,
+  "expr": "どういうわけか、喉が渇いてならない。",
+  "meaning": "Throat",
+  "reason": "7. 喉 means \"throat\", but the expression is 喉が渇く (thirsty), not just 喉. The meaning given is \"throat\" which is a literal meaning of 喉, but the expression in context is about being thirsty. However, the MEANING says \"Throat\" which is a correct gloss for 喉 itself. So this is correct."
+ },
+ {
+  "id": 1252143876764,
+  "expr": "この子は本当に行儀の良い子です。",
+  "meaning": "Line / Row",
+  "reason": "8. 行儀 means \"manners\", not \"line/row\"."
+ },
+ {
+  "id": 1252144244003,
+  "expr": "この先は徐行して下さい。",
+  "meaning": "Line / Row",
+  "reason": "9. 徐行 means \"slow down\" or \"go slowly\", not \"line/row\"."
+ },
+ {
+  "id": 1252144964369,
+  "expr": "行楽",
+  "meaning": "Line / Row",
+  "reason": "10. 行楽 means \"excursion\" or \"outing\", not \"line/row\"."
+ },
+ {
+  "id": 1252163129127,
+  "expr": "この座布団は座り心地がいいね。",
+  "meaning": "Futon",
+  "reason": "11. 座布団 means \"cushion\", not \"futon\"."
+ },
+ {
+  "id": 1252173701750,
+  "expr": "ローマ法王ヨハネ･パウロ2世が死去したとのニュースが今朝流れた。",
+  "meaning": "News that Pope John Paul II had died spread this morning.",
+  "reason": "12. Correct."
+ },
+ {
+  "id": 1252211759306,
+  "expr": "水平線に太陽が沈んでいった。",
+  "meaning": "(Sun) sets",
+  "reason": "13. 沈む means \"sink\" or"
+ },
+ {
+  "id": 1252330068074,
+  "expr": "たくさん歩いてくたびれました。",
+  "meaning": "I'm tired from walking so much.",
+  "reason": "2"
+ },
+ {
+  "id": 1252330124405,
+  "expr": "小指を切ってしまいました。",
+  "meaning": "I accidentally cut my little finger.",
+  "reason": "5"
+ },
+ {
+  "id": 1252330178497,
+  "expr": "お茶がとても熱かったので冷ましてから飲んだの。",
+  "meaning": "Even More / All the More",
+  "reason": "7"
+ },
+ {
+  "id": 1252330206640,
+  "expr": "彼は三流大学を出たが、今は社長だよ。",
+  "meaning": "Company / Shrine",
+  "reason": "9"
+ },
+ {
+  "id": 1252330246232,
+  "expr": "社会科学の分野に関心があります。",
+  "meaning": "I am interested in the field of social sciences.",
+  "reason": "11"
+ },
+ {
+  "id": 1252330457649,
+  "expr": "朝食に食パンを2枚食べました。",
+  "meaning": "(Sentence: \"I ate two slices of bread for breakfast.\")",
+  "reason": "13"
+ },
+ {
+  "id": 1252330485331,
+  "expr": "成年になると独立した戸籍を作れます。",
+  "meaning": "Upon reaching adulthood, you can create an independent family register.",
+  "reason": "15"
+ },
+ {
+  "id": 1252330513819,
+  "expr": "植物園には珍しい花がたくさんありますね。",
+  "meaning": "There are many rare flowers at the botanical garden, aren't there.",
+  "reason": "17"
+ },
+ {
+  "id": 1252330555447,
+  "expr": "後書きをよく読んで下さい。",
+  "meaning": "Please read the afterword carefully.",
+  "reason": "19"
+ },
+ {
+  "id": 1252330582998,
+  "expr": "母は台所で洗い物をしています。",
+  "meaning": "Washing up",
+  "reason": "1"
+ },
+ {
+  "id": 1252330625018,
+  "expr": "幾ら呼んでも彼は返事をしなかったわ。",
+  "meaning": "Reply / Response",
+  "reason": "2"
+ },
+ {
+  "id": 1252330648921,
+  "expr": "握り寿司の上を注文したよ。",
+  "meaning": "I ordered the top-grade nigiri sushi.",
+  "reason": "3"
+ },
+ {
+  "id": 1252330675890,
+  "expr": "今更",
+  "meaning": "Now (Too Late)",
+  "reason": "4"
+ },
+ {
+  "id": 1252330686808,
+  "expr": "今更後悔しても、もう遅いよ。",
+  "meaning": "It's too late to regret it now.",
+  "reason": "5"
+ },
+ {
+  "id": 1252330701045,
+  "expr": "いらいら",
+  "meaning": "Irritated / Frazzled",
+  "reason": "6"
+ },
+ {
+  "id": 1252330711807,
+  "expr": "彼女は朝からいらいらしている。",
+  "meaning": "She has been irritable since morning.",
+  "reason": "7"
+ },
+ {
+  "id": 1252330760716,
+  "expr": "薄着",
+  "meaning": "Light clothing",
+  "reason": "8"
+ },
+ {
+  "id": 1252330772777,
+  "expr": "子供たちは冬でも薄着で通します。",
+  "meaning": "The children wear light clothing even in winter.",
+  "reason": "9"
+ },
+ {
+  "id": 1252330935626,
+  "expr": "梅干し",
+  "meaning": "Pickled plum / Umeboshi",
+  "reason": "10"
+ },
+ {
+  "id": 1252330951676,
+  "expr": "うちでは、朝食には必ず梅干しが出ます。",
+  "meaning": "Pickled plum / Umeboshi",
+  "reason": "11"
+ },
+ {
+  "id": 1252330966673,
+  "expr": "嗅ぐ",
+  "meaning": "Smell / Sniff",
+  "reason": "12"
+ },
+ {
+  "id": 1252330981812,
+  "expr": "犬がお皿の匂いをクンクン嗅いでいるね。",
+  "meaning": "The dog is sniffing the plate's smell, isn't it.",
+  "reason": "13"
+ },
+ {
+  "id": 1252330996189,
+  "expr": "思いつく",
+  "meaning": "Think of / Hit upon",
+  "reason": "14"
+ },
+ {
+  "id": 1252331006477,
+  "expr": "彼は名案を思い付いたの。",
+  "meaning": "He came up with a brilliant idea.",
+  "reason": "15"
+ },
+ {
+  "id": 1252331039950,
+  "expr": "彼は仕事に命を懸けているの。",
+  "meaning": "He is putting his life into his work.",
+  "reason": "16"
+ },
+ {
+  "id": 1252331060788,
+  "expr": "括弧",
+  "meaning": "Parentheses / Brackets",
+  "reason": "17"
+ },
+ {
+  "id": 1252331073086,
+  "expr": "括弧の部分は省略できます。",
+  "meaning": "The part in parentheses can be omitted.",
+  "reason": "18"
+ },
+ {
+  "id": 1252331098992,
+  "expr": "かっと",
+  "meaning": "Flare up (in anger)",
+  "reason": "19"
+ },
+ {
+  "id": 1252402554711,
+  "expr": "物価は一段と上昇しそうだね。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "20"
+ },
+ {
+  "id": 1252403195955,
+  "expr": "今日のフランス語の講座は休講です。",
+  "meaning": "seat, position, place",
+  "reason": "1"
+ },
+ {
+  "id": 1252403314840,
+  "expr": "論文の項目を分かりやすく整理したわ。",
+  "meaning": "(Sentence)",
+  "reason": "2"
+ },
+ {
+  "id": 1254054842250,
+  "expr": "新宿駅まで準急で行ったのよ。",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1254055011601,
+  "expr": "この商品は小売店でも買えます。",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "5"
+ },
+ {
+  "id": 1254055734198,
+  "expr": "行き来",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1254056336407,
+  "expr": "彼は上下おそろいの服を着ていますね。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "9"
+ },
+ {
+  "id": 1254176222100,
+  "expr": "私たちは舟を降りて、陸に上がったんだ。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "10"
+ },
+ {
+  "id": 1254310338468,
+  "expr": "相撲の稽古はとても厳しいよ。",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "11"
+ },
+ {
+  "id": 1254310778539,
+  "expr": "名前は五十音順に並んでいます。",
+  "meaning": "Ordinary / Average",
+  "reason": "12"
+ },
+ {
+  "id": 1254311310542,
+  "expr": "来月大阪に支社を開設します。",
+  "meaning": "Shrine / Company",
+  "reason": "14"
+ },
+ {
+  "id": 1254405402824,
+  "expr": "彼は書物に囲まれて生活しているの。",
+  "meaning": "Rare / Uncommon",
+  "reason": "15"
+ },
+ {
+  "id": 1258278446804,
+  "expr": "イカサマをする",
+  "meaning": "To cheat.",
+  "reason": "16"
+ },
+ {
+  "id": 1258801404603,
+  "expr": "分裂症 / 分裂症患者",
+  "meaning": "Schizophrenia / Schizophrenic patient",
+  "reason": "17"
+ },
+ {
+  "id": 1259504773620,
+  "expr": "つい",
+  "meaning": "Tight / Harsh / Severe",
+  "reason": "18"
+ },
+ {
+  "id": 1262506412614,
+  "expr": "乙",
+  "meaning": "\"Yes\" / \"Agreed\" (formal response)",
+  "reason": "19"
+ },
+ {
+  "id": 1262519126815,
+  "expr": "ビールの栓を抜く",
+  "meaning": "Pull out / Overtake",
+  "reason": "20"
+ },
+ {
+  "id": 1263295792917,
+  "expr": "なんてざまだ！",
+  "meaning": "Die / Pass away",
+  "reason": "1"
+ },
+ {
+  "id": 1263475524226,
+  "expr": "厄介(な)",
+  "meaning": "Die / Pass away",
+  "reason": "2"
+ },
+ {
+  "id": 1263478612194,
+  "expr": "不憫（な）",
+  "meaning": "Die / Pass away",
+  "reason": "3"
+ },
+ {
+  "id": 1278425573013,
+  "expr": "野党が与党を厳しく非難していましたね。",
+  "meaning": "Difficult (archaic)",
+  "reason": "4"
+ },
+ {
+  "id": 1278425726993,
+  "expr": "その事件については当局が調査しています。",
+  "meaning": "Passage / Matter / Case",
+  "reason": "5"
+ },
+ {
+  "id": 1278425923458,
+  "expr": "東京の地価は上がり続けているんだ。",
+  "meaning": "Continue",
+  "reason": "6"
+ },
+ {
+  "id": 1278426354085,
+  "expr": "政治の体制を変える必要があります。",
+  "meaning": "(sentence, key word: 要)",
+  "reason": "7"
+ },
+ {
+  "id": 1278426467324,
+  "expr": "民間",
+  "meaning": "Private sector",
+  "reason": "8"
+ },
+ {
+  "id": 1278511917524,
+  "expr": "この辺りの家賃の相場はいくらですか。",
+  "meaning": "Edge / Side / Vicinity",
+  "reason": "9"
+ },
+ {
+  "id": 1278511986177,
+  "expr": "果たす (二番目の意味）",
+  "meaning": "Fulfill (second meaning)",
+  "reason": "10"
+ },
+ {
+  "id": 1278511993560,
+  "expr": "彼はしっかりと責任を果たしました。",
+  "meaning": "firmly, steadily, reliably, enough",
+  "reason": "11"
+ },
+ {
+  "id": 1278512090695,
+  "expr": "その件は終わったと認識しています。",
+  "meaning": "Passage / Matter / Case",
+  "reason": "12"
+ },
+ {
+  "id": 1278842562525,
+  "expr": "この商品はトラックで輸送します。",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "13"
+ },
+ {
+  "id": 1280066078078,
+  "expr": "バス代が値上げされました。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "14"
+ },
+ {
+  "id": 1280066169621,
+  "expr": "このズボンは上着と対になっています。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "15"
+ },
+ {
+  "id": 1280066755487,
+  "expr": "彼は昨年入社したの。",
+  "meaning": "Company / Shrine",
+  "reason": "16"
+ },
+ {
+  "id": 1280235795218,
+  "expr": "野菜が値上がりしていますね。",
+  "meaning": "Superior / Senior",
+  "reason": "17"
+ },
+ {
+  "id": 1282052954228,
+  "expr": "謳われる",
+  "meaning": "Stipulated",
+  "reason": "19"
+ },
+ {
+  "id": 1292470932248,
+  "expr": "文才が無いから。。",
+  "meaning": "Squid",
+  "reason": "20"
+ },
+ {
+  "id": 1294745363032,
+  "expr": "〜について訴訟を起こす",
+  "meaning": "Litigation / Lawsuit",
+  "reason": "1"
+ },
+ {
+  "id": 1296731890036,
+  "expr": "沈んだ船を引き上げたんだ。",
+  "meaning": "Raise / Pull up",
+  "reason": "2"
+ },
+ {
+  "id": 1296732265337,
+  "expr": "そのパーティーはカジュアルな服装で大丈夫です。",
+  "meaning": "Safe / All right / Okay",
+  "reason": "3"
+ },
+ {
+  "id": 1296733337411,
+  "expr": "緑を取り戻す必要があります。",
+  "meaning": "We need to restore the greenery.",
+  "reason": "4"
+ },
+ {
+  "id": 1296733439174,
+  "expr": "棒の先端を持って下さい。",
+  "meaning": "Please hold the tip of the stick.",
+  "reason": "5"
+ },
+ {
+  "id": 1307978401808,
+  "expr": "表裏",
+  "meaning": "front and back, two sides",
+  "reason": "6"
+ },
+ {
+  "id": 1308581066887,
+  "expr": "危険性を取る",
+  "meaning": "Take a risk",
+  "reason": "7"
+ },
+ {
+  "id": 1308837632932,
+  "expr": "何世帯？",
+  "meaning": "Obi / Sash",
+  "reason": "8"
+ },
+ {
+  "id": 1309260636199,
+  "expr": "私は空を見上げたの",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "9"
+ },
+ {
+  "id": 1309261081916,
+  "expr": "飛行機が無事着陸したわね。",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1309261517082,
+  "expr": "肉体はいつか滅びます。",
+  "meaning": "Perish / Decay",
+  "reason": "11"
+ },
+ {
+  "id": 1309261555043,
+  "expr": "店に熱帯の果物が並んでいますよ。",
+  "meaning": "Fruit",
+  "reason": "12"
+ },
+ {
+  "id": 1309261744725,
+  "expr": "半面",
+  "meaning": "One side / Half",
+  "reason": "13"
+ },
+ {
+  "id": 1309513696933,
+  "expr": "民主主義について勉強しました。",
+  "meaning": "Master / Proprietor",
+  "reason": "14"
+ },
+ {
+  "id": 1309514033347,
+  "expr": "まもなく飛行機が離陸します",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1309514074353,
+  "expr": "彼は急に立ち上がったの",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "16"
+ },
+ {
+  "id": 1309514859735,
+  "expr": "応援団が試合を盛り上げたんだ",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "17"
+ },
+ {
+  "id": 1309514936237,
+  "expr": "息子に新しい歯が生えました",
+  "meaning": "Tooth",
+  "reason": "18"
+ },
+ {
+  "id": 1309515155793,
+  "expr": "この会社は急成長を遂げました",
+  "meaning": "Company / Shrine",
+  "reason": "19"
+ },
+ {
+  "id": 1309515537599,
+  "expr": "子供が紙飛行機を飛ばしています",
+  "meaning": "Line / Row",
+  "reason": "20"
+ },
+ {
+  "id": 1310997965683,
+  "expr": "空港へ彼女を出迎えに行きました。",
+  "meaning": "To go to pick up / To meet",
+  "reason": "1"
+ },
+ {
+  "id": 1310998318473,
+  "expr": "彼はおまんじゅうを一口で食べたの。",
+  "meaning": "Cliché",
+  "reason": "3"
+ },
+ {
+  "id": 1310998356478,
+  "expr": "娘を保育園に迎えに行きます。",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1310998523336,
+  "expr": "セーターが縮んでしまったな。",
+  "meaning": "Die / Pass away",
+  "reason": "5"
+ },
+ {
+  "id": 1310998697850,
+  "expr": "私たちは日帰りで京都に行きました。",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1310998821286,
+  "expr": "大きな音にびっくりして飛び上がりました。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "7"
+ },
+ {
+  "id": 1311598117494,
+  "expr": "猿が木にぶら下がってるな。",
+  "meaning": "Die / Pass away",
+  "reason": "8"
+ },
+ {
+  "id": 1311598959327,
+  "expr": "車が前に割り込んできた。",
+  "meaning": "A car cut in front of me.",
+  "reason": "9"
+ },
+ {
+  "id": 1311600218585,
+  "expr": "彼に不運な出来事が起こったの。",
+  "meaning": "(contraction of ことだ) / The fact that",
+  "reason": "10"
+ },
+ {
+  "id": 1311600284437,
+  "expr": "今日は日用品の買い物をした。",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "11"
+ },
+ {
+  "id": 1311600417116,
+  "expr": "あの高い建物が都庁です。",
+  "meaning": "High / Expensive",
+  "reason": "12"
+ },
+ {
+  "id": 1311600891346,
+  "expr": "職場での男女不平等はよく見られるね。",
+  "meaning": "Complaint / Grievance",
+  "reason": "13"
+ },
+ {
+  "id": 1311601472689,
+  "expr": "病院でレントゲンを撮ったよ。",
+  "meaning": "Illness / Sickness",
+  "reason": "14"
+ },
+ {
+  "id": 1311601883403,
+  "expr": "彼は真夜中に帰ってきたの。",
+  "meaning": "Truth / Reality",
+  "reason": "15"
+ },
+ {
+  "id": 1311602132680,
+  "expr": "仕事には慣れも必要です。",
+  "meaning": "Getting used to the work is also necessary.",
+  "reason": "16"
+ },
+ {
+  "id": 1318751121581,
+  "expr": "年配の人に席を譲りました。",
+  "meaning": "Middle-aged / Elderly",
+  "reason": "1"
+ },
+ {
+  "id": 1318751352016,
+  "expr": "私は数学が不得意です。",
+  "meaning": "Profit / Gain",
+  "reason": "2"
+ },
+ {
+  "id": 1318751666762,
+  "expr": "この辺は住宅が立て込んで います。",
+  "meaning": "Edge / Side / Vicinity",
+  "reason": "3"
+ },
+ {
+  "id": 1319721553256,
+  "expr": "その店に何十人も行列していたよ。",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1319721622860,
+  "expr": "行方",
+  "meaning": "Line / Row",
+  "reason": "5"
+ },
+ {
+  "id": 1319721709516,
+  "expr": "主人の使いで市役所に行くところです。",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1319722033246,
+  "expr": "この階段は18段ありますね。",
+  "meaning": "Step / Level",
+  "reason": "7"
+ },
+ {
+  "id": 1320227299204,
+  "expr": "言わずもがな",
+  "meaning": "Die / Pass away",
+  "reason": "8"
+ },
+ {
+  "id": 1320241455922,
+  "expr": "このフライトの飛行時間は約3時間です。",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1320242987436,
+  "expr": "飛行機の運賃が払い戻されたの。",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1320318016374,
+  "expr": "町角にカフェがありました。",
+  "meaning": "Corner / Horn",
+  "reason": "11"
+ },
+ {
+  "id": 1320319673026,
+  "expr": "例年8月は雨が少ないね。",
+  "meaning": "Few / Little",
+  "reason": "12"
+ },
+ {
+  "id": 1320320574836,
+  "expr": "この写真を引き伸ばしてください。",
+  "meaning": "Truth / Reality",
+  "reason": "13"
+ },
+ {
+  "id": 1320321465571,
+  "expr": "この本は薄くてぺらぺらですね。",
+  "meaning": "Japanese pampas grass (susuki)",
+  "reason": "14"
+ },
+ {
+  "id": 1320406877070,
+  "expr": "とじる",
+  "meaning": "To bind / To fasten",
+  "reason": "15"
+ },
+ {
+  "id": 1320407565538,
+  "expr": "人々は立ち止まって上を見上げたの。",
+  "meaning": "Superior / Higher",
+  "reason": "16"
+ },
+ {
+  "id": 1320407811146,
+  "expr": "あの動物は陸上で生活しています。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "17"
+ },
+ {
+  "id": 1320408272885,
+  "expr": "ふわふわの布団に寝たよ。",
+  "meaning": "Futon",
+  "reason": "18"
+ },
+ {
+  "id": 1320408605109,
+  "expr": "あの道路は通行止めだそうです。",
+  "meaning": "Line / Row",
+  "reason": "19"
+ },
+ {
+  "id": 1320510209666,
+  "expr": "日々の努力が大切です。",
+  "meaning": "Effort",
+  "reason": "20"
+ },
+ {
+  "id": 1320566291786,
+  "expr": "カップルがべたべたしているね。",
+  "meaning": "Cliché",
+  "reason": "1"
+ },
+ {
+  "id": 1320567559547,
+  "expr": "私の動きを真似てください。",
+  "meaning": "Truth / Reality",
+  "reason": "2"
+ },
+ {
+  "id": 1320664226273,
+  "expr": "ウミガメが陸に上がってきたんだ。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "3"
+ },
+ {
+  "id": 1320664602543,
+  "expr": "彼女は割り箸を使わず、自分の箸を使うの。",
+  "meaning": "Ratio / Share",
+  "reason": "4"
+ },
+ {
+  "id": 1320665703435,
+  "expr": "寝坊して新幹線に乗り遅れたよ。",
+  "meaning": "Main line",
+  "reason": "5"
+ },
+ {
+  "id": 1320665946060,
+  "expr": "携帯電話を水で濡らしてしまったんだ。",
+  "meaning": "(Sentence) I accidentally got my cell phone wet with water.",
+  "reason": "6"
+ },
+ {
+  "id": 1320922200933,
+  "expr": "血液型",
+  "meaning": "type, pattern, mold",
+  "reason": "7"
+ },
+ {
+  "id": 1320929134052,
+  "expr": "暴力団(員)",
+  "meaning": "Gangster",
+  "reason": "9"
+ },
+ {
+  "id": 1320929523195,
+  "expr": "韻を踏む",
+  "meaning": "Rhyme",
+  "reason": "10"
+ },
+ {
+  "id": 1320936522634,
+  "expr": "噛む",
+  "meaning": "Bite / Chew",
+  "reason": "12"
+ },
+ {
+  "id": 1320938468788,
+  "expr": "代入する",
+  "meaning": "Substitute / Assign",
+  "reason": "13"
+ },
+ {
+  "id": 1321014824776,
+  "expr": "庇う",
+  "meaning": "Protect / Shield",
+  "reason": "14"
+ },
+ {
+  "id": 1321015892654,
+  "expr": "煩雑（な）",
+  "meaning": "Complicated / Burdensome",
+  "reason": "15"
+ },
+ {
+  "id": 1321015907942,
+  "expr": "煩う",
+  "meaning": "Be troubled / Suffer / Bother",
+  "reason": "16"
+ },
+ {
+  "id": 1321015921290,
+  "expr": "煩わす",
+  "meaning": "Bother / Annoy / Disturb",
+  "reason": "17"
+ },
+ {
+  "id": 1321015948536,
+  "expr": "煩わしい",
+  "meaning": "Bothersome / Troublesome / Irksome",
+  "reason": "18"
+ },
+ {
+  "id": 1321016887491,
+  "expr": "本の虫",
+  "meaning": "Bookworm",
+  "reason": "19"
+ },
+ {
+  "id": 1321167281826,
+  "expr": "仁術",
+  "meaning": "Art / Technique",
+  "reason": "20"
+ },
+ {
+  "id": 1321167818999,
+  "expr": "働き盛り",
+  "meaning": "Prime of one's working life",
+  "reason": "1"
+ },
+ {
+  "id": 1321270486552,
+  "expr": "それはいかにもトムらしい",
+  "meaning": "Indeed / Truly",
+  "reason": "3"
+ },
+ {
+  "id": 1321270521061,
+  "expr": "自分の誕生日を忘れるなんていかにも彼らしい",
+  "meaning": "Indeed / Just as expected",
+  "reason": "4"
+ },
+ {
+  "id": 1321270569610,
+  "expr": "正しく",
+  "meaning": "Exactly / Truly",
+  "reason": "5"
+ },
+ {
+  "id": 1321270635024,
+  "expr": "彼は誠実だし、優しいし、正しく私の理想の男性だ。",
+  "meaning": "He is sincere, kind, and exactly my ideal man.",
+  "reason": "6"
+ },
+ {
+  "id": 1321271013834,
+  "expr": "もうこの会社に未練はない",
+  "meaning": "I have no more attachment to this company.",
+  "reason": "9"
+ },
+ {
+  "id": 1321272170348,
+  "expr": "感染性の",
+  "meaning": "Infectious",
+  "reason": "16"
+ },
+ {
+  "id": 1321272293667,
+  "expr": "凝る",
+  "meaning": "Be absorbed / Be keen on",
+  "reason": "18"
+ },
+ {
+  "id": 1321356472710,
+  "expr": "～が早いか",
+  "meaning": "as soon as",
+  "reason": "2"
+ },
+ {
+  "id": 1321703329888,
+  "expr": "真のマンチェスター市民のクラブ",
+  "meaning": "Truth / Reality",
+  "reason": "8"
+ },
+ {
+  "id": 1321705018118,
+  "expr": "真のマリオ",
+  "meaning": "Truth / Reality",
+  "reason": "9"
+ },
+ {
+  "id": 1321706682042,
+  "expr": "下ネタ",
+  "meaning": "Material / topic / ingredient",
+  "reason": "10"
+ },
+ {
+  "id": 1321714298238,
+  "expr": "口にするな",
+  "meaning": "Die / Pass away",
+  "reason": "11"
+ },
+ {
+  "id": 1321961625504,
+  "expr": "風邪が流行っています",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1322664414071,
+  "expr": "彼はあの赤毛の女の子に気があるみたいだ",
+  "meaning": "Red hair / Ginger hair",
+  "reason": "3"
+ },
+ {
+  "id": 1322666025910,
+  "expr": "強姦する",
+  "meaning": "Rape",
+  "reason": "14"
+ },
+ {
+  "id": 1322977011472,
+  "expr": "大丈夫と強がる",
+  "meaning": "Safe / All right / Okay",
+  "reason": "2"
+ },
+ {
+  "id": 1322979307713,
+  "expr": "過密なスケジュール",
+  "meaning": "Die / Pass away",
+  "reason": "4"
+ },
+ {
+  "id": 1323773243131,
+  "expr": "X を理由に Y",
+  "meaning": "Reason",
+  "reason": "6"
+ },
+ {
+  "id": 1324986938412,
+  "expr": "金星",
+  "meaning": "Venus (Planet) / Victory Star",
+  "reason": "8"
+ },
+ {
+  "id": 1324990053486,
+  "expr": "人口重力",
+  "meaning": "artificial gravity",
+  "reason": "9"
+ },
+ {
+  "id": 1325313434309,
+  "expr": "酔っ払いは警官に「くそったれ」と絡んだ",
+  "meaning": "Cop / Officer",
+  "reason": "10"
+ },
+ {
+  "id": 1325326018270,
+  "expr": "せっかく上京したのだから見物がてら、買い物でもしよう。",
+  "meaning": "Superior / Higher-up",
+  "reason": "11"
+ },
+ {
+  "id": 1325509549474,
+  "expr": "彼女は前言を取り消した",
+  "meaning": "She retracted her previous statement.",
+  "reason": "12"
+ },
+ {
+  "id": 1325568413352,
+  "expr": "彼の手口を見抜く",
+  "meaning": "To pull out / To extract / To surpass",
+  "reason": "13"
+ },
+ {
+  "id": 1325598248903,
+  "expr": "現行の教科書",
+  "meaning": "Line / Row",
+  "reason": "14"
+ },
+ {
+  "id": 1325837905702,
+  "expr": "取得する",
+  "meaning": "Profit / Gain",
+  "reason": "17"
+ },
+ {
+  "id": 1325837973673,
+  "expr": "受験資格",
+  "meaning": "Qualification / Certification",
+  "reason": "18"
+ },
+ {
+  "id": 1325839627535,
+  "expr": "一日",
+  "meaning": "tsuitachi",
+  "reason": "19"
+ },
+ {
+  "id": 1335598065860,
+  "expr": "水割りウイスキー",
+  "meaning": "Ratio / Proportion",
+  "reason": "20"
+ },
+ {
+  "id": 1335598096795,
+  "expr": "ウイスキーの水割りを作る",
+  "meaning": "Ratio / Share",
+  "reason": "1"
+ },
+ {
+  "id": 1336149666513,
+  "expr": "半殺しになるまで",
+  "meaning": "Die / Pass away",
+  "reason": "3"
+ },
+ {
+  "id": 1336491113772,
+  "expr": "行き過ぎる",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1343464859411,
+  "expr": "彼は昨日デートをすっぽかした",
+  "meaning": "He stood me up on our date yesterday.",
+  "reason": "6"
+ },
+ {
+  "id": 1350360733035,
+  "expr": "忍び合う",
+  "meaning": "Secret meeting",
+  "reason": "12"
+ },
+ {
+  "id": 1360653444109,
+  "expr": "日本の習慣に即して&nbsp;",
+  "meaning": "Mere / Just",
+  "reason": "11"
+ },
+ {
+  "id": 1360653583669,
+  "expr": "～ともなく",
+  "meaning": "Die / Pass away",
+  "reason": "12"
+ },
+ {
+  "id": 1360653961648,
+  "expr": "ゴロゴロしながら見るともなく外を見ると、アンパンマンがいました！ &nbsp;",
+  "meaning": "To See / To Look",
+  "reason": "14"
+ },
+ {
+  "id": 1360653975722,
+  "expr": "我が家ではいつからともなしに正月にスキーに行く習慣が始まった。&nbsp;",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1360685463133,
+  "expr": "量が少ないだの不味いだの",
+  "meaning": "Small / Few",
+  "reason": "17"
+ },
+ {
+  "id": 1360756681486,
+  "expr": "行くかいがある",
+  "meaning": "Line / Row",
+  "reason": "19"
+ },
+ {
+  "id": 1360757252671,
+  "expr": "のなんのって Grammar",
+  "meaning": "Die / Pass away",
+  "reason": "20"
+ },
+ {
+  "id": 1360822923104,
+  "expr": "すんわち",
+  "meaning": "Namely / In other words",
+  "reason": "1. すんわち"
+ },
+ {
+  "id": 1360920763182,
+  "expr": "引き上げる （Another meaning)",
+  "meaning": "Pull up / Raise / Withdraw",
+  "reason": "3. 引き上げる （Another meaning)"
+ },
+ {
+  "id": 1360926704560,
+  "expr": "骨豚",
+  "meaning": "Stocky / Big-boned",
+  "reason": "11. 骨豚"
+ },
+ {
+  "id": 1361258370323,
+  "expr": "行き届く",
+  "meaning": "Line / Row",
+  "reason": "12. 行き届く"
+ },
+ {
+  "id": 1361260621755,
+  "expr": "悪趣味",
+  "meaning": "Bad taste",
+  "reason": "13. 悪趣味"
+ },
+ {
+  "id": 1361335409992,
+  "expr": "不正規",
+  "meaning": "Irregular / Non-standard",
+  "reason": "19. 不正規"
+ },
+ {
+  "id": 1361716468705,
+  "expr": "廃物",
+  "meaning": "Waste / Trash",
+  "reason": "3"
+ },
+ {
+  "id": 1361716537719,
+  "expr": "食い殺す",
+  "meaning": "To Kill and Eat",
+  "reason": "4"
+ },
+ {
+  "id": 1361799342694,
+  "expr": "彼女は足の痛みをものともせずにマラソンを走り抜いた。&nbsp;",
+  "meaning": "She ran through the marathon despite the pain in her legs.",
+  "reason": "11"
+ },
+ {
+  "id": 1361799370989,
+  "expr": "周囲の反対をものともせずに、二人は結婚した。&nbsp;",
+  "meaning": "[Marriage]",
+  "reason": "12"
+ },
+ {
+  "id": 1361799382285,
+  "expr": "立木さんは病気をものともせずにレースを走り切って勝った。&nbsp;",
+  "meaning": "Mr. Tatsuiki won the race by running through it despite his illness.",
+  "reason": "13"
+ },
+ {
+  "id": 1361799410301,
+  "expr": "敵の攻撃を物ともせず部隊は突進した。&nbsp;",
+  "meaning": "Charge / Rush",
+  "reason": "14"
+ },
+ {
+  "id": 1361799577990,
+  "expr": "木にとっては枝は人間の手足に相当する。&nbsp;",
+  "meaning": "Branch",
+  "reason": "16"
+ },
+ {
+  "id": 1363710968201,
+  "expr": "有限実行",
+  "meaning": "Practice what you preach",
+  "reason": "19"
+ },
+ {
+  "id": 1363794111403,
+  "expr": "時代が時代なら、そんな服装も悪くはないのかもしれないが、今ではおよそ古臭い。",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "2"
+ },
+ {
+  "id": 1363794345779,
+  "expr": "彼はあくまでも日本の参戦に反対を唱え続けた。",
+  "meaning": "Just / Only / Mere",
+  "reason": "4"
+ },
+ {
+  "id": 1363795877447,
+  "expr": "余程おなかが空いていたのだろう。食べるわ食べるわ、またたく間に多いな茶わんでご飯を５杯も平らげた",
+  "meaning": "He must have been very hungry. He ate and ate, and in the blink of an eye, he po",
+  "reason": "5"
+ },
+ {
+  "id": 1363796237117,
+  "expr": "ラジオによると、北海で嵐が起こるとのことだ。",
+  "meaning": "Due to / By (cause)",
+  "reason": "6"
+ },
+ {
+  "id": 1363970587656,
+  "expr": "まさかのときに備えて貯蓄せよ。",
+  "meaning": "That (literary) / Yonder",
+  "reason": "7"
+ },
+ {
+  "id": 1363970722313,
+  "expr": "たとえいくらかかろうともその傑作は手に入れると、その大富豪は言い張った。",
+  "meaning": "The wealthy man insisted that he would obtain that masterpiece no matter how muc",
+  "reason": "8"
+ },
+ {
+  "id": 1364023503151,
+  "expr": "彼らは去年の夏は山地の保養地へ行った。",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1364023847317,
+  "expr": "君の英語は申し分ありません。",
+  "meaning": "Fault / Objection",
+  "reason": "10"
+ },
+ {
+  "id": 1364026882531,
+  "expr": "君の行いはクラスの不名誉だ。",
+  "meaning": "Dishonor",
+  "reason": "11"
+ },
+ {
+  "id": 1364026920223,
+  "expr": "公衆の便宜は尊重されねばならない。",
+  "meaning": "Public convenience must be respected.",
+  "reason": "12"
+ },
+ {
+  "id": 1364026947616,
+  "expr": "このギターは音色があっている。",
+  "meaning": "This guitar has a good tone.",
+  "reason": "13"
+ },
+ {
+  "id": 1364130674085,
+  "expr": "切実",
+  "meaning": "Urgent / Earnest / Preching",
+  "reason": "14"
+ },
+ {
+  "id": 1364131394372,
+  "expr": "彼は花壇の昆虫を見るためにかがみこんだ。",
+  "meaning": "To See / To Look",
+  "reason": "15"
+ },
+ {
+  "id": 1364170303193,
+  "expr": "彼はその判決を不服として上級裁判所に上告した",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "16"
+ },
+ {
+  "id": 1364170704585,
+  "expr": "水素と酸素が結合して水になる。",
+  "meaning": "Water",
+  "reason": "17"
+ },
+ {
+  "id": 1364170957337,
+  "expr": "荒野を開拓する。",
+  "meaning": "(Sentence fragment)",
+  "reason": "18"
+ },
+ {
+  "id": 1364171087313,
+  "expr": "開拓者達は現地人たちから毛皮を物々交換で手に入れた。",
+  "meaning": "Barter / Exchange",
+  "reason": "19"
+ },
+ {
+  "id": 1364171258857,
+  "expr": "市長は私に身分証明書を交付した。",
+  "meaning": "Proof / Evidence",
+  "reason": "20"
+ },
+ {
+  "id": 1364196853967,
+  "expr": "その犬は小さな男の子に向かって唸った。",
+  "meaning": "Die / Pass away",
+  "reason": "1"
+ },
+ {
+  "id": 1364197178574,
+  "expr": "「少女の部屋へ行く」というのは「トイレへ行く」ということの婉曲表現です。",
+  "meaning": "Line / Row",
+  "reason": "2"
+ },
+ {
+  "id": 1364197745533,
+  "expr": "この年鑑には美しい写真がたくさん載っている。",
+  "meaning": "Truth / Reality",
+  "reason": "3"
+ },
+ {
+  "id": 1364198019370,
+  "expr": "悪天候が式を台無しにした。",
+  "meaning": "Ruined / Spoiled",
+  "reason": "4"
+ },
+ {
+  "id": 1364198463950,
+  "expr": "用紙を補充しなければならない。",
+  "meaning": "Form / Paper",
+  "reason": "5"
+ },
+ {
+  "id": 1364306134883,
+  "expr": "彼は来月中国へ視察旅行に出かけます。",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1364308353585,
+  "expr": "その戯曲はうまく舞台にのらなかった。",
+  "meaning": "Tune / Piece",
+  "reason": "7"
+ },
+ {
+  "id": 1364308683403,
+  "expr": "私はこの古い麦藁帽子にとても愛着がある。",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "8"
+ },
+ {
+  "id": 1364308696852,
+  "expr": "彼はどんな藁をもつかむだろう。",
+  "meaning": "Die / Pass away",
+  "reason": "9"
+ },
+ {
+  "id": 1364367947780,
+  "expr": "彼は今世紀最高のピアニストだと言って差し支えないでしょう。",
+  "meaning": "No Problem / Acceptable",
+  "reason": "10"
+ },
+ {
+  "id": 1364459521162,
+  "expr": "彼らは何でも古い慣習にしがみつく。",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "11"
+ },
+ {
+  "id": 1364459529084,
+  "expr": "私はムスリムではないので断食を守る義務はないのだが、同じアパートで暮らす以上、そうした慣習に配慮することは大事なことだ。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "12"
+ },
+ {
+  "id": 1364459574859,
+  "expr": "詰る",
+  "meaning": "To be clogged",
+  "reason": "13"
+ },
+ {
+  "id": 1364459727218,
+  "expr": "世の中をなじる者は世の中からなじられる。",
+  "meaning": "Die / Pass away",
+  "reason": "14"
+ },
+ {
+  "id": 1364460084292,
+  "expr": "その慣行は廃止すべきだ。",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1364460507226,
+  "expr": "彼女の条件が結婚相手を選ぶ際の優先事項だ。",
+  "meaning": "Her conditions are the priority when choosing a marriage partner.",
+  "reason": "16"
+ },
+ {
+  "id": 1364460887684,
+  "expr": "彼はそれ以上怒りを堪える事が出来なかった。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "17"
+ },
+ {
+  "id": 1364461102244,
+  "expr": "彼は怒りで逆上していた。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "18"
+ },
+ {
+  "id": 1364461971281,
+  "expr": "彼は階級差別の廃止を主張した。",
+  "meaning": "Master / Owner",
+  "reason": "19"
+ },
+ {
+  "id": 1364463384699,
+  "expr": "大なり小なり",
+  "meaning": "More or less",
+  "reason": "20"
+ },
+ {
+  "id": 1364624747906,
+  "expr": "色盲のために、色彩の区別ができない人もいる。",
+  "meaning": "Person",
+  "reason": "1"
+ },
+ {
+  "id": 1364624888559,
+  "expr": "収賄事件は政府に疑惑を投げかけた。",
+  "meaning": "Passage / Matter / Case",
+  "reason": "2"
+ },
+ {
+  "id": 1364625228237,
+  "expr": "滑稽な話をしている真最中に彼に電話がかかってきたので話を中止した。",
+  "meaning": "Truth / Reality",
+  "reason": "3"
+ },
+ {
+  "id": 1364625319351,
+  "expr": "彼は私の真ん前にすわった。",
+  "meaning": "Truth / Reality",
+  "reason": "4"
+ },
+ {
+  "id": 1364627798978,
+  "expr": "職場に、自動販売機を備え付ける。",
+  "meaning": "Be Prepared / Readiness",
+  "reason": "5"
+ },
+ {
+  "id": 1364658809552,
+  "expr": "酸は金属を侵す。",
+  "meaning": "Metal",
+  "reason": "6"
+ },
+ {
+  "id": 1364664774660,
+  "expr": "先着順に並んでください。",
+  "meaning": "Average / Ordinary",
+  "reason": "7"
+ },
+ {
+  "id": 1364664884188,
+  "expr": "邸宅",
+  "meaning": "Mansion / Residence",
+  "reason": "8"
+ },
+ {
+  "id": 1364664977132,
+  "expr": "予算は均衡がとれていなければならない。",
+  "meaning": "Balance / Equilibrium",
+  "reason": "9"
+ },
+ {
+  "id": 1364665024631,
+  "expr": "貿易不均衡が大きな問題であるように思える。",
+  "meaning": "Trade imbalance seems to be a big problem.",
+  "reason": "10"
+ },
+ {
+  "id": 1364665242596,
+  "expr": "そんな甘口には乗らないよ。",
+  "meaning": "I won't fall for such sweet talk.",
+  "reason": "11"
+ },
+ {
+  "id": 1364744668907,
+  "expr": "私はあなたを時々見掛ける。",
+  "meaning": "Die / Pass away",
+  "reason": "12"
+ },
+ {
+  "id": 1364745417209,
+  "expr": "アメリカにおいてコンピューター犯罪を防止する法律が制定された。",
+  "meaning": "Enactment / Establishment (of laws/regulations)",
+  "reason": "13"
+ },
+ {
+  "id": 1364747057308,
+  "expr": "私は岸辺で美しい貝殻を見つけた。",
+  "meaning": "Edge / Side / Vicinity",
+  "reason": "14"
+ },
+ {
+  "id": 1364747184762,
+  "expr": "彼女の抱負は室内装飾家になることです。",
+  "meaning": "Her ambition is to become an interior decorator.",
+  "reason": "15"
+ },
+ {
+  "id": 1364747324897,
+  "expr": "彼らは結婚式の日取りを繰り上げた。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "16"
+ },
+ {
+  "id": 1364748063207,
+  "expr": "その赤ん坊は正常な発育を示した。",
+  "meaning": "Die / Pass away",
+  "reason": "17"
+ },
+ {
+  "id": 1364823383822,
+  "expr": "彼はその経歴の絶頂にあった時、スキャンダルが起こって彼を没落させた",
+  "meaning": "Career / Background",
+  "reason": "18"
+ },
+ {
+  "id": 1364823440526,
+  "expr": "この決定は諸君全部を拘束するものではない。",
+  "meaning": "This decision does not bind all of you.",
+  "reason": "19"
+ },
+ {
+  "id": 1364823488626,
+  "expr": "悪名高い反乱兵はついに捕らえられ、拘置所に身柄を拘束された。",
+  "meaning": "Detention / Custody",
+  "reason": "20"
+ },
+ {
+  "id": 1364824501773,
+  "expr": "その機械は精巧に出来ているので、すぐ壊れる。",
+  "meaning": "That machine is so delicately made that it breaks easily.",
+  "reason": "1"
+ },
+ {
+  "id": 1364824568605,
+  "expr": "彼と彼女と２人きりになれたほんの束の間に、デートをしてくれと頼んだ。",
+  "meaning": "Brief moment / Instant",
+  "reason": "2"
+ },
+ {
+  "id": 1364824609755,
+  "expr": "社会党の猛烈な反対にもかかわらず、その議案は過半数で可決された。",
+  "meaning": "Despite fierce opposition from the Socialist Party, the bill was passed by a maj",
+  "reason": "3"
+ },
+ {
+  "id": 1364913848862,
+  "expr": "私があなたに１ドル払えば清算がつく。",
+  "meaning": "Die / Pass away",
+  "reason": "4"
+ },
+ {
+  "id": 1364914578497,
+  "expr": "はるか遠方に稲妻が走るのが見えた。",
+  "meaning": "Rice plant",
+  "reason": "5"
+ },
+ {
+  "id": 1364995512328,
+  "expr": "「みろ、お前のお陰でフラれまくりだぞ」「そう？日頃の行いのせいじゃない？」",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1364996536699,
+  "expr": "彼は過密スケジュールを都合して、私の舞台を見に来てくれた。",
+  "meaning": "Capital / Metropolis",
+  "reason": "7"
+ },
+ {
+  "id": 1364996724505,
+  "expr": "母は台所でせっせと料理しながら歌を口ずさんでいた",
+  "meaning": "Diligently / Busily",
+  "reason": "8"
+ },
+ {
+  "id": 1364997338246,
+  "expr": "投資の収益は高いだろう。",
+  "meaning": "High / Expensive",
+  "reason": "9"
+ },
+ {
+  "id": 1364997357731,
+  "expr": "その会社の収益性が改善した。",
+  "meaning": "Company / Shrine",
+  "reason": "10"
+ },
+ {
+  "id": 1364997369319,
+  "expr": "その投資は現在６％の収益を彼にもたらしている。",
+  "meaning": "That investment is currently yielding a 6% return for him.",
+  "reason": "11"
+ },
+ {
+  "id": 1364997532720,
+  "expr": "彼らはそのプロジェクトが思ったように収益を上げずに、意気消沈していた。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "12"
+ },
+ {
+  "id": 1364997582450,
+  "expr": "君は計画を遣り通さなければならない。",
+  "meaning": "[Total / Sum]",
+  "reason": "13"
+ },
+ {
+  "id": 1364997767234,
+  "expr": "彼は生まれつき温和な気質だ。",
+  "meaning": "He has a naturally gentle disposition.",
+  "reason": "14"
+ },
+ {
+  "id": 1364998048532,
+  "expr": "資金の貸し手は高利益の時期を享受している。",
+  "meaning": "Lenders are enjoying a period of high profits.",
+  "reason": "15"
+ },
+ {
+  "id": 1364999723580,
+  "expr": "彼女は国際的に著名な画家です。",
+  "meaning": "She is an internationally renowned painter.",
+  "reason": "16"
+ },
+ {
+  "id": 1364999867834,
+  "expr": "からなる",
+  "meaning": "Die / Pass away",
+  "reason": "17"
+ },
+ {
+  "id": 1364999900702,
+  "expr": "水分子は、２個の水素原子と１個の酸素原子からなる",
+  "meaning": "Atom",
+  "reason": "18"
+ },
+ {
+  "id": 1364999908873,
+  "expr": "これらの２つの分子が異なったスピードで動いていることを示すだけでは不十分である。",
+  "meaning": "Show / Indicate / Demonstrate",
+  "reason": "19"
+ },
+ {
+  "id": 1365083753831,
+  "expr": "許すべからざる行為。&nbsp;",
+  "meaning": "Line / Row",
+  "reason": "20"
+ },
+ {
+  "id": 1365084405208,
+  "expr": "殺人現場は再三にわたって捜査が行われた。",
+  "meaning": "Line / Row",
+  "reason": "1"
+ },
+ {
+  "id": 1365086178683,
+  "expr": "なるほど、これだけの規模のテロが起きると人々は恐怖に捕われるけれど、自分でコントロールできないことをくよくよ心配しても仕方がないだろう。",
+  "meaning": "Skit / comedy sketch",
+  "reason": "2"
+ },
+ {
+  "id": 1365164347204,
+  "expr": "目覚まし時計は今やわき役?",
+  "meaning": "Alarm Clock Now a Supporting Role?",
+  "reason": "3"
+ },
+ {
+  "id": 1365168986222,
+  "expr": "家が壊されたのはその家族に止まらず，町全体に影響受けた。",
+  "meaning": "Influence",
+  "reason": "4"
+ },
+ {
+  "id": 1365169250338,
+  "expr": "毎日のように我が家の上空をコウモリが何十匹も乱舞する。",
+  "meaning": "Upper sky",
+  "reason": "5"
+ },
+ {
+  "id": 1365169555222,
+  "expr": "死刑に至っても、俺の魂自体は永遠に生き続ける。",
+  "meaning": "Itself",
+  "reason": "6"
+ },
+ {
+  "id": 1365170663068,
+  "expr": "年期",
+  "meaning": "Menopause / Climacteric",
+  "reason": "7"
+ },
+ {
+  "id": 1365173234947,
+  "expr": "鮮明な",
+  "meaning": "Vivid / Clear",
+  "reason": "8"
+ },
+ {
+  "id": 1366079525095,
+  "expr": "今年から修学旅行先が北海道になり、飛行機で行くともなると、胸を躍らさずにはいられなかった。",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1366133498412,
+  "expr": "この価格には当社の専門家による4時間の講習料金も含まれております。 &nbsp;",
+  "meaning": "Due to / By (cause)",
+  "reason": "10"
+ },
+ {
+  "id": 1366134185174,
+  "expr": "風邪引いたが仕事を休むほどのことではない",
+  "meaning": "I caught a cold, but it's not enough to take time off work.",
+  "reason": "11"
+ },
+ {
+  "id": 1366261514378,
+  "expr": "彼はアリバイが成立しなかったことから犯行の嫌疑がかかった。",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1366261786461,
+  "expr": "性能から言って、このエンジンをしのぐものは少ない。",
+  "meaning": "Few / Little",
+  "reason": "13"
+ },
+ {
+  "id": 1366302116432,
+  "expr": "吉野家が閉まっていたから、松屋に行くはめになった。",
+  "meaning": "Pine",
+  "reason": "14"
+ },
+ {
+  "id": 1366302265059,
+  "expr": "泡を立てないでください",
+  "meaning": "Please don't create bubbles.",
+  "reason": "15"
+ },
+ {
+  "id": 1366302333378,
+  "expr": "袖口",
+  "meaning": "Cuff / Armhole (of a shirt)",
+  "reason": "16"
+ },
+ {
+  "id": 1366422873654,
+  "expr": "滑走路",
+  "meaning": "Run way",
+  "reason": "17"
+ },
+ {
+  "id": 1366516281780,
+  "expr": "しろと言う",
+  "meaning": "Order / Command",
+  "reason": "18"
+ },
+ {
+  "id": 1366563160225,
+  "expr": "彼はみんなが聞いていようがおかまいなしで、上司の悪口を言っている",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "19"
+ },
+ {
+  "id": 1366563414423,
+  "expr": "異なる特許制度の世界的統一に向けて交渉が開始された",
+  "meaning": "Strange / Odd",
+  "reason": "20"
+ },
+ {
+  "id": 1366609098648,
+  "expr": "口実",
+  "meaning": "Forehead / Amount",
+  "reason": "2"
+ },
+ {
+  "id": 1367041854344,
+  "expr": "一顧だにしない",
+  "meaning": "Not give a second glance",
+  "reason": "4"
+ },
+ {
+  "id": 1367041927568,
+  "expr": "人間は他の種を絶滅させるような環境を作り出しても一顧だにしない。",
+  "meaning": "Humans do not give a second glance even when creating environments that drive ot",
+  "reason": "5"
+ },
+ {
+  "id": 1367041986397,
+  "expr": "会社が会社ならもう少しましな給料を出してくれるのだろうが。",
+  "meaning": "Company / Shrine",
+  "reason": "6"
+ },
+ {
+  "id": 1367164312991,
+  "expr": "行列 Again",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1367859997317,
+  "expr": "彼女は重度の身体障害をものともせず、自分の人生をつかみった。",
+  "meaning": "She overcame severe physical disabilities and seized her own life.",
+  "reason": "10"
+ },
+ {
+  "id": 1368026651374,
+  "expr": "こまめに保存することをお忘れなく！",
+  "meaning": "Don't forget to save frequently!",
+  "reason": "11"
+ },
+ {
+  "id": 1369041282274,
+  "expr": "激怒",
+  "meaning": "Furios / Enged",
+  "reason": "14"
+ },
+ {
+  "id": 1369049024999,
+  "expr": "古参",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "15"
+ },
+ {
+  "id": 1370945097067,
+  "expr": "行く手",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1371019663771,
+  "expr": "小首",
+  "meaning": "Tilt of the head",
+  "reason": "18"
+ },
+ {
+  "id": 1371020258672,
+  "expr": "首を横に降る",
+  "meaning": "shake one's head",
+  "reason": "4"
+ },
+ {
+  "id": 1371021040330,
+  "expr": "透かさず",
+  "meaning": "Promptly / Immediately",
+  "reason": "10"
+ },
+ {
+  "id": 1371181743169,
+  "expr": "窟",
+  "meaning": "Cave / Den / Slum (archaic)",
+  "reason": "18"
+ },
+ {
+  "id": 1371184291083,
+  "expr": "濃度",
+  "meaning": "Concentratio / Densty",
+  "reason": "19"
+ },
+ {
+  "id": 1371191262754,
+  "expr": "打ち止め",
+  "meaning": "Last Performance / End",
+  "reason": "1"
+ },
+ {
+  "id": 1371191404463,
+  "expr": "古めかしい",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "2"
+ },
+ {
+  "id": 1371475833767,
+  "expr": "行き着く",
+  "meaning": "Line / Row",
+  "reason": "3"
+ },
+ {
+  "id": 1371479594466,
+  "expr": "行き当たる",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1371484736993,
+  "expr": "取り付ける again",
+  "meaning": "Install / Attach / again",
+  "reason": "6"
+ },
+ {
+  "id": 1371539298649,
+  "expr": "伍",
+  "meaning": "Five (formal)",
+  "reason": "8"
+ },
+ {
+  "id": 1371540194934,
+  "expr": "始まらない",
+  "meaning": "Pointless / Useless",
+  "reason": "12"
+ },
+ {
+  "id": 1372092765170,
+  "expr": "向き直る",
+  "meaning": "Turn around to face",
+  "reason": "4"
+ },
+ {
+  "id": 1372295310685,
+  "expr": "行き倒れ",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1372344275565,
+  "expr": "行き詰まる",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1372576264667,
+  "expr": "行き渡る",
+  "meaning": "Line / Row",
+  "reason": "19"
+ },
+ {
+  "id": 1376670338727,
+  "expr": "歪 (な)",
+  "meaning": "Die / Pass away",
+  "reason": "13"
+ },
+ {
+  "id": 1377034465050,
+  "expr": "～のいかんにかかわらず Grammar",
+  "meaning": "regardless of",
+  "reason": "17"
+ },
+ {
+  "id": 1377034818616,
+  "expr": "～いかんでは",
+  "meaning": "depending on",
+  "reason": "20"
+ },
+ {
+  "id": 1377034925193,
+  "expr": "来月の業績いかんによっては、閉店することをも考えている",
+  "meaning": "Consider / Think",
+  "reason": "1"
+ },
+ {
+  "id": 1377035629589,
+  "expr": "汚職が発覚した以上、彼は議員を辞職せずにはすまないだろう",
+  "meaning": "Resign (from office)",
+  "reason": "2"
+ },
+ {
+  "id": 1377038196930,
+  "expr": "彼は病気で入院を余儀なくされている間に、この小説を執筆した",
+  "meaning": "He wrote this novel while he was forced to be hospitalized due to illness.",
+  "reason": "3"
+ },
+ {
+  "id": 1377039273706,
+  "expr": "新入社員で慣れぬこととて、失礼があればお許しください",
+  "meaning": "Company / Shrine",
+  "reason": "4"
+ },
+ {
+  "id": 1377039327259,
+  "expr": "年末年始は休業中のこととて、この時期の依頼にはすぐに対応ができない",
+  "meaning": "Versus / To",
+  "reason": "5"
+ },
+ {
+  "id": 1377121782742,
+  "expr": "息子には失望した。勉強しないどころか、落第する始末だ。",
+  "meaning": "To Fail / To Flunk",
+  "reason": "6"
+ },
+ {
+  "id": 1377121909290,
+  "expr": "兄は借金を返すためと言って家にあるものをお金に換え、父の時計まで売ってしまう始末だ。",
+  "meaning": "My brother said it was to repay his debts, so he turned household items into cas",
+  "reason": "7"
+ },
+ {
+  "id": 1377122566955,
+  "expr": "彼の欠点を数えればきりがない。",
+  "meaning": "Fault / Defect / Weakness",
+  "reason": "8"
+ },
+ {
+  "id": 1377122755988,
+  "expr": "On buying a new watch - 上を見たらきりがない",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "9"
+ },
+ {
+  "id": 1377124556910,
+  "expr": "理由は何であれ、教室での携帯電話の使用は認めません。",
+  "meaning": "Reason",
+  "reason": "10"
+ },
+ {
+  "id": 1377125670814,
+  "expr": "息子は悪ぶっているが、実は気の弱い優しい子です。",
+  "meaning": "Child / Kid",
+  "reason": "11"
+ },
+ {
+  "id": 1377126257347,
+  "expr": "どこの職場にも、意地の悪い先輩が一人や二人いる。",
+  "meaning": "Pride / stubbornness",
+  "reason": "12"
+ },
+ {
+  "id": 1377126717669,
+  "expr": "彼とは結婚を前提として交際しています。",
+  "meaning": "Premise / Assumption / Condition",
+  "reason": "13"
+ },
+ {
+  "id": 1377126875227,
+  "expr": "事故対策は、事故が起こることを前提に練られている。",
+  "meaning": "Countermeasure / Measure",
+  "reason": "14"
+ },
+ {
+  "id": 1377128084502,
+  "expr": "あの店の料理ときたら、高いだけで全然おいしくない",
+  "meaning": "High / Expensive",
+  "reason": "15"
+ },
+ {
+  "id": 1377207755806,
+  "expr": "彼の態度は失礼極まる",
+  "meaning": "Attitude / Manner / Demeanor",
+  "reason": "16"
+ },
+ {
+  "id": 1377209453414,
+  "expr": "息子の部屋は壁という壁に車のポスターが貼ってある。",
+  "meaning": "Wall",
+  "reason": "17"
+ },
+ {
+  "id": 1377209555010,
+  "expr": "チラシをこの地域の家という家に配って歩いた。",
+  "meaning": "I went around distributing flyers to every house in this area",
+  "reason": "18"
+ },
+ {
+  "id": 1377209599423,
+  "expr": "今日という今日は、この仕事をやり遂げなければならない。",
+  "meaning": "Today of all days, I must complete this work.",
+  "reason": "19"
+ },
+ {
+  "id": 1377211176103,
+  "expr": "必ず行くと言った手前、休むわけにはいかない。",
+  "meaning": "In light of / Considering",
+  "reason": "20"
+ },
+ {
+  "id": 1377213458252,
+  "expr": "すでに述べたごとく、この調査方法にはいくつかの問題点がある。",
+  "meaning": "Problem point",
+  "reason": "1"
+ },
+ {
+  "id": 1377214214738,
+  "expr": "この事件は、政治に影響を与えずにはおかなかった",
+  "meaning": "Passage / Matter / Case",
+  "reason": "2"
+ },
+ {
+  "id": 1377297852625,
+  "expr": "便箋がなかったらないで、コピー用紙でもかまいません。",
+  "meaning": "Form / Paper",
+  "reason": "3"
+ },
+ {
+  "id": 1377302149239,
+  "expr": "彼の成績は、私とは比べものにならないほどいい。",
+  "meaning": "Grades / Results / Performance",
+  "reason": "4"
+ },
+ {
+  "id": 1377302725134,
+  "expr": "～んばかりに Grammar",
+  "meaning": "~n bakari ni Grammar",
+  "reason": "5"
+ },
+ {
+  "id": 1377302922988,
+  "expr": "川の水があふれんばかりになっている。",
+  "meaning": "The river water is about to overflow.",
+  "reason": "6"
+ },
+ {
+  "id": 1377302948148,
+  "expr": "彼女の泣き出さんばかりの顔をして、私に助けを求めてきた。",
+  "meaning": "She looked as if she was about to burst into tears and came to me for help.",
+  "reason": "7"
+ },
+ {
+  "id": 1377303058272,
+  "expr": "彼は力強く頷いた。任せろといわんばかりだった。",
+  "meaning": "He nodded firmly. It was as if he was saying, \"Leave it to me.\"",
+  "reason": "8"
+ },
+ {
+  "id": 1377303247924,
+  "expr": "和子ちゃん、大きくなってずいぶん大人びてきましたね。",
+  "meaning": "Kazuko, you've grown up and become quite mature, haven't you?",
+  "reason": "9"
+ },
+ {
+  "id": 1377303527879,
+  "expr": "～の極み Grammar",
+  "meaning": "The extreme of ~ Grammar",
+  "reason": "10"
+ },
+ {
+  "id": 1377303652658,
+  "expr": "優勝できて、感激の極みです。",
+  "meaning": "Winning the championship is the height of emotion.",
+  "reason": "11"
+ },
+ {
+  "id": 1377303691435,
+  "expr": "長時間の試合で、選手たちは疲労の極みに達していた。",
+  "meaning": "After the long match, the players had reached the peak of exhaustion.",
+  "reason": "12"
+ },
+ {
+  "id": 1377356356085,
+  "expr": "彼女は、20万からするバッグをいくつも持っている。",
+  "meaning": "She has several bags that cost from 200,000 yen.",
+  "reason": "13"
+ },
+ {
+  "id": 1377356439761,
+  "expr": "～からする Grammar",
+  "meaning": "~kara suru Grammar",
+  "reason": "14"
+ },
+ {
+  "id": 1377356539602,
+  "expr": "7キロからある道を歩いて帰った。",
+  "meaning": "I walked home along a road that was at least seven kilometers long.",
+  "reason": "15"
+ },
+ {
+  "id": 1377356576073,
+  "expr": "この店を改装するには５００万円からの資金が必要である。",
+  "meaning": "To renovate this store, funds of 5 million yen or more are necessary.",
+  "reason": "16"
+ },
+ {
+  "id": 1377356618657,
+  "expr": "この匂い、なんとかならないものか！",
+  "meaning": "Can't something be done about this smell?",
+  "reason": "17"
+ },
+ {
+  "id": 1377356692078,
+  "expr": "大事な時計が壊れてしまった。どうにか直せないものだろうか。",
+  "meaning": "My precious watch broke. I wonder if there's any way to fix it.",
+  "reason": "18"
+ },
+ {
+  "id": 1377356731878,
+  "expr": "20年ぶりの故郷の変わりように驚いた。",
+  "meaning": "I was surprised at how much my hometown had changed in 20 years.",
+  "reason": "19"
+ },
+ {
+  "id": 1377356852160,
+  "expr": "彼女の子どものかわいがりようは、少し異常なくらいだ。",
+  "meaning": "The way she dotes on her child is a bit abnormal.",
+  "reason": "20"
+ },
+ {
+  "id": 1378620939315,
+  "expr": "聾者",
+  "meaning": "Deaf Person",
+  "reason": "1"
+ },
+ {
+  "id": 1378621650246,
+  "expr": "この監督の映画はすべて陰鬱にして物悲しい。",
+  "meaning": "All of this director's films are gloomy and melancholy.",
+  "reason": "7"
+ },
+ {
+  "id": 1378574288402,
+  "expr": "専門家でない者を排除せんとする科学者の過剰防衛には辟易させられる。",
+  "meaning": "To be fed up / To be overwhelmed",
+  "reason": "8"
+ },
+ {
+  "id": 1378574560996,
+  "expr": "その事件は明日時効になる",
+  "meaning": "Passage / Matter / Case",
+  "reason": "9"
+ },
+ {
+  "id": 1378621748318,
+  "expr": "彼女は聴く者を魅了せずにはおかない音楽性とそれを表現する卓越した技術を持っている。",
+  "meaning": "She possesses a musicality that cannot fail to captivate listeners and the outst",
+  "reason": "10"
+ },
+ {
+  "id": 1378645132014,
+  "expr": "我がチームは出だしは好調だったものの、夏場で失速し、シーズンが終わってみれば、勝率5割を切るという不本意な成績に終わった。",
+  "meaning": "Cut / Sever",
+  "reason": "11"
+ },
+ {
+  "id": 1378645515422,
+  "expr": "こんなすばらしい賞をいただいて、光栄の至りです",
+  "meaning": "Honor / Pride",
+  "reason": "12"
+ },
+ {
+  "id": 1378646725139,
+  "expr": "～ながらに Grammar",
+  "meaning": "Die / Pass away",
+  "reason": "13"
+ },
+ {
+  "id": 1378646795076,
+  "expr": "薬害の被害者たちは、これまでの苦しい経験を涙ながらに語った。",
+  "meaning": "Harboring (かたる) / bitter (苦しい)",
+  "reason": "14"
+ },
+ {
+  "id": 1378646844918,
+  "expr": "すべての人は生まれながらに平等である。&nbsp;",
+  "meaning": "Equality",
+  "reason": "15"
+ },
+ {
+  "id": 1378646897727,
+  "expr": "彼は生まれながらにして偉大な才能に恵まれていた。&nbsp;",
+  "meaning": "Rare / Uncommon",
+  "reason": "16"
+ },
+ {
+  "id": 1378646918878,
+  "expr": "古いものを昔ながらに使う。&nbsp;",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "17"
+ },
+ {
+  "id": 1378646954663,
+  "expr": "なりとも Grammar",
+  "meaning": "As soon as / upon",
+  "reason": "18"
+ },
+ {
+  "id": 1378647096729,
+  "expr": "死ぬ前には一度なりともスカイダイビングをやってみたいです。",
+  "meaning": "At least once",
+  "reason": "19"
+ },
+ {
+  "id": 1378647129248,
+  "expr": "一日なりとも休ませてください。",
+  "meaning": "tsuitachi",
+  "reason": "20"
+ },
+ {
+  "id": 1378647156237,
+  "expr": "自分に手伝えることならば、なんなりとも遠慮なく言ってください。",
+  "meaning": "As soon as",
+  "reason": "1"
+ },
+ {
+  "id": 1378647179401,
+  "expr": "一回なりとも是非してみたい。",
+  "meaning": "As soon as / The moment",
+  "reason": "2"
+ },
+ {
+  "id": 1378723765357,
+  "expr": "の専属になる",
+  "meaning": "Die / Pass away",
+  "reason": "3"
+ },
+ {
+  "id": 1378739153457,
+  "expr": "より進んだ経営革新を行うためには、マネジメントシステム運用時の無駄を省くべく、システム間の重複をなくすことが重要である。",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1378739461620,
+  "expr": "本プロジェクトでは、言語による情報伝達と、韻律や動作、表情など、言語以外の要素との関係を中心に研究を行った。",
+  "meaning": "Line / Row",
+  "reason": "5"
+ },
+ {
+  "id": 1378744769820,
+  "expr": "思えば心筋梗塞の前兆はあった。",
+  "meaning": "Omen / Sign",
+  "reason": "6"
+ },
+ {
+  "id": 1378744927245,
+  "expr": "彼の顔は青黒くむくみ、見るからに健康を害していた。",
+  "meaning": "To See / To Look",
+  "reason": "7"
+ },
+ {
+  "id": 1378745513247,
+  "expr": "今年は大学創立から250年に当たることから、盛大な記念祝典が開かれた。",
+  "meaning": "Establishment / Founding",
+  "reason": "8"
+ },
+ {
+  "id": 1378747359553,
+  "expr": "金融業の倒産、失業率の上昇、加えて、不安定な政治状況によって、この国の経済は沈滞している。",
+  "meaning": "Stagnation / Dullness",
+  "reason": "9"
+ },
+ {
+  "id": 1378747657177,
+  "expr": "火星表面の「運河」と呼ばれる溝は、何らかの液体によって作られたと考えられていた。",
+  "meaning": "Any / Some",
+  "reason": "10"
+ },
+ {
+  "id": 1378806865335,
+  "expr": "その都度",
+  "meaning": "Capital / Metropolis",
+  "reason": "11"
+ },
+ {
+  "id": 1378809029366,
+  "expr": "1986年から90年代初めにかけてのいわゆる「バブル経済」の時代には土地や株が高騰した。",
+  "meaning": "Soaring / Sharp rise",
+  "reason": "12"
+ },
+ {
+  "id": 1378809038383,
+  "expr": "運転手さん、飛行機に遅れてしまうので、飛ばせるだけ飛ばして下さい。",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1378810263533,
+  "expr": "ファッション写真は、1930年代までは、言わば「新参者」の分野と見られていたらしい。",
+  "meaning": "Truth / Reality",
+  "reason": "14"
+ },
+ {
+  "id": 1378811080623,
+  "expr": "覚え書き",
+  "meaning": "Memorandum / Note",
+  "reason": "15"
+ },
+ {
+  "id": 1378812671006,
+  "expr": "死なんとする者は本音を吐くものだ。",
+  "meaning": "True feelings / Honest opinion",
+  "reason": "16"
+ },
+ {
+  "id": 1378813126045,
+  "expr": "どの目が出るかは、サイコロを投げた瞬間に決まっているはずだ。",
+  "meaning": "Which number comes up should be decided the moment the dice are thrown.",
+  "reason": "17"
+ },
+ {
+  "id": 1378813700832,
+  "expr": "半導体市場は95年以来の二桁成長が予測されている。",
+  "meaning": "The semiconductor market is predicted to see double-digit growth for the first t",
+  "reason": "18"
+ },
+ {
+  "id": 1378814445799,
+  "expr": "ただ単に犯行推定時間の前に現場近くにいたという事実だけで彼を犯人だと決めつけることはできない。",
+  "meaning": "Line / Row",
+  "reason": "19"
+ },
+ {
+  "id": 1378973490328,
+  "expr": "その会社の再建は難しいとみられる",
+  "meaning": "Difficult",
+  "reason": "20"
+ },
+ {
+  "id": 1378975526942,
+  "expr": "給料が上がらないなら、会社をやめるまでだ",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "1"
+ },
+ {
+  "id": 1378975558461,
+  "expr": "いくら高いコンピューターを買っても、使わなければそれまでだ",
+  "meaning": "No matter how expensive a computer you buy, if you don't use it, it's useless.",
+  "reason": "2"
+ },
+ {
+  "id": 1378975613640,
+  "expr": "毎日はしないまでも、週に一回くらいは部屋の掃除をしよう",
+  "meaning": "Cleaning",
+  "reason": "3"
+ },
+ {
+  "id": 1378975668944,
+  "expr": "手紙を書かないまでも電話くらいしろ",
+  "meaning": "Even if you don't write a letter, at least make a phone call.",
+  "reason": "4"
+ },
+ {
+  "id": 1378975694117,
+  "expr": "母は体を壊してまでも、朝から晩まで働き続けた",
+  "meaning": "Even at the cost of ruining her health, my mother kept working from morning till",
+  "reason": "5"
+ },
+ {
+  "id": 1378975754202,
+  "expr": "そのジャーナリストは危険を冒してまでも戦場に行こうとしている",
+  "meaning": "Battlefield / War",
+  "reason": "6"
+ },
+ {
+  "id": 1378975811860,
+  "expr": "～とはいえ Grammar",
+  "meaning": "~とはいえ Grammar",
+  "reason": "7"
+ },
+ {
+  "id": 1378975913456,
+  "expr": "今度の学会が楽しみだ。とは言え、まだ発表準備は全然できていない。&nbsp;",
+  "meaning": "I'm looking forward to the upcoming academic conference. However, I haven't prep",
+  "reason": "8"
+ },
+ {
+  "id": 1378975997960,
+  "expr": "相手に言い分もわかったとはいえ、心から納得したわけではない&nbsp;",
+  "meaning": "Even though I understand the other party's point of view, I haven't been truly c",
+  "reason": "9"
+ },
+ {
+  "id": 1378976015280,
+  "expr": "いかに暫定的処置とは言え、これはずさんすぎる&nbsp;",
+  "meaning": "Even if it is a temporary measure, this is too sloppy.",
+  "reason": "10"
+ },
+ {
+  "id": 1378976040711,
+  "expr": "～をもって second grammar meaning!",
+  "meaning": "[This line appears to be a heading or note, not a full sentence. It likely means",
+  "reason": "11"
+ },
+ {
+  "id": 1378976128920,
+  "expr": "彼の実力をもってすれば、成功するだろう",
+  "meaning": "Success",
+  "reason": "12"
+ },
+ {
+  "id": 1378976187417,
+  "expr": "熱意と努力をもって、仕事をしてください",
+  "meaning": "Please approach your work with enthusiasm and effort.",
+  "reason": "13"
+ },
+ {
+  "id": 1378976235885,
+  "expr": "～てからというもの",
+  "meaning": "[This is a grammar point heading, not a full sentence. It means \"ever since doin",
+  "reason": "14"
+ },
+ {
+  "id": 1378976341528,
+  "expr": "引退してからと言うもの、彼は昔の職業の代わりに色々な趣味活動、特に運動をしている。",
+  "meaning": "Since retiring, he has engaged in various hobby activities, especially exercise,",
+  "reason": "15"
+ },
+ {
+  "id": 1378976501827,
+  "expr": "酒を飲みやめてからというものもっと元気になった。",
+  "meaning": "Ever since I stopped drinking alcohol, I've become more energetic.",
+  "reason": "16"
+ },
+ {
+  "id": 1378976521003,
+  "expr": "食べてからというもの、美味しさをわかって何回もその店に帰るよ。",
+  "meaning": "Ever since I ate there, I've come to understand how delicious it is, and I go ba",
+  "reason": "17"
+ },
+ {
+  "id": 1378976593521,
+  "expr": "子供を産出してからというもの、欝になりました。",
+  "meaning": "Output / Yield",
+  "reason": "18"
+ },
+ {
+  "id": 1378976612169,
+  "expr": "電車は地下になってからというもの、近所はずっと変わった。",
+  "meaning": "(sentence) \"Ever since the train went underground, the neighborhood has changed ",
+  "reason": "19"
+ },
+ {
+  "id": 1378976655154,
+  "expr": "～あっての Grammar",
+  "meaning": "[This is a grammar point heading, not a full sentence. It means \"～あっての (grammar)",
+  "reason": "20"
+ },
+ {
+  "id": 1378976838128,
+  "expr": "勉強あっての成功だ！頑張らなければ、合格出来ない。",
+  "meaning": "Success comes from studying! If you don't work hard, you can't pass.",
+  "reason": "1"
+ },
+ {
+  "id": 1378976917483,
+  "expr": "練習あっての上達！",
+  "meaning": "Practice makes perfect! (lit. Improvement only exists with practice)",
+  "reason": "3"
+ },
+ {
+  "id": 1378976937779,
+  "expr": "お客さんあっての仕事だから、言葉遣いに気を付けて下さい",
+  "meaning": "This job exists because of the customers, so please be careful with your languag",
+  "reason": "4"
+ },
+ {
+  "id": 1378977073202,
+  "expr": "～もさることながら",
+  "meaning": "not to mention",
+  "reason": "5"
+ },
+ {
+  "id": 1378977227865,
+  "expr": "美さもさることながら、彼女の魅力は何と言ってもその人柄にある。",
+  "meaning": "Her beauty is remarkable, but her charm lies above all in her personality.",
+  "reason": "6"
+ },
+ {
+  "id": 1378977240055,
+  "expr": "舞台のセットもさることながら、俳優陣もこの上なく豪華だ。",
+  "meaning": "Luxurious",
+  "reason": "7"
+ },
+ {
+  "id": 1378977253125,
+  "expr": "スペイン語ぺらぺらもさることながら、彼は日本語もうまいんですよ。",
+  "meaning": "Not only is he fluent in Spanish, he's also good at Japanese",
+  "reason": "8"
+ },
+ {
+  "id": 1378977304371,
+  "expr": "不眠症もさることながら，心配事も多過ぎて眠れない。",
+  "meaning": "Not Only Insomnia, But Also Too Many Worries Keep Me Awake",
+  "reason": "9"
+ },
+ {
+  "id": 1378977317738,
+  "expr": "彼女は美人で有名もさることながら、才能がある。",
+  "meaning": "She is not only beautiful and famous, but also talented.",
+  "reason": "10"
+ },
+ {
+  "id": 1378977392702,
+  "expr": "～に耐える",
+  "meaning": "to endure",
+  "reason": "11"
+ },
+ {
+  "id": 1378978072395,
+  "expr": "十分読むにたえる作品だ。&nbsp;",
+  "meaning": "Work (of art)",
+  "reason": "12"
+ },
+ {
+  "id": 1378978088302,
+  "expr": "あの子は大人の鑑賞にたえる絵を描く&nbsp;",
+  "meaning": "That child paints pictures that are worthy of adult appreciation.",
+  "reason": "13"
+ },
+ {
+  "id": 1378978098593,
+  "expr": "ずいぶん値段が安いけど、使用にたえるかどうか、ちゃんと確認して買った方がいい。 &nbsp;",
+  "meaning": "Step / Level",
+  "reason": "14"
+ },
+ {
+  "id": 1378978113611,
+  "expr": "趣味で始めた焼き物だが、ようやく市販するにたえる作品ができるようになった&nbsp;",
+  "meaning": "Work (of art)",
+  "reason": "15"
+ },
+ {
+  "id": 1378978148820,
+  "expr": "～に耐えない",
+  "meaning": "unbearable",
+  "reason": "16"
+ },
+ {
+  "id": 1378978169255,
+  "expr": "陰口",
+  "meaning": "Backbiting / Gossip",
+  "reason": "17"
+ },
+ {
+  "id": 1378978264474,
+  "expr": "ああいう陰口は聞くにたえません。&nbsp;",
+  "meaning": "That kind of backbiting is unbearable to listen to.",
+  "reason": "18"
+ },
+ {
+  "id": 1378978325142,
+  "expr": "これは芸術作品どころか、見るにたえないほどのできだ。&nbsp;",
+  "meaning": "To See / To Look",
+  "reason": "19"
+ },
+ {
+  "id": 1378978681194,
+  "expr": "この証拠だけでは彼が無罪であることを証明するに足りない",
+  "meaning": "Proof / Evidence",
+  "reason": "20"
+ },
+ {
+  "id": 1379328891091,
+  "expr": "病気を未然に防ぐのは簡単ではない",
+  "meaning": "Illness / Sickness",
+  "reason": "1"
+ },
+ {
+  "id": 1379329281116,
+  "expr": "これは生前彼が使っていたものです",
+  "meaning": "During one's life",
+  "reason": "3"
+ },
+ {
+  "id": 1379329521152,
+  "expr": "「白痴」はロシア大学の作品です",
+  "meaning": "Work (of art)",
+  "reason": "4"
+ },
+ {
+  "id": 1379599320026,
+  "expr": "インドはスパイスの本場です",
+  "meaning": "Authentic place / Home",
+  "reason": "5"
+ },
+ {
+  "id": 1379600828954,
+  "expr": "そのレストランは奥行きがある",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1379600877602,
+  "expr": "私は同上の理由により会社を退職いたします",
+  "meaning": "Reason",
+  "reason": "7"
+ },
+ {
+  "id": 1379601475986,
+  "expr": "叩き",
+  "meaning": "Drill into / Thump in",
+  "reason": "8"
+ },
+ {
+  "id": 1379608309696,
+  "expr": "樹木のある公園に行くと気持ちが休まります",
+  "meaning": "Restful tree park",
+  "reason": "9"
+ },
+ {
+  "id": 1379608399468,
+  "expr": "私は都営住宅に住んでいます",
+  "meaning": "Capital / Metropolis",
+  "reason": "10"
+ },
+ {
+  "id": 1379608546676,
+  "expr": "その灯台は島の末端にあります",
+  "meaning": "End / Tip / Periphery",
+  "reason": "11"
+ },
+ {
+  "id": 1379608885930,
+  "expr": "夏至は１年で最も昼が長い",
+  "meaning": "Long (length)",
+  "reason": "12"
+ },
+ {
+  "id": 1379609885412,
+  "expr": "彼は頭を坊主にした",
+  "meaning": "Master / Owner",
+  "reason": "13"
+ },
+ {
+  "id": 1379610400140,
+  "expr": "オレンジの濃縮ジュースを買ってきました",
+  "meaning": "Concentrat / Condense",
+  "reason": "14"
+ },
+ {
+  "id": 1379610484705,
+  "expr": "敬老の日に祖母にプレゼントを贈りました",
+  "meaning": "Presentation / Gift",
+  "reason": "15"
+ },
+ {
+  "id": 1379679470540,
+  "expr": "念願のパリ旅行に行ってきました",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1379679543884,
+  "expr": "博物館で珍しい蝶の標本を見た",
+  "meaning": "I saw a rare butterfly specimen at the museum.",
+  "reason": "17"
+ },
+ {
+  "id": 1379680233150,
+  "expr": "彼は調査の名目でイギリスに行っている",
+  "meaning": "Line / Row",
+  "reason": "18"
+ },
+ {
+  "id": 1379682079731,
+  "expr": "父は歌謡曲のレコードをたくさん持っている",
+  "meaning": "Tune / Piece",
+  "reason": "20"
+ },
+ {
+  "id": 1379937908406,
+  "expr": "彼は仕事に貪欲だ",
+  "meaning": "He is greedy for work.",
+  "reason": "1"
+ },
+ {
+  "id": 1379937948502,
+  "expr": "３月３日は桃の節句だ",
+  "meaning": "March 3rd is the Doll Festival (Peach Festival).",
+  "reason": "3"
+ },
+ {
+  "id": 1379938006238,
+  "expr": "うんと頑張ろう",
+  "meaning": "Let's do our very best.",
+  "reason": "5"
+ },
+ {
+  "id": 1379938032793,
+  "expr": "株価が暴騰しています",
+  "meaning": "(Sentence) \"Stock prices are skyrocketing.\"",
+  "reason": "7"
+ },
+ {
+  "id": 1379938446690,
+  "expr": "審議の結果を大臣に答申した",
+  "meaning": "Deliberation / Discussion",
+  "reason": "11"
+ },
+ {
+  "id": 1379942016483,
+  "expr": "社長は重要な判断を下した",
+  "meaning": "Important",
+  "reason": "12"
+ },
+ {
+  "id": 1379944001354,
+  "expr": "その薬は病気の進行に歯止めをかけた",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1379944036177,
+  "expr": "この式では左右が等価になります",
+  "meaning": "Left and Right / Influence",
+  "reason": "14"
+ },
+ {
+  "id": 1379944200447,
+  "expr": "その新入り社員はパソコンに不慣れだ",
+  "meaning": "Company / Shrine",
+  "reason": "15"
+ },
+ {
+  "id": 1379944581287,
+  "expr": "鰯の刺身を食べたことありますか？",
+  "meaning": "Cliché / Standard",
+  "reason": "16"
+ },
+ {
+  "id": 1379945058660,
+  "expr": "術語",
+  "meaning": "Art / Technique",
+  "reason": "17"
+ },
+ {
+  "id": 1380040152251,
+  "expr": "今年も余すところ一週間だ",
+  "meaning": "I / Me (archaic)",
+  "reason": "18"
+ },
+ {
+  "id": 1380040196347,
+  "expr": "横着な奴だ",
+  "meaning": "Die / Pass away",
+  "reason": "19"
+ },
+ {
+  "id": 1380040591311,
+  "expr": "地震のため住民は体育館に退避している",
+  "meaning": "Residents are evacuating to the gymnasium due to the earthquake.",
+  "reason": "20"
+ },
+ {
+  "id": 1380208177523,
+  "expr": "彼は社会から疎外されている",
+  "meaning": "Company / Shrine",
+  "reason": "1"
+ },
+ {
+  "id": 1380210559142,
+  "expr": "校長先生は子供たちに慕われています",
+  "meaning": "The principal is loved by the children.",
+  "reason": "3"
+ },
+ {
+  "id": 1380210627983,
+  "expr": "その女優は煌びやか衣装を好むことで有名だ",
+  "meaning": "That actress is famous for favoring flashy costumes.",
+  "reason": "4"
+ },
+ {
+  "id": 1380210856185,
+  "expr": "間に合わせのレポートを提出した",
+  "meaning": "Submit",
+  "reason": "7"
+ },
+ {
+  "id": 1380210885947,
+  "expr": "彼の病気は末期的症状にある",
+  "meaning": "Terminal / Final stage",
+  "reason": "8"
+ },
+ {
+  "id": 1380211832549,
+  "expr": "自分を抜かして参加者を教えてしまった",
+  "meaning": "Participation",
+  "reason": "12"
+ },
+ {
+  "id": 1380303704754,
+  "expr": "最近いじめが社会に蔓延っている",
+  "meaning": "(Sentence: \"Recently, bullying is rampant in society.\")",
+  "reason": "13"
+ },
+ {
+  "id": 1380303745496,
+  "expr": "オリンピックは閏年に開催されます",
+  "meaning": "Holding (Event)",
+  "reason": "14"
+ },
+ {
+  "id": 1380304427017,
+  "expr": "土足",
+  "meaning": "Shoes on (indoors)",
+  "reason": "15"
+ },
+ {
+  "id": 1380304442961,
+  "expr": "ここに土足で入らないでください",
+  "meaning": "Please do not enter here with shoes on.",
+  "reason": "16"
+ },
+ {
+  "id": 1380304526298,
+  "expr": "父は横文字が苦手だ",
+  "meaning": "My father is not good with Western letters.",
+  "reason": "20"
+ },
+ {
+  "id": 1380304556343,
+  "expr": "浮浪者がベンチに寝ていた",
+  "meaning": "A vagrant was sleeping on the bench.",
+  "reason": "2"
+ },
+ {
+  "id": 1380304594079,
+  "expr": "このブラウスは化繊です",
+  "meaning": "Synthetic fiber",
+  "reason": "4"
+ },
+ {
+  "id": 1380304743484,
+  "expr": "ネクタイにスニーカーではちぐはぐだ",
+  "meaning": "A tie with sneakers is mismatched.",
+  "reason": "7"
+ },
+ {
+  "id": 1380304862241,
+  "expr": "か弱い男性はあまりもてない",
+  "meaning": "(Phrase) Frail men are not very popular",
+  "reason": "11"
+ },
+ {
+  "id": 1380304910094,
+  "expr": "地震の間机の下で身を伏せていた",
+  "meaning": "I was lying under the desk during the earthquake.",
+  "reason": "13"
+ },
+ {
+  "id": 1380305123282,
+  "expr": "池に釣り糸を垂らした",
+  "meaning": "Fishing line",
+  "reason": "15"
+ },
+ {
+  "id": 1380305162687,
+  "expr": "そのことについては口止めされています",
+  "meaning": "Gag order / Silence",
+  "reason": "16"
+ },
+ {
+  "id": 1380305369528,
+  "expr": "事故の現場はひどい有り様でした",
+  "meaning": "State / Condition",
+  "reason": "17"
+ },
+ {
+  "id": 1380365783045,
+  "expr": "出席者は彼に質問を浴びせた",
+  "meaning": "(Sentence: \"The attendees showered him with questions.\")",
+  "reason": "18"
+ },
+ {
+  "id": 1380366382222,
+  "expr": "のろ猫がゴミ箱を漁っている",
+  "meaning": "Box / container",
+  "reason": "19"
+ },
+ {
+  "id": 1380366837276,
+  "expr": "鳥が小枝を銜えて飛んでいった",
+  "meaning": "Branch / Twig",
+  "reason": "1"
+ },
+ {
+  "id": 1380367005407,
+  "expr": "この神社は有名な将軍を祭っている",
+  "meaning": "Company / Shrine",
+  "reason": "2"
+ },
+ {
+  "id": 1380367093229,
+  "expr": "名残惜しいですがもう帰る時間です",
+  "meaning": "Time",
+  "reason": "3"
+ },
+ {
+  "id": 1380367268086,
+  "expr": "賞罰",
+  "meaning": "Reward and punishment",
+  "reason": "4"
+ },
+ {
+  "id": 1380368866333,
+  "expr": "その事件は新聞にでかでかと載った",
+  "meaning": "Passage / Matter / Case",
+  "reason": "6"
+ },
+ {
+  "id": 1380368889593,
+  "expr": "仄めかす",
+  "meaning": "to hint at; to suggest subtly",
+  "reason": "7"
+ },
+ {
+  "id": 1380371577833,
+  "expr": "そのビルには最初の防犯装置が備わっています",
+  "meaning": "That building is equipped with the first security device.",
+  "reason": "8"
+ },
+ {
+  "id": 1380372113755,
+  "expr": "母がよそ行き用の服を買ってくれた",
+  "meaning": "Elsewhere / Other place",
+  "reason": "10"
+ },
+ {
+  "id": 1380373183320,
+  "expr": "彼は事件について根掘り葉掘り聞いた",
+  "meaning": "Passage / Matter / Case",
+  "reason": "11"
+ },
+ {
+  "id": 1380373465205,
+  "expr": "この店はサービスが行き届いています",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1380472045073,
+  "expr": "その業者はデパートに卸している",
+  "meaning": "That wholesaler supplies goods to the department store.",
+  "reason": "13"
+ },
+ {
+  "id": 1380472067360,
+  "expr": "願わくは来週中には帰りたい",
+  "meaning": "I wish to return sometime within next week.",
+  "reason": "14"
+ },
+ {
+  "id": 1380472173799,
+  "expr": "塵紙を取ってください",
+  "meaning": "Tissue paper",
+  "reason": "16"
+ },
+ {
+  "id": 1380472200944,
+  "expr": "脇見運転は危険です",
+  "meaning": "Distracted driving is dangerous",
+  "reason": "18"
+ },
+ {
+  "id": 1380472217530,
+  "expr": "二人の言っていることはあべこべです",
+  "meaning": "Opposite / Reversed",
+  "reason": "19"
+ },
+ {
+  "id": 1380472245438,
+  "expr": "米価",
+  "meaning": "Rice price",
+  "reason": "20"
+ },
+ {
+  "id": 1380477061899,
+  "expr": "試合に負けて彼はグランドに跪いた",
+  "meaning": "After losing the match, he knelt on the ground.",
+  "reason": "1"
+ },
+ {
+  "id": 1380477081238,
+  "expr": "このまま死んでしまうなんてやり切れない",
+  "meaning": "Unbearable / Too much to handle",
+  "reason": "2"
+ },
+ {
+  "id": 1380477102240,
+  "expr": "どうか思いとどまってください",
+  "meaning": "Please reconsider and stop.",
+  "reason": "3"
+ },
+ {
+  "id": 1380477129507,
+  "expr": "この写真はピントがぼけていますね",
+  "meaning": "This photo is out of focus, isn't it.",
+  "reason": "4"
+ },
+ {
+  "id": 1380477152813,
+  "expr": "祖父は少しだけぼけている",
+  "meaning": "My grandfather is a little senile.",
+  "reason": "5"
+ },
+ {
+  "id": 1380477196137,
+  "expr": "謀る",
+  "meaning": "Deceive",
+  "reason": "6"
+ },
+ {
+  "id": 1380477212629,
+  "expr": "彼らは大統領の暗殺を謀った",
+  "meaning": "They plotted the assassination of the president.",
+  "reason": "7"
+ },
+ {
+  "id": 1380477242377,
+  "expr": "このプロジェクトには手こずりました",
+  "meaning": "I had a tough time with this project.",
+  "reason": "8"
+ },
+ {
+  "id": 1380477270875,
+  "expr": "見晴らす",
+  "meaning": "Overlook / Command a view",
+  "reason": "9"
+ },
+ {
+  "id": 1380477299612,
+  "expr": "私たちは海を見晴らす丘に立った",
+  "meaning": "We stood on a hill overlooking the sea.",
+  "reason": "10"
+ },
+ {
+  "id": 1380477317961,
+  "expr": "肥える",
+  "meaning": "Become Fertile / Acquire Discernment",
+  "reason": "11"
+ },
+ {
+  "id": 1380477340469,
+  "expr": "土地が肥えると野菜が大きく育つ",
+  "meaning": "(Sentence) When the soil is fertile, vegetables grow large.",
+  "reason": "12"
+ },
+ {
+  "id": 1380477357410,
+  "expr": "ややもすれば",
+  "meaning": "Easily / Apt to",
+  "reason": "13"
+ },
+ {
+  "id": 1380477628855,
+  "expr": "あの人はややもすれば悲観的になりがちだ",
+  "meaning": "That person tends to become pessimistic at the slightest provocation.",
+  "reason": "14"
+ },
+ {
+  "id": 1380477648543,
+  "expr": "拵える",
+  "meaning": "Make / Prepare",
+  "reason": "15"
+ },
+ {
+  "id": 1380477680054,
+  "expr": "今日は早く起きて弁当を拵えた",
+  "meaning": "I woke up early today and made a bento box.",
+  "reason": "16"
+ },
+ {
+  "id": 1380477702499,
+  "expr": "襟巻き",
+  "meaning": "Scarf / Muffler",
+  "reason": "17"
+ },
+ {
+  "id": 1380477722033,
+  "expr": "この襟巻きはとても暖かい",
+  "meaning": "Scarf / Muffler",
+  "reason": "18"
+ },
+ {
+  "id": 1380477732218,
+  "expr": "漬かる",
+  "meaning": "Be pickled / Be steeped",
+  "reason": "19"
+ },
+ {
+  "id": 1380477767896,
+  "expr": "お風呂に長く入り過ぎて逆上せた",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "20"
+ },
+ {
+  "id": 1380478016064,
+  "expr": "余りの恐怖に体が強張った",
+  "meaning": "I / Me (archaic)",
+  "reason": "1"
+ },
+ {
+  "id": 1380479054046,
+  "expr": "ガラスの欠片で手を切ってしまった",
+  "meaning": "I cut my hand on a piece of glass.",
+  "reason": "2"
+ },
+ {
+  "id": 1380479092052,
+  "expr": "その石の窪みは何年もの雨垂れのためにできた",
+  "meaning": "Raindrops (from eaves)",
+  "reason": "3"
+ },
+ {
+  "id": 1380479392133,
+  "expr": "ホームレスにお金を恵んだ",
+  "meaning": "I gave money to a homeless person.",
+  "reason": "4"
+ },
+ {
+  "id": 1380479419186,
+  "expr": "使う物と捨てる物とを選り分けた",
+  "meaning": "I sorted out things to keep and things to throw away.",
+  "reason": "5"
+ },
+ {
+  "id": 1380479499154,
+  "expr": "似通う",
+  "meaning": "Resemble each other",
+  "reason": "6"
+ },
+ {
+  "id": 1380479521456,
+  "expr": "この二つの作品には似通ったところがあります",
+  "meaning": "These two works have similarities.",
+  "reason": "7"
+ },
+ {
+  "id": 1380479539650,
+  "expr": "親に言い付けたりしないで",
+  "meaning": "Don't tell your parents.",
+  "reason": "8"
+ },
+ {
+  "id": 1380479565947,
+  "expr": "誂える",
+  "meaning": "To order (custom-made)",
+  "reason": "9"
+ },
+ {
+  "id": 1380479591674,
+  "expr": "彼はデパートでスーツを誂えた",
+  "meaning": "He ordered a suit at the department store.",
+  "reason": "10"
+ },
+ {
+  "id": 1380479609284,
+  "expr": "彼女は彼のことを思い煩っている",
+  "meaning": "She is worrying about him.",
+  "reason": "11"
+ },
+ {
+  "id": 1380479672593,
+  "expr": "具わる",
+  "meaning": "To Be Endowed / Possess",
+  "reason": "12"
+ },
+ {
+  "id": 1380479703835,
+  "expr": "彼には不思議な力が具わっている",
+  "meaning": "He possesses a mysterious power.",
+  "reason": "13"
+ },
+ {
+  "id": 1380479723243,
+  "expr": "綻びる",
+  "meaning": "Come undone / Become apparent (flaw)",
+  "reason": "14"
+ },
+ {
+  "id": 1380479752510,
+  "expr": "靴下が綻びている",
+  "meaning": "Socks are unraveling",
+  "reason": "15"
+ },
+ {
+  "id": 1380479764647,
+  "expr": "彼は滑って引っ繰り返った",
+  "meaning": "He slipped and fell over.",
+  "reason": "16"
+ },
+ {
+  "id": 1380479799547,
+  "expr": "喧嘩の後しばらく彼女と顔を合わせるのが決まり悪かった",
+  "meaning": "After the fight, it was awkward to face her for a while.",
+  "reason": "17"
+ },
+ {
+  "id": 1380479857737,
+  "expr": "待ち兼ねる",
+  "meaning": "Be unable to wait",
+  "reason": "18"
+ },
+ {
+  "id": 1380479867234,
+  "expr": "彼からの返事を待ち兼ねています",
+  "meaning": "I am eagerly waiting for his reply.",
+  "reason": "19"
+ },
+ {
+  "id": 1380479881777,
+  "expr": "突っ掛ける",
+  "meaning": "To stumble / To trip (on something)",
+  "reason": "20"
+ },
+ {
+  "id": 1380479889606,
+  "expr": "彼はいつもサンダルを突っ掛けている",
+  "meaning": "He always slips on his sandals.",
+  "reason": "1"
+ },
+ {
+  "id": 1380998395882,
+  "expr": "無上",
+  "meaning": "Suprem / Unparaeled",
+  "reason": "6"
+ },
+ {
+  "id": 1380998508156,
+  "expr": "惨状",
+  "meaning": "Horrible sight",
+  "reason": "12"
+ },
+ {
+  "id": 1380998712894,
+  "expr": "同署",
+  "meaning": "The same police station",
+  "reason": "2"
+ },
+ {
+  "id": 1380998725561,
+  "expr": "書類送検",
+  "meaning": "Document referral to prosecutors",
+  "reason": "3"
+ },
+ {
+  "id": 1381170469189,
+  "expr": "刎頚",
+  "meaning": "Decapitation / Beheading",
+  "reason": "7"
+ },
+ {
+  "id": 1383057977316,
+  "expr": "無碍",
+  "meaning": "Uninderd / Detached",
+  "reason": "9"
+ },
+ {
+  "id": 1383057987955,
+  "expr": "狭量",
+  "meaning": "Narrow-minded / Intolerant",
+  "reason": "10"
+ },
+ {
+  "id": 1383058263702,
+  "expr": "謝礼",
+  "meaning": "Reward",
+  "reason": "11"
+ },
+ {
+  "id": 1383058278006,
+  "expr": "前哨",
+  "meaning": "Vanguard / Outpost",
+  "reason": "12"
+ },
+ {
+  "id": 1394807331820,
+  "expr": "下読み",
+  "meaning": "Pre-reading / silent reading",
+  "reason": "13"
+ },
+ {
+  "id": 1406301425062,
+  "expr": "嗜むという言葉には、「習う」という意味がないわけではないですが、本筋は「好む・楽しむ」です",
+  "meaning": "The word \"嗜む\" doesn't completely lack the meaning of \"learn\", but its core is \"l",
+  "reason": "15"
+ },
+ {
+  "id": 1406558250351,
+  "expr": "こういう行いは君の威信にかかわる。",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1406637570148,
+  "expr": "何か新しい考えを思いつくたびに、彼は前後の見境もなくそれを実行する傾向がある。",
+  "meaning": "Line / Row",
+  "reason": "17"
+ },
+ {
+  "id": 1406638144025,
+  "expr": "聴取は、その歌手に盛大な拍手をおくった。",
+  "meaning": "Applause",
+  "reason": "18"
+ },
+ {
+  "id": 1406728681240,
+  "expr": "将棋の棋譜には著作権があるのか、といったことはいろいろなところで議論されています。",
+  "meaning": "Discussion",
+  "reason": "19"
+ },
+ {
+  "id": 1406728705180,
+  "expr": "若い棋士が多少、尊大な感じになるのはよくあることで、 そういうことは将棋界に限った話ではないでしょう。",
+  "meaning": "Story / Matter",
+  "reason": "20"
+ },
+ {
+  "id": 1406728975962,
+  "expr": "濡れ衣",
+  "meaning": "Falze charge / Wronful accusatio",
+  "reason": "1"
+ },
+ {
+  "id": 1406816494793,
+  "expr": "気が散るからテレビを消してくれ。",
+  "meaning": "To scatter / Fall",
+  "reason": "2"
+ },
+ {
+  "id": 1406817007538,
+  "expr": "異端という非難に関しては、ここでの証拠ははるかに弱いものである。",
+  "meaning": "Criticism / Blame",
+  "reason": "3"
+ },
+ {
+  "id": 1406817119734,
+  "expr": "その交響曲はト短調である",
+  "meaning": "Tune / Piece",
+  "reason": "4"
+ },
+ {
+  "id": 1406817405918,
+  "expr": "彼女の行動は常軌を逸したものだ",
+  "meaning": "Line / Row",
+  "reason": "5"
+ },
+ {
+  "id": 1407247986347,
+  "expr": "可憐",
+  "meaning": "Poor / Pitiful / cute / sweet / lovely",
+  "reason": "6"
+ },
+ {
+  "id": 1407248502011,
+  "expr": "がさつ（な）",
+  "meaning": "Rough / Crude / Unrefined",
+  "reason": "8"
+ },
+ {
+  "id": 1407248522421,
+  "expr": "有利化",
+  "meaning": "Making advantageous",
+  "reason": "9"
+ },
+ {
+  "id": 1407248588691,
+  "expr": "稟議",
+  "meaning": "Ringi (consensus system)",
+  "reason": "11"
+ },
+ {
+  "id": 1407248635422,
+  "expr": "ローン地獄で、ボーナスもらっても焼け石に水だよ。",
+  "meaning": "I'm in loan hell, so even getting a bonus is like a drop in the bucket.",
+  "reason": "12"
+ },
+ {
+  "id": 1407248657579,
+  "expr": "いまさら焦っても焼け石に水じゃないの。",
+  "meaning": "Isn't it like trying to put out a fire with a drop of water to panic now?",
+  "reason": "13"
+ },
+ {
+  "id": 1407248712507,
+  "expr": "零細企業はインフレで苦境に陥っています。",
+  "meaning": "(sentence) \"Micro-enterprises are in a difficult situation due to inflation.\"",
+  "reason": "16"
+ },
+ {
+  "id": 1407248766142,
+  "expr": "失った時を埋め合わせるのは難しい。",
+  "meaning": "It's hard to make up for lost time",
+  "reason": "19"
+ },
+ {
+  "id": 1407248778299,
+  "expr": "私は昨日解雇した３人の従業員の埋め合わせをしなければならない。",
+  "meaning": "I have to make up for the three employees I fired yesterday.",
+  "reason": "20"
+ },
+ {
+  "id": 1407248851177,
+  "expr": "彼らはなぜあんなに卑屈に彼に仕えたのか。",
+  "meaning": "Why did they serve him so obsequiously?",
+  "reason": "2"
+ },
+ {
+  "id": 1407248862907,
+  "expr": "敗北や失敗は人間を非常に卑屈にする。",
+  "meaning": "(sentence, key word: 卑屈)",
+  "reason": "3"
+ },
+ {
+  "id": 1407339230880,
+  "expr": "裂傷",
+  "meaning": "Wound / Injury",
+  "reason": "8"
+ },
+ {
+  "id": 1407339291402,
+  "expr": "芸術に没頭しているとてもたくさんの人たちとも懇意にしてきた。",
+  "meaning": "Close / Intimate",
+  "reason": "9"
+ },
+ {
+  "id": 1407340141442,
+  "expr": "それは売名行為だ。",
+  "meaning": "Line / Row",
+  "reason": "11"
+ },
+ {
+  "id": 1408175028669,
+  "expr": "肘掛いすに腰掛ける。",
+  "meaning": "Sit Down (politely)",
+  "reason": "12"
+ },
+ {
+  "id": 1408180333105,
+  "expr": "上着を着古してぼろぼろにする。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "13"
+ },
+ {
+  "id": 1408180661840,
+  "expr": "かれは本当に神童である。",
+  "meaning": "Child prodigy",
+  "reason": "14"
+ },
+ {
+  "id": 1408180687776,
+  "expr": "誰にも口外するな。",
+  "meaning": "Die / Pass away",
+  "reason": "15"
+ },
+ {
+  "id": 1408180695759,
+  "expr": "この事は絶対に口外しません。",
+  "meaning": "Versus / Opposite",
+  "reason": "16"
+ },
+ {
+  "id": 1408181392803,
+  "expr": "その曲はピアノ協奏曲に編集された。",
+  "meaning": "Tune / Piece",
+  "reason": "17"
+ },
+ {
+  "id": 1408181811973,
+  "expr": "来る途中、お店に寄って食材を買って来たんです。備えあれば憂いなし、です。",
+  "meaning": "Worry / Anxiety",
+  "reason": "20"
+ },
+ {
+  "id": 1408182850120,
+  "expr": "彼は自分の身辺を整理した。",
+  "meaning": "Edge / Side / Vicinity",
+  "reason": "2"
+ },
+ {
+  "id": 1408183978235,
+  "expr": "主体・客体さえ訳せればあとはそこまで難しくないです。",
+  "meaning": "Difficult (archaic)",
+  "reason": "4"
+ },
+ {
+  "id": 1408257121119,
+  "expr": "受容",
+  "meaning": "Researchers identify new receptor complexes in the brain.",
+  "reason": "7"
+ },
+ {
+  "id": 1408257137171,
+  "expr": "研究者は頭脳の新しい受容器の複合体を識別する",
+  "meaning": "Researchers identify new receptor complexes in the brain.",
+  "reason": "8"
+ },
+ {
+  "id": 1408257422167,
+  "expr": "義務は、許可通知の後、発行料を支払った後、も続く点に留意。",
+  "meaning": "Note that the obligation continues even after payment",
+  "reason": "10"
+ },
+ {
+  "id": 1408257709070,
+  "expr": "彼の死は我が社にとって大きな痛手であった。",
+  "meaning": "Shrine / Shrine building",
+  "reason": "12"
+ },
+ {
+  "id": 1408258724292,
+  "expr": "他愛",
+  "meaning": "Affection for Others",
+  "reason": "16"
+ },
+ {
+  "id": 1408258914121,
+  "expr": "行動は言葉よりも雄弁である。",
+  "meaning": "Line / Row",
+  "reason": "17"
+ },
+ {
+  "id": 1482035152215,
+  "expr": "説得に骨が折れそうね",
+  "meaning": "Profit / Gain",
+  "reason": "19"
+ },
+ {
+  "id": 1502711380909,
+  "expr": "比重",
+  "meaning": "Specific gravity / Emphasis",
+  "reason": "20"
+ },
+ {
+  "id": 1502711392562,
+  "expr": "志向",
+  "meaning": "Inclination / Orientation",
+  "reason": "1. 志向 | MEANING: Inclination / Orientation — correct."
+ },
+ {
+  "id": 1502711404310,
+  "expr": "納期",
+  "meaning": "Delivery deadline",
+  "reason": "2. 納期 | MEANING: Delivery deadline — correct."
+ },
+ {
+  "id": 1502711414692,
+  "expr": "語り継ぐ",
+  "meaning": "To hand down",
+  "reason": "3. 語り継ぐ | MEANING: To hand down — correct (though \"hand down by telling\" is more precise, it's acceptable)."
+ },
+ {
+  "id": 1503712524837,
+  "expr": "彼には教職の経験が無かったが、やみくもにこの世界に飛び込んだ",
+  "meaning": "He had no teaching experience, but he plunged recklessly into this world.",
+  "reason": "4. 彼には教職の経験が無かったが、やみくもにこの世界に飛び込んだ | MEANING: He had no teaching experience, but he plunged recklessly into this world. — correct."
+ },
+ {
+  "id": 1503712870269,
+  "expr": "警官は犯人にピストルを向けた。するとその犯人が、こんどは警官に直接自分のピストルをつきつけた。どちらも勝ち目はなかった。絶体絶命だった",
+  "meaning": "(Sentence)",
+  "reason": "5. 絶体絶命 | MEANING: (Sentence) — wrong; the expression is a noun/phrase meaning \"desperate situation,\" not a sentence."
+ },
+ {
+  "id": 1503713142063,
+  "expr": "私はその祝典に出席できなかった",
+  "meaning": "I was unable to attend that celebration.",
+  "reason": "6. 私はその祝典に出席できなかった | MEANING: I was unable to attend that celebration. — correct."
+ },
+ {
+  "id": 1503713159725,
+  "expr": "こつこつやれば受験に受かるだろう",
+  "meaning": "(Phrase) If you study steadily, you'll pass the exam.",
+  "reason": "7. こつこつやれば受験に受かるだろう | MEANING: (Phrase) If you study steadily, you'll pass the exam. — correct."
+ },
+ {
+  "id": 1503713211677,
+  "expr": "彼はこつこつ事実を調べていた",
+  "meaning": "He was steadily investigating the facts.",
+  "reason": "8. 彼はこつこつ事実を調べていた | MEANING: He was steadily investigating the facts. — correct."
+ },
+ {
+  "id": 1503713220329,
+  "expr": "彼は仕事をこつこつやった",
+  "meaning": "He worked steadily and diligently.",
+  "reason": "9. 彼は仕事をこつこつやった | MEANING: He worked steadily and diligently. — correct."
+ },
+ {
+  "id": 1503713229606,
+  "expr": "彼の発言がゴタゴタを起こした",
+  "meaning": "Trouble / Mess / Complication",
+  "reason": "10. ゴタゴタ | MEANING: Trouble / Mess / Complication — correct."
+ },
+ {
+  "id": 1503713254394,
+  "expr": "西部劇",
+  "meaning": "Western (film genre)",
+  "reason": "11. 西部劇 | MEANING: Western (film genre) — correct."
+ },
+ {
+  "id": 1503713429826,
+  "expr": "西部劇もどきの撃ち合いだ.",
+  "meaning": "It's a shootout reminiscent of a Western.",
+  "reason": "12. 西部劇もどきの撃ち合いだ. | MEANING: It's a shootout reminiscent of a Western. — correct."
+ },
+ {
+  "id": 1503713450590,
+  "expr": "彼は芝居もどきのせりふを言う",
+  "meaning": "He delivers theatrical-sounding lines.",
+  "reason": "13. 彼は芝居もどきのせりふを言う | MEANING: He delivers theatrical-sounding lines. — correct."
+ },
+ {
+  "id": 1503713466750,
+  "expr": "その男が、自分は百万長者だとあのきれいな女の子にいったことはまるっきり眉唾だった",
+  "meaning": "That man's claim to that pretty girl that he was a millionaire was completely du",
+  "reason": "14. 眉唾 | MEANING: That man's claim to that pretty girl that he was a millionaire was completely"
+ },
+ {
+  "id": 1503714046495,
+  "expr": "まごまごするな",
+  "meaning": "Die / Pass away",
+  "reason": "1"
+ },
+ {
+  "id": 1503714271782,
+  "expr": "子供達が凧上げしている情景はお正月に似つかわしい.",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "2"
+ },
+ {
+  "id": 1503714398979,
+  "expr": "フィックスは息を切らし、髪もバサバサだった",
+  "meaning": "Fix was out of breath, and his hair was disheveled.",
+  "reason": "3"
+ },
+ {
+  "id": 1503714442780,
+  "expr": "大きな鳥がバサバサ立つ",
+  "meaning": "A large bird flutters noisily as it stands up.",
+  "reason": "4"
+ },
+ {
+  "id": 1503714530761,
+  "expr": "そういうことではやがて行き詰まるにきまっている",
+  "meaning": "Dead end / Stalemate",
+  "reason": "8"
+ },
+ {
+  "id": 1503714566940,
+  "expr": "おしゃべりの奔流がそれに続いた",
+  "meaning": "A torrent of chatter followed that.",
+  "reason": "9"
+ },
+ {
+  "id": 1503714969564,
+  "expr": "私たちはすでに家族ぐるみのお付き合いがあります",
+  "meaning": "We already have a family-to-family relationship.",
+  "reason": "10"
+ },
+ {
+  "id": 1503715046339,
+  "expr": "家族ぐるみでその難問に取り組くみました。",
+  "meaning": "Whole family",
+  "reason": "11"
+ },
+ {
+  "id": 1503715074023,
+  "expr": "この暑さに１０マイルもてくてく歩くのはたまらない",
+  "meaning": "Trudging / Walking steadily",
+  "reason": "12"
+ },
+ {
+  "id": 1503715101020,
+  "expr": "電車がなかったので家までてくてく歩いて帰った",
+  "meaning": "(sentence) \"Since there was no train, I walked home at a leisurely pace.\"",
+  "reason": "13"
+ },
+ {
+  "id": 1503715133403,
+  "expr": "彼の講演会は聴衆がまばらだった.&nbsp;",
+  "meaning": "Audience",
+  "reason": "14"
+ },
+ {
+  "id": 1503715159033,
+  "expr": "それは変な習性を持つ",
+  "meaning": "It has a strange habit.",
+  "reason": "15"
+ },
+ {
+  "id": 1503715211238,
+  "expr": "カッコウの托卵はよく知られているが, 私はかつてこの鳥の他の習性についても調べてみた",
+  "meaning": "Habit / Trait",
+  "reason": "16"
+ },
+ {
+  "id": 1503715667989,
+  "expr": "この会社の安月給で親子 4 人暮らしていくのは少し心もとない",
+  "meaning": "Living as a family of four on this company's low salary is a bit unsettling.",
+  "reason": "18"
+ },
+ {
+  "id": 1503715730097,
+  "expr": "葬祭装束",
+  "meaning": "Mourning attire",
+  "reason": "20"
+ },
+ {
+  "id": 1503718186730,
+  "expr": "必要に応じて気兼ねなく編集を行ってください",
+  "meaning": "Perform / Conduct",
+  "reason": "1"
+ },
+ {
+  "id": 1503719698814,
+  "expr": "リンドバーグは破天荒な大西洋ノンストップ横断飛行に成功した",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1503723832636,
+  "expr": "珍妙な格好でクラスメートを笑わせた",
+  "meaning": "Die / Pass away",
+  "reason": "7"
+ },
+ {
+  "id": 1503724172059,
+  "expr": "行く手には多くの困難がある",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1503726627876,
+  "expr": "逆境にもめげず彼は不屈の精神で自分の目的を貫き通した",
+  "meaning": "Adversity",
+  "reason": "14"
+ },
+ {
+  "id": 1503727174695,
+  "expr": "東京都内及びその周辺の桜の名所はだんだん寂れてゆく",
+  "meaning": "Edge / Side",
+  "reason": "15"
+ },
+ {
+  "id": 1503727388963,
+  "expr": "政敵を抹殺しようとする企ては失敗した",
+  "meaning": "(sentence, key word: 抹殺)",
+  "reason": "2, 16, 17, 18, 20"
+ },
+ {
+  "id": 1503731645149,
+  "expr": "この大学は偏差値が高い",
+  "meaning": "High / Expensive",
+  "reason": "1"
+ },
+ {
+  "id": 1503732030283,
+  "expr": "私は立ち上がるのがしんどいです",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "3"
+ },
+ {
+  "id": 1503739352711,
+  "expr": "彼の節操のない行動にはあきれた",
+  "meaning": "Integrity / Moral principle",
+  "reason": "4"
+ },
+ {
+  "id": 1503739395119,
+  "expr": "ひるまずにまじまじと見るさま",
+  "meaning": "To See / To Look",
+  "reason": "5"
+ },
+ {
+  "id": 1503740173990,
+  "expr": "彼は捕虜になって城内に幽閉された",
+  "meaning": "Die / Pass away",
+  "reason": "6"
+ },
+ {
+  "id": 1503763543868,
+  "expr": "それは驚く程に蔓延るものなのです! パーティションのサイズを考える時、 必要量にシステムの成長分を見込んでおいてください",
+  "meaning": "To be surprised",
+  "reason": "7"
+ },
+ {
+  "id": 1503763826461,
+  "expr": "看護婦の詰め所",
+  "meaning": "Nursing (medical)",
+  "reason": "8"
+ },
+ {
+  "id": 1503764700869,
+  "expr": "丸腰でけんかへ飛び込んだ",
+  "meaning": "Lower back / Waist",
+  "reason": "11"
+ },
+ {
+  "id": 1503803607483,
+  "expr": "彼は私よりちょっぴり背が高い",
+  "meaning": "High / Expensive",
+  "reason": "12"
+ },
+ {
+  "id": 1503803931644,
+  "expr": "敵陣に肉薄した",
+  "meaning": "To close in on",
+  "reason": "13"
+ },
+ {
+  "id": 1503805332038,
+  "expr": "革命で騒然としている国",
+  "meaning": "Country in revolutionary turmoil",
+  "reason": "17"
+ },
+ {
+  "id": 1503805700211,
+  "expr": "遺失品は三日以内に届け出るべし",
+  "meaning": "Lost items should be reported within three days.",
+  "reason": "1"
+ },
+ {
+  "id": 1503805758498,
+  "expr": "婚姻を届け出る書類",
+  "meaning": "Documents to file a marriage registration.",
+  "reason": "2"
+ },
+ {
+  "id": 1503805768515,
+  "expr": "我々は外様だ",
+  "meaning": "We are outsiders",
+  "reason": "3"
+ },
+ {
+  "id": 1503805794361,
+  "expr": "機動部隊",
+  "meaning": "Task force",
+  "reason": "4"
+ },
+ {
+  "id": 1503805814908,
+  "expr": "米国が凋落すれば、自由世界も凋落するだろう",
+  "meaning": "If the U.S. declines, the free world will also decline.",
+  "reason": "5"
+ },
+ {
+  "id": 1503805873723,
+  "expr": "だが凋落は急速にやって来た",
+  "meaning": "But the decline came rapidly.",
+  "reason": "6"
+ },
+ {
+  "id": 1503805895721,
+  "expr": "そのため、南朝の凋落と共に一族も没落した",
+  "meaning": "Decline / Ruin",
+  "reason": "7"
+ },
+ {
+  "id": 1503805918780,
+  "expr": "犯人の日記にはその足どりが克明に記されていた",
+  "meaning": "The culprit's diary recorded his movements in detail.",
+  "reason": "8"
+ },
+ {
+  "id": 1503805976975,
+  "expr": "彼は克明に働く",
+  "meaning": "He works meticulously.",
+  "reason": "9"
+ },
+ {
+  "id": 1503806015882,
+  "expr": "克明に規則を守っている",
+  "meaning": "He meticulously follows the rules.",
+  "reason": "10"
+ },
+ {
+  "id": 1503806026484,
+  "expr": "貨殖",
+  "meaning": "Wealth accumulation (archaic)",
+  "reason": "11"
+ },
+ {
+  "id": 1503806061344,
+  "expr": "彼は貨殖に汲々としている",
+  "meaning": "He is absorbed in making money.",
+  "reason": "12"
+ },
+ {
+  "id": 1503806070748,
+  "expr": "世人は名利に汲々としている",
+  "meaning": "People Are Obsessed with Fame and Profit",
+  "reason": "13"
+ },
+ {
+  "id": 1503806118374,
+  "expr": "世人",
+  "meaning": "The Public / People in General",
+  "reason": "14"
+ },
+ {
+  "id": 1503806130777,
+  "expr": "名利",
+  "meaning": "Fame and fortune",
+  "reason": "15"
+ },
+ {
+  "id": 1503806139818,
+  "expr": "専門に汲々としている",
+  "meaning": "He is absorbed in his specialty.",
+  "reason": "16"
+ },
+ {
+  "id": 1503806192281,
+  "expr": "道徳的に正当化される",
+  "meaning": "It is morally justified.",
+  "reason": "17"
+ },
+ {
+  "id": 1503806222576,
+  "expr": "遡及的",
+  "meaning": "Retroactive",
+  "reason": "18"
+ },
+ {
+  "id": 1503806230575,
+  "expr": "遡及的な自己正当化",
+  "meaning": "Retroactive self-justification",
+  "reason": "19"
+ },
+ {
+  "id": 1503806239562,
+  "expr": "正当化されない訴訟",
+  "meaning": "Unjustified lawsuit",
+  "reason": "20"
+ },
+ {
+  "id": 1503806431947,
+  "expr": "士農工商の枠外に賤民階級が置かれた",
+  "meaning": "Framework / Bounds",
+  "reason": "5"
+ },
+ {
+  "id": 1503806749689,
+  "expr": "彼の成功は難色あり",
+  "meaning": "Success",
+  "reason": "15"
+ },
+ {
+  "id": 1503811107219,
+  "expr": "恐ろしい剣幕だ",
+  "meaning": "Fierce Demeanor",
+  "reason": "1"
+ },
+ {
+  "id": 1503811127158,
+  "expr": "僕を殴りかねない剣幕だった",
+  "meaning": "He looked like he might hit me.",
+  "reason": "2"
+ },
+ {
+  "id": 1503811150250,
+  "expr": "話は退屈で, あまつさえ少々長過ぎた.",
+  "meaning": "Boredom / Tedium",
+  "reason": "3"
+ },
+ {
+  "id": 1520939761888,
+  "expr": "叩き上げる",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "19"
+ },
+ {
+  "id": 1529073488503,
+  "expr": "滑車",
+  "meaning": "Puley",
+  "reason": "1"
+ },
+ {
+  "id": 1533046747274,
+  "expr": "古典語",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "14"
+ },
+ {
+  "id": 1533047270466,
+  "expr": "行きはぐれる",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1533047421485,
+  "expr": "ちょっと言い古されてるが、光陰矢のごとしは本当だよ！",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "16"
+ },
+ {
+  "id": 1533130715435,
+  "expr": "うちの子供はプールに入るのを理由もなく怖がる",
+  "meaning": "Reason",
+  "reason": "18"
+ },
+ {
+  "id": 1533130974994,
+  "expr": "この場ではちょっと決めかねますので、また別途会議を設けましょう",
+  "meaning": "Separate / Additional (budget, etc.)",
+  "reason": "19"
+ },
+ {
+  "id": 1533131003534,
+  "expr": "昼間だから絶対込んでいると思いきや、一人もいなかった",
+  "meaning": "I thought it would definitely be crowded because it's daytime, but there wasn't ",
+  "reason": "20"
+ },
+ {
+  "id": 1533131043252,
+  "expr": "彼の援助に依存しないでください",
+  "meaning": "Dependence / Reliance / Addiction",
+  "reason": "1"
+ },
+ {
+  "id": 1533131100577,
+  "expr": "彼は、「表明には承服しかねる」と怒りの面持で言ったそうだ",
+  "meaning": "Declaration / Expression (of opinion)",
+  "reason": "2"
+ },
+ {
+  "id": 1533131166013,
+  "expr": "事故に備えて車ではいつもシートベルトを締めていてください",
+  "meaning": "Preparation / Readiness",
+  "reason": "3"
+ },
+ {
+  "id": 1533131185999,
+  "expr": "台風に備えるのは重要だ",
+  "meaning": "Preparation",
+  "reason": "4"
+ },
+ {
+  "id": 1533131829561,
+  "expr": "弁慶",
+  "meaning": "Benkei",
+  "reason": "5"
+ },
+ {
+  "id": 1533397818535,
+  "expr": "傘に乗る",
+  "meaning": "Get carried away / Ride the wave",
+  "reason": "6"
+ },
+ {
+  "id": 1533397985909,
+  "expr": "縷々綿々",
+  "meaning": "Lengthy and detailed",
+  "reason": "7"
+ },
+ {
+  "id": 1533398025547,
+  "expr": "飛耳長目",
+  "meaning": "Well-Informed",
+  "reason": "8"
+ },
+ {
+  "id": 1533462583535,
+  "expr": "保健所",
+  "meaning": "Public health center",
+  "reason": "9"
+ },
+ {
+  "id": 1533463694956,
+  "expr": "引き合いに",
+  "meaning": "As an example",
+  "reason": "10"
+ },
+ {
+  "id": 1533476742967,
+  "expr": "血のりがズボンにべっとりついてしまった",
+  "meaning": "The bloodstain got thickly stuck to my pants.",
+  "reason": "11"
+ },
+ {
+  "id": 1533476774661,
+  "expr": "国会議員はあっさりやめるべきだ",
+  "meaning": "(Sentence) Diet members should quit easily.",
+  "reason": "12"
+ },
+ {
+  "id": 1533476933559,
+  "expr": "みっしり鍛えれたのかな",
+  "meaning": "I wonder if (he) trained hard/densely.",
+  "reason": "13"
+ },
+ {
+  "id": 1533655778125,
+  "expr": "暗唱",
+  "meaning": "Recitation",
+  "reason": "14"
+ },
+ {
+  "id": 1533733774443,
+  "expr": "完徹",
+  "meaning": "All-nighter",
+  "reason": "15"
+ },
+ {
+  "id": 1536420229899,
+  "expr": "プレハブ",
+  "meaning": "Prefabricated building",
+  "reason": "16"
+ },
+ {
+  "id": 1536420238057,
+  "expr": "間髪を入れず",
+  "meaning": "Without a Moment's Delay",
+  "reason": "17"
+ },
+ {
+  "id": 1536420420599,
+  "expr": "赤紙",
+  "meaning": "Draft notice (WWII)",
+  "reason": "18"
+ },
+ {
+  "id": 1536420435872,
+  "expr": "志願兵",
+  "meaning": "Volunteer soldier",
+  "reason": "19"
+ },
+ {
+  "id": 1536420445076,
+  "expr": "水呑み百姓",
+  "meaning": "Landless peasant",
+  "reason": "20"
+ },
+ {
+  "id": 1536420628890,
+  "expr": "主席",
+  "meaning": "Chairperson / President (of a nation)",
+  "reason": "1. 主席"
+ },
+ {
+  "id": 1536420676236,
+  "expr": "反故",
+  "meaning": "Nullify / Scrap",
+  "reason": "4. 反故"
+ },
+ {
+  "id": 1536420739942,
+  "expr": "死に物狂い",
+  "meaning": "Desperately / Frantically",
+  "reason": "6. 死に物狂い"
+ },
+ {
+  "id": 1536420748301,
+  "expr": "物狂い",
+  "meaning": "Frenzy / Madness",
+  "reason": "7. 物狂い"
+ },
+ {
+  "id": 1536420809879,
+  "expr": "恰好",
+  "meaning": "Appearance / Shape",
+  "reason": "8. 恰好"
+ },
+ {
+  "id": 1536420848969,
+  "expr": "申し子",
+  "meaning": "Gifted child / Prodigy",
+  "reason": "9. 申し子"
+ },
+ {
+  "id": 1536420907202,
+  "expr": "しれっと",
+  "meaning": "Nonchalantly / Blithely",
+  "reason": "11. しれっと"
+ },
+ {
+  "id": 1536420931948,
+  "expr": "滅法",
+  "meaning": "Extremely",
+  "reason": "13. 滅法"
+ },
+ {
+  "id": 1536420949323,
+  "expr": "命取り",
+  "meaning": "[Fatal / Decisive blow]",
+  "reason": "14. 命取り"
+ },
+ {
+  "id": 1536421041008,
+  "expr": "鱶",
+  "meaning": "Large shark / Fuka (archaic)",
+  "reason": "16. 鱶"
+ },
+ {
+  "id": 1536421465761,
+  "expr": "邀撃",
+  "meaning": "Ambush / Surprise attack",
+  "reason": "17. 邀撃"
+ },
+ {
+  "id": 1536423893359,
+  "expr": "阻喪",
+  "meaning": "Discouragement / Dejection",
+  "reason": "18. 阻喪"
+ },
+ {
+  "id": 1536424025513,
+  "expr": "入神",
+  "meaning": "Divine Skill / Genius",
+  "reason": "19. 入神"
+ },
+ {
+  "id": 1536424561904,
+  "expr": "撫する",
+  "meaning": "Stroke / caress",
+  "reason": "20. 撫する"
+ },
+ {
+  "id": 1540647240914,
+  "expr": "剥離",
+  "meaning": "Peeling / Detachment",
+  "reason": "3"
+ },
+ {
+  "id": 1541864045205,
+  "expr": "謀殺",
+  "meaning": "Premeditated Murder",
+  "reason": "5"
+ },
+ {
+  "id": 1543498806710,
+  "expr": "その国が世界の舞台でどういう残虐行為を犯しているかも顧みず...",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1543499105461,
+  "expr": "自分の経験に照らして後輩にアドバイスした",
+  "meaning": "Fellows / Group",
+  "reason": "9"
+ },
+ {
+  "id": 1543499676841,
+  "expr": "警察はいままで一度だって彼を見つけたためしがないじゃないか",
+  "meaning": "(Sentence)",
+  "reason": "10"
+ },
+ {
+  "id": 1543499792628,
+  "expr": "彼が無口で、一緒にいると退屈でかなわない",
+  "meaning": "Taciturn / Quiet",
+  "reason": "11"
+ },
+ {
+  "id": 1543914776475,
+  "expr": "妄りに",
+  "meaning": "Recklessly / Without due reason",
+  "reason": "15"
+ },
+ {
+  "id": 1543997522276,
+  "expr": "血の気",
+  "meaning": "blood, vitality, anger",
+  "reason": "16"
+ },
+ {
+  "id": 1543997858483,
+  "expr": "重畳",
+  "meaning": "Layered / Splendid",
+  "reason": "17"
+ },
+ {
+  "id": 1545917448767,
+  "expr": "というところ",
+  "meaning": "I'm almost fully prepared, just need to put in the boots.",
+  "reason": "18"
+ },
+ {
+  "id": 1551785746044,
+  "expr": "未定義(動作)",
+  "meaning": "Undefined (action)",
+  "reason": "19"
+ },
+ {
+  "id": 1551958230222,
+  "expr": "机上の空論",
+  "meaning": "Armchair theory / Unrealistic idea",
+  "reason": "20"
+ },
+ {
+  "id": 1574165508346,
+  "expr": "荒くれ者",
+  "meaning": "Roughneck / Rowdy person",
+  "reason": "1"
+ },
+ {
+  "id": 1574165520910,
+  "expr": "悪知恵",
+  "meaning": "Cunning / Wits",
+  "reason": "2"
+ },
+ {
+  "id": 1574165536363,
+  "expr": "肩身",
+  "meaning": "Social Standing / Face",
+  "reason": "3"
+ },
+ {
+  "id": 1574165547545,
+  "expr": "肩身が広い",
+  "meaning": "Proud / Feel Important",
+  "reason": "4"
+ },
+ {
+  "id": 1574165569475,
+  "expr": "細々と",
+  "meaning": "Meticulously / In detail",
+  "reason": "6"
+ },
+ {
+  "id": 1574165586366,
+  "expr": "上背",
+  "meaning": "Height / stature",
+  "reason": "8"
+ },
+ {
+  "id": 1574165632770,
+  "expr": "供す",
+  "meaning": "Offer / Provide (formal)",
+  "reason": "11"
+ },
+ {
+  "id": 1574165680117,
+  "expr": "盃",
+  "meaning": "Sake Cup",
+  "reason": "14"
+ },
+ {
+  "id": 1574165789799,
+  "expr": "務所",
+  "meaning": "Office (shrine) / Place of duty",
+  "reason": "15"
+ },
+ {
+  "id": 1574165972088,
+  "expr": "読み漁る",
+  "meaning": "To devour (books)",
+  "reason": "20"
+ },
+ {
+  "id": 1582470334857,
+  "expr": "否応なしに",
+  "meaning": "[Willy-nilly / Reluctantly]",
+  "reason": "2"
+ },
+ {
+  "id": 1582471212169,
+  "expr": "鼻を明かす",
+  "meaning": "to outwit someone",
+  "reason": "3"
+ },
+ {
+  "id": 1582555297878,
+  "expr": "断章取義",
+  "meaning": "Quoting out of context",
+  "reason": "5"
+ },
+ {
+  "id": 1616222218733,
+  "expr": "吹き返す",
+  "meaning": "[Blow back / Revive]",
+  "reason": "11"
+ },
+ {
+  "id": 1616222768451,
+  "expr": "バックレ /&nbsp;しらばくれる",
+  "meaning": "To skip out / To play dumb",
+  "reason": "13"
+ },
+ {
+  "id": 1621148474105,
+  "expr": "房房",
+  "meaning": "Tassels / Clusters",
+  "reason": "18"
+ },
+ {
+  "id": 1631767084952,
+  "expr": "真逆",
+  "meaning": "Truth / Reality",
+  "reason": "20"
+ },
+ {
+  "id": 1631769129117,
+  "expr": "古風",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "1. 古風 | Antiquity / Ancient times"
+ },
+ {
+  "id": 1631769730253,
+  "expr": "背徳",
+  "meaning": "Immorality / Transgression",
+  "reason": "4. 背徳 | Immorality / Transgression"
+ },
+ {
+  "id": 1631769815103,
+  "expr": "人生一度切り",
+  "meaning": "only once in a lifetime",
+  "reason": "11. 人生一度切り | only once in a lifetime"
+ },
+ {
+  "id": 1648913431739,
+  "expr": "血塊",
+  "meaning": "Lump / Chunk",
+  "reason": "20. 血塊 | Lump / Chunk"
+ },
+ {
+  "id": 1649131297727,
+  "expr": "行書",
+  "meaning": "Line / Row",
+  "reason": "2"
+ },
+ {
+  "id": 1649690125753,
+  "expr": "包含的",
+  "meaning": "Inclusive / Containing",
+  "reason": "3"
+ },
+ {
+  "id": 1649690135231,
+  "expr": "砲丸",
+  "meaning": "Cannonball / Shell",
+  "reason": "4"
+ },
+ {
+  "id": 1649690181087,
+  "expr": "閉眼",
+  "meaning": "Eye Closure / Death",
+  "reason": "5"
+ },
+ {
+  "id": 1649691480045,
+  "expr": "書生",
+  "meaning": "Student (living-in)",
+  "reason": "8"
+ },
+ {
+  "id": 1649776407237,
+  "expr": "挙げ句の果て",
+  "meaning": "In the end / After all",
+  "reason": "10"
+ },
+ {
+  "id": 1649903817212,
+  "expr": "私たちは結婚式当日、あまりに忙しくて何の感慨も抱かなかった",
+  "meaning": "Die / Pass away",
+  "reason": "11"
+ },
+ {
+  "id": 1649903851635,
+  "expr": "そんなわけで、そこにはあまり長くいなかったな。旅行する人たちがあまりにうらやましく思えた",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1649903881062,
+  "expr": "ピザがあまりにおいしそうだったので、諦めて一切れ食べました",
+  "meaning": "Sharpness / Edge / Cuts",
+  "reason": "13"
+ },
+ {
+  "id": 1649904454611,
+  "expr": "全員に行きわたるだけのビールはあるかい",
+  "meaning": "Line / Row",
+  "reason": "14"
+ },
+ {
+  "id": 1649904650969,
+  "expr": "経営さえうまく行えば、この施設は莫大な利益をあげる可能性をもつ",
+  "meaning": "Line / Row",
+  "reason": "15"
+ },
+ {
+  "id": 1649904695602,
+  "expr": "私は値段さえ折り合えば、この家を買ってもいいと考えている",
+  "meaning": "Step / Level",
+  "reason": "16"
+ },
+ {
+  "id": 1649904788486,
+  "expr": "ところが",
+  "meaning": "Everyone thought he would win. However, he easily lost.",
+  "reason": "17"
+ },
+ {
+  "id": 1649910685130,
+  "expr": "三時間ばかり歩いてから、彼らは一休みした。よく晴れてひんやりした、星の降るような夜だった",
+  "meaning": "Take a short break",
+  "reason": "18"
+ },
+ {
+  "id": 1649911467558,
+  "expr": "あなたは仕事があるだけましだよ。わたしはくびになってしまった",
+  "meaning": "Die / Pass away",
+  "reason": "19"
+ },
+ {
+  "id": 1649911802765,
+  "expr": "風邪がひどくて、遊びに行くどころじゃない",
+  "meaning": "Line / Row",
+  "reason": "20"
+ },
+ {
+  "id": 1649911839991,
+  "expr": "人の仕事を手伝うどころではありません。自分の仕事も間に合わないんです",
+  "meaning": "Along / Via",
+  "reason": "1"
+ },
+ {
+  "id": 1649912045083,
+  "expr": "汚い手段を使わないからといって、使えないということにはならない",
+  "meaning": "Not because of dirty tricks",
+  "reason": "2"
+ },
+ {
+  "id": 1649912052386,
+  "expr": "本やインターネットの資料を写しただけではレポートを書いたことにはならない",
+  "meaning": "Copy",
+  "reason": "3"
+ },
+ {
+  "id": 1649917169713,
+  "expr": "飛行機の乗客はわたしを除いて皆日本人だった",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1649917301433,
+  "expr": "彼の発言の最後の部分にはろくに注意を払っていなかった",
+  "meaning": "Properly / Sufficiently (with negative)",
+  "reason": "5"
+ },
+ {
+  "id": 1649919388522,
+  "expr": "どういうつもりか知らないが、あなたは免職どころではすまないぞ",
+  "meaning": "Dismissal / firing",
+  "reason": "6"
+ },
+ {
+  "id": 1649919548117,
+  "expr": "この近辺で連続不審火が相次いでおり、偶然では済まされない事態だ",
+  "meaning": "Edge / Side / Vicinity",
+  "reason": "7"
+ },
+ {
+  "id": 1649919878599,
+  "expr": "必死の練習のかいもなく、オリンピックの代表選手には選ばれなかった",
+  "meaning": "Surface / Chart",
+  "reason": "8"
+ },
+ {
+  "id": 1649920543468,
+  "expr": "金原先生はいつも赤い帽子をかぶっていたところから、「赤い帽子先生」と呼ばれていた",
+  "meaning": "Hat",
+  "reason": "9"
+ },
+ {
+  "id": 1650291290034,
+  "expr": "行政書士",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1650296483544,
+  "expr": "故買",
+  "meaning": "(possession of stolen goods)",
+  "reason": "11"
+ },
+ {
+  "id": 1650603822697,
+  "expr": "瀬取り",
+  "meaning": "Ship-to-ship transer (illegal)",
+  "reason": "12"
+ },
+ {
+  "id": 1651073321437,
+  "expr": "行動力",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1652855233668,
+  "expr": "術前",
+  "meaning": "Art / Technique",
+  "reason": "14"
+ },
+ {
+  "id": 1652855489046,
+  "expr": "無傷",
+  "meaning": "Unhamed / Sound",
+  "reason": "15"
+ },
+ {
+  "id": 1652946151597,
+  "expr": "伸るか反るか",
+  "meaning": "Do or die / All or nothing",
+  "reason": "16"
+ },
+ {
+  "id": 1652949186425,
+  "expr": "寄越す",
+  "meaning": "Send over",
+  "reason": "17"
+ },
+ {
+  "id": 1652949214632,
+  "expr": "宿場町",
+  "meaning": "Post town",
+  "reason": "18"
+ },
+ {
+  "id": 1652949222472,
+  "expr": "出歩く",
+  "meaning": "Go out and about",
+  "reason": "19"
+ },
+ {
+  "id": 1652949231929,
+  "expr": "隠し通す",
+  "meaning": "Conceal Completely / Keep Secret",
+  "reason": "20"
+ },
+ {
+  "id": 1653666194022,
+  "expr": "行く当て",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1654788560015,
+  "expr": "有意義に過ごしてください",
+  "meaning": "(Sentence: \"Please spend your time meaningfully.\")",
+  "reason": "1"
+ },
+ {
+  "id": 1654876317171,
+  "expr": "領導",
+  "meaning": "Leadership",
+  "reason": "4"
+ },
+ {
+  "id": 1654876408995,
+  "expr": "呂律が回らない",
+  "meaning": "[Slurred speech / Inarticulate]",
+  "reason": "12"
+ },
+ {
+  "id": 1654961607229,
+  "expr": "行灯",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1655046672550,
+  "expr": "陰徳あれば陽報あり。",
+  "meaning": "Open Reward",
+  "reason": "5"
+ },
+ {
+  "id": 1655135458881,
+  "expr": "この議論の妥当性に関する疑問はデータを見れば雲散霧消する。",
+  "meaning": "Discussion",
+  "reason": "7"
+ },
+ {
+  "id": 1655224036651,
+  "expr": "行住坐臥",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1655224051163,
+  "expr": "行雲流水",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1655224231197,
+  "expr": "看取",
+  "meaning": "Perception / Observation",
+  "reason": "11"
+ },
+ {
+  "id": 1655224398365,
+  "expr": "笹藪",
+  "meaning": "Bamboo grass thicket",
+  "reason": "2"
+ },
+ {
+  "id": 1655385788670,
+  "expr": "古紙",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "10"
+ },
+ {
+  "id": 1655567634317,
+  "expr": "古書店",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "11"
+ },
+ {
+  "id": 1655740196414,
+  "expr": "古都",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "14"
+ },
+ {
+  "id": 1655980736908,
+  "expr": "口上",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "3"
+ },
+ {
+  "id": 1655981183842,
+  "expr": "張子 / 張り抜き / 張りぼて",
+  "meaning": "papier-mâché / hollow and pasted / sham; fake",
+  "reason": "7"
+ },
+ {
+  "id": 1656083807930,
+  "expr": "諭す",
+  "meaning": "Admonish",
+  "reason": "12"
+ },
+ {
+  "id": 1656258862058,
+  "expr": "お呪い",
+  "meaning": "Charm / Spell",
+  "reason": "19"
+ },
+ {
+  "id": 1656259513690,
+  "expr": "行き場",
+  "meaning": "Line / Row",
+  "reason": "1"
+ },
+ {
+  "id": 1656259776341,
+  "expr": "掌握",
+  "meaning": "Grasp / Control",
+  "reason": "4"
+ },
+ {
+  "id": 1656259898624,
+  "expr": "見舞い状",
+  "meaning": "Get-well letter / Condolence letter",
+  "reason": "8"
+ },
+ {
+  "id": 1656259979262,
+  "expr": "一度ならまだしもここまで六回その言葉を間違えて書いた。",
+  "meaning": "Once would be one thing, but I've written that word wrong six times now.",
+  "reason": "10"
+ },
+ {
+  "id": 1656260026163,
+  "expr": "すうじつならまだしも１０日も滞納している。",
+  "meaning": "Arrears / Default",
+  "reason": "11"
+ },
+ {
+  "id": 1656344280602,
+  "expr": "議定",
+  "meaning": "Decision",
+  "reason": "12"
+ },
+ {
+  "id": 1656345172820,
+  "expr": "古き良き時代",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "15"
+ },
+ {
+  "id": 1656345363043,
+  "expr": "古き良き",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "16"
+ },
+ {
+  "id": 1656426963056,
+  "expr": "揉みくしゃ",
+  "meaning": "Squashed / crumpled",
+  "reason": "17"
+ },
+ {
+  "id": 1656517372975,
+  "expr": "肩で息をする",
+  "meaning": "Breathe Heavily",
+  "reason": "19"
+ },
+ {
+  "id": 1656517405019,
+  "expr": "行楽地",
+  "meaning": "Line / Row",
+  "reason": "20"
+ },
+ {
+  "id": 1656765372994,
+  "expr": "一度だけならまだしも、二度も失敗してしまった",
+  "meaning": "Die / Pass away",
+  "reason": "1"
+ },
+ {
+  "id": 1657642001352,
+  "expr": "業突く張り",
+  "meaning": "Workaholic",
+  "reason": "4"
+ },
+ {
+  "id": 1657979622558,
+  "expr": "行きがかり上",
+  "meaning": "Line / Row",
+  "reason": "5"
+ },
+ {
+  "id": 1659021664724,
+  "expr": "優女",
+  "meaning": "Gentle woman",
+  "reason": "7"
+ },
+ {
+  "id": 1659454895517,
+  "expr": "事実は小説より奇なり",
+  "meaning": "As soon as / When",
+  "reason": "8"
+ },
+ {
+  "id": 1659625142551,
+  "expr": "可もなく不可もなし",
+  "meaning": "Die / Pass away",
+  "reason": "9"
+ },
+ {
+  "id": 1659776099491,
+  "expr": "仁義を切る",
+  "meaning": "Cut / Sever",
+  "reason": "10"
+ },
+ {
+  "id": 1659776294225,
+  "expr": "恍け顔",
+  "meaning": "Feigned Ignorance Face",
+  "reason": "15"
+ },
+ {
+  "id": 1659776345368,
+  "expr": "語るに落ちる",
+  "meaning": "To let slip",
+  "reason": "16"
+ },
+ {
+  "id": 1659881064433,
+  "expr": "衝動",
+  "meaning": "Sexual Urge",
+  "reason": "17"
+ },
+ {
+  "id": 1660573398838,
+  "expr": "闌",
+  "meaning": "Height / Peak",
+  "reason": "18"
+ },
+ {
+  "id": 1660573418343,
+  "expr": "顧問",
+  "meaning": "Advisor / Counselor",
+  "reason": "1. 顧問 | MEANING: Advisor / Counselor | EXAMPLE: 法律顧問に相談しました。"
+ },
+ {
+  "id": 1660573429426,
+  "expr": "儘ならない",
+  "meaning": "Not going as planned",
+  "reason": "2. 儘ならない | MEANING: Not going as planned | EXAMPLE: 人生はままならないことばかりだが、それでも前に進むしかない。"
+ },
+ {
+  "id": 1660573494759,
+  "expr": "タコ足配線",
+  "meaning": "Octopus wiring / Daisy-chained power strips",
+  "reason": "3. タコ足配線 | MEANING: Octopus wiring / Daisy-chained power strips | EXAMPLE: タコ足配線は火事の原因になる。"
+ },
+ {
+  "id": 1660573500367,
+  "expr": "息吹く",
+  "meaning": "To Breathe",
+  "reason": "4. 息吹く | MEANING: To Breathe | EXAMPLE: 春になると、草木が息吹くように感じます。"
+ },
+ {
+  "id": 1660573516265,
+  "expr": "譲渡",
+  "meaning": "Transfer",
+  "reason": "5. 譲渡 | MEANING: Transfer | EXAMPLE: この株式は第三者に譲渡することができます。"
+ },
+ {
+  "id": 1660573521220,
+  "expr": "沈痛",
+  "meaning": "Deep grief / Sorrow",
+  "reason": "6. 沈痛 | MEANING: Deep grief / Sorrow | EXAMPLE: 事故の知らせを受けて、社内は沈痛な雰囲気に包まれました。"
+ },
+ {
+  "id": 1660573542899,
+  "expr": "急き立てる",
+  "meaning": "Urge / Press",
+  "reason": "7. 急き立てる | MEANING: Urge / Press | EXAMPLE: 時間がないのでみんなを急き立てました。"
+ },
+ {
+  "id": 1660573549063,
+  "expr": "噴く",
+  "meaning": "Spout / Burst out",
+  "reason": "8. 噴く | MEANING: Spout / Burst out | EXAMPLE: この間欠泉は一定間隔でお湯を噴きます。"
+ },
+ {
+  "id": 1660573553983,
+  "expr": "異臭",
+  "meaning": "Strange smell",
+  "reason": "9. 異臭 | MEANING: Strange smell | EXAMPLE: 台所から異臭がして、すぐにガスを止めました。"
+ },
+ {
+  "id": 1660573562843,
+  "expr": "脈打つ",
+  "meaning": "Pulse / Throb",
+  "reason": "10. 脈打つ | MEANING: Pulse / Throb | EXAMPLE: 運動の後は、心臓が速く脈打つのを感じます。"
+ },
+ {
+  "id": 1660573572459,
+  "expr": "突き詰める",
+  "meaning": "To pursue / To get to the bottom of",
+  "reason": "11. 突き詰める | MEANING: To pursue / To get to the bottom of | EXAMPLE: この問題の原因を最後まで突き詰めて考えてみましょう。"
+ },
+ {
+  "id": 1660573604980,
+  "expr": "気詰まり",
+  "meaning": "Stifling / Awkward",
+  "reason": "12. 気詰まり | MEANING: Stifling / Awkward | EXAMPLE: 初"
+ },
+ {
+  "id": 1669820528307,
+  "expr": "血球",
+  "meaning": "Ball / Sphere / Globe",
+  "reason": "6"
+ },
+ {
+  "id": 1672759028477,
+  "expr": "思い設ける",
+  "meaning": "Assume / Preconceive",
+  "reason": "9"
+ },
+ {
+  "id": 1673621637072,
+  "expr": "行き当たりばったり",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1673622132703,
+  "expr": "古美術",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "13"
+ },
+ {
+  "id": 1675609686263,
+  "expr": "二言",
+  "meaning": "Contradiction / Retraction",
+  "reason": "16"
+ },
+ {
+  "id": 1675609924259,
+  "expr": "剥れる",
+  "meaning": "Come off / Be stripped",
+  "reason": "19"
+ },
+ {
+  "id": 1676386218108,
+  "expr": "実績者",
+  "meaning": "Person with track record",
+  "reason": "3"
+ },
+ {
+  "id": 1689088106601,
+  "expr": "示し合わす",
+  "meaning": "Show each other / Display mutually",
+  "reason": "19"
+ },
+ {
+  "id": 1698591673352,
+  "expr": "行きつけ",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1699920348574,
+  "expr": "二人はローンの頭金を捻出できなかった。",
+  "meaning": "Scrape together / Eke out",
+  "reason": "5"
+ },
+ {
+  "id": 1703572421547,
+  "expr": "古名",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "6"
+ },
+ {
+  "id": 1705535627664,
+  "expr": "ほくほく",
+  "meaning": "Warm",
+  "reason": "16"
+ },
+ {
+  "id": 1705535700688,
+  "expr": "大立ち回り",
+  "meaning": "Big scene / Dramatic fight",
+  "reason": "1"
+ },
+ {
+  "id": 1705535706658,
+  "expr": "命に代えても",
+  "meaning": "[Even at the cost of one's life]",
+  "reason": "2"
+ },
+ {
+  "id": 1710079699087,
+  "expr": "断裂",
+  "meaning": "Tear / Rupture",
+  "reason": "3"
+ },
+ {
+  "id": 1710079819944,
+  "expr": "ない交ぜる",
+  "meaning": "Mix / blend",
+  "reason": "4"
+ },
+ {
+  "id": 1733747660018,
+  "expr": "太線",
+  "meaning": "Thick line",
+  "reason": "5"
+ },
+ {
+  "id": 1733747682115,
+  "expr": "子細",
+  "meaning": "Details / Circumstances",
+  "reason": "6"
+ },
+ {
+  "id": 1733747691178,
+  "expr": "子細に見る",
+  "meaning": "Examine closely",
+  "reason": "7"
+ },
+ {
+  "id": 1733747736555,
+  "expr": "波頭",
+  "meaning": "Crest of a wave",
+  "reason": "8"
+ },
+ {
+  "id": 1733747748414,
+  "expr": "鍾乳洞",
+  "meaning": "Limestone cave",
+  "reason": "9"
+ },
+ {
+  "id": 1733747764544,
+  "expr": "引き倒す",
+  "meaning": "Pull down",
+  "reason": "10"
+ },
+ {
+  "id": 1733747774995,
+  "expr": "贔屓の引き倒し",
+  "meaning": "Overzealous patronage",
+  "reason": "11"
+ },
+ {
+  "id": 1733747796395,
+  "expr": "手つき",
+  "meaning": "Hand movement / Touch",
+  "reason": "12"
+ },
+ {
+  "id": 1733747818599,
+  "expr": "はした金",
+  "meaning": "Small change / pittance",
+  "reason": "13"
+ },
+ {
+  "id": 1733747827273,
+  "expr": "精美",
+  "meaning": "Exquisite beauty",
+  "reason": "14"
+ },
+ {
+  "id": 1733747849991,
+  "expr": "躙り寄る",
+  "meaning": "Crawl up to / Creep up",
+  "reason": "15"
+ },
+ {
+  "id": 1733747871974,
+  "expr": "干上がる",
+  "meaning": "To dry up / Run dry",
+  "reason": "16"
+ },
+ {
+  "id": 1733747909507,
+  "expr": "眺め渡す",
+  "meaning": "Survey / Scan",
+  "reason": "17"
+ },
+ {
+  "id": 1733747932936,
+  "expr": "元本",
+  "meaning": "Principal",
+  "reason": "18"
+ },
+ {
+  "id": 1733747943151,
+  "expr": "事故物件",
+  "meaning": "Stigmatized property",
+  "reason": "19"
+ },
+ {
+  "id": 1733747952384,
+  "expr": "草生える",
+  "meaning": "Lol / W (internet slang)",
+  "reason": "20"
+ },
+ {
+  "id": 1733748488374,
+  "expr": "恣にする",
+  "meaning": "To Act Arbitrarily",
+  "reason": "3"
+ },
+ {
+  "id": 1733748530719,
+  "expr": "感覚的",
+  "meaning": "Sensual",
+  "reason": "4"
+ },
+ {
+  "id": 1741534327211,
+  "expr": "術中",
+  "meaning": "Art / Technique",
+  "reason": "6"
+ },
+ {
+  "id": 1752500606099,
+  "expr": "火気",
+  "meaning": "Fire haard / Heat source",
+  "reason": "7"
+ },
+ {
+  "id": 1752500812519,
+  "expr": "葵花",
+  "meaning": "Sunflower (literary)",
+  "reason": "9"
+ },
+ {
+  "id": 1752500896849,
+  "expr": "傷悴",
+  "meaning": "Deep grief / Withering sorrow",
+  "reason": "10"
+ },
+ {
+  "id": 1763646284955,
+  "expr": "闇討ち",
+  "meaning": "Surprise Attack / Ambush",
+  "reason": "15"
+ },
+ {
+  "id": 1763646371864,
+  "expr": "葬送",
+  "meaning": "Funeral procession",
+  "reason": "18"
+ },
+ {
+  "id": 1763646425330,
+  "expr": "和睦",
+  "meaning": "[Reconciliation / Peace]",
+  "reason": "1. 和睦 | MEANING: [Reconciliation / Peace] — Correct"
+ },
+ {
+  "id": 1763646454192,
+  "expr": "ゴミ出し",
+  "meaning": "Taking out the trash",
+  "reason": "2. ゴミ出し | MEANING: Taking out the trash — Correct"
+ },
+ {
+  "id": 1764381977007,
+  "expr": "出る幕ではない",
+  "meaning": "Not one's place to intervene",
+  "reason": "3. 出る幕ではない | MEANING: Not one's place to intervene — Correct"
+ },
+ {
+  "id": 1764382006576,
+  "expr": "デレデレ",
+  "meaning": "Lovey-dovey / Smitten",
+  "reason": "4. デレデレ | MEANING: Lovey-dovey / Smitten — Correct"
+ },
+ {
+  "id": 1764382021284,
+  "expr": "失禁",
+  "meaning": "Incontinence",
+  "reason": "5. 失禁 | MEANING: Incontinence — Correct"
+ },
+ {
+  "id": 1764382060712,
+  "expr": "具材",
+  "meaning": "Ingredients (in a dish)",
+  "reason": "6. 具材 | MEANING: Ingredients (in a dish) — Correct"
+ },
+ {
+  "id": 1764382078439,
+  "expr": "宦官",
+  "meaning": "Eunuch",
+  "reason": "7. 宦官 | MEANING: Eunuch — Correct"
+ },
+ {
+  "id": 1764382091446,
+  "expr": "代理戦争",
+  "meaning": "Proxy War",
+  "reason": "8. 代理戦争 | MEANING: Proxy War — Correct"
+ },
+ {
+  "id": 1764382127563,
+  "expr": "頷ける",
+  "meaning": "Convincing / Understandable",
+  "reason": "9. 頷ける | MEANING: Convincing / Understandable — Correct"
+ },
+ {
+  "id": 1764382143940,
+  "expr": "苦行",
+  "meaning": "Ascetic practice / Austerity",
+  "reason": "10. 苦行 | MEANING: Ascetic practice / Austerity — Correct"
+ },
+ {
+  "id": 1787581584769,
+  "expr": "養生",
+  "meaning": "Health care / Recovery / Protection",
+  "reason": "11. 養生 | MEANING: Health care / Recovery / Protection — Correct"
+ },
+ {
+  "id": 1796034935604,
+  "expr": "搦める ・ 搦め捕る",
+  "meaning": "To arrest",
+  "reason": "12. 搦める ・ 搦め捕る | MEANING: To arrest — Correct"
+ },
+ {
+  "id": 1796034935605,
+  "expr": "がちゃがちゃ",
+  "meaning": "capsule toy vending machine",
+  "reason": "13. がちゃがちゃ | MEANING: capsule toy vending machine — Wrong (がちゃがちゃ is the sound/onomatopoeia; the vending machine is ガチャガチャ or ガチャポン)"
+ },
+ {
+  "id": 1796034935610,
+  "expr": "蝶著",
+  "meaning": "Butterfly",
+  "reason": "14. 蝶著 | MEANING: Butterfly — Wrong (蝶著 is not a standard word for butterfly; 蝶 is butterfly, but 蝶著 is obscure/incorrect)"
+ },
+ {
+  "id": 1796034935621,
+  "expr": "給水等",
+  "meaning": "Water tower",
+  "reason": "15. 給水等 | MEANING: Water tower — Wrong (給水等 means \"water supply, etc.\"; water tower is 給水塔)"
+ },
+ {
+  "id": 1796034935640,
+  "expr": "ヘリコプターが飛び立った。",
+  "meaning": "The helicopters took off together.",
+  "reason": "16. ヘリコプターが飛び立った。 | MEANING: The helicopters took off together. — Wrong (meaning is \"A helicopter took off\" singular, not plural \"together\")"
+ },
+ {
+  "id": 1796034935668,
+  "expr": "オナにをする",
+  "meaning": "To masturbate",
+  "reason": "17. オ"
+ },
+ {
+  "id": 1796034935700,
+  "expr": "～にして",
+  "meaning": "apparently just; emphasis (literary)",
+  "reason": "1"
+ },
+ {
+  "id": 1206556808772,
+  "expr": "対決（する）",
+  "meaning": "Versus / Opposite",
+  "reason": "3"
+ },
+ {
+  "id": 1212842080596,
+  "expr": "いったん日本へ行けば、会話は上手になる",
+  "meaning": "Line / Row",
+  "reason": "4"
+ },
+ {
+  "id": 1215701344029,
+  "expr": "せめて一度は日本へ行ってみたいと思う人が多いだろう",
+  "meaning": "Line / Column",
+  "reason": "5"
+ },
+ {
+  "id": 1215924778532,
+  "expr": "日本へ行けるようにお金をためています",
+  "meaning": "Line / Row",
+  "reason": "6"
+ },
+ {
+  "id": 1215924983261,
+  "expr": "来年こそ、日本へ行きたいと思っている",
+  "meaning": "Line (of text)",
+  "reason": "7"
+ },
+ {
+  "id": 1222139642805,
+  "expr": "台風がこのまま北上すると、日本に上陸する恐れがある",
+  "meaning": "Landfall",
+  "reason": "9"
+ },
+ {
+  "id": 1222140005511,
+  "expr": "旅行鞄ならわざわざ買うことはないよ。僕が貸してあげる",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1222140151231,
+  "expr": "事故の原因はまだわからないということです",
+  "meaning": "Reason / Cause",
+  "reason": "11"
+ },
+ {
+  "id": 1222140376610,
+  "expr": "かれはベテランの登山家だから、あんな低い山で遭難することはあるまい",
+  "meaning": "Disaster / Distress (in mountains/sea)",
+  "reason": "12"
+ },
+ {
+  "id": 1222141181708,
+  "expr": "関東地方から東北地方にかけて、大きな地震があった",
+  "meaning": "Earthquake",
+  "reason": "14"
+ },
+ {
+  "id": 1223301503792,
+  "expr": "君はここに居るかぎり安全です。",
+  "meaning": "Safe",
+  "reason": "15"
+ },
+ {
+  "id": 1223301771109,
+  "expr": "来週、仕事が忙しくない限り、クラス会に参加した",
+  "meaning": "Participate",
+  "reason": "16"
+ },
+ {
+  "id": 1223633425786,
+  "expr": "私が寝入るか寝入らぬかのうちに、電話がなった。",
+  "meaning": "That (literary) / Yonder",
+  "reason": "17"
+ },
+ {
+  "id": 1223638921210,
+  "expr": "彼はアメリカに行ったきりだ。",
+  "meaning": "Line / Row",
+  "reason": "18"
+ },
+ {
+  "id": 1225454383808,
+  "expr": "著作権の侵害に決まってるだろーが",
+  "meaning": "(Sentence fragment)",
+  "reason": "20"
+ },
+ {
+  "id": 1227588202834,
+  "expr": "しょうゆを一滴加える",
+  "meaning": "A drop",
+  "reason": "1"
+ },
+ {
+  "id": 1227588283756,
+  "expr": "買った商品の金額を頭の中で計算する。",
+  "meaning": "Calculate the amount of purchased items in your head.",
+  "reason": "2"
+ },
+ {
+  "id": 1227615969415,
+  "expr": "彼との結婚を真剣に考えている。",
+  "meaning": "Sword / Blade",
+  "reason": "4"
+ },
+ {
+  "id": 1231905915280,
+  "expr": "全員で技術の向上に努めています。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "5"
+ },
+ {
+  "id": 1241689213742,
+  "expr": "家計の収支が合わないの。",
+  "meaning": "Income and expenditure",
+  "reason": "7"
+ },
+ {
+  "id": 1241689244596,
+  "expr": "車の振動で棚の荷物が落ちた。",
+  "meaning": "The luggage fell from the shelf due to the car's vibration.",
+  "reason": "9"
+ },
+ {
+  "id": 1241689313121,
+  "expr": "彼は私より一学年上です。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "12"
+ },
+ {
+  "id": 1241689379916,
+  "expr": "管 (iknow reading)",
+  "meaning": "Pipe (iknow reading)",
+  "reason": "15"
+ },
+ {
+  "id": 1241689426439,
+  "expr": "テレビで明日の気象情報を確認したよ。",
+  "meaning": "I checked tomorrow's weather forecast on TV",
+  "reason": "18"
+ },
+ {
+  "id": 1241689594157,
+  "expr": "彼らは東京近郊に住んでいる。",
+  "meaning": "They live in the suburbs of Tokyo.",
+  "reason": "20"
+ },
+ {
+  "id": 1241689607149,
+  "expr": "議題",
+  "meaning": "Agenda",
+  "reason": "1, 3, 6, 7, 8, 9, 10, 11, 13, 15, 16, 18, 19, 20"
+ },
+ {
+  "id": 1250924876066,
+  "expr": "気になっていた彼女が隣に座ったので、僕の心は我にもなく弾んだ。",
+  "meaning": "Bullet / Ball",
+  "reason": "1"
+ },
+ {
+  "id": 1278427312921,
+  "expr": "彼は建築家というよりむしろ芸術家ね。",
+  "meaning": "Art / Technique",
+  "reason": "3"
+ },
+ {
+  "id": 1279031850831,
+  "expr": "親子の対話は大切だよ。",
+  "meaning": "(Sentence) Communication between parent and child is important.",
+  "reason": "4"
+ },
+ {
+  "id": 1279031965648,
+  "expr": "生産コスト増大のため、値上げします。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "5"
+ },
+ {
+  "id": 1296728804238,
+  "expr": "彼が全面的に協力してくれるそうです。",
+  "meaning": "Mask / Face / Aspect",
+  "reason": "6"
+ },
+ {
+  "id": 1307777652863,
+  "expr": "時間を引き延ばす",
+  "meaning": "Prolong / Extend",
+  "reason": "7"
+ },
+ {
+  "id": 1310813249596,
+  "expr": "日本で生まれた言葉を和語といいます。",
+  "meaning": "Rare / Uncommon",
+  "reason": "8"
+ },
+ {
+  "id": 1318748632332,
+  "expr": "同性の友達より異性の友達のほうが多いよ。",
+  "meaning": "Opposite gender",
+  "reason": "9"
+ },
+ {
+  "id": 1319721240724,
+  "expr": "彼はもうじき父親になります。",
+  "meaning": "As soon as / The moment",
+  "reason": "12"
+ },
+ {
+  "id": 1320242114380,
+  "expr": "母が料理をお盆に乗せたの。",
+  "meaning": "Principle / Reason",
+  "reason": "13"
+ },
+ {
+  "id": 1320477318428,
+  "expr": "負債",
+  "meaning": "Debr / Liabilities",
+  "reason": "14"
+ },
+ {
+  "id": 1321772775888,
+  "expr": "曲線 (again!)",
+  "meaning": "Tune / Piece",
+  "reason": "15"
+ },
+ {
+  "id": 1322289835631,
+  "expr": "勝算",
+  "meaning": "Odds of winning / Prospect",
+  "reason": "16"
+ },
+ {
+  "id": 1329654477847,
+  "expr": "多重(な)",
+  "meaning": "Die / Pass away",
+  "reason": "18"
+ },
+ {
+  "id": 1342890353465,
+  "expr": "椛",
+  "meaning": "Maple / Autumn leaves",
+  "reason": "19"
+ },
+ {
+  "id": 1360690596793,
+  "expr": "このシェークは、おいしいし、栄養たっぷりで体にいいですから、いいことずくめですよ。",
+  "meaning": "Nutrition / Nourishment",
+  "reason": "2"
+ },
+ {
+  "id": 1363794709566,
+  "expr": "ともすると (Grammar!)",
+  "meaning": "\"Tomo suru to\" (Grammar!)",
+  "reason": "5"
+ },
+ {
+  "id": 1364024359832,
+  "expr": "その煙突は真っ黒い煙を噴出している。",
+  "meaning": "Truth / Reality",
+  "reason": "6"
+ },
+ {
+  "id": 1364369281934,
+  "expr": "彼女は悩ましい目つきで僕を見た。",
+  "meaning": "She looked at me with a troubled gaze.",
+  "reason": "8"
+ },
+ {
+  "id": 1364665517896,
+  "expr": "この古い上着を仕立て直したい。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "10"
+ },
+ {
+  "id": 1364665772379,
+  "expr": "私は販売促進の予算を組まなければなりません",
+  "meaning": "Class / Group",
+  "reason": "11"
+ },
+ {
+  "id": 1364666037468,
+  "expr": "独り立ちする能力がだんだん増すにつれて賢明に行動することが出来るようになるために、視野を広げなさい。",
+  "meaning": "Line / Row",
+  "reason": "12"
+ },
+ {
+  "id": 1364666196017,
+  "expr": "猫は夜行性の動物だ",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1364666361299,
+  "expr": "君の怠慢には釈明の余地がありませんね。",
+  "meaning": "Room / Margin",
+  "reason": "14"
+ },
+ {
+  "id": 1364741788137,
+  "expr": "その倉庫は麻薬密売者の隠れみのだった。",
+  "meaning": "hemp",
+  "reason": "15"
+ },
+ {
+  "id": 1364741815037,
+  "expr": "その中毒者は麻薬の過剰摂取で死んだ。",
+  "meaning": "hemp",
+  "reason": "16"
+ },
+ {
+  "id": 1364741992254,
+  "expr": "文は武に勝る",
+  "meaning": "Surpass / Excel",
+  "reason": "17"
+ },
+ {
+  "id": 1364911814269,
+  "expr": "彼は明朗快活な青年だ。",
+  "meaning": "Die / Pass away",
+  "reason": "18"
+ },
+ {
+  "id": 1364996062813,
+  "expr": "われわれの手紙は行き違いになったらしい。",
+  "meaning": "Line / Row",
+  "reason": "19"
+ },
+ {
+  "id": 1365606839674,
+  "expr": "外交的",
+  "meaning": "Outgoing / Sociable",
+  "reason": "20"
+ },
+ {
+  "id": 1366130760343,
+  "expr": "声はすれども姿は見えず",
+  "meaning": "Appearance / Form",
+  "reason": "1"
+ },
+ {
+  "id": 1366130945996,
+  "expr": "あの人たちの国籍は中国、ないしは韓国だ",
+  "meaning": "Those people's nationality is Chinese or Korean.",
+  "reason": "2"
+ },
+ {
+  "id": 1366131106488,
+  "expr": "あたかも Grammar",
+  "meaning": "As if Grammar",
+  "reason": "4"
+ },
+ {
+  "id": 1366132855438,
+  "expr": "当社の事務所への輸送費込みなら貴社の見積りで発注したく存じます。 &nbsp;",
+  "meaning": "If the transportation cost to our office is included, we would like to place an ",
+  "reason": "10"
+ },
+ {
+  "id": 1366133345700,
+  "expr": "梱包財",
+  "meaning": "Packing materials",
+  "reason": "14"
+ },
+ {
+  "id": 1366133377558,
+  "expr": "今後箱には梱包材を入れてください。 &nbsp;",
+  "meaning": "Please put packing material in the box from now on.",
+  "reason": "15"
+ },
+ {
+  "id": 1377214652207,
+  "expr": "このテキストは漢字が多くて大変だ。調べたそばから新しい漢字が出てくる。",
+  "meaning": "Cliché",
+  "reason": "18"
+ },
+ {
+  "id": 1377294769566,
+  "expr": "中級漢字はできろものとして、上級漢字のカラスを取った。",
+  "meaning": "Superior / higher-ranking person",
+  "reason": "19"
+ },
+ {
+  "id": 1377297524472,
+  "expr": "彼は花束を持って、彼女の家の前を行きつ戻りつした。",
+  "meaning": "Line / Row",
+  "reason": "20"
+ },
+ {
+  "id": 1378571782341,
+  "expr": "本学学長の選挙資格者は、選挙公示の日における学長並びに専任の教授、准教授及び講師とする。",
+  "meaning": "Instructor",
+  "reason": "1"
+ },
+ {
+  "id": 1378739540298,
+  "expr": "彼は平社員なのに社長であるかのごとき言動をするのでみんなに嫌われている。",
+  "meaning": "He is a regular employee, but he behaves as if he were the president, so everyon",
+  "reason": "4"
+ },
+ {
+  "id": 1378739612803,
+  "expr": "燃料電池は将来化石燃料に代わる主要エネルギーになるだろう。とは言え、これにはまだ解決すべき技術的な問題が多く残っている。",
+  "meaning": "Fuel cells will probably become the main energy source to replace fossil fuels i",
+  "reason": "7"
+ },
+ {
+  "id": 1378739675629,
+  "expr": "こういうスーツを持っていれば冠婚葬祭の折に着るものを心配しなくてもいい。",
+  "meaning": "If you have a suit like this, you don't have to worry about what to wear for for",
+  "reason": "9"
+ },
+ {
+  "id": 1378739800082,
+  "expr": "少子化が日本の社会を変えていくことは言うまでもない。",
+  "meaning": "It goes without saying that the declining birthrate will change Japanese society",
+  "reason": "12"
+ },
+ {
+  "id": 1378739861545,
+  "expr": "審判の判定をめぐって選手が乱闘し試合が約1時間中断した。",
+  "meaning": "The players got into a brawl over the referee's decision, and the match was inte",
+  "reason": "14"
+ },
+ {
+  "id": 1378739871248,
+  "expr": "田宮先生は大学の政治的なことにはおよそ縁遠い人だった。",
+  "meaning": "Professor Tamiya was largely detached from university politics.",
+  "reason": "15"
+ },
+ {
+  "id": 1378744308451,
+  "expr": "なまじの学問は、ひけらかすと人に軽蔑される。",
+  "meaning": "If you show off your half-baked knowledge, people will look down on you.",
+  "reason": "18"
+ },
+ {
+  "id": 1378744416656,
+  "expr": "二人は結婚して、二人だけの蜜月を楽しみ、何不測ない甘い生活を送った。",
+  "meaning": "After getting married, the couple enjoyed their honeymoon and lived a blissful l",
+  "reason": "20"
+ },
+ {
+  "id": 1379772548328,
+  "expr": "生徒たちは起立して先生に挨拶した",
+  "meaning": "Student (school)",
+  "reason": "2"
+ },
+ {
+  "id": 1380040947791,
+  "expr": "彼は大金を拾得した",
+  "meaning": "Profit / Gain",
+  "reason": "4"
+ },
+ {
+  "id": 1380040991671,
+  "expr": "彼は親孝行だ",
+  "meaning": "Line / Row",
+  "reason": "5"
+ },
+ {
+  "id": 1380041308552,
+  "expr": "祖母が臨終を迎えた",
+  "meaning": "My grandmother passed away.",
+  "reason": "6"
+ },
+ {
+  "id": 1380297296398,
+  "expr": "彼との仕事だけの関係と割り切っている",
+  "meaning": "Ratio / Proportion / Share",
+  "reason": "8"
+ },
+ {
+  "id": 1380303846456,
+  "expr": "そんな恥知らずな行いはやめなさい",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1380304021073,
+  "expr": "彼は初めての海外旅行でまごまごしていた",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1380304060683,
+  "expr": "新内閣の組閣が発表された",
+  "meaning": "Class / Group",
+  "reason": "11"
+ },
+ {
+  "id": 1380478999961,
+  "expr": "彼の言葉に丸め込まれた",
+  "meaning": "Rare / Uncommon",
+  "reason": "12"
+ },
+ {
+  "id": 1380697068906,
+  "expr": "行き交う",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1383056852486,
+  "expr": "鯔背（な）",
+  "meaning": "Die / Pass away",
+  "reason": "14"
+ },
+ {
+  "id": 1383458981799,
+  "expr": "古巣",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "15"
+ },
+ {
+  "id": 1406636639215,
+  "expr": "取り越し苦労をするな。",
+  "meaning": "Die / Pass away",
+  "reason": "19"
+ },
+ {
+  "id": 1406729342026,
+  "expr": "来週から中間テストだ。一夜漬けじゃ、太刀打ちできない問題ばかりだぞ。今日から始めろよ。",
+  "meaning": "Compete / Stand up to",
+  "reason": "1. EXPRESSION: 来週から中間テストだ。一夜漬けじゃ、太刀打ちできない問題ばかりだぞ。今日から始めろよ。 | MEANING: Compete / Stand up to | EXAMPLE: 彼の実力にはとても太刀打ちできません。"
+ },
+ {
+  "id": 1408174613408,
+  "expr": "擬声語的表現については、ホピ語に興味深い例がある。",
+  "meaning": "(this is a sentence, not a word)",
+  "reason": "2. EXPRESSION: 擬声語的表現については、ホピ語に興味深い例がある。 | MEANING: (this is a sentence, not a word) | EXAMPLE: 現に私はそこにいましたから、間違いありません。"
+ },
+ {
+  "id": 1408175846292,
+  "expr": "翻す",
+  "meaning": "Flip / Reverse",
+  "reason": "3. EXPRESSION: 翻す | MEANING: Flip / Reverse | EXAMPLE: 彼はコートの襟を翻して、歩き出しました。"
+ },
+ {
+  "id": 1408175986259,
+  "expr": "う〜む、相貌から判断するに上海からか。",
+  "meaning": "Countenance / Features",
+  "reason": "4. EXPRESSION: う〜む、相貌から判断するに上海からか。 | MEANING: Countenance / Features | EXAMPLE: 彼の相貌は知性的で落ち着いています。"
+ },
+ {
+  "id": 1408179218565,
+  "expr": "夏といえば何を連想しますか。",
+  "meaning": "Association",
+  "reason": "5. EXPRESSION: 夏といえば何を連想しますか。 | MEANING: Association | EXAMPLE: この香りは夏を連想させます。"
+ },
+ {
+  "id": 1408179435819,
+  "expr": "死亡事例が19件と全体の20％を超えており、過労死の深刻な実態が浮き彫りになった。",
+  "meaning": "Passage / Part",
+  "reason": "6. EXPRESSION: 死亡事例が19件と全体の20％を超えており、過労死の深刻な実態が浮き彫りになった。 | MEANING: Passage / Part | EXAMPLE: この小説の最初の件（くだり）が、特に心に響きました。"
+ },
+ {
+  "id": 1408179957732,
+  "expr": "彼は決して自分の学問を誇示することは無かった。",
+  "meaning": "Show / Indicate / Demonstrate",
+  "reason": "7. EXPRESSION: 彼は決して自分の学問を誇示することは無かった。 | MEANING: Show / Indicate / Demonstrate | EXAMPLE: 彼はいつも高級ブランドの持ち物を誇示しています。"
+ },
+ {
+  "id": 1408180167522,
+  "expr": "その建物は鋼鉄の骨組みにコンクリートで作られる事になっている。",
+  "meaning": "Class / Group",
+  "reason": "8. EXPRESSION: その建物は鋼鉄の骨組みにコンクリートで作られる事になっている。 | MEANING: Class / Group |"
+ },
+ {
+  "id": 1408181129069,
+  "expr": "彼は誰に対してもあけっぴろげだ。",
+  "meaning": "He is open and candid with everyone.",
+  "reason": "1"
+ },
+ {
+  "id": 1408181161957,
+  "expr": "彼は苦しみ悶えていた。",
+  "meaning": "He was writhing in agony.",
+  "reason": "3"
+ },
+ {
+  "id": 1408181181688,
+  "expr": "銃把",
+  "meaning": "Gun grip / Stock",
+  "reason": "5"
+ },
+ {
+  "id": 1408181248113,
+  "expr": "その学校は、中・高一貫校だということを頭の片隅にでも入れておいて下さい",
+  "meaning": "Please keep in the back of your mind that this school is a combined middle and h",
+  "reason": "8"
+ },
+ {
+  "id": 1485858831478,
+  "expr": "合縁奇縁",
+  "meaning": "Fateful encounter",
+  "reason": "10"
+ },
+ {
+  "id": 1491825328957,
+  "expr": "血塗る",
+  "meaning": "Spread / Apply",
+  "reason": "11"
+ },
+ {
+  "id": 1498307614971,
+  "expr": "火消",
+  "meaning": "Fireman (Edo period) / Fire extinguishng",
+  "reason": "12"
+ },
+ {
+  "id": 1498482930711,
+  "expr": "混合う",
+  "meaning": "To be crowded / To throng",
+  "reason": "14"
+ },
+ {
+  "id": 1503718755343,
+  "expr": "その製品はこの特性を踏襲する",
+  "meaning": "[Goods / Item / Elegance]",
+  "reason": "15"
+ },
+ {
+  "id": 1503719201467,
+  "expr": "彼は、天使が幻覚であると信じるのを拒否した",
+  "meaning": "Hallucination / Illusion",
+  "reason": "16"
+ },
+ {
+  "id": 1503719229822,
+  "expr": "君は目の付け所がいい.",
+  "meaning": "[Point of focus / Attention]",
+  "reason": "17"
+ },
+ {
+  "id": 1503719281538,
+  "expr": "君はまったく目の付け所が違う",
+  "meaning": "[You have a unique eye for things]",
+  "reason": "18"
+ },
+ {
+  "id": 1503720078933,
+  "expr": "人の目をまともに打つ",
+  "meaning": "Decent / Normal",
+  "reason": "19"
+ },
+ {
+  "id": 1503720339252,
+  "expr": "これは気骨の折れるやっかいな仕事だ",
+  "meaning": "Fortitude / Integrity",
+  "reason": "20"
+ },
+ {
+  "id": 1503720612286,
+  "expr": "彼の父は彼が音楽をやることに反対していたが, 根気強い説得についに陥落した",
+  "meaning": "Perseverance / Patience",
+  "reason": "1"
+ },
+ {
+  "id": 1503732101845,
+  "expr": "まんまとだまされた",
+  "meaning": "To be completely deceived",
+  "reason": "2"
+ },
+ {
+  "id": 1503732117342,
+  "expr": "彼はまんまと逃げおうせた",
+  "meaning": "He managed to escape successfully.",
+  "reason": "3"
+ },
+ {
+  "id": 1503732544670,
+  "expr": "またしても金の無心",
+  "meaning": "Absorption / Begging",
+  "reason": "15"
+ },
+ {
+  "id": 1503739278593,
+  "expr": "敵艦隊を片っ端から破壊した",
+  "meaning": "Destruction",
+  "reason": "19"
+ },
+ {
+  "id": 1631769434028,
+  "expr": "えぐい",
+  "meaning": "Harsh / Intense",
+  "reason": "3"
+ },
+ {
+  "id": 1631769472559,
+  "expr": "口当たり",
+  "meaning": "The way something feels in the mouth; taste on the palate; (figuratively) the wa",
+  "reason": "8"
+ },
+ {
+  "id": 1650296341010,
+  "expr": "古生物学",
+  "meaning": "Antiquity / Ancient times",
+  "reason": "12"
+ },
+ {
+  "id": 1654186674227,
+  "expr": "この擦り切れたカーペットを取り除かねばならないでしょう。",
+  "meaning": "Sharpness / Edge / Cuts",
+  "reason": "13"
+ },
+ {
+  "id": 1654273367387,
+  "expr": "御所",
+  "meaning": "Imperial palace / Authority",
+  "reason": "14"
+ },
+ {
+  "id": 1654960758048,
+  "expr": "四当五落",
+  "meaning": "Four hours pass, five hours fail",
+  "reason": "19"
+ },
+ {
+  "id": 1654960850282,
+  "expr": "道程 - 道のり",
+  "meaning": "Journey - The road",
+  "reason": "20"
+ },
+ {
+  "id": 1654960859715,
+  "expr": "近代医学の進歩は長い道程を歩んだ。",
+  "meaning": "(phrase) The progress of modern medicine has walked a long path.",
+  "reason": "1"
+ },
+ {
+  "id": 1654961274756,
+  "expr": "濛々",
+  "meaning": "Thickly (smoke/fog)",
+  "reason": "2"
+ },
+ {
+  "id": 1658045565897,
+  "expr": "精彩",
+  "meaning": "Brilliance / Splendor",
+  "reason": "3"
+ },
+ {
+  "id": 1658045647718,
+  "expr": "玉串料",
+  "meaning": "Offering money at a shrine",
+  "reason": "4"
+ },
+ {
+  "id": 1658157136358,
+  "expr": "拾い出す",
+  "meaning": "Pick out / Select",
+  "reason": "5"
+ },
+ {
+  "id": 1659692204857,
+  "expr": "ボスには玉石混交のグループとは言われたけれど、俺は玉かな、それとも石なのかな。",
+  "meaning": "Die / Pass away",
+  "reason": "6"
+ },
+ {
+  "id": 1661355267764,
+  "expr": "満は損を招く",
+  "meaning": "Complacency invites loss",
+  "reason": "7"
+ },
+ {
+  "id": 1674228182434,
+  "expr": "二兎を追う者は一兎をも得ず",
+  "meaning": "Gain / Profit",
+  "reason": "8"
+ },
+ {
+  "id": 1675609659987,
+  "expr": "現金掛け値なし",
+  "meaning": "Cash only, no bargaining.",
+  "reason": "9"
+ },
+ {
+  "id": 1675610058166,
+  "expr": "年増",
+  "meaning": "Middle-aged woman",
+  "reason": "10"
+ },
+ {
+  "id": 1675610195638,
+  "expr": "花も恥らう",
+  "meaning": "Blush",
+  "reason": "11"
+ },
+ {
+  "id": 1676386563559,
+  "expr": "得物",
+  "meaning": "Trophy / Weapon of choice",
+  "reason": "12"
+ },
+ {
+  "id": 1676386642311,
+  "expr": "烏滸がましい",
+  "meaning": "Presumptuos / Braen",
+  "reason": "13"
+ },
+ {
+  "id": 1676386651965,
+  "expr": "森閑",
+  "meaning": "Silent / Still as a forest",
+  "reason": "14"
+ },
+ {
+  "id": 1676386660252,
+  "expr": "瞬発",
+  "meaning": "Instantaneous burst",
+  "reason": "15"
+ },
+ {
+  "id": 1676386665359,
+  "expr": "追跡者",
+  "meaning": "Tracker / Pursuer",
+  "reason": "16"
+ },
+ {
+  "id": 1676386671992,
+  "expr": "温故知新",
+  "meaning": "Learning from the past to gain new insights",
+  "reason": "17"
+ },
+ {
+  "id": 1676386678854,
+  "expr": "実刑判決",
+  "meaning": "Actual prison sentence",
+  "reason": "18"
+ },
+ {
+  "id": 1676386686160,
+  "expr": "追認",
+  "meaning": "Retroactive approval / Ratification",
+  "reason": "19"
+ },
+ {
+  "id": 1676386694600,
+  "expr": "実刑",
+  "meaning": "Actual prison term",
+  "reason": "20"
+ },
+ {
+  "id": 1211896633525,
+  "expr": "雨が降っても、ピクニックに行く",
+  "meaning": "(sentence) \"Even if it rains, I'll go on a picnic\"",
+  "reason": "1"
+ },
+ {
+  "id": 1211896765301,
+  "expr": "私は、雨が降っていても、毎日授業に行った",
+  "meaning": "Line / Row",
+  "reason": "2"
+ },
+ {
+  "id": 1211896801867,
+  "expr": "日本語の授業が難しくても、取ったでしょう",
+  "meaning": "Difficult (archaic)",
+  "reason": "3"
+ },
+ {
+  "id": 1221645416933,
+  "expr": "机上の",
+  "meaning": "On the desk / Theoretical",
+  "reason": "5"
+ },
+ {
+  "id": 1241607282893,
+  "expr": "夏祭りで花火を打ち上げます。",
+  "meaning": "Superior / Higher-ranking person",
+  "reason": "6"
+ },
+ {
+  "id": 1243424428025,
+  "expr": "その国は共産主義の国だよ。",
+  "meaning": "Master / Owner",
+  "reason": "7"
+ },
+ {
+  "id": 1250929668366,
+  "expr": "子供はいつか手の届かないところへ行ってしまうものだ。自分の子だけはそうでないと思うかもしれないが、あなたの子にしたところで同じだ。",
+  "meaning": "Line / Row",
+  "reason": "8"
+ },
+ {
+  "id": 1250939979796,
+  "expr": "いじめや虐待、陰惨な事件など、子供を取り巻く不幸な状況を考えるにつけ、この国の行く末を案じずにはいられない。",
+  "meaning": "Line / Row",
+  "reason": "9"
+ },
+ {
+  "id": 1250943340156,
+  "expr": "その温泉は旅行雑誌によると神経痛にいいそうだ。",
+  "meaning": "Line / Row",
+  "reason": "10"
+ },
+ {
+  "id": 1250945829203,
+  "expr": "甘いのなんのって私は一口食べて全部残してしまいました。",
+  "meaning": "One mouthful / A bit",
+  "reason": "11"
+ },
+ {
+  "id": 1250951865062,
+  "expr": "これからはインターネットを介した音楽配信が主流になるだろう。",
+  "meaning": "Master / Owner",
+  "reason": "12"
+ },
+ {
+  "id": 1250952042890,
+  "expr": "このような無責任な行いに対して怒りを禁じ得ない。",
+  "meaning": "Line / Row",
+  "reason": "13"
+ },
+ {
+  "id": 1254652096046,
+  "expr": "彼女は車から隣りるとすぐ報道陣やファンに取り囲まれた。",
+  "meaning": "As soon as she got out of the car, she was surrounded by reporters and fans.",
+  "reason": "14"
+ },
+ {
+  "id": 1320509520052,
+  "expr": "この服は今の流行です。",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1320509575440,
+  "expr": "流行 （二番目の読み方）",
+  "meaning": "Line / Row",
+  "reason": "17"
+ },
+ {
+  "id": 1379684215075,
+  "expr": "近所には公営のプールがあります",
+  "meaning": "(phrase) There is a public pool in the neighborhood.",
+  "reason": "1"
+ },
+ {
+  "id": 1379684598476,
+  "expr": "彼女はマッサージを受け極楽気分だった",
+  "meaning": "She received a massage and felt like she was in paradise.",
+  "reason": "3"
+ },
+ {
+  "id": 1379685205278,
+  "expr": "日本の雨期は六月頃です",
+  "meaning": "Japan's rainy season is around June.",
+  "reason": "5"
+ },
+ {
+  "id": 1379688349040,
+  "expr": "研究班が川の地質を調査している",
+  "meaning": "The research team is surveying the river's geology.",
+  "reason": "7"
+ },
+ {
+  "id": 1379688415442,
+  "expr": "スキーで急な斜面を滑るのは快感だ",
+  "meaning": "Skiing down a steep slope is a pleasure",
+  "reason": "8"
+ },
+ {
+  "id": 1379688508096,
+  "expr": "恒久",
+  "meaning": "Perpetual / Permanent",
+  "reason": "9"
+ },
+ {
+  "id": 1379688534718,
+  "expr": "皆が恒久平和を望んでいる",
+  "meaning": "Everyone desires lasting peace.",
+  "reason": "10"
+ },
+ {
+  "id": 1379688551803,
+  "expr": "議員の記者会見は言い逃れに終始した",
+  "meaning": "(Sentence)",
+  "reason": "11"
+ },
+ {
+  "id": 1379688648979,
+  "expr": "甥は蝶著の採集が好きです",
+  "meaning": "My nephew likes collecting butterflies.",
+  "reason": "13"
+ },
+ {
+  "id": 1383064055299,
+  "expr": "ひたすらボスのみ攻撃です",
+  "meaning": "Solely / earnestly",
+  "reason": "15"
+ },
+ {
+  "id": 1398852423263,
+  "expr": "行状",
+  "meaning": "Line / Row",
+  "reason": "16"
+ },
+ {
+  "id": 1529674780609,
+  "expr": "節榑立つ",
+  "meaning": "Knobby / Gnarled / Experienced",
+  "reason": "18"
+ },
+ {
+  "id": 1529675088395,
+  "expr": "漫ろ",
+  "meaning": "Aimless / Involuntry",
+  "reason": "1. 漫ろ | MEANING: Aimless / Involuntry (typo: should be \"Involuntary\")"
+ },
+ {
+  "id": 1657979392276,
+  "expr": "おくびにも出さない",
+  "meaning": "Not show feelings",
+  "reason": "4. おくびにも出さない | MEANING: Not show feelings (missing \"outwardly\" or \"in one's expression\" nuance; the idiom means \"not show one's feelings in one's expression/face\")"
+ },
+ {
+  "id": 1657979584823,
+  "expr": "父に一喝されてそれを止めた。",
+  "meaning": "I was shouted at by my father and stopped doing it.",
+  "reason": "8. 父に一喝されてそれを止めた。 | MEANING: I was shouted at by my father and stopped doing it. (This is a full sentence, not an expression/headword)"
+ }
+]
