@@ -1,0 +1,59 @@
+===sentence: その芸術祭は市が主催しています。===
+Translation: The art festival is organized by the city.
+
+===sentence: あなたの意図はよく分かりました。===
+Translation: I fully understand your intention.
+
+===sentence: 彼は神経が細かいですね。===
+Translation: He is very sensitive, isn't he?
+
+===sentence: 詳細はお気軽にお問い合わせ下さい。===
+Translation: Please feel free to contact us for details.
+
+===sentence: この線を軸にして図形を回転してください。===
+Translation: Please rotate the figure around this line.
+
+===sentence: 彼は少年の頃から学問が好きでした。===
+Translation: He has liked learning since he was a boy.
+
+===sentence: 彼の講演は評判がいい。===
+Translation: His lecture has a good reputation.
+
+===sentence: 世界中で森林が失われています。===
+Translation: Forests are being lost all over the world.
+
+===sentence: 池に鴨の親子がいます。===
+Translation: There is a mother duck and her ducklings in the pond.
+
+===sentence: 彼に集中するよう注意を促しといたよ。===
+Translation: I reminded him to concentrate.
+
+===sentence: 突然の悲しみが一家を襲いました。===
+Translation: Sudden grief struck the family.
+
+===sentence: ボールが速過ぎて受け止められなかったの。===
+Translation: The ball was too fast to catch.
+
+===sentence: 彼はあの通りに店を構えているの。===
+Translation: He runs a shop on that street.
+
+===sentence: 祖父は戦場に行ったことがあるそうです。===
+Translation: I heard that my grandfather went to the battlefield.
+
+===sentence: 3社合同で新作の発表会を開きました。===
+Translation: Three companies jointly held a new product launch event.
+
+===sentence: 彼は高齢を理由に社長を辞めたよ。===
+Translation: He resigned as president due to his advanced age.
+
+===sentence: 顧客心理を理解することは重要です。===
+Translation: Understanding customer psychology is important.
+
+===sentence: 今度の休暇にフィリピンに行きます。===
+Translation: I will go to the Philippines for this vacation.
+
+===sentence: 彼は論文の仕上げに入ったの。===
+Translation: He has started the final stage of his thesis.
+
+===sentence: 彼はやっと報告書を仕上げたよ。===
+Translation: He finally finished the report.

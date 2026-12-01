@@ -1,0 +1,59 @@
+===sentence: 彼は花束を持って、彼女の家の前を行きつ戻りつした。===
+Translation: He paced back and forth in front of her house, holding a bouquet of flowers.
+
+===sentence: 本学学長の選挙資格者は、選挙公示の日における学長並びに専任の教授、准教授及び講師とする。===
+Translation: Those eligible to vote in the election for the president of this university shall be the president, full-time professors, associate professors, and lecturers as of the date of the election announcement.
+
+===sentence: 彼は平社員なのに社長であるかのごとき言動をするのでみんなに嫌われている。===
+Translation: Even though he is just an ordinary employee, he acts as if he were the president, so everyone dislikes him.
+
+===sentence: 燃料電池は将来化石燃料に代わる主要エネルギーになるだろう。とは言え、これにはまだ解決すべき技術的な問題が多く残っている。===
+Translation: Fuel cells will likely become a major energy source to replace fossil fuels in the future. That said, many technical issues still remain to be resolved.
+
+===sentence: こういうスーツを持っていれば冠婚葬祭の折に着るものを心配しなくてもいい。===
+Translation: If you have a suit like this, you don't have to worry about what to wear for ceremonial occasions.
+
+===sentence: 少子化が日本の社会を変えていくことは言うまでもない。===
+Translation: It goes without saying that the declining birthrate will change Japanese society.
+
+===sentence: 審判の判定をめぐって選手が乱闘し試合が約1時間中断した。===
+Translation: Players brawled over the referee's decision, and the game was suspended for about an hour.
+
+===sentence: 田宮先生は大学の政治的なことにはおよそ縁遠い人だった。===
+Translation: Professor Tamiya was a person who had almost nothing to do with university politics.
+
+===sentence: なまじの学問は、ひけらかすと人に軽蔑される。===
+Translation: If you flaunt superficial knowledge, people will despise you.
+
+===sentence: 二人は結婚して、二人だけの蜜月を楽しみ、何不測ない甘い生活を送った。===
+Translation: The two married, enjoyed their honeymoon alone, and lived a sweet life without any troubles.
+
+===sentence: 生徒たちは起立して先生に挨拶した===
+Translation: The students stood up and greeted the teacher.
+
+===sentence: 彼は大金を拾得した===
+Translation: He found a large sum of money.
+
+===sentence: 祖母が臨終を迎えた===
+Translation: My grandmother passed away.
+
+===sentence: 彼との仕事だけの関係と割り切っている===
+Translation: I have made up my mind that my relationship with him is purely professional.
+
+===sentence: そんな恥知らずな行いはやめなさい===
+Translation: Stop such shameless behavior.
+
+===sentence: 彼は初めての海外旅行でまごまごしていた===
+Translation: He was flustered on his first overseas trip.
+
+===sentence: 新内閣の組閣が発表された===
+Translation: The formation of the new cabinet was announced.
+
+===sentence: 彼の言葉に丸め込まれた===
+Translation: I was talked around by his words.
+
+===sentence: まんまとだまされた===
+Translation: I was completely deceived.
+
+===sentence: 彼はまんまと逃げおうせた===
+Translation: He managed to escape successfully.

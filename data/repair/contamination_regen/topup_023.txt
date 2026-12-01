@@ -1,0 +1,99 @@
+===word: 血の気===
+Meaning: blood; temper; passion
+Nuance_EN: Refers to the blood in the body or figuratively to one's temper or passion. Often used in expressions like 血の気が引く (to turn pale) or 血の気が多い (hot-blooded).
+Nuance_JP: 血の気は、体内の血液や、比喩的に気性や激情を指す。例えば「血の気が引く」は恐怖や衝撃で顔色が青くなる様子、「血の気が多い」は熱血な性格を表す。
+
+===word: 重畳===
+Meaning: repeatedly; over and over; piled up
+Nuance_EN: An adverb meaning repeatedly or over and over, often used in formal contexts. It can also describe something piled up or layered.
+Nuance_JP: 重畳は「繰り返し」「何度も」という意味の副詞で、主に書き言葉や改まった場面で使われる。また、物が幾重にも重なる様子も表す。
+
+===word: 未定義(動作)===
+Meaning: undefined operation
+Nuance_EN: A term used in computing or formal contexts to refer to an operation that is not defined or has no specified behavior.
+Nuance_JP: 未定義(動作)は、コンピュータや形式論理などで、定義されていない動作や挙動を指す用語。特にプログラミングでは、未定義動作は予期せぬ結果を招く可能性がある。
+
+===word: 机上の空論===
+Meaning: armchair theory; impractical theory
+Nuance_EN: Refers to a theory that sounds good in theory but is not practical or realistic. Often used critically.
+Nuance_JP: 机上の空論は、実際の現場や現実に即していない理論や考え方を批判する際に使われる。頭の中だけで考えた非現実的な議論を指す。
+
+===word: 荒くれ者===
+Meaning: roughneck; ruffian; violent person
+Nuance_EN: A person who is rough, violent, or unruly. Often used to describe a troublemaker or a tough guy.
+Nuance_JP: 荒くれ者は、粗暴で乱暴な人物を指す。喧嘩っ早い人や、社会の規範を無視するような者に対して使われる。
+
+===word: 悪知恵===
+Meaning: cunning; craftiness; evil wisdom
+Nuance_EN: Refers to clever but malicious or deceitful intelligence. Often used to describe someone who uses their wits for bad purposes.
+Nuance_JP: 悪知恵は、悪いことに使う賢さやずる賢さを指す。他人を騙したり、不正を行うための知恵というニュアンスがある。
+
+===word: 肩身===
+Meaning: shoulder; social standing
+Nuance_EN: Refers to one's shoulder or figuratively to one's social position or standing. Commonly used in the expression 肩身が狭い (to feel small or ashamed).
+Nuance_JP: 肩身は文字通り肩の幅や形を指すが、比喩的に社会的な立場や面目を表す。「肩身が狭い」は恥ずかしくて居心地が悪い様子。
+
+===word: 肩身が広い===
+Meaning: to feel proud; to hold one's head high
+Nuance_EN: An idiom meaning to feel proud or confident, as opposed to feeling ashamed. Literally "shoulders are wide".
+Nuance_JP: 「肩身が広い」は、誇りに思ったり、自信を持っている状態を表す慣用句。文字通り肩幅が広いという意味ではなく、立場が強いことを示す。
+
+===word: 細々と===
+Meaning: in detail; minutely; in a small way
+Nuance_EN: An adverb meaning in a detailed or meticulous manner, or in a small-scale, modest way. Often used to describe living frugally or doing something bit by bit.
+Nuance_JP: 細々とは、細かいところまで丁寧に行う様子や、規模が小さく質素な様子を表す。例えば「細々と暮らす」は質素に生活する意味。
+
+===word: 上背===
+Meaning: height; stature
+Nuance_EN: Refers to a person's height or stature, especially when tall. It is a somewhat formal or literary term.
+Nuance_JP: 上背は人の身長、特に高いことを指す言葉。やや文語的で、体格や見た目について述べる際に使われる。
+
+===word: 供す===
+Meaning: to offer; to present; to serve
+Nuance_EN: A formal verb meaning to offer or present something, often to a superior or in a ceremonial context.
+Nuance_JP: 供すは、目上の人や神仏などに物を差し出すことを意味する動詞。改まった場面や書き言葉で使われる。
+
+===word: 盃===
+Meaning: sake cup; drinking cup
+Nuance_EN: A traditional Japanese sake cup, often used in ceremonies like exchanging cups in a toast or in wedding rituals.
+Nuance_JP: 盃は日本酒を飲むための小さな杯。特に、盃を交わすことは親交を深める儀式的な行為を指す。
+
+===word: 務所===
+Meaning: prison; jail
+Nuance_EN: A colloquial or slang term for prison or jail. It is a shortened form of 刑務所.
+Nuance_JP: 務所は刑務所の略称で、俗語的な表現。主に口語で使われ、ややくだけた言い方。
+
+===word: バックレ /&nbsp;しらばくれる===
+Meaning: to skip out; to play dumb
+Nuance_EN: バックレ is a slang term for skipping work or school without permission, while しらばくれる means to pretend not to know or to feign ignorance. Both are informal.
+Nuance_JP: バックレは、無断で仕事や学校を休むことを指す俗語。しらばくれるは、知らないふりをする、とぼける意味。どちらも口語的でカジュアルな表現。
+
+===word: ピザがあまりにおいしそうだったので、諦めて一切れ食べました===
+Meaning: The pizza looked so delicious that I gave in and ate a slice.
+Nuance_EN: A sentence expressing giving in to temptation. The phrase "諦めて" here means "giving up" (resistance) and "一切れ" means "one slice".
+Nuance_JP: ピザがとても美味しそうだったので、我慢できずに一切れ食べてしまったという意味。諦めるはここでは「抵抗をやめる」というニュアンス。
+
+===word: 全員に行きわたるだけのビールはあるかい===
+Meaning: Is there enough beer for everyone?
+Nuance_EN: A question asking if there is a sufficient quantity of beer for all members. "行きわたる" means to be distributed to everyone.
+Nuance_JP: 全員に十分に行き渡る量のビールがあるかどうかを尋ねる文。「行きわたる」は全員に届く、十分に行き渡る意味。
+
+===word: 経営さえうまく行えば、この施設は莫大な利益をあげる可能性をもつ===
+Meaning: If management is done well, this facility has the potential to generate enormous profits.
+Nuance_EN: A conditional sentence expressing potential. "さえ" emphasizes the condition.
+Nuance_JP: 経営がうまくいきさえすれば、この施設は莫大な利益を上げる可能性があるという意味。「さえ」は条件を強調する。
+
+===word: 私は値段さえ折り合えば、この家を買ってもいいと考えている===
+Meaning: I am considering buying this house if the price is agreeable.
+Nuance_EN: "折り合う" means to come to an agreement or to be acceptable. The sentence expresses a conditional intention.
+Nuance_JP: 値段が折り合えば（条件が合えば）この家を買ってもいいと考えているという意味。折り合うは交渉が成立する、条件が合うこと。
+
+===word: 三時間ばかり歩いてから、彼らは一休みした。よく晴れてひんやりした、星の降るような夜だった===
+Meaning: After walking for about three hours, they took a rest. It was a clear, cool night with a starry sky.
+Nuance_EN: A descriptive passage. "星の降るような" is a poetic expression meaning a sky full of stars as if they are falling.
+Nuance_JP: 三時間ほど歩いた後、彼らは休憩した。空はよく晴れてひんやりとして、星が降るように見える美しい夜だったという描写。
+
+===word: あなたは仕事があるだけましだよ。わたしはくびになってしまった===
+Meaning: You're lucky to have a job; I got fired.
+Nuance_EN: A comparative statement expressing that having a job is better than being unemployed. "だけまし" means "at least" or "that much better".
+Nuance_JP: あなたは仕事があるだけまだましだ、私は首になってしまったという意味。状況の比較を表し、「だけまし」は「少なくともそれだけは良い」というニュアンス。

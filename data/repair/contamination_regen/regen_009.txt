@@ -1,0 +1,129 @@
+===word: 奨学金===
+Meaning: scholarship
+Nuance_EN: Refers to financial aid for students, often used in formal or academic contexts.
+Nuance_JP: 学費を支援する制度で、返済不要の給付型や貸与型があります。フォーマルな場面で使われます。
+
+===word: 高層ビル===
+Meaning: high-rise building
+Nuance_EN: Describes tall buildings, common in urban planning or real estate discussions.
+Nuance_JP: 都市部でよく見られる高い建物を指し、日常会話からニュースまで幅広く使われます。
+
+===word: 水素===
+Meaning: hydrogen
+Nuance_EN: A chemical element, used in scientific or technical contexts.
+Nuance_JP: 化学や科学の分野で使われる専門用語で、日常会話ではあまり登場しません。
+
+===word: 酸素===
+Meaning: oxygen
+Nuance_EN: A chemical element, essential for life, used in scientific contexts.
+Nuance_JP: 科学用語ですが、呼吸や空気に関連して日常でも使われることがあります。
+
+===word: 厳重===
+Meaning: strict, severe
+Nuance_EN: Indicates something done with great care or severity, often in warnings or security.
+Nuance_JP: 注意や警告などで「厳しい」よりも強いニュアンスで、公式な場面で使われます。
+
+===word: 行進===
+Meaning: march, parade
+Nuance_EN: Refers to walking in a formal or organized manner, like in military or events.
+Nuance_JP: 軍隊やパレードなど、整列して進む行為を指し、フォーマルな響きがあります。
+
+===word: 前期===
+Meaning: previous term, first half
+Nuance_EN: Refers to an earlier period, often in business or academic contexts.
+Nuance_JP: 会計年度や学期などで「前期」と「後期」に分けて使われ、ビジネスや学校で一般的です。
+
+===word: 売上===
+Meaning: sales, revenue
+Nuance_EN: Indicates the total amount of money generated from sales, common in business.
+Nuance_JP: ビジネスや経済の文脈で頻繁に使われ、収益を表す基本的な用語です。
+
+===word: 発明品===
+Meaning: invention, invented product
+Nuance_EN: Refers to a product created through invention, often in technology or innovation.
+Nuance_JP: 新しい技術やアイデアから生まれた製品を指し、ややフォーマルな表現です。
+
+===word: 実用的===
+Meaning: practical, utilitarian
+Nuance_EN: Describes something useful and functional, not just theoretical.
+Nuance_JP: 理論より実用性を重視する場面で使われ、日常生活や仕事でよく用いられます。
+
+===word: イスラム教===
+Meaning: Islam
+Nuance_EN: Refers to the religion of Islam, used in religious or cultural contexts.
+Nuance_JP: 宗教名で、ニュースや歴史の話題で使われます。敬意を持って扱うべき用語です。
+
+===word: 寺院===
+Meaning: temple, monastery
+Nuance_EN: A place of worship, often for Buddhism or other religions, distinct from shrines.
+Nuance_JP: 仏教やイスラム教などの宗教施設を指し、神社（神道）とは区別されます。
+
+===word: 囁く===
+Meaning: whisper
+Nuance_EN: To speak softly, often secretly or intimately, in casual or literary contexts.
+Nuance_JP: 声をひそめて話す動作で、秘密めいた場面や親しい間柄で使われます。
+
+===word: 最先端===
+Meaning: cutting-edge, state-of-the-art
+Nuance_EN: Describes the most advanced technology or trends, common in tech and media.
+Nuance_JP: 技術やファッションなどで「最新」よりも進んだものを指し、やや誇張した響きがあります。
+
+===word: 芝生===
+Meaning: lawn, grass
+Nuance_EN: Refers to a grassy area, often in gardens or parks, maintained for aesthetics.
+Nuance_JP: 庭や公園などで整備された草地を指し、手入れの話題でよく使われます。
+
+===word: 手入れ===
+Meaning: care, maintenance
+Nuance_EN: Refers to tending or maintaining something, like plants or equipment.
+Nuance_JP: 植物や道具などをきれいに保つ行為で、日常的な場面で使われます。
+
+===word: およす===
+Meaning: (archaic) become mature, grow up
+Nuance_EN: An old-fashioned verb meaning to mature or age, rarely used in modern speech.
+Nuance_JP: 古語で「大人になる」や「年をとる」意味で、現代ではほとんど使われません。
+
+===word: 慌ただしい===
+Meaning: hectic, busy
+Nuance_EN: Describes a state of being rushed or chaotic, often in daily life.
+Nuance_JP: 忙しくて落ち着かない様子を表し、日常会話でよく使われる形容詞です。
+
+===word: 確率===
+Meaning: probability, likelihood
+Nuance_EN: A statistical term for the chance of something happening, used in science or daily talk.
+Nuance_JP: 数学や統計の用語ですが、日常でも「確率が高い」など比喩的に使われます。
+
+===word: 臨時===
+Meaning: temporary, extraordinary
+Nuance_EN: Indicates something out of the ordinary, like a temporary closure or event.
+Nuance_JP: 通常と異なる臨時の措置を指し、ビジネスや公共の場で使われます。
+
+===word: 囲碁===
+Meaning: Go (board game)
+Nuance_EN: A strategic board game popular in East Asia, often associated with intellectual pursuit.
+Nuance_JP: 日本の伝統的なボードゲームで、趣味や教養として語られることが多いです。
+
+===word: 驚かす===
+Meaning: surprise, astonish
+Nuance_EN: To cause someone to be surprised, often in a positive or neutral way.
+Nuance_JP: 相手を驚かせる動作で、サプライズや予想外の出来事に使われます。
+
+===word: 衣料===
+Meaning: clothing, apparel
+Nuance_EN: Refers to fabric or garments, used in manufacturing or retail contexts.
+Nuance_JP: 服や布地を指すややフォーマルな言葉で、ビジネスや産業で使われます。
+
+===word: 蛍光灯===
+Meaning: fluorescent light
+Nuance_EN: A type of light bulb, common in offices and homes, now being replaced by LEDs.
+Nuance_JP: 照明器具の一種で、日常生活でよく使われる言葉です。
+
+===word: 取り替える===
+Meaning: replace, exchange
+Nuance_EN: To swap something for a new or different one, common in household tasks.
+Nuance_JP: 古いものを新しいものに変える動作で、日常会話で頻繁に使われます。
+
+===word: 片側通行===
+Meaning: one-way traffic
+Nuance_EN: Refers to traffic moving in only one direction, used in road signs and driving.
+Nuance_JP: 道路標識や交通ルールで使われ、運転や歩行の注意事項として一般的です。

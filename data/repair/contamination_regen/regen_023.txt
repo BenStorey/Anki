@@ -1,0 +1,80 @@
+===word: 色盲===
+Meaning: color blindness
+Nuance_EN: A medical condition where one cannot distinguish certain colors; neutral, clinical term.
+Nuance_JP: 医学的な用語で、特定の色の区別ができない状態を指す。差別的な意味はなく、客観的な表現。
+===word: 収賄===
+Meaning: bribery
+Nuance_EN: Refers to the act of accepting bribes, often in political or corporate contexts; formal and legal term.
+Nuance_JP: 公務員や権力者が不正に金品を受け取る行為を指す。法律用語で、強い批判的ニュアンスがある。
+===word: 滑稽===
+Meaning: comical, ridiculous
+Nuance_EN: Describes something funny in an absurd or exaggerated way; can imply mild mockery.
+Nuance_JP: 笑えるほどおかしい様子を表すが、時に馬鹿げているという否定的な含みもある。
+===word: 真ん前===
+Meaning: directly in front
+Nuance_EN: Emphasizes immediate proximity, right in front of someone; casual, spatial term.
+Nuance_JP: 「真ん中」の「真」が強調で、目の前という距離感を強める。日常会話で使われる。
+===word: 備え付ける===
+Meaning: install, equip
+Nuance_EN: To set up or furnish something, like a machine or fixture; formal, practical verb.
+Nuance_JP: 設備や機械を設置する行為を指す。ビジネスや工事の文脈で使われることが多い。
+===word: 侵す===
+Meaning: corrode, invade
+Nuance_EN: Can mean physically erode (e.g., acid on metal) or violate (e.g., rights); formal, scientific or legal.
+Nuance_JP: 化学的な浸食や権利侵害など、対象を徐々に損なう意味。硬い表現。
+===word: 先着順===
+Meaning: first-come, first-served
+Nuance_EN: A principle where order is determined by arrival time; common in events, sales.
+Nuance_JP: 到着した順番でサービスや商品が提供されるルール。公平性を強調する表現。
+===word: 邸宅===
+Meaning: mansion, residence
+Nuance_EN: A large, luxurious house; formal, often implies wealth or status.
+Nuance_JP: 広くて豪華な個人の住居を指す。格式高いイメージで、不動産や文学で使われる。
+===word: 均衡===
+Meaning: balance, equilibrium
+Nuance_EN: A state of being evenly balanced; formal, used in economics, politics, or physics.
+Nuance_JP: 物事が釣り合っている状態。予算や力関係など、抽象的なバランスに使われる。
+===word: 不均衡===
+Meaning: imbalance, disparity
+Nuance_EN: Lack of balance or equality; formal, often in economic or social contexts.
+Nuance_JP: 均衡が崩れた状態を指す。貿易や資源配分など、問題点を指摘する際に使われる。
+===word: 甘口===
+Meaning: sweet talk, easy mark
+Nuance_EN: Refers to a person who is gullible or easily persuaded; informal, slightly derogatory.
+Nuance_JP: 騙されやすい人や甘い言葉に乗る人を指す俗語。注意を促す文脈で使われる。
+===word: 見掛ける===
+Meaning: catch sight of, notice
+Nuance_EN: To see someone or something occasionally or by chance; casual, everyday verb.
+Nuance_JP: 偶然に目にすることを表す。頻繁ではないが、時々見かけるというニュアンス。
+===word: 制定===
+Meaning: enactment, establishment
+Nuance_EN: The formal creation of a law or rule; legal and political term.
+Nuance_JP: 法律や規則を正式に決めること。国会や組織の決定に使われる硬い表現。
+===word: 岸辺===
+Meaning: shore, bank
+Nuance_EN: The edge of a body of water, like a river or sea; poetic or descriptive.
+Nuance_JP: 水辺の縁を指す。川や海の風景描写で使われ、文学的な響きがある。
+===word: 抱負===
+Meaning: aspiration, ambition
+Nuance_EN: A strong desire or goal for the future; positive and formal.
+Nuance_JP: 将来に向けた大きな目標や希望を表す。自己紹介や面接でよく使われる。
+===word: 日取り===
+Meaning: date, appointed day
+Nuance_EN: A specific day set for an event; formal, often for ceremonies or plans.
+Nuance_JP: 行事や予定の特定の日を指す。結婚式や会議など、正式な日程に使われる。
+===word: 発育===
+Meaning: growth, development
+Nuance_EN: Physical or biological development, especially in children or plants; scientific.
+Nuance_JP: 生物の体が成長する過程を指す。健康や医学の文脈で使われる。
+===word: 絶頂===
+Meaning: peak, climax
+Nuance_EN: The highest point of something, like career or emotion; dramatic, formal.
+Nuance_JP: 物事の頂点や最高潮を表す。成功や感情の高まりに使われる。
+===word: 拘束===
+Meaning: restraint, binding
+Nuance_EN: To restrict freedom or action; legal or physical context.
+Nuance_JP: 行動や自由を制限すること。法律や物理的な束縛に使われる硬い表現。
+===word: 悪名高い===
+Meaning: notorious
+Nuance_EN: Famous for something bad; strong negative connotation.
+Nuance_JP: 悪い評判で有名なことを指す。犯罪やスキャンダルに関連して使われる。

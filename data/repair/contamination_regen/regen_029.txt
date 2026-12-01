@@ -1,0 +1,94 @@
+===word: 極み===
+Meaning: extreme, pinnacle
+Nuance_EN: A formal noun meaning the highest degree or ultimate state of something, often used in set phrases like "疲労の極み" (extreme fatigue).
+Nuance_JP: 「極み」は、ある状態や感情が最高度に達したことを表す硬い表現で、書き言葉や改まった場面で使われます。「～の極み」の形で、疲労や感動などの名詞に続きます。
+
+===word: ～からする===
+Meaning: costs at least
+Nuance_EN: A grammar pattern indicating a minimum amount, often used with high prices or large quantities, implying "no less than."
+Nuance_JP: 「～からする」は、金額や数量の最低ラインを示す文法で、「少なくとも～はする」という意味です。値段が高いことを強調する際によく使われます。
+
+===word: ～からある===
+Meaning: as much as, at least
+Nuance_EN: Similar to "～からする" but used for physical measurements like length, weight, or distance, emphasizing a large quantity.
+Nuance_JP: 「～からある」は、距離や重さなどの物理的な大きさを強調する表現で、「少なくとも～もある」という意味です。「～からする」が金額に使われるのに対し、こちらは具体的な数値に使います。
+
+===word: ～からの===
+Meaning: from, starting at
+Nuance_EN: A grammar pattern indicating a starting point, often used for costs or requirements, meaning "from (a certain amount) upwards."
+Nuance_JP: 「～からの」は、最低限必要な金額や条件を示す表現で、「～以上が必要」というニュアンスです。ビジネスや計画の文脈でよく使われます。
+
+===word: なんとかならないものか===
+Meaning: can't something be done?
+Nuance_EN: A rhetorical expression of frustration or wish, meaning "Isn't there some way to fix this?" Often used when complaining about a situation.
+Nuance_JP: 「なんとかならないものか」は、現状に不満や困りごとがあり、何とか改善できないかと願う表現です。話し言葉で、やや古風な響きがあります。
+
+===word: どうにか直せないものだろうか===
+Meaning: can't it be fixed somehow?
+Nuance_EN: A hopeful or desperate question about whether something can be repaired or resolved, with a tone of uncertainty.
+Nuance_JP: 「どうにか直せないものだろうか」は、物事を修復・解決できるかどうか疑問に思う表現で、「ものだろうか」が可能性を探るニュアンスを加えます。やや文語的です。
+
+===word: 変わりよう===
+Meaning: degree of change
+Nuance_EN: A noun form describing the extent or manner of change, often used with surprise or emphasis on how drastic the change is.
+Nuance_JP: 「変わりよう」は、変化の程度や様子を表す名詞で、「～の変わりように驚く」のように、変化が予想以上だったことを強調します。口語的で感情を込めた表現です。
+
+===word: かわいがりよう===
+Meaning: way of doting
+Nuance_EN: A noun describing the manner or extent of showing affection, often implying excessive or unusual behavior.
+Nuance_JP: 「かわいがりよう」は、可愛がる様子や程度を表す名詞で、特に過剰な愛情表現を指すことが多いです。「～よう」の形で、行動の仕方に焦点を当てます。
+
+===word: 聾者===
+Meaning: deaf person
+Nuance_EN: A formal term for a person who is deaf, used in medical or official contexts. Less common in daily conversation than "耳の聞こえない人."
+Nuance_JP: 「聾者」は、聴覚障害を持つ人を指す硬い表現で、主に公的文書や専門的な場面で使われます。日常会話では「耳の聞こえない人」の方が一般的です。
+
+===word: 陰鬱にして物悲しい===
+Meaning: gloomy and sorrowful
+Nuance_EN: A literary phrase combining "陰鬱" (gloomy/depressing) and "物悲しい" (melancholy/sad), used to describe an atmosphere or mood.
+Nuance_JP: 「陰鬱にして物悲しい」は、暗く沈んだ雰囲気と哀愁を同時に表す文語的な表現で、小説や批評などで使われます。「にして」が二つの形容詞を結びつけます。
+
+===word: せんとする===
+Meaning: trying to, attempting to
+Nuance_EN: A classical grammar pattern meaning "attempt to do" or "be about to do," often used in formal or literary writing to express intention.
+Nuance_JP: 「せんとする」は、古風な意志表現で、「しようとする」と同じ意味ですが、硬く格式高い印象を与えます。書き言葉やスピーチで使われます。
+
+===word: 辟易===
+Meaning: exasperated, fed up
+Nuance_EN: A verb/noun meaning to be overwhelmed or annoyed by something, often due to excessive behavior or difficulty.
+Nuance_JP: 「辟易」は、相手の行動や状況にうんざりしたり、圧倒されたりすることを表す言葉です。「辟易させられる」の形で受動的に使われることが多く、否定的な感情を伴います。
+
+===word: 時効になる===
+Meaning: become statute-barred
+Nuance_EN: A legal term meaning that a crime or debt can no longer be prosecuted or claimed due to the passage of time.
+Nuance_JP: 「時効になる」は、法律上の期限が過ぎて権利や責任が消滅することを指します。刑事事件や借金などに使われ、日常会話では比喩的に「もう手遅れ」という意味でも使われます。
+
+===word: せずにはおかない===
+Meaning: cannot help but, inevitably
+Nuance_EN: A strong expression meaning "will inevitably cause (a reaction)" or "cannot refrain from doing," often used to describe an irresistible effect.
+Nuance_JP: 「せずにはおかない」は、ある行動や結果が避けられないことを強調する表現で、「必ず～させる」という強い影響力を示します。書き言葉で使われます。
+
+===word: ものの===
+Meaning: although, but
+Nuance_EN: A conjunction meaning "although" or "but," used to acknowledge a positive fact while introducing a contrasting negative outcome.
+Nuance_JP: 「ものの」は、逆接の接続助詞で、「～けれども」と同義ですが、やや硬い印象です。前半で認めた事実に反する結果を後半で述べる際に使います。
+
+===word: 光栄の至り===
+Meaning: utmost honor
+Nuance_EN: A formal set phrase meaning "the height of honor," used in humble expressions of gratitude or appreciation in speeches or letters.
+Nuance_JP: 「光栄の至り」は、非常に名誉なことであると謙虚に表現する決まり文句で、賞を受けた時や感謝を述べる場面で使われます。「至り」が最高度を表します。
+
+===word: ～ながらに===
+Meaning: while, in the state of
+Nuance_EN: A grammar pattern meaning "while doing" or "in the state of," often used with nouns or verbs to describe an accompanying action or condition.
+Nuance_JP: 「～ながらに」は、動作や状態が同時に続くことを表す文語的な表現で、「涙ながらに」のように、感情を伴う状況でよく使われます。日常会話では「～ながら」が一般的です。
+
+===word: 生まれながらに===
+Meaning: by birth, inherently
+Nuance_EN: An adverb meaning "from birth" or "naturally," used to describe innate qualities or rights that are present from the start.
+Nuance_JP: 「生まれながらに」は、生まれた時から備わっている性質や権利を表す表現で、「生まれつき」と同義ですが、やや硬い響きがあります。哲学的な文脈でも使われます。
+
+===word: 生まれながらにして===
+Meaning: by birth, inherently (emphatic)
+Nuance_EN: A more emphatic and literary version of "生まれながらに," meaning "from birth" with a stronger focus on inherent nature.
+Nuance_JP: 「生まれながらにして」は、「生まれながらに」をさらに強調した文語表現で、生得的な才能や地位を述べる際に使われます。「して」が格調を高めます。

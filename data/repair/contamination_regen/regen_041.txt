@@ -1,0 +1,84 @@
+===word: 痛手===
+Meaning: serious damage, heavy blow
+Nuance_EN: Refers to a significant loss or setback, often in business or personal contexts. It carries a formal, serious tone.
+Nuance_JP: 物理的・精神的な大きな損害や打撃を意味し、特に組織や個人にとって回復が難しい影響を強調する際に使われる。
+
+===word: 他愛===
+Meaning: trivial, simple
+Nuance_EN: Describes something easy, insignificant, or lacking substance. Often used in casual speech to downplay difficulty.
+Nuance_JP: 「他愛ない」の形でよく使われ、物事が簡単で取るに足らない様子を表す。軽いニュアンスで、相手をなだめる時にも用いられる。
+
+===word: 雄弁===
+Meaning: eloquent, persuasive
+Nuance_EN: Refers to fluent, powerful speech that convinces others. Often used in set phrases like the example.
+Nuance_JP: 話し方が巧みで、聞く人を説得する力があることを示す。比喩的に「行動が雄弁」など、言葉以外の表現にも使われる。
+
+===word: 骨が折れる===
+Meaning: laborious, troublesome
+Nuance_EN: An idiom meaning something requires great effort or is difficult to accomplish. Casual but not vulgar.
+Nuance_JP: 物事に多くの労力や手間がかかることを表す慣用句。物理的・精神的な負担を強調し、日常会話でよく使われる。
+
+===word: 比重===
+Meaning: specific gravity, proportion
+Nuance_EN: Literally specific gravity, but commonly used figuratively to mean relative importance or weight of something.
+Nuance_JP: 物理的な比重の他に、物事の重要度や優先順位を比べる際に比喩的に使われる。ビジネスや学術的な文脈で頻出。
+
+===word: 志向===
+Meaning: orientation, inclination
+Nuance_EN: Refers to a person’s tendency or direction of interest, often in values or goals. Slightly formal.
+Nuance_JP: ある方向や目標に向かう心の動きや傾向を指す。性格や思想、職業選択など、抽象的な文脈で使われる。
+
+===word: 納期===
+Meaning: delivery date, deadline
+Nuance_EN: The date by which a product or order must be delivered. Common in business and manufacturing contexts.
+Nuance_JP: 商品や注文品の納入期限を指すビジネス用語。厳守が求められ、遅延は信用問題に関わるため、重要な概念。
+
+===word: 語り継ぐ===
+Meaning: pass down, tell on
+Nuance_EN: To narrate and transmit stories or traditions to future generations. Implies cultural or historical continuity.
+Nuance_JP: 物語や経験を後世に伝え続けることを意味する。口承や歴史の継承に使われ、強い責任感や愛情が込められる。
+
+===word: やみくも===
+Meaning: reckless, blindly
+Nuance_EN: Acting without thought or plan, often impulsively. Can be negative, implying lack of judgment.
+Nuance_JP: 深く考えず、無計画に行動する様子を表す。否定的なニュアンスが強く、結果を無視した衝動的な行為に使われる。
+
+===word: 絶体絶命===
+Meaning: desperate, no way out
+Nuance_EN: A state of extreme crisis where there seems no escape. Stronger than just “difficult”; implies imminent doom.
+Nuance_JP: 逃げ道が全くなく、絶望的な状況を指す四字熟語。生死や重大な局面で使われ、ドラマチックな響きがある。
+
+===word: 祝典===
+Meaning: celebration, ceremony
+Nuance_EN: A formal event to commemorate something, like an anniversary or festival. More formal than “party”.
+Nuance_JP: 祝いのための公式な行事や式典を指す。結婚式や記念式など、格式のある場面で使われる。
+
+===word: こつこつ===
+Meaning: diligently, steadily
+Nuance_EN: Describes persistent, patient effort over time. Positive connotation, often for study or work.
+Nuance_JP: 一歩一歩着実に努力を続ける様子を表す擬態語。忍耐強さや地道な姿勢を評価する際に用いられる。
+
+===word: ゴタゴタ===
+Meaning: trouble, mess
+Nuance_EN: Refers to a messy situation, conflict, or complication. Casual, often used in speech.
+Nuance_JP: もめごとや混乱、面倒な事態を指す口語表現。軽いトラブルから深刻な紛争まで幅広く使われる。
+
+===word: 西部劇===
+Meaning: Western (film genre)
+Nuance_EN: A movie genre set in the American Old West, featuring cowboys, outlaws, and frontier life.
+Nuance_JP: アメリカ開拓時代を舞台にした映画のジャンル。日本では「マカロニ・ウェスタン」なども含め、定着した呼称。
+
+===word: もどき===
+Meaning: imitation, pseudo-
+Nuance_EN: A suffix meaning something resembles but is not genuine. Often slightly derogatory or playful.
+Nuance_JP: 本物に似せて作ったものや、真似た様子を表す接尾語。皮肉や軽い嘲笑を含むことが多い。
+
+===word: 眉唾===
+Meaning: dubious, fishy
+Nuance_EN: Describes something suspicious or hard to believe, like a tall tale. Casual, often used in skepticism.
+Nuance_JP: 話や情報が怪しく、信頼できない様子を表す口語表現。誇張や嘘を疑う際に使われる。
+
+===word: まごまご===
+Meaning: flustered, confused
+Nuance_EN: Describes being at a loss, hesitant, or disoriented. Often used in commands like “don’t dawdle.”
+Nuance_JP: どうしてよいかわからず、うろたえたり迷ったりする様子を表す擬態語。急かす時や非難する時に使われる。

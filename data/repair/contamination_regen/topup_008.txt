@@ -1,0 +1,99 @@
+===word: ビールの栓を抜く===
+Meaning: open a beer bottle
+Nuance_EN: Refers specifically to the action of removing a bottle cap or cork from a beer bottle. Often used in casual or social drinking contexts.
+Nuance_JP: 「栓を抜く」は瓶のキャップやコルクを抜く動作を指す。特にビールでは、開栓して飲む準備をする場面で使われるカジュアルな表現。
+
+===word: なんてざまだ！===
+Meaning: What a pathetic sight!
+Nuance_EN: An expression of scorn or contempt, used when someone is in a humiliating or miserable state. Strongly negative and confrontational.
+Nuance_JP: 相手の失敗やみじめな様子を見て、見下すように言う表現。強い軽蔑や皮肉を含み、直接的な非難のニュアンスがある。
+
+===word: 厄介(な)===
+Meaning: troublesome, bothersome
+Nuance_EN: Describes something or someone that is annoying or causes extra effort. Can be used for situations, tasks, or people.
+Nuance_JP: 手間がかかる、面倒だという意味。物事や人の性質に対して使われ、ややネガティブだが日常的によく使われる。
+
+===word: 不憫（な）===
+Meaning: pitiful, pathetic
+Nuance_EN: Expresses sympathy or pity for someone in a sad or unfortunate state. Often implies a sense of compassion.
+Nuance_JP: かわいそう、気の毒という意味。相手の不幸な状況に対して同情や哀れみを感じる時に使う。やや文語的で、感情的な響きがある。
+
+===word: 野党が与党を厳しく非難していましたね。===
+Meaning: The opposition harshly criticized the ruling party.
+Nuance_EN: A complete sentence describing political conflict. "厳しく非難" implies severe, pointed criticism, often in a formal or public setting.
+Nuance_JP: 政治の文脈で、野党が与党に対して強い言葉で批判したことを述べている。「厳しく非難」は、単なる批判より強い非難を表す。
+
+===word: その事件については当局が調査しています。===
+Meaning: The authorities are investigating that incident.
+Nuance_EN: A formal statement indicating that official bodies are looking into a matter. "当局" refers to relevant government or law enforcement agencies.
+Nuance_JP: 公式な報告やニュースで使われる表現。「当局」は警察や行政機関などを指し、事件に対して正式な調査が行われていることを伝える。
+
+===word: 東京の地価は上がり続けているんだ。===
+Meaning: Land prices in Tokyo keep rising.
+Nuance_EN: A casual statement about ongoing economic trend. "上がり続けている" emphasizes continuous increase, and "んだ" adds explanatory or emphatic tone.
+Nuance_JP: 東京の土地の価格が継続的に上昇していることを、ややくだけた言い方で伝えている。「んだ」で理由や強調のニュアンスを加えている。
+
+===word: 何世帯？===
+Meaning: How many households?
+Nuance_EN: A short question asking for the number of households. Often used in demographic or housing contexts.
+Nuance_JP: 「世帯」は家族や同居人の単位を指す。質問として簡潔に「何世帯？」と聞く表現で、統計や住まいの話で使われる。
+
+===word: 私は空を見上げたの===
+Meaning: I looked up at the sky.
+Nuance_EN: A simple past action. "見上げた" implies looking upward intentionally, often with a contemplative or emotional nuance. "の" adds a feminine or explanatory tone.
+Nuance_JP: 空を意識的に見上げた動作を表す。詩的または感傷的な場面で使われることが多く、女性語の「の」で柔らかい印象を与える。
+
+===word: 飛行機が無事着陸したわね。===
+Meaning: The plane landed safely, didn't it?
+Nuance_EN: A statement confirming a safe landing, with a feminine speech ending "わね" that seeks agreement or shared relief.
+Nuance_JP: 飛行機が安全に着陸したことを確認する表現。「わね」は女性が使う柔らかい確認・同意を求める語尾で、安心感を共有するニュアンスがある。
+
+===word: 肉体はいつか滅びます。===
+Meaning: The body will eventually perish.
+Nuance_EN: A philosophical or spiritual statement about mortality. "滅びます" is a formal, somewhat literary verb meaning to be destroyed or cease to exist.
+Nuance_JP: 人間の身体がいつか死んで消えるという、哲学的・宗教的な内容。「滅びる」は「死ぬ」より重く、運命的な響きを持つ文語的表現。
+
+===word: 店に熱帯の果物が並んでいますよ。===
+Meaning: Tropical fruits are displayed in the store.
+Nuance_EN: A descriptive sentence noting the presence of tropical fruits. "並んでいます" means they are lined up or arranged, and "よ" adds a friendly informative tone.
+Nuance_JP: 店頭に熱帯の果物が陳列されている様子を伝える。「並んでいます」は整然と置かれている状態を表し、「よ」で親しみを込めて知らせる。
+
+===word: 半面===
+Meaning: one side, half, on the other hand
+Nuance_EN: Can mean physically "half of a face/surface" or figuratively "on the other hand" in contrastive statements. Often used in formal or written Japanese.
+Nuance_JP: 物理的には「半分の面」、比喩的には「一方で」という対比の意味で使われる。書き言葉的で、議論や分析の文脈でよく登場する。
+
+===word: 民主主義について勉強しました。===
+Meaning: I studied about democracy.
+Nuance_EN: A straightforward statement about learning the concept of democracy. "について" indicates the topic, and "勉強しました" is polite past tense.
+Nuance_JP: 民主主義という政治体制や理念について学んだことを述べる。「について」でテーマを明示し、丁寧な言い方で報告する。
+
+===word: まもなく飛行機が離陸します===
+Meaning: The plane will take off shortly.
+Nuance_EN: A formal announcement or statement indicating imminent departure. "まもなく" means "soon" and is common in public announcements.
+Nuance_JP: 飛行機が間もなく離陸することを告げる表現。アナウンスや公式な場で使われ、「まもなく」は時間的に近いことを示す丁寧な語。
+
+===word: 彼は急に立ち上がったの===
+Meaning: He suddenly stood up.
+Nuance_EN: Describes a quick, unexpected action. "急に" emphasizes suddenness, and "の" adds a feminine or explanatory nuance.
+Nuance_JP: 彼が予告なく素早く立ち上がった動作を表す。「急に」で不意打ち的な印象を与え、「の」で柔らかく説明する女性語。
+
+===word: 応援団が試合を盛り上げたんだ===
+Meaning: The cheerleading squad livened up the game.
+Nuance_EN: Indicates that the cheerleaders created excitement and energy at the match. "盛り上げた" means to boost morale or atmosphere, and "んだ" adds explanatory emphasis.
+Nuance_JP: 応援団が試合の雰囲気を活気づけたことを伝える。「盛り上げる」は気分や場を高める意味で、カジュアルな会話で使われる。「んだ」で理由や強調を加える。
+
+===word: 息子に新しい歯が生えました===
+Meaning: My son got a new tooth.
+Nuance_EN: A simple statement about a child's tooth eruption. "歯が生える" is the standard phrase for teeth growing in, often used in parenting contexts.
+Nuance_JP: 子供の歯が新しく生えたことを報告する表現。「歯が生える」は自然な成長過程を指し、子育ての話題でよく使われる丁寧な言い方。
+
+===word: この会社は急成長を遂げました===
+Meaning: This company achieved rapid growth.
+Nuance_EN: A formal statement about a company's fast expansion. "急成長を遂げる" is a set phrase meaning to accomplish rapid growth, often in business reports.
+Nuance_JP: 会社が短期間で大きく成長したことを、やや硬い表現で伝える。「急成長を遂げる」はビジネス文書やニュースで使われるフォーマルな言い回し。
+
+===word: 子供が紙飛行機を飛ばしています===
+Meaning: A child is flying a paper airplane.
+Nuance_EN: Describes an ongoing action of a child playing with a paper airplane. "飛ばしています" is the progressive form of "to fly (something)".
+Nuance_JP: 子供が紙で作った飛行機を飛ばして遊んでいる様子を表す。「飛ばす」は他動詞で、物を空中に送り出す動作。現在進行形で描写している。

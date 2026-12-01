@@ -1,0 +1,99 @@
+===word: 衣[ころも]===
+Meaning: clothing, robe, garment
+Nuance_EN: Refers to clothing in a somewhat formal or literary sense, often used in classical contexts or fixed expressions.
+Nuance_JP: 「衣」は「衣服」よりも古風・文語的な響きがあり、僧侶の衣や「衣をまとう」のような表現で使われる。
+
+===word: 協定[きょうてい]===
+Meaning: agreement, pact
+Nuance_EN: A formal agreement or treaty between parties, often used in legal or business contexts.
+Nuance_JP: 「協定」は「約束」より硬く、国際協定や労働協定など、公式な取り決めを指す。
+
+===word: 可能性[かのうせい]===
+Meaning: possibility, potential
+Nuance_EN: Indicates the potential for something to happen or exist; common in both casual and formal speech.
+Nuance_JP: 「可能性」は「ありえるかどうか」を表し、肯定的にも否定的にも使われる汎用的な語。
+
+===word: 講[こう]===
+Meaning: lecture, course, society
+Nuance_EN: A prefix or suffix indicating a lecture, class, or organized study group; often used in compound words.
+Nuance_JP: 「講」は「講義」「講演」「講習」などの一部として使われ、学術的・教育的な集まりを連想させる。
+
+===word: 往生する[おうじょうする]===
+Meaning: to die, to pass away
+Nuance_EN: A Buddhist term for peaceful death, but also used colloquially to mean "to be in a fix" or "to give up."
+Nuance_JP: 「往生する」は本来「極楽往生」の意味だが、口語では「往生際が悪い」など執着や困難を表す。
+
+===word: 災害[さいがい]===
+Meaning: disaster, calamity
+Nuance_EN: Refers to natural or man-made disasters like earthquakes, floods, or accidents.
+Nuance_JP: 「災害」は「災難」より規模が大きく、地震・台風などの広範囲な被害を指す。
+
+===word: にわたって===
+Meaning: over, spanning
+Nuance_EN: Indicates a duration or range extending across time or space; used in formal contexts.
+Nuance_JP: 「にわたって」は「10年にわたって」のように長期間や広範囲を強調する硬い表現。
+
+===word: いい仕事につくのは難しくなりつつあるようだ。===
+Meaning: It seems getting a good job is becoming difficult.
+Nuance_EN: Uses "〜つつある" to express a gradual ongoing change; formal and observational tone.
+Nuance_JP: 「〜つつある」は「〜している途中」という継続変化を文語的に表し、書き言葉でよく使われる。
+
+===word: だんだん暗くなりつつある。===
+Meaning: It is gradually getting dark.
+Nuance_EN: Similar to "だんだん暗くなっている" but more literary; emphasizes the ongoing process.
+Nuance_JP: 「なりつつある」は「なっている」より改まった印象で、変化の進行を丁寧に述べる。
+
+===word: 良い表現が見つかりませんけど、おいしくて、おいしくてたまらないです。紅茶ありがとうございました。===
+Meaning: I can't find good words, but it's so delicious I can't stand it. Thank you for the tea.
+Nuance_EN: "〜てたまらない" expresses an uncontrollable feeling; very emphatic and emotional.
+Nuance_JP: 「たまらない」は「我慢できないほど」という強い感情を表し、嬉しさや美味しさを誇張する口語表現。
+
+===word: 頭痛がしてたまらないので、近くの病院に行った===
+Meaning: I had a headache so unbearable that I went to a nearby hospital.
+Nuance_EN: "〜てたまらない" here describes physical discomfort; implies urgency.
+Nuance_JP: 「たまらない」は痛みや不快感にも使い、「我慢できない」という切迫感を伝える。
+
+===word: Ｇ銀行は経営が危なくなっているとか。預けた金は大丈夫だろうか。===
+Meaning: I hear G Bank's management is in trouble. I wonder if my deposited money is safe.
+Nuance_EN: "〜とか" indicates hearsay or rumor; casual and uncertain tone.
+Nuance_JP: 「とか」は「〜そうだ」より曖昧で、噂や不確かな情報を伝える口語表現。
+
+===word: 新聞によると、国内線の飛行機運賃があがるとか。===
+Meaning: According to the newspaper, domestic flight fares are going up, I hear.
+Nuance_EN: "〜とか" again for hearsay; here based on a newspaper, still slightly indirect.
+Nuance_JP: 「とか」は情報源があっても断定を避け、やや控えめな言い方になる。
+
+===word: まじめどころではない、堅物です！===
+Meaning: Not just serious, he's a stick-in-the-mud!
+Nuance_EN: "〜どころではない" means "far from" or "not just"; emphasizes extreme degree.
+Nuance_JP: 「どころではない」は「それどころの話ではない」という強調で、堅物を誇張して表現。
+
+===word: 彼の健康状態からしてスポーツは無理でしょう。===
+Meaning: Given his health condition, sports are probably impossible.
+Nuance_EN: "〜からして" means "judging from" or "based on"; implies a logical deduction.
+Nuance_JP: 「からして」は「〜を考慮すると」という根拠を示し、推測を述べる硬めの表現。
+
+===word: 入社試験に先立ち、会社説明会が行われた===
+Meaning: Prior to the employment exam, a company information session was held.
+Nuance_EN: "〜に先立ち" means "prior to" or "preceding"; formal and sequential.
+Nuance_JP: 「に先立ち」は「前に」の硬い言い方で、公式な手順や計画を述べる際に使う。
+
+===word: 彼は、毎日国境を越えて通勤している===
+Meaning: He commutes across the border every day.
+Nuance_EN: "越えて" means "crossing over"; here used literally for a border.
+Nuance_JP: 「越える」は物理的な境界を超える意味で、国境や山などを越える際に使う。
+
+===word: 猫をなでる===
+Meaning: to pet a cat
+Nuance_EN: "なでる" means to stroke gently; a common, affectionate action.
+Nuance_JP: 「なでる」は手で優しく撫でる動作で、動物や子供に対して使う柔らかい語。
+
+===word: 旅行をきっかけにして、木村さんと親しくなりました===
+Meaning: Through the trip, I became close with Kimura-san.
+Nuance_EN: "〜をきっかけに" means "triggered by" or "as a starting point"; indicates a catalyst.
+Nuance_JP: 「きっかけ」は「契機」より日常的で、何かを始める直接の理由や機会を表す。
+
+===word: オイルショックを契機に新エネルギーの研究が進められた===
+Meaning: Triggered by the oil shock, research into new energy was advanced.
+Nuance_EN: "〜を契機に" means "as a turning point"; more formal than "きっかけ".
+Nuance_JP: 「契機」は「きっかけ」より硬く、歴史的・社会的な重要な転機を指す書き言葉。

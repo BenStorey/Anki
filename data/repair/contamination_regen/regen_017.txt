@@ -1,0 +1,99 @@
+===word: 引き伸ばす===
+Meaning: enlarge, stretch, prolong
+Nuance_EN: Used for physically stretching something like a photo, or metaphorically prolonging time. Neutral to slightly formal.
+Nuance_JP: 物理的に伸ばす（写真など）と、時間を延ばす意味がある。ややフォーマルな場面でも使える。
+
+===word: ぺらぺら===
+Meaning: thin, fluent, talkative
+Nuance_EN: Describes something very thin (like paper), or someone speaking a language fluently, or chattering incessantly. Casual.
+Nuance_JP: 薄い物の状態、外国語を流暢に話す様子、または軽くおしゃべりする様子を表す。カジュアルな表現。
+
+===word: とじる===
+Meaning: close, bind
+Nuance_EN: To close a book or document, or to bind pages together. Common in everyday contexts.
+Nuance_JP: 本やノートを閉じる、または書類を綴じる意味。日常的によく使う動詞。
+
+===word: 立ち止まる===
+Meaning: stop, halt
+Nuance_EN: To stop walking or moving, often to pause and consider something. Neutral.
+Nuance_JP: 歩いている途中で止まること。考え事や何かに気づいて立ち止まる時に使う。
+
+===word: 陸上===
+Meaning: land, ground
+Nuance_EN: Refers to land as opposed to sea or air. Used in geography, biology, or sports (track and field).
+Nuance_JP: 海や空に対しての陸地。地理や生物、陸上競技などで使われる。
+
+===word: ふわふわ===
+Meaning: fluffy, light, floaty
+Nuance_EN: Describes something soft and airy like cotton or clouds, or a light, unsteady feeling. Casual.
+Nuance_JP: 柔らかくて軽い感触（布団や綿など）、または浮遊感を表す。カジュアルで感覚的な言葉。
+
+===word: 通行止め===
+Meaning: road closed, no passage
+Nuance_EN: Official sign or announcement that a road or path is blocked. Formal, used in traffic notices.
+Nuance_JP: 道路や通路が使えないことを示す公式な表示。工事や事故などで使われる。
+
+===word: 日々===
+Meaning: daily, every day
+Nuance_EN: Means "each day" or "day by day," often emphasizing continuity. Slightly literary or formal.
+Nuance_JP: 毎日、一日一日という意味。継続や習慣を強調する時に使う。やや文語的。
+
+===word: べたべた===
+Meaning: sticky, clingy
+Nuance_EN: Describes something physically sticky, or people being overly affectionate/touchy. Casual, often negative.
+Nuance_JP: 物がベタベタくっつく状態、または人が過度に甘えてくっつく様子。カジュアルで否定的なニュアンスも。
+
+===word: 真似る===
+Meaning: imitate, mimic
+Nuance_EN: To copy someone's actions or behavior. Can be neutral or imply learning, but also mocking.
+Nuance_JP: 他人の動作ややり方をまねすること。学習や尊敬の意味もあるが、からかいの時にも使う。
+
+===word: 上がる===
+Meaning: rise, go up, enter
+Nuance_EN: To move upward, increase, or enter a house/room. Very common, versatile verb.
+Nuance_JP: 上に移動する、数値が増える、または家の中に入る意味。日常で頻繁に使う多義語。
+
+===word: 割り箸===
+Meaning: disposable chopsticks
+Nuance_EN: Wooden chopsticks that are split apart before use, common in Japanese restaurants. Neutral.
+Nuance_JP: 使い捨ての木製箸。食事の前に割って使う。日本料理店でよく見られる。
+
+===word: 乗り遅れる===
+Meaning: miss (a train/bus)
+Nuance_EN: To fail to catch a scheduled vehicle. Also used metaphorically for missing opportunities. Neutral.
+Nuance_JP: 電車やバスなどに間に合わず乗れないこと。比喩的に機会を逃す意味でも使う。
+
+===word: 濡らす===
+Meaning: wet, dampen
+Nuance_EN: To make something wet intentionally or accidentally. Common in everyday speech.
+Nuance_JP: 物を水などで湿らせること。意図的にも偶発的にも使う日常的な動詞。
+
+===word: 血液型===
+Meaning: blood type
+Nuance_EN: Refers to A, B, AB, O blood groups. In Japan, often associated with personality traits. Neutral.
+Nuance_JP: 血液の型（A、B、AB、O）。日本では性格診断によく使われる。日常会話で話題になる。
+
+===word: 暴力団===
+Meaning: organized crime group, yakuza
+Nuance_EN: Refers to Japanese mafia or criminal syndicates. Formal and legal term, often in news.
+Nuance_JP: 日本の犯罪組織、ヤクザを指す正式な呼称。ニュースや法律用語で使われる。
+
+===word: 韻を踏む===
+Meaning: rhyme
+Nuance_EN: To make words rhyme in poetry or lyrics. Used in creative writing contexts.
+Nuance_JP: 詩や歌詞で同じ音で終わるようにすること。創作やラップなどで使われる表現。
+
+===word: 噛む===
+Meaning: bite, chew, stammer
+Nuance_EN: To bite or chew with teeth, or to stumble over words when speaking. Common, versatile.
+Nuance_JP: 歯で噛む、食べ物を噛む、または言葉を噛む（言い間違える）意味。日常的に使う。
+
+===word: 代入する===
+Meaning: substitute, assign
+Nuance_EN: To replace a variable with a value in math/programming, or assign a role. Formal/technical.
+Nuance_JP: 数学やプログラミングで変数に値を入れる、または役割を割り当てる。専門的・フォーマルな用語。
+
+===word: 庇う===
+Meaning: protect, shield, cover for
+Nuance_EN: To defend someone from blame or danger, often taking their side. Implies loyalty or favoritism.
+Nuance_JP: 他人を非難や危険から守ること。かばうことで、時に甘やかしや偏愛のニュアンスも含む。

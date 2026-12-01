@@ -1,0 +1,99 @@
+===word: 風邪がひどくて、遊びに行くどころじゃない===
+Meaning: not in a state to do
+Nuance_EN: This phrase expresses that due to a severe cold, one is far from being able to go out and play. It emphasizes a strong inability or lack of capacity.
+Nuance_JP: 風邪がひどくて遊びに行く余裕がないという意味で、「どころじゃない」は「～する状況ではない」という強い否定を表す口語表現です。
+
+===word: 人の仕事を手伝うどころではありません。自分の仕事も間に合わないんです===
+Meaning: far from helping others
+Nuance_EN: This indicates that one is so busy with their own work that they cannot even consider helping others. It highlights a priority or overwhelming situation.
+Nuance_JP: 他人を助ける余裕が全くなく、自分の仕事すら間に合わないという意味で、「どころではありません」は丁寧な言い方で、状況の深刻さを表します。
+
+===word: 汚い手段を使わないからといって、使えないということにはならない===
+Meaning: does not mean cannot use
+Nuance_EN: This means that just because one doesn't use dirty tactics, it doesn't imply they are incapable of using them. It refutes a false equivalence.
+Nuance_JP: 「からといって」は「理由だけで」という意味で、「～ということにはならない」で「～とは言えない」と否定します。倫理的な選択と能力を区別する表現です。
+
+===word: 本やインターネットの資料を写しただけではレポートを書いたことにはならない===
+Meaning: does not count as writing
+Nuance_EN: This states that merely copying from books or online sources does not constitute writing a report. It emphasizes the need for original work.
+Nuance_JP: 「～ただけでは」は「単に～しただけでは」という条件を表し、「～ことにはならない」で「～とみなされない」と否定します。学術的な誠実さを要求する表現です。
+
+===word: 飛行機の乗客はわたしを除いて皆日本人だった===
+Meaning: except for me
+Nuance_EN: This indicates that all passengers on the plane were Japanese, with the speaker being the only exception. It highlights exclusivity.
+Nuance_JP: 「～を除いて」は「～を例外として」という意味で、全体から一部を除外する表現です。話し手が唯一の外国人である状況を明確にします。
+
+===word: 彼の発言の最後の部分にはろくに注意を払っていなかった===
+Meaning: did not pay proper attention
+Nuance_EN: This means the speaker did not adequately pay attention to the last part of his statement. "Roku ni" implies insufficient or careless attention.
+Nuance_JP: 「ろくに～ない」は「十分に～しない」という意味の慣用表現で、注意が不十分だったことを否定的に評価します。軽い非難を含む言い方です。
+
+===word: どういうつもりか知らないが、あなたは免職どころではすまないぞ===
+Meaning: not just dismissal
+Nuance_EN: This warns that the consequences will be more severe than just being fired, expressing anger or threat. "Dokoro de wa sumanai" means it won't end with just that.
+Nuance_JP: 「どころではすまない」は「～程度では済まない」という意味で、より重大な結果を示唆します。強い警告や非難のニュアンスがあります。
+
+===word: この近辺で連続不審火が相次いでおり、偶然では済まされない事態だ===
+Meaning: cannot be dismissed as coincidence
+Nuance_EN: This indicates that the series of suspicious fires cannot be explained away as mere coincidence, implying deliberate action. "Sumasarenai" means cannot be settled or dismissed.
+Nuance_JP: 「～では済まされない」は「～という理由で片付けられない」という意味で、事態の深刻さや意図性を強調します。疑念や警戒を表す表現です。
+
+===word: 必死の練習のかいもなく、オリンピックの代表選手には選ばれなかった===
+Meaning: despite desperate practice
+Nuance_EN: This means that despite intense training efforts, the person was not selected as an Olympic representative. "Kai mo naku" indicates the effort was in vain.
+Nuance_JP: 「～かいもなく」は「努力が報われずに」という意味で、結果が伴わなかった残念さを表します。無駄に終わった努力に対する諦めや悲しみを含みます。
+
+===word: 金原先生はいつも赤い帽子をかぶっていたところから、「赤い帽子先生」と呼ばれていた===
+Meaning: from the fact that
+Nuance_EN: This explains that because Mr. Kanbara always wore a red hat, he was called "Red Hat Teacher." "Tokoro kara" indicates the reason or origin.
+Nuance_JP: 「～ところから」は「～という理由から」という意味で、名称や評価の由来を説明する表現です。習慣や特徴に基づく呼称の成立を述べます。
+
+===word: 仁義を切る===
+Meaning: to pledge loyalty
+Nuance_EN: This refers to a ritualistic act of declaring loyalty and honor, often in yakuza or traditional contexts. It involves formal gestures and speech.
+Nuance_JP: 「仁義を切る」は、主に任侠社会で行われる儀礼的な挨拶や忠誠の表明を指します。格式張った場面で使われる慣用句です。
+
+===word: 恍け顔===
+Meaning: feigned ignorance face
+Nuance_EN: This describes a facial expression pretending not to know or understand something, often used to avoid responsibility or play dumb.
+Nuance_JP: 「恍け顔」は、知らないふりをする表情を指し、特に悪意なくごまかす場合や、冗談めかして使われることが多いです。
+
+===word: 語るに落ちる===
+Meaning: to incriminate oneself while talking
+Nuance_EN: This means to accidentally reveal a secret or guilt through one's own speech, often while trying to explain or boast.
+Nuance_JP: 「語るに落ちる」は、話しているうちに無意識に秘密や罪を自白してしまうことを意味します。自ら証拠を提供するような状況で使われます。
+
+===word: 衝動===
+Meaning: impulse
+Nuance_EN: A sudden, strong urge to act without much thought, often driven by emotion rather than reason.
+Nuance_JP: 「衝動」は、理性より感情に突き動かされて瞬間的に起こる行動欲求を指します。自制が難しい内面的な力です。
+
+===word: 闌===
+Meaning: in full swing
+Nuance_EN: Describes an event or activity at its peak or most intense stage, often used for festivities or seasons.
+Nuance_JP: 「闌」は、物事が最も盛んな時期や状態を表す文語的表現です。特に「たけなわ」と読み、祭りや季節の最盛期に使われます。
+
+===word: 顧問===
+Meaning: advisor
+Nuance_EN: A person who provides expert advice or guidance, often in an official capacity for an organization or group.
+Nuance_JP: 「顧問」は、組織や団体に対して助言や指導を行う役職を指します。名誉職的な立場の場合も多く、実権は伴わないこともあります。
+
+===word: 儘ならない===
+Meaning: not going as planned
+Nuance_EN: This means things do not go according to one's wishes or expectations, expressing frustration or resignation.
+Nuance_JP: 「儘ならない」は、思い通りにならないことを表す文語的表現です。人生や状況の不自由さを嘆く際に使われます。
+
+===word: タコ足配線===
+Meaning: octopus wiring
+Nuance_EN: A dangerous electrical setup where multiple plugs are connected to a single outlet via extension cords or multi-taps, risking overload.
+Nuance_JP: 「タコ足配線」は、一つのコンセントに多くのプラグを差す危険な配線方法を指します。比喩的に、非効率な接続や整理されていない状態にも使われます。
+
+===word: 息吹く===
+Meaning: to breathe life into
+Nuance_EN: To give vitality or energy to something, often used metaphorically for reviving or inspiring.
+Nuance_JP: 「息吹く」は、生命や活力を与えることを意味する文語的動詞です。特に、新たな動きや活気をもたらす状況で使われます。
+
+===word: 譲渡===
+Meaning: transfer
+Nuance_EN: The act of handing over ownership or rights of property, assets, or responsibilities to another party.
+Nuance_JP: 「譲渡」は、所有権や権利を他者に移すことを指す法律・ビジネス用語です。有償・無償を問わず使われます。

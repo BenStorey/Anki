@@ -1,0 +1,59 @@
+===sentence: 上流には滝があります。===
+Translation: There is a waterfall upstream.
+
+===sentence: そちらの品は半額になっています。===
+Translation: That item is half price.
+
+===sentence: 彼女は奨学金で大学に行きました。===
+Translation: She went to university on a scholarship.
+
+===sentence: このあたりは高層ビルが増えましたね。===
+Translation: There have been more high-rise buildings around here, haven't there?
+
+===sentence: 水は水素と酸素でできています。===
+Translation: Water is made of hydrogen and oxygen.
+
+===sentence: 上司から厳重に注意されました。===
+Translation: I was severely warned by my boss.
+
+===sentence: 前期の売上はとても良かったわ。===
+Translation: The sales for the previous term were very good.
+
+===sentence: 彼の発明品はみな実用的だよ。===
+Translation: All of his inventions are practical.
+
+===sentence: これはイスラム教の寺院です。===
+Translation: This is an Islamic temple.
+
+===sentence: 「この会議は退屈だ」と同僚が私に囁いたの。===
+Translation: "This meeting is boring," my colleague whispered to me.
+
+===sentence: そのカメラには最先端の技術が使われています。===
+Translation: That camera uses cutting-edge technology.
+
+===sentence: 芝生がよく手入れされていますね。===
+Translation: The lawn is well-maintained, isn't it?
+
+===sentence: 今日は慌ただしい一日でした。===
+Translation: It was a hectic day today.
+
+===sentence: 天気予報は当たる確率が高くなりましたね。===
+Translation: The weather forecast has become more accurate, hasn't it?
+
+===sentence: 明日は臨時に休業します。===
+Translation: We will be temporarily closed tomorrow.
+
+===sentence: 彼の趣味は囲碁です。===
+Translation: His hobby is Go.
+
+===sentence: あなたを驚かす話があります。===
+Translation: I have a story that will surprise you.
+
+===sentence: 古い蛍光灯を取り替えてください。===
+Translation: Please replace the old fluorescent light.
+
+===sentence: この道は片側通行です。===
+Translation: This road is one-way.
+
+===sentence: 本章では、原子力発電をめぐる最近の動向を紹介すると共に、将来の有力なエネルギー源について概観する。===
+Translation: This chapter introduces recent trends in nuclear power generation and provides an overview of promising future energy sources.

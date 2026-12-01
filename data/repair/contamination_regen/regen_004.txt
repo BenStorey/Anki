@@ -1,0 +1,64 @@
+===word: つつある===
+Meaning: is gradually becoming
+Nuance_EN: Indicates an ongoing change or progression, often used in formal or written Japanese to describe a process that is currently happening.
+Nuance_JP: 「つつある」は、変化が進行中であることを表すやや文語的な表現で、書き言葉やフォーマルな場面でよく使われる。日常会話では「ている」が一般的。
+===word: たまらない===
+Meaning: unbearably, extremely
+Nuance_EN: Expresses that something is so intense (positive or negative) that it cannot be endured, often used with adjectives or verbs to show strong emotion.
+Nuance_JP: 「たまらない」は、感情や感覚が非常に強くて我慢できない状態を表す。美味しさや痛みなど、プラス・マイナス両方の状況で使われる口語表現。
+===word: とか===
+Meaning: I heard that, apparently
+Nuance_EN: Used to report hearsay or uncertain information, often implying the speaker is not fully sure or is sharing a rumor.
+Nuance_JP: 「とか」は、伝聞や不確かな情報を伝える際に使われ、話し手が確信を持っていないニュアンスを含む。カジュアルな会話でよく用いられる。
+===word: どころではない===
+Meaning: far from, not the time for
+Nuance_EN: Indicates that something is not just different but completely opposite or inappropriate given the context, often with a sense of exaggeration.
+Nuance_JP: 「どころではない」は、ある状態や程度が想定をはるかに超えていることを強調する表現。否定的な文脈で「それどころか」という意味合いが強い。
+===word: からして===
+Meaning: judging from, starting with
+Nuance_EN: Used to indicate a basis for judgment, often implying that the first example is enough to make a conclusion about the whole.
+Nuance_JP: 「からして」は、ある事柄を根拠にして全体を判断する際に使う。最初の要素が決定的な理由であることを示すやや硬い表現。
+===word: に先立ち===
+Meaning: prior to, before
+Nuance_EN: Formal expression meaning "in advance of" or "preceding," used in announcements, schedules, or official contexts.
+Nuance_JP: 「に先立ち」は、ある出来事の前に行われることを示す書き言葉的な表現。ビジネスや公式な場面でよく使われる。
+===word: 越えて===
+Meaning: crossing, beyond
+Nuance_EN: Indicates physically crossing a boundary or metaphorically going beyond a limit, often used with borders or obstacles.
+Nuance_JP: 「越えて」は、物理的・抽象的な境界を超える動作を表す。国境や困難など、乗り越える対象に使われる。
+===word: なでる===
+Meaning: to stroke, to pet
+Nuance_EN: Describes a gentle, repetitive motion of the hand over a surface, typically used for animals or hair.
+Nuance_JP: 「なでる」は、手で優しく繰り返し触れる動作を表す。動物や髪などに対して使われ、愛情や慰めのニュアンスを含む。
+===word: をきっかけにして===
+Meaning: using as a trigger, as a starting point
+Nuance_EN: Indicates that an event or action served as the opportunity or catalyst for something else to begin.
+Nuance_JP: 「をきっかけにして」は、ある出来事がきっかけとなって新しい関係や行動が始まることを表す。ポジティブな変化に使われることが多い。
+===word: を契機に===
+Meaning: taking as an opportunity, triggered by
+Nuance_EN: Formal expression meaning "as a turning point" or "prompted by," often used in historical or business contexts.
+Nuance_JP: 「を契機に」は、ある出来事を転機として新しい動きが始まることを示す硬い表現。ニュースや公式文書でよく使われる。
+===word: 以上は===
+Meaning: now that, as long as
+Nuance_EN: Indicates a condition that must be fulfilled, implying that since something is the case, a certain action or responsibility follows.
+Nuance_JP: 「以上は」は、ある事実を前提として、それに伴う義務や当然の結果を述べる表現。やや硬く、決意や責任を示す文脈で使われる。
+===word: 上は===
+Meaning: now that, once
+Nuance_EN: Similar to "以上は," but often used in more dramatic or decisive contexts, emphasizing that a situation has reached a point of no return.
+Nuance_JP: 「上は」は、ある状況が確定した以上、それに応じた行動を取るべきだという意味で、決断や覚悟を伴う表現。やや古風で文学的な響きがある。
+===word: のみならず===
+Meaning: not only, but also
+Nuance_EN: Formal equivalent of "だけでなく," used to add emphasis that something extends beyond a single scope, often in written Japanese.
+Nuance_JP: 「のみならず」は、「だけでなく」の硬い言い換えで、範囲が広いことを強調する。論文やスピーチなどフォーマルな場面で使われる。
+===word: 反面===
+Meaning: on the other hand, while
+Nuance_EN: Used to contrast two aspects of the same thing, often highlighting a positive and negative side simultaneously.
+Nuance_JP: 「反面」は、同じ対象の異なる側面を対比する表現。良い面と悪い面を同時に述べる際に使われ、やや書き言葉的。
+===word: ものなら===
+Meaning: if one could, if it were possible
+Nuance_EN: Expresses a hypothetical wish or condition, often implying that the action is difficult or unlikely to achieve.
+Nuance_JP: 「ものなら」は、実現が難しいことを仮定して「もし可能なら」という意味を表す。願望や挑戦的な気持ちを含む口語表現。
+===word: ではないか===
+Meaning: why don't we, isn't it
+Nuance_EN: Used to make a suggestion or rhetorical question, often encouraging action or seeking agreement in a persuasive tone.
+Nuance_JP: 「ではないか」は、提案や呼びかけを表す表現。相手に行動を促したり、自分の意見を強く主張する際に使われる。やや口語的で親しみやすい。

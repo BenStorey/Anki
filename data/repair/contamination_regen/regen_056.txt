@@ -1,0 +1,99 @@
+===word: せめて一度は日本へ行ってみたいと思う人が多いだろう===
+Meaning: at least once
+Nuance_EN: Expresses a minimum desire or hope; often used when something is a bare minimum wish. Common in spoken and written Japanese.
+Nuance_JP: 「せめて」は最低限の希望や願望を表す副詞。この文では「一度は」と組み合わせて、多くの人が日本に行くことを最低限の夢として持っているという含み。
+
+===word: 日本へ行けるようにお金をためています===
+Meaning: in order to be able to
+Nuance_EN: "Verb + ように" indicates purpose or goal, often with potential verbs. Shows effort toward achieving a state.
+Nuance_JP: 「行けるように」は可能形＋「ように」で目的を表す。お金をためるという具体的な行動の目標を示している。
+
+===word: 来年こそ、日本へ行きたいと思っている===
+Meaning: this year for sure
+Nuance_EN: "こそ" emphasizes the specific time, implying previous attempts failed. Strong determination or resolve.
+Nuance_JP: 「こそ」は強調の助詞で、過去に実現しなかったことを含み、「今年こそは」と強い決意を表す。
+
+===word: 台風がこのまま北上すると、日本に上陸する恐れがある===
+Meaning: fear/risk of
+Nuance_EN: "恐れがある" indicates a negative possibility or risk. Formal, often used in news or warnings.
+Nuance_JP: 「恐れがある」は悪い結果が起こる可能性を表す表現。ニュースや注意喚起でよく使われる。
+
+===word: 旅行鞄ならわざわざ買うことはないよ。僕が貸してあげる===
+Meaning: go out of one's way to
+Nuance_EN: "わざわざ" implies unnecessary effort or trouble. Often used to suggest something is not worth the extra trouble.
+Nuance_JP: 「わざわざ」は「特にそのために」という意味で、不必要な手間をかけることを表す。この文では買う必要がないと助言している。
+
+===word: 事故の原因はまだわからないということです===
+Meaning: it is said that / I heard that
+Nuance_EN: "ということです" reports information from others, often hearsay. Polite and indirect.
+Nuance_JP: 「ということです」は伝聞を表す丁寧な表現。直接の知識ではなく、他人から聞いた情報を伝える時に使う。
+
+===word: かれはベテランの登山家だから、あんな低い山で遭難することはあるまい===
+Meaning: probably won't / unlikely to
+Nuance_EN: "あるまい" is a formal, literary negative conjecture. Expresses strong doubt about a possibility.
+Nuance_JP: 「あるまい」は「ないだろう」の古風・文語的な表現。可能性を強く否定する推量を示す。
+
+===word: 関東地方から東北地方にかけて、大きな地震があった===
+Meaning: from ... to ... (covering an area)
+Nuance_EN: "から～にかけて" indicates a range in space or time, often continuous. Used for areas or periods.
+Nuance_JP: 「から～にかけて」は範囲を表す表現。場所や時間の連続した広がりを示す。
+
+===word: 君はここに居るかぎり安全です。===
+Meaning: as long as
+Nuance_EN: "かぎり" means "as long as" and sets a condition. Implies safety is guaranteed within that condition.
+Nuance_JP: 「かぎり」は条件を表し、「～している間は」という意味。この文では「ここにいる間は安全」という条件付きの保証。
+
+===word: 来週、仕事が忙しくない限り、クラス会に参加した===
+Meaning: unless
+Nuance_EN: "ない限り" means "unless" and sets a negative condition. Opposite of "かぎり".
+Nuance_JP: 「ない限り」は「～しなければ」という条件を表す。この文では「忙しくない」という条件が満たされれば参加するという意味。
+
+===word: 私が寝入るか寝入らぬかのうちに、電話がなった。===
+Meaning: just as / the moment when
+Nuance_EN: "か～ぬかのうちに" means "just as" or "no sooner than". Describes an action happening immediately after another.
+Nuance_JP: 「か～ぬかのうちに」は「～するかしないかのうちに」という意味で、二つの動作がほとんど同時に起こることを表す。
+
+===word: 彼はアメリカに行ったきりだ。===
+Meaning: and never returned / since
+Nuance_EN: "きり" indicates that an action happened and then no further action occurred. Often implies something negative or incomplete.
+Nuance_JP: 「きり」は「～したまま」という意味で、その後の状態が変わらないことを表す。この文ではアメリカに行ったまま戻ってこない含み。
+
+===word: 著作権の侵害に決まってるだろーが===
+Meaning: it's obviously / it's definitely
+Nuance_EN: "に決まってる" expresses strong certainty or obviousness. Casual and emphatic.
+Nuance_JP: 「に決まってる」は「当然そうだ」という強い断定を表す口語表現。「だろーが」はさらに強調や反論のニュアンスを加える。
+
+===word: しょうゆを一滴加える===
+Meaning: one drop
+Nuance_EN: "一滴" means a single drop of liquid. Used for precise small amounts.
+Nuance_JP: 「一滴」は液体のごく少量を表す名詞。料理などで正確な量を示す時に使う。
+
+===word: 買った商品の金額を頭の中で計算する。===
+Meaning: in one's head
+Nuance_EN: "頭の中で" means mentally, without writing or using tools. Common for mental arithmetic.
+Nuance_JP: 「頭の中で」は「心の中で計算する」という意味で、紙や電卓を使わずに暗算することを表す。
+
+===word: 彼との結婚を真剣に考えている。===
+Meaning: seriously
+Nuance_EN: "真剣に" means seriously or earnestly. Implies deep thought and genuine intention.
+Nuance_JP: 「真剣に」は「本気で」という意味で、遊びや軽い気持ちではなく、真面目に考えていることを表す。
+
+===word: 全員で技術の向上に努めています。===
+Meaning: strive for / make efforts
+Nuance_EN: "努める" means to endeavor or make an effort toward a goal. Formal and positive.
+Nuance_JP: 「努める」は「努力する」という意味のやや硬い表現。目標達成のために積極的に取り組むことを表す。
+
+===word: 家計の収支が合わないの。===
+Meaning: income and expenses
+Nuance_EN: "収支" means balance of income and expenditure. Used in financial contexts.
+Nuance_JP: 「収支」は「収入と支出」の略で、家計やビジネスでの収入と支出のバランスを指す。
+
+===word: 車の振動で棚の荷物が落ちた。===
+Meaning: vibration
+Nuance_EN: "振動" means vibration or shaking. Often used for mechanical or physical movements.
+Nuance_JP: 「振動」は物体が細かく揺れ動くことを表す。車のエンジンや走行による揺れなどに使う。
+
+===word: 彼は私より一学年上です。===
+Meaning: one grade higher
+Nuance_EN: "一学年上" means one year senior in school. Common in academic contexts.
+Nuance_JP: 「一学年上」は学校での学年が一つ上であることを表す。年齢ではなく学年の差を示す。

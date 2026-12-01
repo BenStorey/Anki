@@ -1,0 +1,80 @@
+===word: 樹木===
+Meaning: trees, woody plants
+Nuance_EN: Refers to trees and shrubs collectively, often in a natural or park setting; formal and literary.
+Nuance_JP: 森林や公園などで見られる木々全般を指し、特に「立ち木」や「植木」よりも硬い印象を与える語です。
+===word: 都営住宅===
+Meaning: Tokyo metropolitan housing
+Nuance_EN: Public housing managed by the Tokyo Metropolitan Government; used in official contexts.
+Nuance_JP: 東京都が運営する公営住宅のことで、家賃が比較的安く、都民向けの福祉的な意味合いがあります。
+===word: 末端===
+Meaning: tip, end, extremity
+Nuance_EN: The farthest or final part of something, like a physical object or organization; neutral register.
+Nuance_JP: 物の先端や組織の最下部を指し、物理的な位置だけでなく、比喩的に「末端組織」のように使われます。
+===word: 夏至===
+Meaning: summer solstice
+Nuance_EN: The longest day of the year in the Northern Hemisphere; used in astronomical or seasonal contexts.
+Nuance_JP: 一年で昼間が最も長い日を指し、二十四節気の一つで、日本の季節感に関わる語です。
+===word: 坊主===
+Meaning: bald head, monk
+Nuance_EN: Can mean a shaved head (bald) or a Buddhist monk; informal when referring to baldness, neutral for monk.
+Nuance_JP: 頭髪を剃った状態や僧侶を指しますが、口語で「頭を坊主にする」は散髪で丸刈りにする意味で使われます。
+===word: 濃縮===
+Meaning: concentration, condensed
+Nuance_EN: Refers to making something denser or stronger, like juice or chemicals; technical or everyday use.
+Nuance_JP: 液体や成分を濃くすることを意味し、食品や化学分野で使われます。日常では「濃縮ジュース」など。
+===word: 敬老の日===
+Meaning: Respect for the Aged Day
+Nuance_EN: A Japanese national holiday honoring elderly people, celebrated in September; formal and cultural.
+Nuance_JP: 高齢者を敬う日本の祝日で、9月の第3月曜日です。家族でお祝いする習慣があります。
+===word: 念願===
+Meaning: long-cherished wish
+Nuance_EN: A strong desire or goal held for a long time; formal and emotional.
+Nuance_JP: 長年心から願っていたことを表し、達成感や喜びを伴う文脈で使われます。
+===word: 標本===
+Meaning: specimen, sample
+Nuance_EN: A preserved example for study, like in science or museums; formal and technical.
+Nuance_JP: 研究や展示用に保存された動植物や鉱物の見本を指し、学術的な場面でよく使われます。
+===word: 名目===
+Meaning: pretext, name, nominal
+Nuance_EN: An official reason or label, often hiding the real purpose; formal and slightly negative.
+Nuance_JP: 表向きの理由や名称を意味し、実際の意図と異なる場合に使われます。「名目上」のような形で。
+===word: 判断===
+Meaning: judgment, decision
+Nuance_EN: The act of forming an opinion or making a decision; neutral and formal.
+Nuance_JP: 物事を評価し結論を下すことを指し、ビジネスや日常で幅広く使われます。
+===word: 歯止め===
+Meaning: brake, check, restraint
+Nuance_EN: Something that stops or limits progress or action; often metaphorical.
+Nuance_JP: 進行や悪化を防ぐ手段を指し、「歯止めをかける」という慣用句でよく使われます。
+===word: 等価===
+Meaning: equivalent, equal value
+Nuance_EN: Having the same value or effect; formal and technical, used in math or logic.
+Nuance_JP: 価値や意味が等しいことを表し、数式や比較の文脈で使われます。
+===word: 不慣れ===
+Meaning: unfamiliar, inexperienced
+Nuance_EN: Not being used to something; neutral, often describing skills or situations.
+Nuance_JP: 慣れていない状態を指し、新しい環境や作業に対して使われます。
+===word: 鰯===
+Meaning: sardine
+Nuance_EN: A small, oily fish common in Japanese cuisine; neutral and everyday.
+Nuance_JP: イワシのことで、日本では刺身や煮物などによく使われる魚です。
+===word: 術語===
+Meaning: technical term, terminology
+Nuance_EN: Specialized vocabulary in a field like science or law; formal and academic.
+Nuance_JP: 専門分野で使われる特定の用語を指し、学術や職業上の文脈で重要です。
+===word: 余す===
+Meaning: leave, spare, remain
+Nuance_EN: To have something left over, often time or space; formal or literary.
+Nuance_JP: 余らせる、残すという意味で、「余すところ」は「あとわずか」という慣用表現です。
+===word: 横着===
+Meaning: lazy, sloppy, rude
+Nuance_EN: Being lazy or cutting corners in a selfish way; informal and negative.
+Nuance_JP: 面倒くさがって手抜きをする態度を指し、批判的なニュアンスがあります。
+===word: 退避===
+Meaning: evacuation, retreat
+Nuance_EN: Moving to safety from danger; formal and used in emergencies.
+Nuance_JP: 危険を避けて安全な場所に移動することを指し、災害や戦闘などの場面で使われます。
+===word: 疎外===
+Meaning: alienation, isolation
+Nuance_EN: Being excluded or estranged from a group; formal and psychological.
+Nuance_JP: 社会や集団から排除され孤立することを意味し、社会学や心理学の文脈でよく使われます。

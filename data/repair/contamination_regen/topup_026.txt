@@ -1,0 +1,99 @@
+===word: ヘリコプターが飛び立った。===
+Meaning: The helicopter took off.
+Nuance_EN: This is a complete sentence describing an action, not a single vocabulary word. It uses the verb 飛び立つ (to take off, to fly away) in past tense. The reading provided is for the sentence.
+Nuance_JP: 文全体であり、単語ではありません。動詞「飛び立つ」の過去形で、ヘリコプターが離陸したことを表します。
+
+===word: オナにをする===
+Meaning: (Unclear/Invalid input)
+Nuance_EN: This appears to be a typo or non-standard phrase. "オナ" may be a misspelling of "オナニー" (masturbation), but "オナにをする" is grammatically incorrect. Please check the input.
+Nuance_JP: 入力が不正確です。「オナニーをする」の誤りか、意味不明なフレーズです。正しい形を確認してください。
+
+===word: ～にして===
+Meaning: Even as / And also / At the same time
+Nuance_EN: A grammar point meaning "even (someone like that)" or "and also." It emphasizes that someone/something has an unexpected quality, e.g., 彼は学者にして政治家だ (He is both a scholar and a politician). Can also mean "at the point of" in time expressions.
+Nuance_JP: 「～であって、同時に～でもある」という意味の文法的表現。意外性や二重の属性を強調する。例：彼は学者にして政治家だ。
+
+===word: 対決（する）===
+Meaning: Confrontation / Showdown
+Nuance_EN: A noun meaning a direct confrontation or face-off, often in competition or conflict. Can be used with する to form a verb (to confront). Common in sports, politics, or personal disputes.
+Nuance_JP: 直接的に向かい合って争うこと。試合や議論、対立の場面で使われる。「対決する」で動詞になる。
+
+===word: いったん日本へ行けば、会話は上手になる===
+Meaning: Once you go to Japan, your conversation skills will improve.
+Nuance_EN: This is a full sentence using the conditional ～ば form. いったん means "once" or "if once." It implies that going to Japan is a prerequisite for improvement.
+Nuance_JP: 文全体です。「いったん～ば」で「一度～すれば」という条件を表す。日本に行くことが会話上達の条件であることを示す。
+
+===word: 管 (iknow reading)===
+Meaning: Pipe / Tube / Duct
+Nuance_EN: A noun meaning a cylindrical object for conveying liquids, gases, or wires. Also used metaphorically for "control" (e.g., 管理). The reading かん is common in compounds.
+Nuance_JP: 液体や気体を通すための筒状のもの。また、「管理」などの熟語で使われる。読みは「かん」。
+
+===word: 曲線 (again!)===
+Meaning: Curve
+Nuance_EN: A noun meaning a curved line or shape, as opposed to a straight line. Used in geometry, design, and metaphorically (e.g., 曲線美). The "(again!)" suggests repetition in learning.
+Nuance_JP: 直線でない、曲がった線。数学やデザインで使われる。「曲線美」などの表現もある。
+
+===word: ともすると (Grammar!)===
+Meaning: Apt to / Tend to / Easily
+Nuance_EN: A grammar point meaning "tends to" or "is apt to," often used for negative or undesirable tendencies. Similar to とかく. Example: ともすると忘れがちだ (One tends to forget easily).
+Nuance_JP: 「どうしても～しがちである」という意味の文法的表現。悪い傾向に使われることが多い。「ともすると遅刻しがちだ」のように用いる。
+
+===word: その煙突は真っ黒い煙を噴出している。===
+Meaning: That chimney is spewing pitch-black smoke.
+Nuance_EN: A full sentence describing a chimney emitting black smoke. 真っ黒い is an adjective meaning "jet-black." 噴出する means "to spew out" or "to erupt."
+Nuance_JP: 文全体です。煙突が黒い煙を勢いよく出している様子。「真っ黒い」は「真っ黒な」の口語的変化。「噴出する」は激しく吹き出すこと。
+
+===word: 彼女は悩ましい目つきで僕を見た。===
+Meaning: She looked at me with a seductive/disturbing gaze.
+Nuance_EN: A full sentence. 悩ましい can mean "seductive" or "tormenting" depending on context. 目つき means "look" or "expression in the eyes." The nuance is ambiguous—could be alluring or unsettling.
+Nuance_JP: 文全体です。「悩ましい」は「心を悩ませるような」意味で、性的な魅力や不安を感じさせる目つきを表す。
+
+===word: この古い上着を仕立て直したい。===
+Meaning: I want to have this old jacket remade/altered.
+Nuance_EN: A full sentence. 仕立て直す means "to remake" or "to re-tailor" clothing. It implies taking apart and resewing, not just simple repairs.
+Nuance_JP: 文全体です。「仕立て直す」は古い衣服をほどいて新しく作り直すこと。単なる修理より大掛かりな作業。
+
+===word: 私は販売促進の予算を組まなければなりません===
+Meaning: I have to draw up a budget for sales promotion.
+Nuance_EN: A full sentence. 予算を組む is a set phrase meaning "to draw up a budget." 販売促進 means "sales promotion." The なければなりません expresses obligation.
+Nuance_JP: 文全体です。「予算を組む」は予算計画を立てること。「販売促進」は売上を伸ばすための活動。
+
+===word: 独り立ちする能力がだんだん増すにつれて賢明に行動することが出来るようになるために、視野を広げなさい。===
+Meaning: Broaden your perspective so that as your ability to stand on your own gradually increases, you can act wisely.
+Nuance_EN: A complex sentence. 独り立ちする means "to become independent." ～につれて means "as ~ increases." 視野を広げる means "to broaden one's perspective." The sentence is an imperative advice.
+Nuance_JP: 長い文です。「独り立ちする」は自立すること。「～につれて」は比例変化。「視野を広げる」は知識や経験を増やすこと。全体で「自立能力が増すにつれて賢く行動できるよう、視野を広げなさい」という意味。
+
+===word: 猫は夜行性の動物だ===
+Meaning: Cats are nocturnal animals.
+Nuance_EN: A simple sentence stating a fact. 夜行性 means "nocturnal." 動物 means "animal." This is a basic declarative sentence.
+Nuance_JP: 文全体です。「夜行性」は夜に活動する性質。猫の一般的な特徴を述べている。
+
+===word: 君の怠慢には釈明の余地がありませんね。===
+Meaning: There is no room for explanation regarding your negligence.
+Nuance_EN: A full sentence. 怠慢 means "negligence" or "dereliction of duty." 釈明の余地 means "room for explanation/excuse." The tone is critical and final.
+Nuance_JP: 文全体です。「怠慢」は怠けて責任を果たさないこと。「釈明の余地」は言い訳できる可能性。相手を非難する強い表現。
+
+===word: その倉庫は麻薬密売者の隠れみのだった。===
+Meaning: That warehouse was a hideout for drug traffickers.
+Nuance_EN: A full sentence. 隠れみの is a metaphor meaning "a hiding place" or "cover" (literally "invisibility cloak"). 麻薬密売者 means "drug trafficker."
+Nuance_JP: 文全体です。「隠れみの」は本来「隠れ蓑」で、姿を隠すための蓑（みの）のこと。転じて、隠れ家や隠れみのとして使われる比喩表現。
+
+===word: その中毒者は麻薬の過剰摂取で死んだ。===
+Meaning: The addict died from a drug overdose.
+Nuance_EN: A full sentence. 中毒者 means "addict." 過剰摂取 means "overdose" (excessive intake). で indicates cause.
+Nuance_JP: 文全体です。「中毒者」は薬物などに依存している人。「過剰摂取」は必要以上に多く摂取すること。死因を表す。
+
+===word: 文は武に勝る===
+Meaning: The pen is mightier than the sword.
+Nuance_EN: A proverb meaning that writing/civilization is more powerful than military force. 文 means "literature/culture," 武 means "military." 勝る means "to surpass."
+Nuance_JP: ことわざです。「文」は学問や文化、「武」は武力や軍事。文化や言葉の力が武力に勝るという意味。
+
+===word: 彼は明朗快活な青年だ。===
+Meaning: He is a cheerful and lively young man.
+Nuance_EN: A full sentence. 明朗快活 is a four-character compound meaning "bright and cheerful." 青年 means "young man." Describes a positive personality.
+Nuance_JP: 文全体です。「明朗快活」は明るく元気な様子を表す四字熟語。性格が良いことを褒める表現。
+
+===word: われわれの手紙は行き違いになったらしい。===
+Meaning: It seems our letters crossed in the mail.
+Nuance_EN: A full sentence. 行き違いになる means "to cross" (of letters/messages sent at the same time). らしい indicates hearsay or conjecture.
+Nuance_JP: 文全体です。「行き違いになる」は互いに送った手紙が途中で交差すること。相手の手紙が届く前に自分も送ってしまった状況。

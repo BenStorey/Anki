@@ -1,0 +1,99 @@
+===word: 衣[ころも]===
+Meaning: garment, robe, clothing
+Nuance_EN: An elegant or literary term for clothing, often used in classical or poetic contexts; less common in everyday speech.
+Nuance_JP: 「衣」は「着物」や「衣服」を意味する古風で詩的な語。日常会話より文語や慣用句で使われる。
+
+===word: 富士山は、いつ見てもきれいです===
+Meaning: Mt. Fuji is beautiful anytime
+Nuance_EN: A common expression of admiration; "いつ見ても" emphasizes timeless beauty.
+Nuance_JP: 「いつ見ても」で「どの季節・時間に見ても」という意味。富士山の絶対的な美しさを表す定型的な表現。
+
+===word: 東京の町は、どこへ行っても人で込んでいる===
+Meaning: Tokyo is crowded everywhere you go
+Nuance_EN: Describes the pervasive congestion in Tokyo; "どこへ行っても" implies no escape from crowds.
+Nuance_JP: 「どこへ行っても」で場所を限定せず、東京全体の混雑を強調。日常的な不満や観察として使われる。
+
+===word: 協定[きょうてい]===
+Meaning: agreement, pact, accord
+Nuance_EN: A formal, often international or organizational agreement; not used for casual arrangements.
+Nuance_JP: 「協定」は国や団体間の正式な取り決め。法律や条約に近い硬い語で、日常の約束には使わない。
+
+===word: 東京が静かになるのは、お盆のころくらいです===
+Meaning: Tokyo gets quiet around Obon
+Nuance_EN: Notes the temporary calm during Obon when many people leave the city; a cultural observation.
+Nuance_JP: 「お盆のころ」は先祖を迎える行事期間。東京の喧騒が収まる珍しい時期を指す、文化的な表現。
+
+===word: 息子の死んだ知らせを聞いたとたん、彼女はわっと泣き出した===
+Meaning: The moment she heard her son died, she burst out crying
+Nuance_EN: "とたん" emphasizes immediate reaction; "わっと" is an onomatopoeia for sudden loud crying.
+Nuance_JP: 「とたん」で瞬間的な変化、「わっと」で突然の大声の泣き声を描写。衝撃的な知らせへの感情爆発を表す。
+
+===word: 宿題が多すぎて、トイレに行く時間さえなかった===
+Meaning: So much homework I didn't even have time to go to the bathroom
+Nuance_EN: "さえ" emphasizes extreme lack of time; a hyperbolic complaint about being overwhelmed.
+Nuance_JP: 「さえ」で最低限の行為すら不可能だったことを強調。宿題の過多を嘆く日常的な誇張表現。
+
+===word: 可能性[かのうせい]===
+Meaning: possibility, potential
+Nuance_EN: Neutral, formal term for likelihood or potential; used in both abstract and concrete contexts.
+Nuance_JP: 「可能性」は「ありうること」を意味する客観的・抽象的な語。ビジネスや学術でも多用される。
+
+===word: 日曜日はスリに行くのが常だった===
+Meaning: It was usual to go to Suri on Sundays
+Nuance_EN: "常だった" indicates a habitual past action; "スリ" likely refers to a place name (e.g., Suri in Nepal or a local spot).
+Nuance_JP: 「常だった」で過去の習慣を回想。固有名詞「スリ」は文脈依存だが、特定の場所への定例訪問を表す。
+
+===word: どんな所でも、住めは都だ===
+Meaning: Home is where you make it
+Nuance_EN: Proverb meaning any place becomes comfortable if you live there; equivalent to "Home is where the heart is."
+Nuance_JP: 「住めは都」のことわざ。環境に適応すればどこでも住みやすくなるという教訓。諦めや前向きさを含む。
+
+===word: このカメラはどこの製品ですか？===
+Meaning: What brand is this camera?
+Nuance_EN: A polite inquiry about the manufacturer; "どこの製品" is common in shopping contexts.
+Nuance_JP: 「どこの製品」でメーカーやブランドを尋ねる丁寧な表現。店頭や日常会話で頻出。
+
+===word: 講〜[こう]〜===
+Meaning: lecture, course, society (prefix)
+Nuance_EN: A prefix meaning "lecture," "course," or "association"; used in compound words like 講義 (lecture) or 講演 (speech).
+Nuance_JP: 「講」は接頭語で「講義」「講演」「講習」など、教育や集会に関わる語を作る。やや硬い印象。
+
+===word: 無理をしないで体力に応じた運動をしてください===
+Meaning: Please exercise according to your physical strength without overdoing it
+Nuance_EN: A cautionary advice emphasizing moderation; "応じた" means "appropriate to" one's condition.
+Nuance_JP: 「無理をしないで」で過剰を避け、「体力に応じた」で個人差を考慮した運動を勧める。健康指導でよく使う。
+
+===word: 往生する[おうじょう]する===
+Meaning: to die, to pass away (Buddhist term)
+Nuance_EN: A euphemistic or religious term for death, originally meaning rebirth in the Pure Land; now also used humorously for "giving up."
+Nuance_JP: 「往生する」は仏教で「極楽往生」に由来。死の婉曲表現だが、俗に「往生際が悪い」など諦めの意味でも使う。
+
+===word: 災害[さいがい]===
+Meaning: disaster, calamity
+Nuance_EN: Refers to natural or man-made disasters (earthquake, flood, accident); formal and serious.
+Nuance_JP: 「災害」は地震・台風・火災など広範囲の被害を指す硬い語。ニュースや行政文書で多用される。
+
+===word: この病気の原因については、いくつかの説がある===
+Meaning: There are several theories about the cause of this disease
+Nuance_EN: "説" means "theory" or "hypothesis"; indicates scientific uncertainty or multiple explanations.
+Nuance_JP: 「説がある」で複数の仮説の存在を示す。医学や学術的な議論で使われる客観的表現。
+
+===word: 生きているかのようだ===
+Meaning: as if alive
+Nuance_EN: Used for something lifelike (art, robots); "かのようだ" is a literary simile meaning "as if."
+Nuance_JP: 「かのようだ」は「まるで～のように」の文語的表現。精巧な再現や比喩に使う、やや格式高い言い回し。
+
+===word: 費用の総額は２００万円になった===
+Meaning: The total cost came to 2 million yen
+Nuance_EN: A straightforward statement of total expenses; "総額" emphasizes the aggregate sum.
+Nuance_JP: 「総額」で全ての費用を合計した金額を指す。会計や報告で使われる明確な表現。
+
+===word: 臓器 / 内蔵===
+Meaning: organ / internal organs
+Nuance_EN: "臓器" refers to specific organs (heart, liver); "内蔵" is a broader term for internal organs collectively, often in technical contexts.
+Nuance_JP: 「臓器」は心臓・肝臓など個別の器官、「内蔵」は体内器官全体。医学用語で使い分けられる。
+
+===word: ゲームをやりこなしました===
+Meaning: I mastered the game
+Nuance_EN: "やりこなす" means to handle or play skillfully; implies thorough understanding and proficiency.
+Nuance_JP: 「やりこなす」は「熟練してうまく扱う」意。ゲームや作業を完全に習得したことを誇りや達成感を込めて言う。

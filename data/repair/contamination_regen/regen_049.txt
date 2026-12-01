@@ -1,0 +1,99 @@
+===word: 諦めて===
+Meaning: give up, resign
+Nuance_EN: Used when accepting a situation as unchangeable or abandoning a plan. Often implies reluctance or necessity.
+Nuance_JP: 自分の意志でやめるのではなく、状況を受け入れてあきらめるニュアンス。仕方なく断念する場合に使う。
+
+===word: 行きわたる===
+Meaning: reach, be distributed
+Nuance_EN: Describes something (e.g., supplies, information) spreading or being available to everyone in a group.
+Nuance_JP: 物や情報が全員に行き届く、不足なく広がる意味。物理的・抽象的に使われる。
+
+===word: 行えば===
+Meaning: if carry out, if do
+Nuance_EN: Conditional form of 行う (to conduct/perform). Used for actions like management or execution.
+Nuance_JP: 「行う」の仮定形で、何かを実施・実行する場合の条件を示す。フォーマルな文脈で使われる。
+
+===word: 折り合えば===
+Meaning: if agree, if compromise
+Nuance_EN: Refers to reaching an agreement, especially on terms like price or conditions. Implies mutual adjustment.
+Nuance_JP: 条件や価格などで双方が譲歩して合意するニュアンス。交渉や妥協の場面で使う。
+
+===word: ところが===
+Meaning: however, but
+Nuance_EN: A conjunction indicating contrast or unexpected outcome. More formal than でも.
+Nuance_JP: 前の文と反対の結果や意外な展開を示す接続詞。書き言葉的で、やや硬い印象。
+
+===word: ばかり===
+Meaning: about, approximately
+Nuance_EN: Indicates an approximate amount or time. Often used with numbers or duration.
+Nuance_JP: 数量や時間のおおよその目安を示す。口語的で日常会話でよく使われる。
+
+===word: だけまし===
+Meaning: at least, better than nothing
+Nuance_EN: Expresses that a situation is somewhat acceptable compared to worse alternatives. Often used in complaints.
+Nuance_JP: 悪い状況の中でも、これだけはマシだという意味。不満を述べつつも、少しの救いを示す表現。
+
+===word: どころじゃない===
+Meaning: far from, not the time for
+Nuance_EN: Indicates that something is impossible or inappropriate due to circumstances. Strongly negative.
+Nuance_JP: 状況が悪くて、本来すべきことや楽しむ余裕がないことを表す。強い否定や強調に使う。
+
+===word: どころではありません===
+Meaning: not at all, far from
+Nuance_EN: A more formal version of どころじゃない, emphasizing that something is completely out of the question.
+Nuance_JP: 「どころじゃない」の丁寧形で、余裕がなく不可能であることを強調する。書き言葉でも使われる。
+
+===word: からといって===
+Meaning: just because, even if
+Nuance_EN: Used to reject a logical connection or assumption. Means “just because X, doesn’t mean Y.”
+Nuance_JP: 「だからといって当然そうなるわけではない」という反論や否定のニュアンス。理由と結果の関係を打ち消す。
+
+===word: ことにはならない===
+Meaning: does not count as, cannot be considered
+Nuance_EN: Indicates that an action is insufficient to meet a standard or definition. Often used for criticism.
+Nuance_JP: ある行為が基準や条件を満たしておらず、認められないという意味。否定的な評価に使う。
+
+===word: 除いて===
+Meaning: except, excluding
+Nuance_EN: Used to specify an exception within a group. Formal and common in written Japanese.
+Nuance_JP: ある集団から特定のものを除外する意味。書き言葉的で、明確な例外を示す。
+
+===word: ろくに===
+Meaning: properly, sufficiently (with negative)
+Nuance_EN: Always used with negative verbs to mean “not doing something adequately.” Implies neglect or poor effort.
+Nuance_JP: 十分にしない、まともにしないという否定的な意味で使う。後ろに否定形が必須。
+
+===word: どころではすまない===
+Meaning: not just, won’t end with
+Nuance_EN: Indicates that a situation is too serious to be resolved by a simple outcome. Implies severe consequences.
+Nuance_JP: 軽い処分や結果では済まない、もっと重大な事態になるという警告や強調。強い表現。
+
+===word: 済まされない===
+Meaning: cannot be dismissed, inexcusable
+Nuance_EN: Expresses that something is too serious to be overlooked or forgiven. Often used for moral or legal issues.
+Nuance_JP: 簡単に許されたり、見過ごされたりできないという意味。責任や倫理の問題で使う。
+
+===word: かいもなく===
+Meaning: in vain, despite effort
+Nuance_EN: Indicates that effort or hope was wasted, resulting in failure. Often used with 練習 or 努力.
+Nuance_JP: 努力や期待が報われず、結果が出なかったことを表す。残念な結果に使う。
+
+===word: ところから===
+Meaning: from the fact that, because
+Nuance_EN: Explains the reason or origin of a name, nickname, or conclusion. Connects a fact to a result.
+Nuance_JP: ある事実や状況が原因で、そう呼ばれる・そうなるという理由を示す。由来説明に使う。
+
+===word: 行政書士===
+Meaning: administrative scrivener
+Nuance_EN: A licensed professional in Japan who prepares legal documents for government agencies. Not a lawyer.
+Nuance_JP: 官公署に提出する書類の作成を業とする国家資格。法律相談はできないが、書類代行が専門。
+
+===word: 故買===
+Meaning: buying stolen goods
+Nuance_EN: Legal term for knowingly purchasing stolen property. Implies criminal intent.
+Nuance_JP: 盗品などと知りながら買う行為。刑法上の犯罪で、悪意のある取引を指す。
+
+===word: 瀬取り===
+Meaning: ship-to-ship transfer
+Nuance_EN: Refers to transferring goods (often illegal) between ships at sea. Used in smuggling contexts.
+Nuance_JP: 洋上で船から船へ物資を移す行為。特に密輸や不正取引の文脈で使われる専門用語。

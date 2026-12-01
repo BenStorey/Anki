@@ -1,0 +1,99 @@
+===word: アジアの主食は米です。===
+Meaning: Rice is the staple food of Asia.
+Nuance_EN: A general factual statement about dietary habits in Asia; used in neutral, informative contexts.
+Nuance_JP: 一般的な事実を述べる表現で、特に強調や感情は含まれず、客観的な説明として使われる。
+
+===word: 宿題を済ませてから遊びなさい。===
+Meaning: Finish homework before playing.
+Nuance_EN: A parental or instructive command; implies a sequence of obligations before leisure.
+Nuance_JP: 親や教師が子どもに注意を与える際の典型的な言い回しで、「済ませてから」が順序を強調する。
+
+===word: 生年月日を教えて。===
+Meaning: Tell me your date of birth.
+Nuance_EN: A direct request for personal information; polite but straightforward, often used in forms or interviews.
+Nuance_JP: フォームや面接などで個人情報を尋ねる際の標準的な表現。丁寧だが、状況によってはやや直接的。
+
+===word: いい加減===
+Meaning: Half-hearted; irresponsible; moderate.
+Nuance_EN: Can mean "careless" or "irresponsible" when criticizing, or "moderate" in positive contexts; highly context-dependent.
+Nuance_JP: 否定的には「適当で投げやり」、肯定的には「ほどよい」という相反する意味を持つ、文脈依存の語。
+
+===word: 男女交互に並んでください。===
+Meaning: Please line up alternating male and female.
+Nuance_EN: An instruction for orderly arrangement by gender; used in school, events, or formal settings.
+Nuance_JP: 学校やイベントでの整列指示で、性別を交互に配置するよう求める丁寧な命令文。
+
+===word: 牛乳は品切れだったよ。===
+Meaning: The milk was out of stock.
+Nuance_EN: Casual statement about a product being unavailable; "品切れ" is common in shopping contexts.
+Nuance_JP: 日常会話で商品の在庫切れを伝えるカジュアルな表現。「よ」で軽い情報共有のニュアンス。
+
+===word: パーティーのビンゴの賞品は何がいいだろう。===
+Meaning: What would be good prizes for the party bingo?
+Nuance_EN: A speculative question about suitable prizes; "だろう" adds a pondering, conversational tone.
+Nuance_JP: パーティー企画で賞品を検討する際の、やや独り言的な疑問文。カジュアルな相談に使われる。
+
+===word: 全部で6時間の行程です。===
+Meaning: The total itinerary is 6 hours.
+Nuance_EN: A factual statement about a schedule or route; "行程" is formal, used in travel or logistics.
+Nuance_JP: 旅行や業務のスケジュールを説明する際の客観的な表現。「行程」はやや堅い語。
+
+===word: 息子はもう異性を意識している。===
+Meaning: My son is already aware of the opposite sex.
+Nuance_EN: Describes a child's developing interest in gender differences; often used by parents with mild surprise.
+Nuance_JP: 親が子どもの成長や異性への関心を語る際の表現。やや驚きや感慨を含むことが多い。
+
+===word: 安全運転を心掛けてください。===
+Meaning: Please keep safe driving in mind.
+Nuance_EN: A polite request or reminder to drive safely; "心掛ける" implies continuous effort.
+Nuance_JP: 運転者への注意喚起で、「心掛ける」が習慣的な注意を促す丁寧な表現。交通標語などでも使われる。
+
+===word: 柄 (another reading, not がら)===
+Meaning: Handle; pattern (different reading: え)
+Nuance_EN: Refers to the handle of a tool or umbrella when read as え; distinct from がら (pattern/design).
+Nuance_JP: 「え」と読む場合は道具や傘の取っ手を指し、「がら」とは全く別の意味。注意が必要な同字異義語。
+
+===word: この傘は柄が丈夫だな。===
+Meaning: This umbrella has a sturdy handle.
+Nuance_EN: A casual observation about the handle's durability; "柄" here is read as え.
+Nuance_JP: 傘の取っ手の丈夫さを評価する日常的な感想。「な」で軽い感嘆を表す。
+
+===word: それはさぞがっかりしたことでしょう。===
+Meaning: That must have been very disappointing.
+Nuance_EN: Empathetic expression assuming the listener's disappointment; "さぞ" adds strong presumption.
+Nuance_JP: 相手の落胆を推測し共感する丁寧な表現。「さぞ」が強い確信を伴う推量を示す。
+
+===word: きゅうりに味噌をつけて食べたの。===
+Meaning: I ate cucumber with miso.
+Nuance_EN: A casual statement about a simple meal or snack; "の" adds explanatory or feminine tone.
+Nuance_JP: 日常的な食事の報告で、簡素な食べ方を説明するカジュアルな表現。女性がよく使う「の」終止。
+
+===word: 列車の窓から雄大な山脈が見えたんだよ。===
+Meaning: I could see the magnificent mountain range from the train window.
+Nuance_EN: A vivid, descriptive recollection; "んだよ" adds explanatory emphasis and conversational feel.
+Nuance_JP: 旅行体験を生き生きと語る表現。「雄大な」が景色の壮大さを強調し、「んだよ」で聞き手への共有感を出す。
+
+===word: あえて日本の政治を一言で批判すると、派閥の行動ということになるだろう。===
+Meaning: If I dare to criticize Japanese politics in one word, it would come down to factional behavior.
+Nuance_EN: A bold, analytical statement; "あえて" implies intentional provocation, and "ということになるだろう" softens the claim.
+Nuance_JP: 政治批判を意図的に行う際の、やや挑戦的だが婉曲な表現。「あえて」が敢えての姿勢を示す。
+
+===word: 東京の産業構造を適切に転換していくことが、東京の産業を活性化させ、ひいては日本の経済力の強化につながっていく。===
+Meaning: Properly transforming Tokyo's industrial structure will revitalize its industries and ultimately lead to strengthening Japan's economic power.
+Nuance_EN: A formal, logical argument about economic policy; "ひいては" indicates a chain of cause and effect.
+Nuance_JP: 政策提言や分析で使われる堅い表現。「ひいては」が段階的な波及効果を強調する。
+
+===word: 交通事情によって30分で行けたり1時間以上かかったりする。===
+Meaning: Depending on traffic conditions, it can take 30 minutes or over an hour.
+Nuance_EN: A conditional statement about variable travel time; "たり～たりする" indicates alternating possibilities.
+Nuance_JP: 交通状況による時間変動を説明する客観的な表現。「たり～たり」で複数の可能性を列挙。
+
+===word: 本アンケートでは、2004年鉛全廃について、「必要」ないしは「やむを得ない」とするものが74%を占めた。===
+Meaning: In this survey, regarding the complete elimination of lead in 2004, those who considered it "necessary" or "unavoidable" accounted for 74%.
+Nuance_EN: A formal, data-driven statement from a survey; "ないしは" means "or" in a formal register.
+Nuance_JP: 調査結果を報告する際の客観的で堅い表現。「ないしは」が選択肢を正式に列挙する。
+
+===word: 私たちが呆然として見ている中を、二人は一つの傘の下に入って行ってしまいました。===
+Meaning: While we were watching in stunned amazement, the two of them went off under a single umbrella.
+Nuance_EN: A narrative, emotional description of a scene; "呆然として" conveys shock, and "行ってしまいました" adds a sense of finality.
+Nuance_JP: 物語的な情景描写で、呆気にとられた様子と二人の行動を対比。「しまいました」が完了とやや残念なニュアンスを含む。

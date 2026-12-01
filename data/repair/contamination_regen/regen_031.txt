@@ -1,0 +1,99 @@
+===word: どの目が出るかは、サイコロを投げた瞬間に決まっているはずだ。===
+Meaning: The die is cast
+Nuance_EN: This is a set phrase meaning that the outcome is already determined by the moment of action, often used to express fatalism or inevitability in a situation.
+Nuance_JP: 「どの目が出るか」はサイコロの出目を比喩に使い、結果が既に決まっているという諦めや運命論的なニュアンスを持つ表現。日常会話ではやや硬い言い回しで、文学的な響きがある。
+
+===word: 半導体市場は95年以来の二桁成長が予測されている。===
+Meaning: Double-digit growth predicted
+Nuance_EN: This is a factual statement about economic forecasting, using "二桁成長" (double-digit growth) as a technical term in business contexts. It implies a significant increase compared to a historical benchmark (1995).
+Nuance_JP: 「二桁成長」は経済やビジネスで使われる専門用語で、10%以上の成長率を指す。95年以来という比較で、久しぶりの好調を示唆するフォーマルな表現。
+
+===word: ただ単に犯行推定時間の前に現場近くにいたという事実だけで彼を犯人だと決めつけることはできない。===
+Meaning: Cannot jump to conclusions
+Nuance_EN: This expresses a logical argument against hasty judgment, using "決めつける" (to arbitrarily decide) which carries a negative connotation of unfairness or prejudice. The sentence is formal and analytical.
+Nuance_JP: 「決めつける」は証拠不十分で断定する行為を批判する際に使われる。この文は法的な文脈を想定し、慎重な判断を促す論理的なニュアンスがある。
+
+===word: その会社の再建は難しいとみられる===
+Meaning: Seen as difficult to rebuild
+Nuance_EN: This is an objective observation using "とみられる" (it is seen/considered), which is a passive form often used in news or reports to indicate a general assessment without strong commitment.
+Nuance_JP: 「とみられる」は客観的な見解を示す表現で、確定的ではないが一般的な予測を伝える。ビジネスや報道でよく使われ、やや硬い印象。
+
+===word: 給料が上がらないなら、会社をやめるまでだ===
+Meaning: Just quit the company
+Nuance_EN: This uses the pattern "～までだ" to express a final, decisive action as a last resort. It conveys a sense of resolution or resignation, often in spoken Japanese.
+Nuance_JP: 「～までだ」は「それしかない」という最終手段を示す口語的な表現。諦めや覚悟を含み、話し手の強い意志を感じさせる。
+
+===word: いくら高いコンピューターを買っても、使わなければそれまでだ===
+Meaning: It's useless if not used
+Nuance_EN: This uses "それまでだ" to mean "that's the end of it" or "it amounts to nothing," emphasizing that potential is wasted without action. Common in casual advice or reflection.
+Nuance_JP: 「それまでだ」は「それで終わり」という意味で、努力や価値が無駄になる状況を表す。日常会話で使われ、やや諦めや教訓的なニュアンスがある。
+
+===word: 毎日はしないまでも、週に一回くらいは部屋の掃除をしよう===
+Meaning: Even if not daily, at least weekly
+Nuance_EN: This uses "～ないまでも" to indicate a concession: while the ideal (daily) is not met, a minimum standard (weekly) is suggested. It's a polite, persuasive expression.
+Nuance_JP: 「～ないまでも」は「～しなくても、少なくとも」という譲歩の表現。完璧でなくても最低限の行動を促す際に使われ、やや丁寧な言い方。
+
+===word: 手紙を書かないまでも電話くらいしろ===
+Meaning: At least call, if not write
+Nuance_EN: This is a stronger, more imperative version of "～ないまでも," used to demand a minimum effort. The tone is slightly reproachful or urgent, common in spoken commands.
+Nuance_JP: 「～ないまでも」に命令形「しろ」が加わり、相手に最低限の行動を強く求める。やや厳しい口調で、親しい間柄で使われる。
+
+===word: 母は体を壊してまでも、朝から晩まで働き続けた===
+Meaning: Worked even at cost of health
+Nuance_EN: This uses "～てまでも" to emphasize sacrificing something extreme (health) for an action. It conveys admiration or pity, often in narratives about dedication.
+Nuance_JP: 「～てまでも」は「極端なことをしてまで」という意味で、犠牲を伴う行為を強調する。感動や非難を含む文脈で使われ、やや文学的な響き。
+
+===word: そのジャーナリストは危険を冒してまでも戦場に行こうとしている===
+Meaning: Risking danger to go to warzone
+Nuance_EN: Similar to above, "～てまでも" highlights the journalist's willingness to face extreme danger. It implies strong commitment or recklessness, depending on context.
+Nuance_JP: 「危険を冒してまでも」は命の危険を顧みない覚悟を示す。勇気や無謀さを表し、ニュースやドキュメンタリーで使われる表現。
+
+===word: ～とはいえ　Grammar===
+Meaning: Even so, although
+Nuance_EN: This grammar pattern introduces a concession, meaning "although that is true, ..." It is used in both formal and written Japanese to acknowledge a point while presenting a counterargument.
+Nuance_JP: 「～とはいえ」は「そうではあるが」という逆接の表現。前置きとして事実を認めつつ、異なる意見を述べる際に使われる。やや硬い文語調。
+
+===word: 今度の学会が楽しみだ。とは言え、まだ発表準備は全然できていない。===
+Meaning: Looking forward, but not ready
+Nuance_EN: This example shows "とは言え" in a natural contrast: positive anticipation vs. negative reality. It's a common spoken pattern for expressing mixed feelings.
+Nuance_JP: 「とは言え」で楽しみと準備不足を対比。日常会話で自然に使われ、カジュアルながらも論理的なつながりを示す。
+
+===word: 相手に言い分もわかったとはいえ、心から納得したわけではない===
+Meaning: Understand but not convinced
+Nuance_EN: This uses "とはいえ" to acknowledge understanding while denying full agreement. It implies a nuanced, diplomatic stance, often in debates or discussions.
+Nuance_JP: 「わかったとはいえ」で相手の立場を認めつつ、内心の不満や疑念を残す。丁寧な言い回しで、議論や交渉で使われる。
+
+===word: いかに暫定的処置とは言え、これはずさんすぎる===
+Meaning: Even if temporary, too sloppy
+Nuance_EN: This uses "いかに～とは言え" to emphasize that even with a valid excuse (temporary measure), the quality is unacceptable. It's a strong criticism in formal contexts.
+Nuance_JP: 「いかに～とは言え」は「どんなに～でも」という強調の逆接。暫定的という理由を認めつつ、ずさんさを非難する硬い表現。
+
+===word: ～をもって　second grammar meaning!===
+Meaning: By means of; with
+Nuance_EN: This grammar pattern has two main uses: 1) indicating a means or method (e.g., "by using"), and 2) marking a boundary or end point (e.g., "with this, ..."). It's formal and often used in announcements or legal contexts.
+Nuance_JP: 「～をもって」は手段（「～を使って」）や区切り（「～で終わり」）を表す硬い表現。公式な文書やスピーチで使われ、日常会話では稀。
+
+===word: 彼の実力をもってすれば、成功するだろう===
+Meaning: With his ability, he'll succeed
+Nuance_EN: This uses "～をもってすれば" to mean "if one uses/has ~," implying that the ability is sufficient for success. It's a confident, somewhat formal prediction.
+Nuance_JP: 「実力をもってすれば」は「実力があれば」という仮定条件。能力を高く評価し、成功を確信するニュアンスで、やや書き言葉的。
+
+===word: 熱意と努力をもって、仕事をしてください===
+Meaning: Work with passion and effort
+Nuance_EN: This uses "～をもって" as a means or manner, instructing someone to perform a task with specific qualities. It's a polite, formal directive.
+Nuance_JP: 「熱意と努力をもって」は「熱意と努力を使って」という意味で、仕事への姿勢を促す丁寧な表現。ビジネス文書や挨拶で使われる。
+
+===word: ～てからというもの===
+Meaning: Ever since; after that
+Nuance_EN: This grammar pattern indicates that a change or state has continued from a specific point in time, often with a sense of transformation or consequence. It's used in narratives.
+Nuance_JP: 「～てからというもの」は「～してからずっと」という継続を強調。ある出来事を境に状況が変わったことを表し、やや文学的な響きがある。
+
+===word: 引退してからと言うもの、彼は昔の職業の代わりに色々な趣味活動、特に運動をしている。===
+Meaning: Since retiring, he pursues hobbies
+Nuance_EN: This example shows "～てからというもの" marking a life change: retirement led to new activities. It implies a positive transformation or adaptation.
+Nuance_JP: 「引退してからと言うもの」で退職後の変化を説明。趣味に没頭する様子を表し、穏やかで前向きなニュアンス。
+
+===word: 酒を飲みやめてからというものもっと元気になった。===
+Meaning: Since quitting alcohol, more energetic
+Nuance_EN: This uses the pattern to show a clear cause-and-effect: stopping drinking led to improved health. It's a personal, reflective statement.
+Nuance_JP: 「飲みやめてからというもの」で禁酒の効果を強調。元気になったという結果を伝え、日常的な体験談で使われる。

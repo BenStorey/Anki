@@ -1,0 +1,114 @@
+===word: そばから===
+Meaning: as soon as; no sooner than
+Nuance_EN: This grammar pattern indicates that something happens repeatedly or immediately after another action, often with a sense of frustration or inevitability. It is used in formal or written Japanese.
+Nuance_JP: 「そばから」は、ある動作の直後に別のことが起こることを表し、特に「せっかく～しても、すぐに～してしまう」という無駄や繰り返しのニュアンスを含む。やや硬い表現で、書き言葉に多い。
+
+===word: できろものとして===
+Meaning: assuming one can do; taking as given
+Nuance_EN: This phrase means "assuming that (something) is possible or accomplished" and is used to set a premise for further discussion. It is formal and often seen in academic or technical contexts.
+Nuance_JP: 「できろものとして」は、「できるものとして」の誤記または方言的表現で、「～ができることを前提として」という意味。仮定や条件を示す硬い言い回し。
+
+===word: カラスを取った===
+Meaning: picked the crows; (idiom) achieved the highest level
+Nuance_EN: This is likely a typo or mishearing; the correct phrase is probably "烏（からす）を取る" meaning "to achieve the highest level" (from the game of Go). It implies reaching a top rank or mastering something.
+Nuance_JP: 「カラスを取った」は「烏を取る」の誤りか。囲碁用語で「烏」は最高位を指し、転じて「最高の成果を得る」という比喩。上級漢字をマスターしたことを誇張して言う表現。
+
+===word: 行きつ戻りつ===
+Meaning: pacing back and forth
+Nuance_EN: This is a set phrase meaning "to go back and forth repeatedly," often describing nervous or hesitant movement. It is literary and expressive.
+Nuance_JP: 「行きつ戻りつ」は、同じ場所を行ったり来たりする動作を表す慣用句。落ち着かない心情や迷いを暗示する文語的な表現。
+
+===word: 並びに===
+Meaning: and; as well as
+Nuance_EN: A formal conjunction used in legal, official, or academic writing to list items of equal importance. It is more formal than "と" or "及び".
+Nuance_JP: 「並びに」は、法令や公文書で使われる硬い接続詞。列挙する要素が同等であることを示し、「及び」より格式が高い。
+
+===word: ごとき===
+Meaning: like; such as; as if
+Nuance_EN: This is a literary and formal suffix meaning "like" or "as if," often used to compare someone's behavior to something else, sometimes with a critical tone.
+Nuance_JP: 「ごとき」は「～のような」という意味の文語的表現。比喩や例示に用いられ、特に「～であるかのごとき」で「まるで～であるかのように」と非難や皮肉を含むことが多い。
+
+===word: とは言え===
+Meaning: however; that said
+Nuance_EN: A formal conjunctive phrase meaning "having said that" or "however," used to introduce a contrasting point. It is common in written Japanese.
+Nuance_JP: 「とは言え」は、前述の内容を認めつつ、それに反する事実や意見を述べる際の接続表現。書き言葉的で、やや硬い。
+
+===word: 折に===
+Meaning: on the occasion of; when
+Nuance_EN: This means "at the time of" or "on the occasion of," often used for formal events or specific situations. It is slightly literary.
+Nuance_JP: 「折に」は「～の時に」という意味で、特に冠婚葬祭などの特別な機会を指すことが多い。やや改まった表現。
+
+===word: 言うまでもない===
+Meaning: goes without saying; needless to say
+Nuance_EN: This phrase means "it is obvious" or "it goes without saying," used to emphasize that something is self-evident. It is common in both speech and writing.
+Nuance_JP: 「言うまでもない」は、当然すぎて説明する必要がないことを強調する表現。話し言葉・書き言葉両方で使われる。
+
+===word: をめぐって===
+Meaning: over; concerning; regarding
+Nuance_EN: This means "concerning" or "over (an issue)," often used in contexts of disputes, debates, or discussions. It is formal and journalistic.
+Nuance_JP: 「をめぐって」は、ある問題や事柄を中心に議論や対立が生じることを表す。新聞やニュースでよく使われる硬い表現。
+
+===word: およそ===
+Meaning: generally; approximately; completely (neg.)
+Nuance_EN: This adverb has two main uses: "approximately" (with numbers) or "completely/entirely" (with negative verbs). In this context, it means "completely (unrelated)."
+Nuance_JP: 「およそ」は、数量の概算（約）または否定を強調（全く～ない）の二義がある。後者の用法はやや文語的で、「およそ縁遠い」で「全く関係がない」という意味。
+
+===word: なまじ===
+Meaning: half-baked; superficial; reckless
+Nuance_EN: This adjective/adverb describes something done inadequately or with insufficient effort, often leading to negative consequences. It carries a critical nuance.
+Nuance_JP: 「なまじ」は、中途半端な知識や行動がかえって悪い結果を招くことを表す。軽蔑や警告のニュアンスを含む。
+
+===word: ひけらかす===
+Meaning: show off; flaunt
+Nuance_EN: This verb means "to show off" or "to flaunt" one's knowledge, possessions, or abilities in an obnoxious way. It is informal and negative.
+Nuance_JP: 「ひけらかす」は、自分の能力や知識をわざと見せびらかすことを意味する俗語。嫌味や軽蔑の感情を伴う。
+
+===word: 何不測ない===
+Meaning: without any lack; perfectly sufficient
+Nuance_EN: This phrase means "nothing lacking" or "perfectly adequate," often describing a comfortable life. It is slightly literary.
+Nuance_JP: 「何不測ない」は「何も不足がない」という意味で、特に生活や状況が満ち足りていることを表す。やや古風な表現。
+
+===word: 蜜月===
+Meaning: honeymoon
+Nuance_EN: This word literally means "honeymoon" and is used both for the literal post-wedding trip and metaphorically for an early harmonious period. It is formal.
+Nuance_JP: 「蜜月」は結婚直後の旅行や期間を指す。比喩的にも「蜜月時代」のように協調関係の初期を表す。やや硬い言い方。
+
+===word: 起立===
+Meaning: stand up; rise
+Nuance_EN: This noun/verb means "to stand up" in a formal context, such as in a classroom or ceremony. It is a formal, Sino-Japanese word.
+Nuance_JP: 「起立」は、敬意や礼儀を示すために立ち上がる動作を指す。学校や式典など改まった場面で使われる。
+
+===word: 拾得===
+Meaning: picking up; finding (lost property)
+Nuance_EN: This noun/verb means "to pick up" or "to find" something lost, often used in legal or official contexts (e.g., lost and found). It is formal.
+Nuance_JP: 「拾得」は、落とし物などを拾うことを意味する法律用語。日常会話では「拾う」が一般的で、こちらは書面や報告で使われる。
+
+===word: 親孝行===
+Meaning: filial piety; being dutiful to parents
+Nuance_EN: This noun/adjective describes the act of being kind and obedient to one's parents, a traditional virtue in East Asian cultures. It is a positive term.
+Nuance_JP: 「親孝行」は、親を大切にし、よく尽くすことを意味する。儒教的な美徳を表し、褒め言葉として使われる。
+
+===word: 臨終===
+Meaning: deathbed; final moments
+Nuance_EN: This noun refers to the moment of death or the state of dying. It is a formal and respectful term used in serious contexts.
+Nuance_JP: 「臨終」は、人が亡くなる間際の状態を指す。葬儀や医療の場面で使われる、やや硬い表現。
+
+===word: 割り切る===
+Meaning: cut off; separate; accept rationally
+Nuance_EN: This verb means "to cut off" or "to separate" emotionally, or "to accept something logically without sentiment." It implies a clear distinction or rational decision.
+Nuance_JP: 「割り切る」は、感情を排して合理的に判断する、または関係をはっきり区切ることを意味する。ビジネスや人間関係で使われる。
+
+===word: 恥知らず===
+Meaning: shameless; brazen
+Nuance_EN: This noun/adjective describes someone who lacks shame or acts in a disgraceful manner. It is a strong negative term.
+Nuance_JP: 「恥知らず」は、恥を感じない厚かましい態度を指す。強い非難の言葉で、道徳的に許せない行為に対して使う。
+
+===word: まごまご===
+Meaning: flustered; confused; at a loss
+Nuance_EN: This onomatopoeic adverb describes being flustered or confused, often due to unfamiliarity or nervousness. It is informal and vivid.
+Nuance_JP: 「まごまご」は、どうしていいかわからず慌てふためく様子を表す擬態語。初めての経験などで戸惑う時に使う。
+
+===word: 組閣===
+Meaning: cabinet formation; forming a cabinet
+Nuance_EN: This noun refers to the process of forming a new cabinet in politics. It is a specialized term used in news and political discussions.
+Nuance_JP: 「組閣」は、首相が閣僚を選んで内閣を組織することを指す政治用語。ニュースや報道で頻繁に使われる。

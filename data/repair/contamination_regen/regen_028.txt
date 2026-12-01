@@ -1,0 +1,76 @@
+===word: どこの職場にも、意地の悪い先輩が一人や二人いる。===
+Meaning: There are one or two malicious seniors in any workplace.
+Nuance_EN: This sentence uses "一人や二人" to indicate a typical small number, implying that such people are common.
+Nuance_JP: 「～や～」で例示し、職場に必ずいるタイプの人を表す。意地悪な先輩がいるのは普通だというニュアンス。
+
+===word: 彼とは結婚を前提として交際しています。===
+Meaning: We are dating with the premise of marriage.
+Nuance_EN: This phrase indicates a serious relationship intended for marriage.
+Nuance_JP: 「～を前提として」は、将来の結婚を見据えた交際であることを示すフォーマルな表現。
+
+===word: 事故対策は、事故が起こることを前提に練られている。===
+Meaning: Accident measures are designed assuming accidents will occur.
+Nuance_EN: This sentence highlights that precautions are taken based on the assumption that accidents are inevitable.
+Nuance_JP: 「～を前提に」は、ある事態が起こることを想定して計画を立てることを表す。
+
+===word: あの店の料理ときたら、高いだけで全然おいしくない===
+Meaning: When it comes to that restaurant's food, it's just expensive and not tasty at all.
+Nuance_EN: "～ときたら" is used to introduce a topic with a complaining or critical tone.
+Nuance_JP: 「～ときたら」は、話題を取り上げて、不満や批判の気持ちを込めて述べる表現。
+
+===word: 彼の態度は失礼極まる===
+Meaning: His attitude is extremely rude.
+Nuance_EN: "～極まる" is a formal expression meaning "extremely", often used for negative qualities.
+Nuance_JP: 「～極まる」は、程度がはなはだしいことを表す硬い表現。否定的な意味で使われることが多い。
+
+===word: 息子の部屋は壁という壁に車のポスターが貼ってある。===
+Meaning: Every wall in my son's room is covered with car posters.
+Nuance_EN: The pattern "NというN" emphasizes "every single N", indicating the action applies to all instances.
+Nuance_JP: 「名詞という名詞」で、同じ名詞を繰り返し、そのすべてにわたることを強調する。
+
+===word: チラシをこの地域の家という家に配って歩いた。===
+Meaning: I distributed flyers to every house in this area.
+Nuance_EN: Same pattern as above, emphasizing that no house was missed.
+Nuance_JP: 「家という家」で、地域のすべての家に配ったことを強調している。
+
+===word: 今日という今日は、この仕事をやり遂げなければならない。===
+Meaning: I must finish this work today, of all days.
+Nuance_EN: "今日という今日" emphasizes "this very day", implying strong determination or necessity.
+Nuance_JP: 「今日という今日」は、特定の日を強調し、その日こそという強い意志を表す。
+
+===word: 必ず行くと言った手前、休むわけにはいかない。===
+Meaning: Having said I would definitely go, I can't take a day off.
+Nuance_EN: "手前" indicates that one's previous statement prevents them from acting otherwise, often due to social pressure.
+Nuance_JP: 「～手前」は、過去の発言や立場から、そうしないと都合が悪いという状況を表す。
+
+===word: すでに述べたごとく、この調査方法にはいくつかの問題点がある。===
+Meaning: As already stated, this survey method has several issues.
+Nuance_EN: "ごとく" is a formal, literary equivalent of "ように", used in written language.
+Nuance_JP: 「～ごとく」は「～ように」の硬い言い方で、書き言葉で使われる。
+
+===word: この事件は、政治に影響を与えずにはおかなかった===
+Meaning: This incident inevitably had an impact on politics.
+Nuance_EN: "～ずにはおかない" expresses that something is bound to happen or cannot be avoided.
+Nuance_JP: 「～ずにはおかない」は、必然的にそうなる、またはそうせずにはいられないという意味。
+
+===word: 便箋がなかったらないで、コピー用紙でもかまいません。===
+Meaning: If there is no letter paper, copy paper is fine.
+Nuance_EN: The pattern "なかったらないで" means "if there is no X, then (something else is acceptable)".
+Nuance_JP: 「～なかったらないで」は、もし～がなければ、という条件を表す口語的な表現。
+
+===word: 彼の成績は、私とは比べものにならないほどいい。===
+Meaning: His grades are so good that they are incomparable to mine.
+Nuance_EN: "比べものにならない" means "cannot be compared", indicating a huge difference.
+Nuance_JP: 「～とは比べものにならない」は、比較にならないほど差があることを表す。
+
+===word: ～んばかりに　Grammar===
+Meaning: As if about to; almost; on the verge of.
+Nuance_EN: This grammar pattern indicates that something is on the verge of happening or appears to be about to occur. It is often used with verbs like 泣く, 溢れる, 言う.
+Nuance_JP: 「～んばかりに」は、今にも～しそうな様子を表す。動詞の未然形に接続し、「～しようとするかのように」という意味。
+
+===word: 川の水があふれんばかりになっている。===
+Meaning: The river water is about to overflow.
+Nuance_EN: This sentence uses "あふれんばかり" to describe the water being on the verge of overflowing.
+Nuance_JP: 「あふれんばかり」で、今にもあふれ出しそうな状態を生き生きと描写している。
+
+===word: 彼女の泣き出さんばかりの顔をして、私

@@ -1,0 +1,99 @@
+===word: いらいら===
+Meaning: irritated, frustrated
+Nuance_EN: Describes a state of being annoyed or on edge, often due to minor frustrations or delays. Casual, common in daily speech.
+Nuance_JP: 些細なことでイライラする気持ちを表す。日常的な苛立ちや焦りを含む。
+
+===word: 薄着===
+Meaning: light clothing
+Nuance_EN: Refers to wearing fewer or thinner clothes than usual for the season. Neutral, used in weather or fashion contexts.
+Nuance_JP: 寒い時期でも厚着をせず、薄い服を着ること。季節外れの服装や健康への注意を暗示することがある。
+
+===word: 梅干し===
+Meaning: pickled plum
+Nuance_EN: A traditional Japanese preserved plum, very sour and salty. Often eaten with rice or in bento. Common household item.
+Nuance_JP: 日本の伝統的な保存食で、ご飯のお供やおにぎりの具として親しまれる。酸味と塩気が強い。
+
+===word: クンクン===
+Meaning: sniffing sound
+Nuance_EN: Onomatopoeia for sniffing or smelling something intently, often used for animals. Casual, playful.
+Nuance_JP: 犬などが匂いをかぐ時の音や動作を表す擬態語。好奇心や探索のニュアンスがある。
+
+===word: 名案===
+Meaning: brilliant idea
+Nuance_EN: An excellent or clever plan or suggestion. Slightly formal, used in problem-solving or creative contexts.
+Nuance_JP: 優れた考えや提案を指す。日常会話でも使われるが、やや改まった印象。
+
+===word: 命を懸ける===
+Meaning: risk one's life
+Nuance_EN: To devote oneself completely or take extreme risks for something. Strong, dramatic expression.
+Nuance_JP: 生死をかけて全力を注ぐこと。仕事や信念に対して強い覚悟を示す表現。
+
+===word: 括弧===
+Meaning: parentheses, brackets
+Nuance_EN: Refers to any type of bracket or parenthesis in writing. Neutral, technical.
+Nuance_JP: 文章中で補足や注釈を示す記号。丸括弧、角括弧など様々な種類を含む。
+
+===word: 一段と===
+Meaning: even more, further
+Nuance_EN: Indicates an increase in degree or intensity compared to before. Slightly formal, often used in news or analysis.
+Nuance_JP: 以前よりさらに程度が増すことを表す。数量や状態の変化を強調する。
+
+===word: 休講===
+Meaning: class canceled
+Nuance_EN: A scheduled class that is not held. Common in academic settings.
+Nuance_JP: 予定されていた授業が中止になること。大学や塾などで使われる。
+
+===word: 項目===
+Meaning: item, heading
+Nuance_EN: A specific point or category in a list, document, or plan. Neutral, formal.
+Nuance_JP: 文書や計画の中の個々の区分や見出し。整理や分類の際に使う。
+
+===word: 準急===
+Meaning: semi-express
+Nuance_EN: A train that stops at fewer stations than a local but more than an express. Japanese railway term.
+Nuance_JP: 快速と各駅停車の中間の種別。停車駅が限られるが急行よりは多い。
+
+===word: 小売店===
+Meaning: retail store
+Nuance_EN: A shop that sells goods directly to consumers. Neutral, business term.
+Nuance_JP: 消費者に直接商品を販売する店舗。卸売りと対比される。
+
+===word: 上下おそろい===
+Meaning: matching top and bottom
+Nuance_EN: Wearing a coordinated set of clothing, like a suit or tracksuit. Casual, descriptive.
+Nuance_JP: 上着と下の服が同じデザインや色で揃っていること。おしゃれや統一感を指す。
+
+===word: 陸に上がる===
+Meaning: go ashore, land
+Nuance_EN: To leave a boat or water and step onto land. Literal, used in travel or maritime contexts.
+Nuance_JP: 船から降りて地面に立つこと。水辺から陸地への移動を表す。
+
+===word: 稽古===
+Meaning: practice, training
+Nuance_EN: Refers to disciplined practice, especially in traditional arts like sumo, theater, or martial arts. Formal.
+Nuance_JP: 技芸や武道などを繰り返し練習すること。特に伝統芸能やスポーツで使われる。
+
+===word: 五十音順===
+Meaning: alphabetical order (Japanese)
+Nuance_EN: Ordering based on the Japanese syllabary (a, i, u, e, o...). Standard for lists in Japanese.
+Nuance_JP: 日本語の五十音の配列に従った順序。辞書や名簿などで一般的。
+
+===word: 支社===
+Meaning: branch office
+Nuance_EN: A local office of a company, separate from headquarters. Business term.
+Nuance_JP: 本社以外の地域に置かれた会社の事務所。営業や管理の拠点。
+
+===word: 書物===
+Meaning: books, writings
+Nuance_EN: Formal term for books or written works. Often implies scholarly or literary value.
+Nuance_JP: 本や文献を指すやや硬い表現。学術的・文化的な文脈で使われる。
+
+===word: イカサマ===
+Meaning: cheating, trickery
+Nuance_EN: Deception or fraud, especially in games or transactions. Casual, negative.
+Nuance_JP: 不正やごまかしをすること。ギャンブルや商売での欺瞞行為を指す。
+
+===word: 分裂症===
+Meaning: schizophrenia
+Nuance_EN: Medical term for schizophrenia. Note: In Japanese, this term can be stigmatizing; modern usage prefers 統合失調症.
+Nuance_JP: 精神疾患の一種。現在は「統合失調症」が正式名称だが、古い文献や口語で使われることがある。

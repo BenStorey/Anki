@@ -1,0 +1,99 @@
+===word: 気色===
+Meaning: look, appearance, sign
+Nuance_EN: Refers to a person's facial expression or mood, often indicating a negative or uneasy state. Used in formal or literary contexts.
+Nuance_JP: 人の表情や様子を指し、特に不快感や不安を感じている時の顔つきに使われることが多い。やや硬い表現で、日常会話よりは書き言葉や文学で見られる。
+
+===word: 角===
+Meaning: angle, corner, horn
+Nuance_EN: Can mean a physical corner or angle, as well as a horn on an animal. Also used metaphorically for a "sharp" or "contentious" aspect of personality.
+Nuance_JP: 物理的な角や角度、動物の角を指す。また、「角が立つ」のように、人間関係におけるとげとげしさや衝突を表す比喩としても使われる。
+
+===word: 行き止まり===
+Meaning: dead end, cul-de-sac
+Nuance_EN: A road or path that ends with no exit. Also used metaphorically for a situation with no progress or solution.
+Nuance_JP: 道路や通路が先に進めずに行き詰まった場所。比喩的に、物事が進展せずに詰まってしまった状態も表す。
+
+===word: 行間を読む===
+Meaning: read between the lines
+Nuance_EN: To understand the hidden meaning or unspoken implications in a text or conversation. Used in both literal reading and social contexts.
+Nuance_JP: 文章や会話の字面だけではわからない、隠された意図や真意を読み取ること。文学やビジネスなど、様々な場面で使われる慣用句。
+
+===word: 古本===
+Meaning: used book, secondhand book
+Nuance_EN: A book that has been previously owned, often sold at a lower price. Common in bookstores and online markets.
+Nuance_JP: 一度誰かの手に渡った本。新品より安価で、古本屋やオンラインでよく売買される。愛好家には「古本の匂い」など情緒的な価値もある。
+
+===word: 被害===
+Meaning: damage, harm, injury
+Nuance_EN: Refers to damage or harm caused by an accident, disaster, crime, or other negative event. Often used in news and formal reports.
+Nuance_JP: 事故、災害、犯罪などによって受けた損害や害。ニュースや公式な報告で頻繁に使われ、個人から社会全体まで幅広い規模を指す。
+
+===word: 口座===
+Meaning: bank account, account
+Nuance_EN: A financial account held at a bank or other institution for deposits, withdrawals, and transactions. Essential for personal and business finance.
+Nuance_JP: 銀行などに開設する預金や取引のための口座。給与の振込や支払いに使われ、現代の生活に欠かせない。口座番号や暗証番号で管理される。
+
+===word: 明日は授業がないから、今夜、どこかに食べに行こう===
+Meaning: Since there's no class tomorrow, let's go eat somewhere tonight.
+Nuance_EN: A casual invitation suggesting a spontaneous outing for dinner, using the fact that there's no class the next day as a reason. Friendly and informal.
+Nuance_JP: 明日授業がないことを理由に、今夜どこかへ食事に行こうと誘うカジュアルな表現。友達同士の会話でよく使われ、気軽な雰囲気を伝える。
+
+===word: 疲れた時、ゆっくりお風呂に入る===
+Meaning: When tired, take a relaxing bath.
+Nuance_EN: A common piece of advice or personal habit, emphasizing the soothing effect of a warm bath after fatigue. Implies self-care.
+Nuance_JP: 疲れた時にゆっくりお風呂に入ることでリラックスするという、よくある習慣やアドバイス。日本の風呂文化を反映し、心身の回復を促す表現。
+
+===word: 積極的（な）===
+Meaning: proactive, positive, assertive
+Nuance_EN: Describes someone who takes initiative, is eager to participate, or approaches things with a positive attitude. Used in both personal and professional contexts.
+Nuance_JP: 自ら進んで行動する様子や、物事に前向きに取り組む態度を表す。仕事や人間関係で好意的に評価される性質で、受動的の対義語。
+
+===word: 本田くんは誰かにパスワードを盗まれたそうです===
+Meaning: I heard that Honda-kun had his password stolen by someone.
+Nuance_EN: Reports a rumor or hearsay about a security incident. The passive voice "盗まれた" indicates that Honda was the victim of theft.
+Nuance_JP: 本田くんが誰かにパスワードを盗まれたという噂や伝聞を述べている。被害者である本田くんを主語にした受動態で、事件性を強調。
+
+===word: この間の試験は難しすぎたので、次の試験はやさしくしてください===
+Meaning: Since the last test was too difficult, please make the next test easier.
+Nuance_EN: A direct request to a teacher or authority figure, expressing dissatisfaction with the previous test's difficulty and asking for leniency.
+Nuance_JP: 前回の試験が難しすぎたことを理由に、次の試験を簡単にしてほしいと直接依頼する表現。やや率直で、学生から教師への要求として使われる。
+
+===word: 日本では、何も言わないで食事を始めるのは失礼だ===
+Meaning: In Japan, starting a meal without saying anything is rude.
+Nuance_EN: Explains a Japanese cultural norm, where saying "いただきます" before eating is expected. The phrase highlights politeness and gratitude.
+Nuance_JP: 日本の食事マナーとして、食べ始める前に「いただきます」と言うのが礼儀であることを説明。無言で始めるのは失礼とされ、感謝の気持ちを表す習慣。
+
+===word: 宿題をしないで学校へ来るのはよくない===
+Meaning: Coming to school without doing homework is not good.
+Nuance_EN: A straightforward moral or disciplinary statement, common in educational settings. Emphasizes responsibility and preparation.
+Nuance_JP: 宿題をせずに学校に来ることを否定的に評価する表現。教育現場でよく使われ、生徒に責任感や準備の重要性を伝える。
+
+===word: 東京は、人が多いし、それに物価も高いので、住みにくいです===
+Meaning: Tokyo has many people, and also prices are high, so it's hard to live there.
+Nuance_EN: Lists two reasons (crowdedness and high cost of living) to explain why Tokyo is not an easy place to reside. "住みにくい" implies difficulty or inconvenience.
+Nuance_JP: 東京の人口過多と物価の高さを理由に、住みにくいと述べる。客観的な観察に基づく意見で、都会の生活の厳しさを表す。
+
+===word: コーヒーを飲んだので、なかなか眠られなかった===
+Meaning: Because I drank coffee, I couldn't fall asleep easily.
+Nuance_EN: Explains a cause-and-effect relationship between drinking coffee and difficulty sleeping. "なかなか" emphasizes the struggle to sleep.
+Nuance_JP: コーヒーのカフェイン効果で眠れなかった経験を述べる。原因と結果を明確に示し、「なかなか」で寝付くまでの苦労を強調。
+
+===word: 名前の漢字は、日本人にも読めないような読み方があるから、難しい===
+Meaning: The kanji in names have readings that even Japanese people can't read, so they're difficult.
+Nuance_EN: Comments on the complexity of Japanese name kanji, which often have unusual or non-standard readings. Highlights a common frustration for both learners and natives.
+Nuance_JP: 日本人の名前の漢字には、一般的な読み方と異なる難読なものがあり、日本人でも読めないことがあるという難しさを指摘。名前の多様性を反映。
+
+===word: 京都は、古いお寺で有名な町です===
+Meaning: Kyoto is a town famous for its old temples.
+Nuance_EN: A simple descriptive sentence stating Kyoto's reputation for historic temples. Common in travel or cultural contexts.
+Nuance_JP: 京都が古いお寺で有名であることを簡潔に説明。観光ガイドや文化紹介でよく使われる、基本的な情報提供の表現。
+
+===word: 宿題を忘れたことに気がついたのは、クラスが始まってからだった===
+Meaning: I realized I forgot my homework after class started.
+Nuance_EN: Describes a belated realization, emphasizing the timing (after class began). "気がついた" indicates sudden awareness.
+Nuance_JP: 宿題を忘れたことに気づいたのが授業開始後だったという状況を描写。後悔や焦りを暗示し、「気がついた」で突然の認識を表す。
+
+===word: 日本語を勉強している学生が皆日本へ行くとは限らない===
+Meaning: Not all students studying Japanese necessarily go to Japan.
+Nuance_EN: Uses "とは限らない" to express that a common assumption (all Japanese learners go to Japan) is not always true. Shows nuance of exception.
+Nuance_JP: 日本語を勉強している学生全員が日本に行くわけではないという事実を述べる。「とは限らない」で一般論に対する例外や否定を表し、柔らかい断定回避。
