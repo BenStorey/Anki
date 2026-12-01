@@ -53,5 +53,5 @@ levels (해요 vs 합니다 vs 반말), and 주다/드리다 giving verbs.
 - [x] Lesson 3: negation
 - [x] Lesson 4: questions + his wh-words
 - [x] Lesson 5: particles 은/는/이/가/을/를
-- [ ] Lesson 6: 에/에서 + 있다/없다
+- [x] Lesson 6: 에/에서 + 있다/없다
 - [ ] Lesson 7-20: as listed above
