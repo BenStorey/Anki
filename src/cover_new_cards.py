@@ -207,11 +207,22 @@ def filter_duplicates(cfg, new_rows):
     conn.close()
 
     to_cover, to_delete = {}, []
+    skipped = []
+    cjk = re.compile(r"[\u4e00-\u9fff]")
     for word, info in new_rows.items():
         if word in existing:
             to_delete.append((info["nid"], word))
+        elif not cjk.search(word) or info["reading"].strip().lower() == "null":
+            # garbled Pleco export (headword lost / reading=null) — never cover
+            skipped.append((info["nid"], word, info["reading"]))
         else:
             to_cover[word] = info
+
+    if skipped:
+        print(f"  SUSPECT arrivals skipped (non-CJK expression or null reading) "
+              f"— left untouched in the source deck: {len(skipped)}")
+        for nid, w, r in skipped[:10]:
+            print(f"    skip: nid={nid} expr={w!r} reading={r!r}")
 
     if to_delete:
         print(f"  Duplicates already in the main deck: {len(to_delete)} "
