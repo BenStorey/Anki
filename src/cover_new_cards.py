@@ -186,6 +186,60 @@ def read_new_rows(cfg):
     return out
 
 
+def filter_duplicates(cfg, new_rows):
+    """Split new_rows into (to_cover, to_delete).
+
+    A word whose Expression ALREADY exists on the language's Enhanced notetype
+    (in any deck — the main deck, or e.g. JP sentences holding CN expressions)
+    is a duplicate arrival: the Pleco/Takoboto source note carries no value the
+    Enhanced note lacks, so the source note (and its cards) is DELETED.
+    User-requested behaviour (2026-12-03): "add a step to delete the cards that
+    are already inside 'Chinese'".
+    """
+    conn = sqlite3.connect(f"file:{COLLECTION}?mode=ro&immutable=1", uri=True)
+    conn.create_collation("unicase", unicase)
+    existing = set()
+    for (flds,) in conn.execute("SELECT flds FROM notes WHERE mid=?",
+                                (cfg["enhanced_mid"],)):
+        w = flds.split(chr(31))[0].strip()
+        if w:
+            existing.add(w)
+    conn.close()
+
+    to_cover, to_delete = {}, []
+    for word, info in new_rows.items():
+        if word in existing:
+            to_delete.append((info["nid"], word))
+        else:
+            to_cover[word] = info
+
+    if to_delete:
+        print(f"  Duplicates already in the main deck: {len(to_delete)} "
+              f"(source notes will be deleted)")
+        for _, w in sorted(to_delete, key=lambda x: x[1])[:12]:
+            print(f"    dup: {w}")
+        if len(to_delete) > 12:
+            print(f"    … and {len(to_delete) - 12} more")
+    return to_cover, to_delete
+
+
+def delete_notes(nid_word_pairs):
+    """Delete source notes (and all their cards) that duplicate main-deck words."""
+    if not nid_word_pairs:
+        return 0
+    conn = sqlite3.connect(str(COLLECTION)); conn.create_collation("unicase", unicase)
+    now = int(time.time())
+    conn.execute("BEGIN")
+    for nid, _w in nid_word_pairs:
+        conn.execute("DELETE FROM cards WHERE nid=?", (nid,))
+        conn.execute("DELETE FROM notes WHERE id=?", (nid,))
+    conn.execute("UPDATE col SET mod=?", (now,))
+    conn.commit()
+    conn.close()
+    print(f"  Deleted {len(nid_word_pairs)} duplicate source notes")
+    return len(nid_word_pairs)
+
+
 # ────────────────────────────── LLM generation ──────────────────────────────
 def call_llm(prompt, system):
     payload = {"model": MODEL,
@@ -385,9 +439,16 @@ def main():
     print(f"=== Cover new {LANG.upper()} cards — in place, leave for review ===")
 
     new_rows = read_new_rows(cfg)
+    new_rows, duplicates = filter_duplicates(cfg, new_rows)
     words = [(w, r["reading"], r["meaning"]) for w, r in new_rows.items()]
     print(f"New words to cover: {len(words)}")
     if not words:
+        if duplicates:
+            make_backup()
+            delete_notes(duplicates)
+            verify(cfg)
+            print("\nDone! Duplicates removed; nothing new to cover. Open Anki → Check Database → sync.")
+            return
         print("  Nothing to do — all arrival-deck notes already Enhanced.")
         return
 
@@ -418,6 +479,7 @@ def main():
                    shell=True)
 
     migrate(cfg, new_rows)
+    delete_notes(duplicates)
     verify(cfg)
     print("\nDone! Cards are covered and still in their source deck. Open Anki → Check Database → sync.")
 
