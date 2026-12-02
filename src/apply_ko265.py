@@ -59,21 +59,28 @@ def parse_blocks(path):
             # parse numbered items: 1. ko / ja / en
             fields = {}
             current = None
+            seq = {'ko': 0, 'ja': 0, 'en': 0}
             for line in body.split('\n'):
                 s = line.strip()
-                m = re.match(r'^(\d)\.\s+(.*)$', s)
+                m = re.match(r'^(\d)\.\s*(.*)$', s)
                 if m:
                     current = int(m.group(1))
-                    fields[f'ko{current}'] = m.group(2).strip()
+                    if m.group(2).strip():
+                        fields[f'ko{current}'] = m.group(2).strip()
+                        seq = {'ko': 1, 'ja': 0, 'en': 0}
+                    else:
+                        seq = {'ko': 0, 'ja': 0, 'en': 0}
                     continue
                 if current and s:
-                    if 'ja' not in [k[:-1] for k in fields if k[-1] == str(current)]:
-                        if f'ja{current}' not in fields:
-                            fields[f'ja{current}'] = s
-                            continue
-                    if f'en{current}' not in fields:
+                    if not seq['ko']:
+                        fields[f'ko{current}'] = s
+                        seq = {'ko': 1, 'ja': 0, 'en': 0}
+                    elif not seq['ja']:
+                        fields[f'ja{current}'] = s
+                        seq['ja'] = 1
+                    elif not seq['en']:
                         fields[f'en{current}'] = s
-                        continue
+                        seq['en'] = 1
             out[word] = fields
     return out
 
