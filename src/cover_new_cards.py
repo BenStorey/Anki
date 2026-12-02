@@ -235,19 +235,37 @@ def filter_duplicates(cfg, new_rows):
 
 
 def delete_notes(nid_word_pairs):
-    """Delete source notes (and all their cards) that duplicate main-deck words."""
+    """Delete source notes (and all their cards) that duplicate main-deck words.
+
+    Deleted objects that were previously synced (usn >= 0) get tombstone rows
+    in the graves table (type 0=card, 1=note) — WITHOUT them, AnkiWeb still
+    believes the objects exist and the next sync throws a "Check Database"
+    warning / conflict. Learned the hard way 2026-12-02.
+    """
     if not nid_word_pairs:
         return 0
     conn = sqlite3.connect(str(COLLECTION)); conn.create_collation("unicase", unicase)
     now = int(time.time())
+    graves = []
     conn.execute("BEGIN")
     for nid, _w in nid_word_pairs:
+        nusn = conn.execute("SELECT usn FROM notes WHERE id=?", (nid,)).fetchone()
+        nusn = nusn[0] if nusn else -1
+        for (cid, cusn) in conn.execute(
+                "SELECT id, usn FROM cards WHERE nid=?", (nid,)).fetchall():
+            graves.append((cid, 0, cusn if cusn >= 0 else nusn))
+        graves.append((nid, 1, nusn if nusn >= 0 else -1))
         conn.execute("DELETE FROM cards WHERE nid=?", (nid,))
         conn.execute("DELETE FROM notes WHERE id=?", (nid,))
+    if graves:
+        conn.executemany(
+            "INSERT OR IGNORE INTO graves (oid, type, usn) VALUES (?, ?, ?)",
+            graves)
     conn.execute("UPDATE col SET mod=?", (now,))
     conn.commit()
     conn.close()
-    print(f"  Deleted {len(nid_word_pairs)} duplicate source notes")
+    print(f"  Deleted {len(nid_word_pairs)} duplicate source notes "
+          f"(+{len(graves)} grave tombstones)")
     return len(nid_word_pairs)
 
 
