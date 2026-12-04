@@ -132,3 +132,22 @@ def main(path):
 
 if __name__ == '__main__':
     main(sys.argv[1])
+
+
+def order_table_by_appearance(table_rows, zh_text):
+    """Sort vocab-table rows by first appearance in the story text.
+
+    table_rows: list of dicts with at least {'word': ...}.
+    Drops any word NOT literally present in zh_text (-1 sort keys floated
+    呢子 to the top of story 3's table — Ben caught it; the word was a
+    hand-guessed dictionary form that jieba never segments out of the
+    actual text).
+    """
+    present, dropped = [], []
+    for row in table_rows:
+        (present if zh_text.find(row['word']) >= 0 else dropped).append(row)
+    if dropped:
+        print('!! dropped from table (not literally in text):',
+              ', '.join(r['word'] for r in dropped))
+    present.sort(key=lambda r: zh_text.find(r['word']))
+    return present
