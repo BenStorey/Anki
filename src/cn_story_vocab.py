@@ -151,3 +151,46 @@ def order_table_by_appearance(table_rows, zh_text):
               ', '.join(r['word'] for r in dropped))
     present.sort(key=lambda r: zh_text.find(r['word']))
     return present
+
+
+_freq_subtlex = None
+_freq_jieba = None
+
+def _load_freq():
+    """Load SUBTLEX-CH ranks (preferred) + jieba dict ranks (fallback)."""
+    global _freq_subtlex, _freq_jieba
+    base = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if _freq_subtlex is None:
+        _freq_subtlex = {}
+        path = os.path.join(base, 'data/freq/subtlex-ch-rank.tsv')
+        if os.path.exists(path):
+            for line in open(path, encoding='utf-8'):
+                parts = line.rstrip('\n').split('\t')
+                if len(parts) >= 2:
+                    _freq_subtlex[parts[0]] = int(parts[1])
+    if _freq_jieba is None:
+        _freq_jieba = {}
+        path = os.path.join(base, 'data/freq/jieba-rank.tsv')
+        if os.path.exists(path):
+            for line in open(path, encoding='utf-8'):
+                parts = line.rstrip('\n').split('\t')
+                if len(parts) >= 2:
+                    _freq_jieba[parts[0]] = int(parts[1])
+    return _freq_subtlex, _freq_jieba
+
+def freq_rank(word):
+    """Corpus frequency rank for a word.
+
+    Returns a human string like '8.4k' (SUBTLEX preferred) or '~37k'
+    (jieba fallback, tilde marks approximate), or '' if unlisted.
+    """
+    st, jb = _load_freq()
+    if word in st:
+        r = st[word]
+        prefix = ''
+    elif word in jb:
+        r = jb[word]
+        prefix = '~'
+    else:
+        return ''
+    return f'{prefix}{r/1000:.1f}k' if r >= 1000 else f'{prefix}{r}'
