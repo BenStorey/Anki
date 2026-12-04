@@ -35,6 +35,27 @@ from pathlib import Path
 HOME = Path.home()
 # Overridable via env for testing against a throwaway collection / data dir.
 COLLECTION = Path(os.environ.get("ANKI_COLLECTION", HOME / "snap/anki-desktop/common/User 1/collection.anki2"))
+
+def open_snapshot():
+    """Read-only snapshot of the collection via the sqlite backup API.
+
+    Plain file copies / mode=ro&immutable=1 reads MISS notes sitting in
+    the -wal file (Anki open + recent writes/sync) — that produced false
+    "not in deck" verdicts in the dedupe step (Ben caught it: 规程/坐标/
+    资金 are substring-visible but weren't in the snapshot field-0 set,
+    and 撒酒疯 etc vanished entirely from file copies). The backup API
+    checkpoints WAL correctly.
+    """
+    tmp = tempfile.mkdtemp(prefix="ankisnap-")
+    dst = sqlite3.connect(os.path.join(tmp, "c.anki2"))
+    src = sqlite3.connect(str(COLLECTION))
+    src.backup(dst)
+    src.close()
+    dst.close()
+    conn = sqlite3.connect(os.path.join(tmp, "c.anki2"))
+    conn.create_collation("unicase", unicase)
+    return conn
+
 ROOT = Path(os.environ.get("SINOKOREAN_ROOT", HOME / "dev/sino-korean"))
 BACKUP_DIR = ROOT / "backups"
 DATA_DIR = ROOT / "data/sentences_raw"
@@ -151,7 +172,7 @@ def resolve_source_decks(cfg):
     Deck IDs are deleted/recreated on sync/import, so resolve by NAME each run.
     Returns the set of deck IDs found (may be empty if no arrival deck exists yet).
     """
-    conn = sqlite3.connect(f"file:{COLLECTION}?mode=ro&immutable=1", uri=True)
+    conn = open_snapshot()
     conn.create_collation("unicase", unicase)
     ids = set()
     for name in cfg["source_deck_names"]:
@@ -163,7 +184,7 @@ def resolve_source_decks(cfg):
 
 def read_new_rows(cfg):
     """{word: {nid, reading, meaning}} for arrival-deck notes NOT yet Enhanced."""
-    conn = sqlite3.connect(f"file:{COLLECTION}?mode=ro&immutable=1", uri=True)
+    conn = open_snapshot()
     conn.create_collation("unicase", unicase)
     out = {}
     for did in resolve_source_decks(cfg):
@@ -196,7 +217,7 @@ def filter_duplicates(cfg, new_rows):
     User-requested behaviour (2026-12-03): "add a step to delete the cards that
     are already inside 'Chinese'".
     """
-    conn = sqlite3.connect(f"file:{COLLECTION}?mode=ro&immutable=1", uri=True)
+    conn = open_snapshot()
     conn.create_collation("unicase", unicase)
     existing = set()
     for (flds,) in conn.execute("SELECT flds FROM notes WHERE mid=?",
@@ -346,7 +367,7 @@ def generate_batch(idx, total, cfg, words):
 # ────────────────────────────── field building / migration ──────────────────────────────
 def enhanced_field_count(cfg):
     """Return the live number of fields on the Enhanced notetype."""
-    conn = sqlite3.connect(f"file:{COLLECTION}?mode=ro&immutable=1", uri=True)
+    conn = open_snapshot()
     conn.create_collation("unicase", unicase)
     n = len(conn.execute("SELECT ord FROM fields WHERE ntid=?", (cfg["enhanced_mid"],)).fetchall())
     conn.close()
@@ -448,7 +469,7 @@ def migrate(cfg, new_rows):
 
 # ────────────────────────────── verify / main ──────────────────────────────
 def verify(cfg):
-    conn = sqlite3.connect(f"file:{COLLECTION}?mode=ro&immutable=1", uri=True)
+    conn = open_snapshot()
     conn.create_collation("unicase", unicase)
     notes = conn.execute("SELECT COUNT(*) FROM notes WHERE mid=?", (cfg["enhanced_mid"],)).fetchone()[0]
     cards = conn.execute("SELECT COUNT(*) FROM cards c JOIN notes n ON c.nid=n.id WHERE n.mid=?",

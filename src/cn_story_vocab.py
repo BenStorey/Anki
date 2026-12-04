@@ -18,17 +18,25 @@ ROOT = Path('/home/ben/dev/sino-korean')
 
 
 def load_deck_words():
-    # immutable=1: read straight from the live file; a mid-write copy can
-    # yield a stale/partial wordlist (documented tempfile-during-writes trap).
-    con = sqlite3.connect(
-        'file:/home/ben/snap/anki-desktop/common/User 1/collection.anki2'
-        '?mode=ro&immutable=1', uri=True)
+    # Use the sqlite3 online-backup API: it checkpoints WAL correctly.
+    # (Plain shutil.copy misses notes sitting in -wal; immutable=1 ignores
+    # WAL too — both caused false "unknown" verdicts, Ben caught it.)
+    src = sqlite3.connect(
+        '/home/ben/snap/anki-desktop/common/User 1/collection.anki2')
+    tmp = tempfile.mkdtemp(prefix='cnvocab-')
+    dstpath = os.path.join(tmp, 'c.anki2')
+    dst = sqlite3.connect(dstpath)
+    src.backup(dst)
+    dst.close()
+    con = sqlite3.connect(dstpath)
+    con.create_collation('unicase', lambda a, b: (a > b) - (a < b))
     words = set()
     for (flds,) in con.execute('SELECT flds FROM notes WHERE mid=1787807921282'):
         e = flds.split('\x1f')[0].strip()
         if e:
             words.add(e)
     con.close()
+    shutil.rmtree(tmp, ignore_errors=True)
     return words
 
 
