@@ -18,17 +18,17 @@ ROOT = Path('/home/ben/dev/sino-korean')
 
 
 def load_deck_words():
-    tmp = tempfile.mkdtemp(prefix='cnvocab-')
-    copy = os.path.join(tmp, 'c.anki2')
-    shutil.copy('/home/ben/snap/anki-desktop/common/User 1/collection.anki2', copy)
-    con = sqlite3.connect(copy)
+    # immutable=1: read straight from the live file; a mid-write copy can
+    # yield a stale/partial wordlist (documented tempfile-during-writes trap).
+    con = sqlite3.connect(
+        'file:/home/ben/snap/anki-desktop/common/User 1/collection.anki2'
+        '?mode=ro&immutable=1', uri=True)
     words = set()
     for (flds,) in con.execute('SELECT flds FROM notes WHERE mid=1787807921282'):
         e = flds.split('\x1f')[0].strip()
         if e:
             words.add(e)
     con.close()
-    shutil.rmtree(tmp, ignore_errors=True)
     return words
 
 
