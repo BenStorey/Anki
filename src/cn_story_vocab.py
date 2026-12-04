@@ -6,6 +6,7 @@ Prints: segmentation, per-word HSK level, in-deck status, and the
 NOT-in-deck words (the story's target vocabulary) with glosses.
 """
 import json
+import os
 import re
 import shutil
 import sqlite3
@@ -84,10 +85,35 @@ def main(path):
         en = info.get('en') or (cedict.get(w, ('', ''))[1])
         unknown.append((w, count, lvl, pyn, en))
 
-    print(f'=== unknown words: {len(unknown)} unique, '
-          f'{sum(u[1] for u in unknown)} tokens ===')
+    # TARGET list: HSK 6+ or not in the HSK list at all (real content words).
+    # Skip: measure-word phrases (digit+measure+noun), segmentation artifacts
+    # ending in particles, single function chars that HSK1-5 covers.
+    particle_endings = ('了', '着', '的', '们', '他', '她', '照')
+    def is_target(w, lvl):
+        if w in ('的', '了', '着', '是', '在', '有', '不', '他', '她', '们',
+                 '这', '那', '都', '也', '就', '还', '很', '被', '把', '让',
+                 '给', '和', '或', '但', '而', '上', '下', '里', '去', '到',
+                 '吃', '做', '写', '前', '刚', '只', '单', '楼', '老'):
+            return False
+        if re.match(r'^[0-9一二三四五六七八九十两]+[个只份栋扇楼层单元笔种回次条名]", ', w):
+            return False
+        if w.endswith(particle_endings) and len(w) <= 2:
+            return False
+        if lvl in ('6', '7-9'):
+            return True
+        if not lvl and re.search(r'[\u4e00-\u9fff]', w) and len(w) >= 2:
+            return True
+        return False
+
+    targets = [u for u in unknown if is_target(u[0], u[2])]
+    print(f'=== ALL unknown ({len(unknown)} types) — informational ===')
     for w, count, lvl, pyn, en in unknown:
+        if lvl and lvl not in ('6', '7-9'):
+            continue
         print(f'  {w} (x{count}) HSK {lvl or "?"} {pyn} — {en[:60]}')
+    print(f'\n=== TARGET vocab for the story page ({len(targets)}) ===')
+    for w, count, lvl, pyn, en in targets:
+        print(f'  {w}\tHSK {lvl or "—"}\t{pyn}\t{en[:70]}')
 
     known_count = sum(1 for w in seen if w in deck)
     total_tokens = sum(seen.values())
