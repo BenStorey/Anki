@@ -182,7 +182,7 @@ def freq_rank(word):
     """Corpus frequency rank for a word.
 
     Returns a human string like '8.4k' (SUBTLEX preferred) or '~37k'
-    (jieba fallback, tilde marks approximate), or '' if unlisted.
+    (jieba fallback, ≈ marks jieba-fallback approximate rank), or '' if unlisted.
     """
     st, jb = _load_freq()
     if word in st:
@@ -190,7 +190,7 @@ def freq_rank(word):
         prefix = ''
     elif word in jb:
         r = jb[word]
-        prefix = '~'
+        prefix = '≈'
     else:
         return ''
     return f'{prefix}{r/1000:.1f}k' if r >= 1000 else f'{prefix}{r}'
