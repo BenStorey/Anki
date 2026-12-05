@@ -194,3 +194,25 @@ def freq_rank(word):
     else:
         return ''
     return f'{prefix}{r/1000:.1f}k' if r >= 1000 else f'{prefix}{r}'
+
+
+def freq_span(word):
+    """Colour-coded frequency cell: <span class="fr-X">rank</span>.
+
+    Bands: <10k green (fr-a), <30k blue (fr-b), <100k amber (fr-c),
+    else/unlisted muted (fr-d). ~ markers ≈ jieba-fallback approximate.
+    """
+    rank_str = freq_rank(word)
+    if not rank_str:
+        return '<span class="fr-d">—</span>'
+    approx = rank_str.startswith('≈')
+    num = float(rank_str.lstrip('≈').rstrip('k')) * (1000 if 'k' in rank_str else 1)
+    if num < 10000:
+        cls = 'fr-a'
+    elif num < 30000:
+        cls = 'fr-b'
+    elif num < 100000:
+        cls = 'fr-c'
+    else:
+        cls = 'fr-d'
+    return f'<span class="{cls}">{rank_str}</span>'
