@@ -156,6 +156,12 @@ def make_furigana(expr):
     """Tokenize and produce furigana for the whole expression."""
     if expr in EXPR_OVERRIDES:
         return EXPR_OVERRIDES[expr]
+    # All-kana expressions: bare surface, no tokens/spaces (deck convention:
+    # ちんちくりん, それはそうと — per-token spacing produced "それ は そう と")
+    import re as _re
+    plain = _re.sub(r'\[[^\]]*\]', '', expr)
+    if plain and all(not is_kanji(c) for c in plain):
+        return plain
     parts = []
     for word in tagger(expr):
         surface = word.surface
