@@ -1,0 +1,6 @@
+===word: 余儀なくされる===
+Nuance_EN: This passive verb indicates being compelled into a situation due to external circumstances, often unavoidable. It is used in formal or written contexts to emphasize that the action was forced by the situation, not by a person's direct coercion. Unlike 強制される, which implies active coercion by someone, 余儀なくされる stresses situational inevitability.
+Nuance_JP: この受動動詞は、外部の事情により避けられずにそうせざるを得なくなることを表します。主に書き言葉やフォーマルな場面で使われ、個人の直接的な強制ではなく、状況がそうさせることを強調します。この語は、強制される（誰かによる意図的な強制）とは異なり、状況の不可避性を強調する点が特徴です。
+===word: 感化される===
+Nuance_EN: This passive verb describes being influenced or inspired by someone, often in a positive, character-shaping way. It is used for moral or spiritual influence, such as from a mentor or role model, and carries a softer, more internal change than 影響される.
+Nuance_JP: この受動動詞は、人から良い影響を受けて感化されることを表し、特に人格形成や精神面での変化に使われます。影響されるよりも内面的で道徳的な変化を強調し、師や模範となる人物からの影響を述べる際に用いられます。
