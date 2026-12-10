@@ -141,9 +141,20 @@ def add_notes(level, csv_path, deck_name):
             furi = b50.make_furigana(k)
         except Exception:
             furi = k
+        # pad to the notetype's real field count (a one-off build once
+        # emitted 13 fields on a 14-field notetype — Image was added in a
+        # migration; verify against a reference note)
         fields = '\x1f'.join([
             k, meaning, furi, '', '', '', '', '', '', '', '', '', furi,
         ])
+        ref_n = con.execute(
+            'SELECT flds FROM notes WHERE mid=? AND id < 1796000000000 '
+            'LIMIT 1', (MID,)).fetchone()[0].split('\x1f').__len__()
+        parts = fields.split('\x1f')
+        if len(parts) < ref_n:
+            parts += [''] * (ref_n - len(parts))
+            fields = '\x1f'.join(parts)
+
         nid = int(time.time() * 1000) + added
         while con.execute('SELECT 1 FROM notes WHERE id=?', (nid,)).fetchone():
             nid += 1
