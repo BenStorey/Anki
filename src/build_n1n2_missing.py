@@ -133,6 +133,7 @@ def add_notes(level, csv_path, deck_name):
     deck_id = new_decks[deck_name][0]
     tag = f'jlpt-{level.lower()}-missing'
     added = 0
+    counters = {deck_id: 1}
     t0 = int(time.time())
     for kanji, reading, meaning in absent:
         k = kanji.split(';')[0].strip()
@@ -167,12 +168,17 @@ def add_notes(level, csv_path, deck_name):
         while con.execute('SELECT 1 FROM cards WHERE id=?',
                           (card_id,)).fetchone():
             card_id += 1
+        # due = per-deck new-card position (sequential). NEVER derive from
+        # nid: millisecond epochs overflow Anki's 1,000,000 new-position
+        # threshold and trigger the Check Database "repositioning" warning
+        # (caught 2026-12-11, 1462 cards).
         con.execute(
             'INSERT INTO cards (id, nid, did, ord, mod, usn, type, queue, '
             'due, ivl, factor, reps, lapses, left, odue, odid, flags, data) '
             'VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)',
-            (card_id, nid, deck_id, 0, t0, -1, 0, 0, nid // 1000 + 7, 0, 0,
+            (card_id, nid, deck_id, 0, t0, -1, 0, 0, counters[deck_id], 0, 0,
              0, 0, 0, 0, 0, 0, ''))
+        counters[deck_id] += 1
         added += 1
         # keep lists current to avoid intra-run dupes
         exprs.add(k)
