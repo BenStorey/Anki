@@ -35,7 +35,12 @@ KANA_OVERRIDES = {
     "他": "ホカ",
 }
 
-EXPR_OVERRIDES = {}
+EXPR_OVERRIDES = {
+    # archaic/idomatic readings the dictionary can't resolve (added 2026-12-11
+    # after the N1 missing-deck build surfaced them)
+    '十八番': '十八番[おはこ]',
+    '何人': '何人[なんぴと]',
+}
 
 # ── Furigana helpers ────────────────────────────────────────────────────────
 
