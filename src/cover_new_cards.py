@@ -28,7 +28,7 @@ reference; this file is authoritative for NEW cards.
 Fully offline: generation writes only to disk; the only DB writes are in-place
 note/card updates, gated on Anki being closed.
 """
-import json, os, re, sqlite3, subprocess, sys, time, urllib.request
+import json, os, re, sqlite3, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
 # ────────────────────────────── paths / globals ──────────────────────────────
@@ -230,10 +230,12 @@ def filter_duplicates(cfg, new_rows):
     to_cover, to_delete = {}, []
     skipped = []
     cjk = re.compile(r"[\u4e00-\u9fff]")
+    kana = re.compile(r"[\u3040-\u30ff]")  # hiragana/katakana (JP kana-only words)
     for word, info in new_rows.items():
         if word in existing:
             to_delete.append((info["nid"], word))
-        elif not cjk.search(word) or info["reading"].strip().lower() == "null":
+        elif (not cjk.search(word) and not kana.search(word)) \
+                or info["reading"].strip().lower() == "null":
             # garbled Pleco export (headword lost / reading=null) — never cover
             skipped.append((info["nid"], word, info["reading"]))
         else:
