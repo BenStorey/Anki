@@ -28,13 +28,24 @@ reference; this file is authoritative for NEW cards.
 Fully offline: generation writes only to disk; the only DB writes are in-place
 note/card updates, gated on Anki being closed.
 """
-import json, os, re, sqlite3, subprocess, sys, tempfile, time, urllib.request
+import atexit, json, os, re, shutil, sqlite3, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 
 # ────────────────────────────── paths / globals ──────────────────────────────
 HOME = Path.home()
 # Overridable via env for testing against a throwaway collection / data dir.
 COLLECTION = Path(os.environ.get("ANKI_COLLECTION", HOME / "snap/anki-desktop/common/User 1/collection.anki2"))
+
+_SNAP_DIRS = []
+
+
+def _cleanup_snapshots():
+    for d in list(_SNAP_DIRS):
+        shutil.rmtree(d, ignore_errors=True)
+
+
+atexit.register(_cleanup_snapshots)
+
 
 def open_snapshot():
     """Read-only snapshot of the collection via the sqlite backup API.
@@ -45,8 +56,15 @@ def open_snapshot():
     资金 are substring-visible but weren't in the snapshot field-0 set,
     and 撒酒疯 etc vanished entirely from file copies). The backup API
     checkpoints WAL correctly.
+
+    NOTE: each snapshot copies the whole collection (~150MB) to /tmp. The
+    temp dirs are registered for removal at exit (previous leak = ~85 dirs,
+    ~12GB of tmpfs, which made src.backup() die with "disk I/O error").
+    Callers that loop (e.g. build_fields -> enhanced_field_count) must NOT
+    create one snapshot per word — cache per-process where possible.
     """
     tmp = tempfile.mkdtemp(prefix="ankisnap-")
+    _SNAP_DIRS.append(tmp)
     dst = sqlite3.connect(os.path.join(tmp, "c.anki2"))
     src = sqlite3.connect(str(COLLECTION))
     src.backup(dst)
@@ -367,12 +385,19 @@ def generate_batch(idx, total, cfg, words):
 
 
 # ────────────────────────────── field building / migration ──────────────────────────────
+_FIELD_COUNT_CACHE = {}
+
+
 def enhanced_field_count(cfg):
     """Return the live number of fields on the Enhanced notetype."""
+    mid = cfg["enhanced_mid"]
+    if mid in _FIELD_COUNT_CACHE:
+        return _FIELD_COUNT_CACHE[mid]
     conn = open_snapshot()
     conn.create_collation("unicase", unicase)
-    n = len(conn.execute("SELECT ord FROM fields WHERE ntid=?", (cfg["enhanced_mid"],)).fetchall())
+    n = len(conn.execute("SELECT ord FROM fields WHERE ntid=?", (mid,)).fetchall())
     conn.close()
+    _FIELD_COUNT_CACHE[mid] = n
     return n
 
 
