@@ -121,13 +121,13 @@ def load_events(db: sqlite3.Connection, max_day: int):
     """Load revlog events for all review cards, up to max_day inclusive.
 
     Returns (cards, rev):
-      cards: [(cid, top_deck_name, current_due), ...]  (queue>=0, type=2)
+      cards: [(cid, top_deck_name, current_due), ...]  (queue>=0, type 2 or 3)
       rev:   {cid: [(day, type, ivl), ...] sorted by day}
     """
     deckname = dict(db.execute("SELECT id, name FROM decks"))
     cards = []
     for cid, did, due in db.execute(
-        "SELECT id, did, due FROM cards WHERE type=2 AND queue>=0"
+        "SELECT id, did, due FROM cards WHERE type IN (2, 3) AND queue>=0"
     ):
         top = deckname.get(did, "?").split("::")[0]
         if top == "Default":
@@ -138,7 +138,7 @@ def load_events(db: sqlite3.Connection, max_day: int):
     rev: dict[int, list[tuple[int, int, int]]] = defaultdict(list)
     q = db.execute(
         "SELECT cid, id, type, ivl FROM revlog "
-        "WHERE cid IN (SELECT id FROM cards WHERE type=2) ORDER BY cid, id"
+        "WHERE cid IN (SELECT id FROM cards WHERE type IN (2, 3)) ORDER BY cid, id"
     )
     for cid, rid, typ, ivl in q:
         d = int((rid / 1000 - crt_of(db)) // DAY)
