@@ -127,35 +127,76 @@ def learning_new_counts(db: sqlite3.Connection) -> tuple[int, int]:
     return lrn, new
 
 
+def _anki_today_date(db: sqlite3.Connection) -> str:
+    """Date label of the current ANKI day (crt-based rollover), not the wall date.
+
+    Anki rolls over at the collection's crt-based boundary (03:00 HKT here),
+    not at midnight: opening Anki at 00:24 is still the previous Anki day.
+    Using date.today() filed that day's count under the new calendar date —
+    the 2026-12-19 row read 220 when day 5167 actually started at 337 (Ben
+    caught it: "I was closer to 300").
+    """
+    return recon.day_date(db, recon.current_day(db))
+
+
 def write_today_snapshot() -> None:
-    """Append today's per-deck pending rows (first-open-of-day wins)."""
+    """Append the current Anki day's start-of-day pending rows (once per day).
+
+    The value is the revlog reconstruction of the START of that Anki day (not
+    a live read): a live read at desktop-open time undercounts whenever the
+    phone has already been reviewed (or before the rollover). Falls back to
+    the live count if reconstruction fails.
+    """
     path = csv_path()
     rows = read_csv(path)
-    today_date = datetime.date.today().isoformat()
-    if rows and rows[-1]["date"] == today_date:
-        return  # already snapshotted today
     db = readonly_db()
     if db is None:
         return
     try:
+        N = recon.current_day(db)
+        today_date = recon.day_date(db, N)
+        if any(r["date"] == today_date for r in rows):
+            return  # already snapshotted this Anki day
         last_date = rows[-1]["date"] if rows else None
-        live = recon.live_pending(db)  # per-deck incl 'ALL'
+        counts: dict[str, int] = {}
+        source = "recon"
+        try:
+            counts = dict(recon.reconstruct_series(db, N, N).get(N, {}))
+        except Exception:
+            log("reconstruct failed:\n" + traceback.format_exc())
+        if not counts:
+            counts = recon.live_pending(db)  # per-deck incl 'ALL'
+            source = "live"
         lrn, new = learning_new_counts(db)
         new_rows = []
-        for deck, cnt in sorted(live.items()):
+        for deck, cnt in sorted(counts.items()):
             new_rows.append({
                 "date": today_date,
                 "deck": deck,
                 "pending_review": cnt,
                 "pending_learning": lrn if deck == "ALL" else "",
                 "pending_new": new if deck == "ALL" else "",
-                "source": "live",
+                "source": source,
             })
         append_csv(path, new_rows)
-        log(f"snapshot {today_date}: ALL={live.get('ALL')} (live)")
+        log(f"snapshot {today_date}: ALL={counts.get('ALL')} ({source})")
         _gapfill(last_date, today_date, db, path)
     finally:
         db.close()
+
+
+def _date_day_exact(db: sqlite3.Connection, date_str: str) -> int:
+    """Inverse of recon.day_date (the date on which an Anki day starts).
+
+    recon.date_day() is not the exact inverse: with a 03:00 boundary
+    date_day('2026-12-19') returns 5166 while day_date(5167) == '2026-12-19'.
+    Walk to the N whose day_date matches.
+    """
+    n = recon.date_day(db, date_str)
+    for cand in (n, n - 1, n + 1, n + 2, n - 2):
+        if recon.day_date(db, cand) == date_str:
+            return cand
+    return n
 
 
 def _gapfill(last_date: str | None, today_date: str,
@@ -170,8 +211,8 @@ def _gapfill(last_date: str | None, today_date: str,
     if not last_date:
         return
     try:
-        N_last = recon.date_day(db, last_date)
-        N_today = recon.date_day(db, today_date)
+        N_last = _date_day_exact(db, last_date)
+        N_today = _date_day_exact(db, today_date)
     except Exception:
         log("gapfill date parse failed:\n" + traceback.format_exc())
         return
@@ -215,8 +256,19 @@ def on_sync_did_finish() -> None:
         log("on_sync_did_finish failed:\n" + traceback.format_exc())
 
 
+def _anki_today_iso() -> str:
+    """Today's date as the current Anki day (not the wall date)."""
+    db = readonly_db()
+    if db is None:
+        return datetime.date.today().isoformat()
+    try:
+        return _anki_today_date(db)
+    finally:
+        db.close()
+
+
 def _latest_before_today(rows: list[dict]) -> dict | None:
-    today = datetime.date.today().isoformat()
+    today = _anki_today_iso()
     for r in reversed(rows):
         if r["deck"] == "ALL" and r["date"] != today:
             return r
@@ -224,7 +276,7 @@ def _latest_before_today(rows: list[dict]) -> dict | None:
 
 
 def _today_all(rows: list[dict]) -> dict | None:
-    today = datetime.date.today().isoformat()
+    today = _anki_today_iso()
     for r in reversed(rows):
         if r["deck"] == "ALL" and r["date"] == today:
             return r
@@ -340,7 +392,7 @@ def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
         "#ef4444",  # ACCENT_DANGER
     ]
     parts = [f'<svg viewBox="0 0 {W} {H}" width="100%" '
-             f'style="max-width:{W}px;color:var(--fg)" '
+             f'style="color:var(--fg)" '
              f'xmlns="http://www.w3.org/2000/svg">']
 
     # y gridlines + tick labels (native look: 10px, 50% opacity)
@@ -375,10 +427,27 @@ def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
                      f'text-anchor="middle" fill="currentColor" '
                      f'opacity="0.5">{lab}</text>')
 
-    # per-deck series, largest max first
+    # per-deck series, largest max first; merge everything beyond the
+    # top NAMED_LINES decks into a single "Other" line so right-edge
+    # labels never squash together (the tooltip still lists every deck).
+    NAMED_LINES = 2
     items = [(k, v) for k, v in series.items() if k != "ALL"]
     items.sort(key=lambda kv: -max(p[1] for p in kv[1]))
-    for i, (deck, pts) in enumerate(items):
+    named = items[:NAMED_LINES]
+    rest = items[NAMED_LINES:]
+    if rest:
+        dates_set = set(dates)
+        merged: dict[str, int] = {}
+        for _, pts in rest:
+            for d, v in pts:
+                if d in dates_set:
+                    merged[d] = merged.get(d, 0) + v
+        other_pts = sorted(merged.items())
+        other_series = [("Other", other_pts)]
+    else:
+        other_series = []
+    lines_to_draw = named + other_series
+    for i, (deck, pts) in enumerate(lines_to_draw):
         color = series_colors[i % len(series_colors)]
         pl = " ".join(f"{xy(d, v)[0]:.1f},{xy(d, v)[1]:.1f}" for d, v in pts)
         last_d, last_v = pts[-1]
@@ -403,14 +472,25 @@ def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
     # canvas-overlay bg, 0 2px 8px shadow). The tooltip div is a sibling
     # of the svg inside a relatively-positioned wrapper so it can't be
     # clipped by the svg viewport.
-    order = ["ALL"] + [k for k, _ in items]
+    order = ["ALL"] + [k for k, _ in lines_to_draw]
+    other_members = [k for k, _ in rest]
     tooltip_rows = {}
     for d in dates:
         row = []
         for deck in order:
-            dv = dict(series[deck])
-            if d in dv:
-                row.append([deck, dv[d]])
+            if deck == "Other":
+                # Other total followed by its member decks (detail)
+                tot = sum(dict(series[k]).get(d, 0) for k in other_members)
+                if tot:
+                    row.append(["Other (total)", tot])
+                for k in other_members:
+                    dv = dict(series[k])
+                    if d in dv and dv[d]:
+                        row.append(["   " + k, dv[d]])
+            else:
+                dv = dict(series[deck])
+                if d in dv:
+                    row.append([deck, dv[d]])
         tooltip_rows[d] = row
     col_w = (x1 - x0) / max(len(dates) - 1, 1)
     parts.append(f'<line id="pp-guide" x1="{x0}" y1="{y1}" x2="{x0}" '
