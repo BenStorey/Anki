@@ -353,13 +353,16 @@ def _month_labels(dates: list[str]) -> list[tuple[str, str]]:
     return out
 
 
-def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
+def build_svg(series: dict[str, list[tuple[str, int]]], key: str = "") -> str:
     """Anki-native-styled SVG: one line per top-level deck + bold ALL line.
 
     Mimics the sveltekit graphs: nice y ticks, monthly date ticks, d3
     tick typography (10px, 50% opacity), Anki design-token colors, and
     a native-style hover tooltip (guide line + per-deck table).
+    `key` suffixes every DOM id and JS global, so several range-filtered
+    copies of the chart can coexist on one page (range selector).
     """
+    sig = ("_" + key) if key else ""
     if not series:
         return "<p>No pending-pile history yet.</p>"
     dates = sorted({d for pts in series.values() for d, _ in pts})
@@ -493,7 +496,7 @@ def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
                     row.append([deck, dv[d]])
         tooltip_rows[d] = row
     col_w = (x1 - x0) / max(len(dates) - 1, 1)
-    parts.append(f'<line id="pp-guide" x1="{x0}" y1="{y1}" x2="{x0}" '
+    parts.append(f'<line id="pp-guide{sig}" x1="{x0}" y1="{y1}" x2="{x0}" '
                  f'y2="{y0}" stroke="currentColor" stroke-opacity="0.35" '
                  f'stroke-width="1" visibility="hidden"/>')
     for i, d in enumerate(dates):
@@ -503,34 +506,35 @@ def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
             f'<rect x="{hx0:.1f}" y="{y1}" width="{col_w:.1f}" '
             f'height="{y0 - y1}" fill="none" pointer-events="all" '
             f'data-date="{d}" '
-            f'onmouseover="pp_hover(this,{cx:.1f})" onmouseout="pp_out(this)" '
+            f'onmouseover="pp_hover{sig}(this,{cx:.1f})" '
+            f'onmouseout="pp_out{sig}(this)" '
             f'/>')
     parts.append("</svg>")
     data_json = json.dumps(tooltip_rows).replace("</", "<\\/")
     tip = (
-        '<div id="pp-tip" style="position:absolute;display:none;'
+        f'<div id="pp-tip{sig}" style="position:absolute;display:none;'
         'white-space:nowrap;padding:15px;border-radius:5px;'
         'font-family:inherit;font-size:15px;color:var(--fg);'
         'background:var(--canvas-overlay);box-shadow:0 2px 8px #00000026;'
         'pointer-events:none;z-index:1000;">'
-        '<div id="pp-tip-date" style="font-weight:bold;margin-bottom:6px;">'
+        f'<div id="pp-tip-date{sig}" style="font-weight:bold;margin-bottom:6px;">'
         "</div>"
-        '<table id="pp-tip-table" style="border-spacing:1em 0;font-size:13px;">'
+        f'<table id="pp-tip-table{sig}" style="border-spacing:1em 0;font-size:13px;">'
         "</table></div>"
     )
     script = (
-        '<script>'
-        'window._ppData=' + data_json + ';'
-        'function pp_hover(r,cx){'
-        'var wrap=r.ownerSVGElement.parentNode,'
-        'g=wrap.querySelector("#pp-guide"),tip=wrap.querySelector("#pp-tip");'
-        'if(!g||!tip)return;'
+        "<script>"
+        f"window._ppData{sig}=" + data_json + ";"
+        f"function pp_hover{sig}(r,cx){{"
+        "var wrap=r.ownerSVGElement.parentNode,"
+        f'g=wrap.querySelector("#pp-guide{sig}"),tip=wrap.querySelector("#pp-tip{sig}");'
+        "if(!g||!tip)return;"
         'g.setAttribute("x1",cx);g.setAttribute("x2",cx);'
         'g.setAttribute("visibility","visible");'
-        'var dt=tip.querySelector("#pp-tip-date"),'
-        'tb=tip.querySelector("#pp-tip-table");'
-        'if(!dt||!tb)return;'
-        'var rows=window._ppData[r.getAttribute("data-date")]||[];'
+        f'var dt=tip.querySelector("#pp-tip-date{sig}"),'
+        f'tb=tip.querySelector("#pp-tip-table{sig}");'
+        "if(!dt||!tb)return;"
+        f'var rows=window._ppData{sig}[r.getAttribute("data-date")]||[];'
         'if(!rows.length){tip.style.display="none";return;}'
         'dt.textContent=r.getAttribute("data-date");tb.innerHTML="";'
         'for(var i=0;i<rows.length;i++){var tr=document.createElement("tr");'
@@ -543,8 +547,8 @@ def build_svg(series: dict[str, list[tuple[str, int]]]) -> str:
         'var k=sr.width/1100;'  # svg scales to container width
         'tip.style.left=Math.min(cx*k+12,sr.width-260)+"px";'
         'tip.style.top="20px";tip.style.display="block";}'
-        'function pp_out(r){var wrap=r.ownerSVGElement.parentNode,'
-        'g=wrap.querySelector("#pp-guide"),tip=wrap.querySelector("#pp-tip");'
+        f'function pp_out{sig}(r){{var wrap=r.ownerSVGElement.parentNode,'
+        f'g=wrap.querySelector("#pp-guide{sig}"),tip=wrap.querySelector("#pp-tip{sig}");'
         'if(g)g.setAttribute("visibility","hidden");'
         'if(tip)tip.style.display="none";}'
         "</script>"
@@ -587,12 +591,44 @@ def on_stats_dialog_will_show(dialog) -> None:
                 series = {
                     deck: sorted(dv.items()) for deck, dv in by_deck.items()
                 }
-                svg = build_svg(series)
+                # Range selector like Anki's own graphs: 1 month / 3 months /
+                # 1 year / all. Each range gets its own filtered SVG (unique
+                # ids/handlers) and a button toggles which panel is shown.
+                all_dates = sorted({d for pts in series.values() for d, _ in pts})
+                latest = all_dates[-1] if all_dates else None
+                ranges = [("1m", "1 month", 30), ("3m", "3 months", 90),
+                          ("1y", "1 year", 365), ("all", "all", None)]
+                blocks = []
+                for key, label, days in ranges:
+                    if days is None or latest is None:
+                        s2 = series
+                    else:
+                        cut = (datetime.date.fromisoformat(latest)
+                               - datetime.timedelta(days=days)).isoformat()
+                        s2 = {k: [(d, v) for d, v in pts if d >= cut]
+                              for k, pts in series.items()}
+                        s2 = {k: pts for k, pts in s2.items() if pts}
+                    blocks.append((key, label, build_svg(s2, key)))
+                btn_style = (
+                    "padding:0.25em 0.8em;border:1px solid var(--border, #888);"
+                    "border-radius:6px;background:transparent;color:inherit;"
+                    "cursor:pointer;font-size:0.9em;")
+                buttons = "".join(
+                    f'<button class="pp-range-btn" data-key="{key}" '
+                    f'onclick="pp_showRange(\'{key}\')" style="{btn_style}">'
+                    f'{label}</button>' for key, label, _svg in blocks)
+                default_key = "3m"
+                panels = "".join(
+                    f'<div class="pp-range" data-key="{key}" '
+                    f'style="display:{"block" if key == default_key else "none"}">'
+                    f'{svg}</div>' for key, _label, svg in blocks)
                 html = (
                     f'<div id="pendingpile" style="margin:1em;'
                     f'padding:0.5em 1em;">'
                     f'<h2 style="font-size:1.2em;margin:0.2em 0;">'
-                    f'Pending Pile</h2>{svg}</div>'
+                    f'Pending Pile</h2>'
+                    f'<div style="display:flex;gap:0.4em;margin:0.4em 0;">'
+                    f'{buttons}</div>{panels}</div>'
                 )
                 import json as _json
                 payload = _json.dumps(html)
@@ -605,10 +641,24 @@ def on_stats_dialog_will_show(dialog) -> None:
                 )
                 web.eval(js)
                 # scripts inside insertAdjacentHTML do not execute, so
-                # eval the chart's hover script separately
-                m = re.search(r"<script>(.*)</script>", html, re.S)
-                if m:
-                    web.eval(m.group(1))
+                # eval each chart's hover script separately
+                for _sc in re.findall(r"<script>(.*?)</script>", html, re.S):
+                    web.eval(_sc)
+                web.eval(
+                    "function pp_showRange(k){"
+                    "var root=document.getElementById('pendingpile');"
+                    "if(!root)return;"
+                    "var blocks=root.querySelectorAll('.pp-range');"
+                    "for(var i=0;i<blocks.length;i++){"
+                    "blocks[i].style.display="
+                    "blocks[i].getAttribute('data-key')===k?'block':'none';}"
+                    "var btns=root.querySelectorAll('.pp-range-btn');"
+                    "for(var j=0;j<btns.length;j++){"
+                    "var on=btns[j].getAttribute('data-key')===k;"
+                    "btns[j].style.background=on?'var(--accent,#3b82f6)':'transparent';"
+                    "btns[j].style.color=on?'#fff':'inherit';}}"
+                    f"pp_showRange('{default_key}');"
+                )
 
                 def _probe(val: object) -> None:  # noqa: ARG001
                     # evalWithCallback invokes cb(val) with a single arg
@@ -616,9 +666,9 @@ def on_stats_dialog_will_show(dialog) -> None:
 
                 # NB: typeof before !== to avoid precedence bugs
                 web.evalWithCallback(
-                    "(typeof window.pp_hover!=='undefined')"
+                    "(typeof pp_showRange!=='undefined')"
                     "+','+!!document.getElementById('pendingpile')"
-                    "+','+!!document.getElementById('pp-tip')",
+                    "+','+!!document.getElementById('pp-tip_3m')",
                     _probe,
                 )
                 # a few retries in case the SPA mounts late
