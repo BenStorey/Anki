@@ -617,7 +617,7 @@ def on_stats_dialog_will_show(dialog) -> None:
                     f'<button class="pp-range-btn" data-key="{key}" '
                     f'onclick="pp_showRange(\'{key}\')" style="{btn_style}">'
                     f'{label}</button>' for key, label, _svg in blocks)
-                default_key = "3m"
+                default_key = "all"
                 panels = "".join(
                     f'<div class="pp-range" data-key="{key}" '
                     f'style="display:{"block" if key == default_key else "none"}">'
@@ -668,7 +668,7 @@ def on_stats_dialog_will_show(dialog) -> None:
                 web.evalWithCallback(
                     "(typeof pp_showRange!=='undefined')"
                     "+','+!!document.getElementById('pendingpile')"
-                    "+','+!!document.getElementById('pp-tip_3m')",
+                    "+','+!!document.getElementById('pp-tip_all')",
                     _probe,
                 )
                 # a few retries in case the SPA mounts late
