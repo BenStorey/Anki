@@ -1,52 +1,37 @@
-#!/usr/bin/env python3
-"""JP deck strict-split, round 2 (Ben found stragglers: 私の給料は歩合です
-etc — 9-char sentences missed by the len>=10 threshold).
-
-Final rule:
-  sentence := ends 。？！
-              OR (len>=8 AND has topic/object particle AND ends with a
-                  sentence-final form OR one of かよねなわぞさ)
-  term     := everything else, plus term-marker notes (～/文法/Grammar/＝
-              /<br>/・ variant lists) are ALWAYS terms.
-
-Moves card-level (usn=-1), tags moved notes, backup first, REINDEX after.
-Reusable: run again any time to sweep stragglers (it only moves
-misfiled cards; correctly-placed ones are untouched).
-"""
-import re
-import shutil
-import sqlite3
-import sys
 import time
 
 COL = '/home/ben/snap/anki-desktop/common/User 1/collection.anki2'
 JP, SENT = 1355152451702, 1787708123456
 TAG = 'deck-split-2026-12'
-SENT_FINAL = ('です', 'だ', 'である', 'ます', 'ました', 'ません', 'ましょう',
-              'ない', 'だろう', 'まい', 'たい', 'でる')
 
 
 def is_term(p):
     return any(m in p for m in ('～', '〜', '文法', 'Grammar', '＝', '=',
-                                '<br>', 'grammar', 'ー＞', '→', '　・　'))
+                                '<br>', 'grammar', 'ー＞', '→', '　・　', '＊'))
 
 
 def classify(f0):
-    p = re.sub(r'\[[^\]]*\]', '', f0)
-    p = re.sub(r'<[^>]+>', '', p).replace('&nbsp;', '').strip()
-    if p.endswith(('。', '？', '！')):
+    """Sentence-first rule (round 3): Japanese mined expressions are
+    almost always sentences; terms are the marked/short exceptions.
+    Round 3 exists because Ben caught copula/past-tense stragglers
+    (私の給料は歩合です etc) that the sentence-final-tail list kept
+    missing — a tail list can never enumerate every Japanese sentence
+    ending, so we classify sentence-first instead."""
+    import re as _re
+    p = _re.sub(r'\[[^\]]*\]', '', f0)
+    p = _re.sub(r'<[^>]+>', '', p).replace('&nbsp;', '').strip()
+    if p.endswith(('。', '？', '！')) or ('、' in p and len(p) >= 14):
         return 'sentence'
     if is_term(p):
         return 'word'
-    if len(p) >= 8 and re.search(r'(?<![年月々])は|を|には|では|も|が|から|まで|より', p):
-        if p.endswith(SENT_FINAL) or p[-1] in 'かよねなわぞさ':
-            return 'sentence'
+    if len(p) >= 10 and _re.search(r'は|を|が|に|で|も|から|まで|より', p):
+        return 'sentence'
     return 'word'
 
 
 def main():
     bak = (f'/home/ben/dev/sino-korean/backups/'
-           f'collection_presplit2_{time.strftime("%Y%m%d_%H%M%S")}.anki2')
+           f'collection_presplit3_{time.strftime("%Y%m%d_%H%M%S")}.anki2')
     shutil.copy(COL, bak)
     print('backup:', bak)
 
@@ -83,7 +68,6 @@ def main():
     con.commit()
     print(f'moved: {moved_s} sentences → Sentences, {moved_w} terms → Japanese')
 
-    # post counts
     counts = {}
     for nid, flds, cid in rows:
         kind = classify(flds.split('\x1f')[0].strip())
@@ -106,9 +90,11 @@ def main():
 
 
 if __name__ == '__main__':
+    import shutil
+    import sqlite3
+    import sys
+
     if '--dry-run' in sys.argv:
-        # report what WOULD move, no writes
-        import tempfile
         src = sqlite3.connect(COL)
         dst = sqlite3.connect(':memory:')
         src.backup(dst)
