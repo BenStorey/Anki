@@ -1,0 +1,239 @@
+===word: 脱字===
+Meaning: missing character, omission
+Nuance_EN: Refers to a typographical error where a character is accidentally left out of a text. Used in proofreading and editing contexts.
+Nuance_JP: 文章や原稿の中で、書かれるべき文字が抜け落ちていることを指します。校正や編集の場面でよく使われる専門用語です。
+Nuance_CN: 
+Example1: この原稿には脱字が多いので、もう一度確認してください。
+Example1_EN: This manuscript has many missing characters, so please check it again.
+Example2: 校正中に三か所の脱字を見つけました。
+Example2_EN: I found three omitted characters during proofreading.
+Example3: 脱字があると意味が通じなくなることがあります。
+Example3_EN: If there are missing characters, the meaning may become unclear.
+
+===word: 漫然===
+Meaning: vague, aimless
+Nuance_EN: Describes a state of doing something without clear purpose or focus, often with a negative connotation of carelessness.
+Nuance_JP: 目的や計画がなく、ぼんやりと物事を行う様子を表します。批判的なニュアンスを含むことが多いです。
+Nuance_CN: 
+Example1: 漫然とテレビを見ているだけでは時間の無駄です。
+Example1_EN: Just watching TV aimlessly is a waste of time.
+Example2: 彼は漫然と日々を過ごしているように見えます。
+Example2_EN: He seems to be spending his days without any clear purpose.
+Example3: 漫然とした態度では仕事の効率が上がりません。
+Example3_EN: A vague attitude will not improve work efficiency.
+
+===word: 大山鳴動===
+Meaning: much ado about nothing
+Nuance_EN: A set phrase meaning a big fuss or commotion over a trivial matter, often with anticlimactic results.
+Nuance_JP: 大きな騒ぎや準備のわりに、結果が小さくてつまらないことを皮肉る慣用句です。「大山鳴動して鼠一匹」の略。
+Nuance_CN: 
+Example1: あのプロジェクトは大山鳴動で、結局何も変わりませんでした。
+Example1_EN: That project was much ado about nothing, and in the end nothing changed.
+Example2: 大山鳴動の会議だったのに、結論は簡単なものでした。
+Example2_EN: It was a meeting with a lot of fuss, but the conclusion was simple.
+Example3: 彼の話はいつも大山鳴動で、期待はずれです。
+Example3_EN: His stories are always much ado about nothing and disappointing.
+
+===word: ほっそり===
+Meaning: slender, slim
+Nuance_EN: An onomatopoeic adverb describing a slender, delicate appearance, often used positively for people or objects.
+Nuance_JP: 細くてしなやかな様子を表す擬態語です。人に対して使うと、優雅で美しい印象を与えます。
+Nuance_CN: 
+Example1: 彼女はほっそりとした指をしていて、ピアノがとても似合います。
+Example1_EN: She has slender fingers, and the piano suits her very well.
+Example2: この花瓶はほっそりとした形で、とても上品です。
+Example2_EN: This vase has a slender shape and is very elegant.
+Example3: 彼はほっそりしているけれど、意外と力持ちです。
+Example3_EN: He is slender, but surprisingly strong.
+
+===word: 暗唱===
+Meaning: recitation from memory
+Nuance_EN: The act of reciting something (like a poem or text) without looking at the original, emphasizing memorization.
+Nuance_JP: 見ないで覚えた文章を声に出して言うことです。暗記力や練習の成果を示す場面で使われます。
+Nuance_CN: 
+Example1: 生徒たちは詩を暗唱する宿題を出されました。
+Example1_EN: The students were assigned to recite a poem from memory.
+Example2: 彼は長いスピーチを完璧に暗唱しました。
+Example2_EN: He perfectly recited a long speech from memory.
+Example3: 暗唱は記憶力を高める良い訓練です。
+Example3_EN: Recitation from memory is good training to improve memory.
+
+===word: 質点===
+Meaning: point mass, material point
+Nuance_EN: A physics term for an idealized object with mass but negligible size, used in mechanics for simplification.
+Nuance_JP: 物理学で、大きさを無視して質量だけを持つと仮定した物体のことです。力学の計算を簡単にするためのモデルです。
+Nuance_CN: 
+Example1: この問題では、物体を質点として扱います。
+Example1_EN: In this problem, we treat the object as a point mass.
+Example2: 質点の運動を考えるときは、位置と速度が重要です。
+Example2_EN: When considering the motion of a point mass, position and velocity are important.
+Example3: 質点モデルは複雑な系を解析する基礎になります。
+Example3_EN: The point mass model is the basis for analyzing complex systems.
+
+===word: 成語===
+Meaning: set phrase, idiom
+Nuance_EN: A fixed expression or idiom in Chinese or Japanese, often four characters, with a conventional meaning.
+Nuance_JP: 昔から使われている、決まった形の言葉のまとまりです。特に四字熟語を指すことが多いですが、慣用句全般にも使われます。
+Nuance_CN: 
+Example1: 日本語の成語を覚えるのは、語彙力を高めるのに役立ちます。
+Example1_EN: Learning Japanese set phrases helps improve vocabulary.
+Example2: この成語の意味を辞書で調べてみてください。
+Example2_EN: Please look up the meaning of this idiom in a dictionary.
+Example3: 成語は会話で使うと、表現が豊かになります。
+Example3_EN: Using set phrases in conversation makes your expression richer.
+
+===word: 仄々===
+Meaning: faintly, subtly
+Nuance_EN: Describes something that is dim, vague, or barely perceptible, often with a poetic or gentle nuance.
+Nuance_JP: 光や色、香りなどがかすかに感じられる様子を表します。優しく、控えめな印象を与える言葉です。
+Nuance_CN: 
+Example1: 遠くから仄々と明かりが漏れていました。
+Example1_EN: A faint light was leaking from afar.
+Example2: 春の訪れを仄々と感じます。
+Example2_EN: I faintly feel the arrival of spring.
+Example3: 彼女の笑顔には仄々とした温かみがありました。
+Example3_EN: Her smile had a subtle warmth.
+
+===word: 吹き返す===
+Meaning: to blow back, to revive
+Nuance_EN: Can mean wind blowing back, or metaphorically, to regain consciousness after fainting or near death.
+Nuance_JP: 風が逆向きに吹くこと、または気絶した人が息を吹き返して意識を取り戻すことを意味します。比喩的にも使われます。
+Nuance_CN: 
+Example1: 強い風が吹き返して、傘が壊れそうになりました。
+Example1_EN: The strong wind blew back, and my umbrella almost broke.
+Example2: 彼は水から救出された後、ようやく吹き返しました。
+Example2_EN: After being rescued from the water, he finally regained consciousness.
+Example3: 倒れた選手が医者の処置で吹き返しました。
+Example3_EN: The fallen athlete revived after the doctor's treatment.
+
+===word: 目移り===
+Meaning: being distracted by other options
+Nuance_EN: The state of being unable to decide because one's attention is drawn to many attractive choices.
+Nuance_JP: たくさんの魅力的なものを見て、どれを選ぶか迷ってしまうことです。買い物や選択の場面でよく使われます。
+Nuance_CN: 
+Example1: デパートで商品が多すぎて、目移りしてしまいました。
+Example1_EN: There were so many products at the department store that I got distracted.
+Example2: 彼女はメニューを見て目移りし、なかなか注文できません。
+Example2_EN: She was distracted by the menu and couldn't order easily.
+Example3: 目移りしないで、最初に決めたものを買いなさい。
+Example3_EN: Don't get distracted; buy what you decided on first.
+
+===word: 墨付き===
+Meaning: ink quality, writing
+Nuance_EN: Refers to the appearance or quality of ink in calligraphy or writing, or the act of writing itself.
+Nuance_JP: 墨の濃さや筆の運びなど、書かれた文字の状態を指します。書道や手紙の文脈で使われます。
+Nuance_CN: 
+Example1: この手紙は墨付きが美しく、丁寧に書かれています。
+Example1_EN: This letter has beautiful ink quality and is written carefully.
+Example2: 墨付きが薄いと、文字が読みにくくなります。
+Example2_EN: If the ink is faint, the characters become hard to read.
+Example3: 彼の書は墨付きに力強さがあります。
+Example3_EN: His calligraphy has a powerful ink quality.
+
+===word: 動詞活用===
+Meaning: verb conjugation
+Nuance_EN: A grammatical term referring to the systematic changes in verb forms to express tense, mood, or politeness.
+Nuance_JP: 動詞が文法的な役割に応じて形を変えることを指します。日本語学習では重要な分野です。
+Nuance_CN: 
+Example1: 日本語の動詞活用は五段活用と一段活用に分かれます。
+Example1_EN: Japanese verb conjugation is divided into godan and ichidan conjugations.
+Example2: 動詞活用を覚えると、正しい文が作れるようになります。
+Example2_EN: Learning verb conjugation allows you to form correct sentences.
+Example3: この教科書は動詞活用の表が付いています。
+Example3_EN: This textbook includes a verb conjugation table.
+
+===word: 養蜂===
+Meaning: beekeeping
+Nuance_EN: The practice of maintaining bee colonies for honey production or pollination.
+Nuance_JP: ミツバチを飼育して、蜂蜜や蜜蝋などを得る産業や趣味のことです。
+Nuance_CN: 
+Example1: 彼は趣味で養蜂を始めました。
+Example1_EN: He started beekeeping as a hobby.
+Example2: 養蜂は農業にとって重要な役割を果たしています。
+Example2_EN: Beekeeping plays an important role in agriculture.
+Example3: 養蜂家は巣箱の管理を毎日行います。
+Example3_EN: Beekeepers manage the hives every day.
+
+===word: 盥回し===
+Meaning: passing the buck, shirking responsibility
+Nuance_EN: An idiom meaning to shift a problem or responsibility from one person to another without solving it.
+Nuance_JP: 問題や責任を他人に次々と押し付けて、自分は逃げることを指す慣用句です。否定的な意味で使われます。
+Nuance_CN: 
+Example1: この件は盥回しにされて、なかなか解決しません。
+Example1_EN: This matter keeps being passed around and is not getting resolved.
+Example2: 役所の対応は盥回しで、困っています。
+Example2_EN: The government office's response is just passing the buck, and I'm troubled.
+Example3: 盥回しをやめて、自分で責任を持ってください。
+Example3_EN: Stop passing the buck and take responsibility yourself.
+
+===word: 順応===
+Meaning: adaptation, adjustment
+Nuance_EN: The process of becoming accustomed to new conditions or environments, often used in psychology or biology.
+Nuance_JP: 新しい環境や状況に慣れて、うまく対応できるようになることです。生物や人間の適応能力を表します。
+Nuance_CN: 
+Example1: 彼は新しい職場にすぐに順応しました。
+Example1_EN: He quickly adapted to his new workplace.
+Example2: 環境の変化に順応するのは難しいこともあります。
+Example2_EN: Adapting to environmental changes can sometimes be difficult.
+Example3: この動物は寒さに順応する能力が高いです。
+Example3_EN: This animal has a high ability to adapt to cold.
+
+===word: 嫡子===
+Meaning: legitimate child, heir
+Nuance_EN: A legal term for a child born to a legally married couple, especially the one who inherits family status.
+Nuance_JP: 法律上の結婚関係にある夫婦の間に生まれた子を指します。特に家督を継ぐ長男を意味することもあります。
+Nuance_CN: 
+Example1: 彼は家の嫡子として育てられました。
+Example1_EN: He was raised as the legitimate heir of the family.
+Example2: 嫡子と庶子の違いは、昔の法律で重要でした。
+Example2_EN: The difference between legitimate and illegitimate children was important in old laws.
+Example3: 嫡子には相続権があります。
+Example3_EN: A legitimate child has inheritance rights.
+
+===word: 類語===
+Meaning: synonym, similar word
+Nuance_EN: Words that have similar meanings, used in dictionaries or language learning to show related terms.
+Nuance_JP: 意味が似ている言葉のことです。類語辞典などで、表現の幅を広げるために使われます。
+Nuance_CN: 
+Example1: 「美しい」と「綺麗」は類語です。
+Example1_EN: "Utsukushii" and "kirei" are synonyms.
+Example2: 類語を覚えると、文章が豊かになります。
+Example2_EN: Learning synonyms enriches your writing.
+Example3: この辞書には類語の解説も載っています。
+Example3_EN: This dictionary also includes explanations of synonyms.
+
+===word: ぺちゃんこ===
+Meaning: flat, crushed
+Nuance_EN: An onomatopoeic adjective describing something that is completely flattened or squashed, often from pressure.
+Nuance_JP: 押しつぶされて平らになった様子を表す擬態語です。物が変形した状態を強調します。
+Nuance_CN: 
+Example1: 箱が潰れてぺちゃんこになってしまいました。
+Example1_EN: The box was crushed and became completely flat.
+Example2: 自転車のタイヤがパンクしてぺちゃんこです。
+Example2_EN: The bicycle tire went flat and is completely deflated.
+Example3: 彼は帽子をぺちゃんこに潰してしまいました。
+Example3_EN: He squashed his hat flat.
+
+===word: 親御===
+Meaning: parent (honorific)
+Nuance_EN: A respectful term for someone's parents, often used in polite conversation or when addressing others.
+Nuance_JP: 「親」を丁寧に言った言葉で、他人の両親を敬って呼ぶときに使います。
+Nuance_CN: 
+Example1: ご親御さんはお元気ですか。
+Example1_EN: Are your parents doing well?
+Example2: 親御さんにご挨拶に伺いました。
+Example2_EN: I went to pay my respects to your parents.
+Example3: 親御さんが心配しているでしょう。
+Example3_EN: Your parents are probably worried.
+
+===word: 蒟蒻===
+Meaning: konjac, konnyaku
+Nuance_EN: A gelatinous food made from the konjac plant, used in Japanese cuisine for its texture and low calories.
+Nuance_JP: こんにゃく芋から作られる食品で、独特の弾力があります。おでんや煮物などによく使われます。
+Nuance_CN: 
+Example1: 蒟蒻は低カロリーでヘルシーな食材です。
+Example1_EN: Konjac is a low-calorie and healthy food ingredient.
+Example2: おでんには蒟蒻が欠かせません。
+Example2_EN: Konjac is essential for oden.
+Example3: 蒟蒻を薄切りにしてサラダに加えました。
+Example3_EN: I sliced the konjac thinly and added it to the salad.
