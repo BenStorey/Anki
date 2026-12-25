@@ -1,35 +1,35 @@
 ===word: 退一步,海阔天空===
-Meaning: Step back, gain perspective
-Nuance_EN: This Chinese idiom advises yielding in a conflict to open up new possibilities. It emphasizes that a small concession can lead to a much broader and more harmonious outcome, often used to encourage tolerance and long-term thinking.
+Meaning: yielding brings broader horizons
+Nuance_EN: This idiom advises that by making a concession or stepping back from a conflict, one can achieve a more open and harmonious situation. It emphasizes the value of tolerance and flexibility in interpersonal relationships.
 Nuance_JP: 
-Nuance_CN: 这个成语劝人在争执或困境中主动退让，从而看到更广阔的天地。它强调暂时的让步能带来更大的空间和更好的结果，常用于化解矛盾或劝人放宽心态。
-Example1: 遇到矛盾时，不妨退一步，海阔天空，这样双方都能找到更好的解决办法。
-Example1_EN: When faced with a conflict, it's wise to step back and see the bigger picture, so both sides can find a better solution.
-Example2: 他原本想争辩，但想起“退一步，海阔天空”这句话，便选择了沉默。
-Example2_EN: He was about to argue, but recalling the saying "step back and gain perspective," he chose to remain silent.
-Example3: 在谈判中，双方都懂得退一步，海阔天空的道理，最终达成了共赢协议。
-Example3_EN: In the negotiation, both sides understood the principle of yielding for a broader horizon, and eventually reached a win-win agreement.
+Nuance_CN: 这个成语劝诫人们在争执或困境中主动退让，从而获得更开阔的局面。它强调宽容和变通的重要性，并非示弱，而是为了更长远的和谐。
+Example1: 在争吵时，不妨想想“退一步，海阔天空”，也许就能化解矛盾。
+Example1_EN: When arguing, it's helpful to think "yielding brings broader horizons," which may resolve the conflict.
+Example2: 他选择了退一步，海阔天空，不再计较那些小事。
+Example2_EN: He chose to step back and see the bigger picture, no longer dwelling on trivial matters.
+Example3: 面对利益冲突，退一步，海阔天空，双方都能找到更好的解决方案。
+Example3_EN: Faced with a conflict of interest, yielding leads to wider possibilities, allowing both sides to find a better solution.
 
 ===word: 空洞===
 Meaning: cavity, hollow, void
-Nuance_EN: Refers to a physical hollow space or an abstract emptiness, often implying a lack of substance or content.
-Nuance_JP: 物理的な空いた空間や、内容のない空虚さを指します。比喩的に「議論が空洞化する」など、実質を伴わない状態にも使われます。
+Nuance_EN: Often used metaphorically to describe an argument or theory that lacks substance, or literally for a physical hollow space.
+Nuance_JP: 物理的な「空洞」のほか、意見や理論に中身がないことを批判的に指す比喩としても使われます。やや硬い表現で、学術的・批評的な文脈でよく見られます。
 Nuance_CN: 
-Example1: この岩には大きな空洞があります。
-Example1_EN: There is a large cavity in this rock.
-Example2: 彼の話は内容が空洞で、説得力がありませんでした。
-Example2_EN: His speech was hollow in content and lacked persuasiveness.
-Example3: 経済政策の空洞化が問題になっています。
-Example3_EN: The hollowing out of economic policy has become a problem.
+Example1: この理論は表面的で、内容が空洞だと言わざるを得ません。
+Example1_EN: I have to say this theory is superficial and its content is hollow.
+Example2: 工事中に地中で大きな空洞が見つかりました。
+Example2_EN: A large cavity was discovered underground during construction.
+Example3: 彼の演説は美辞麗句が並ぶだけで、実質的に空洞でした。
+Example3_EN: His speech was full of flowery language but was essentially empty.
 
 ===word: 旅立つ===
-Meaning: set out on a journey
-Nuance_EN: 旅立つ is a slightly formal or literary verb meaning to depart on a journey, often implying a significant or emotional departure. It can also be used metaphorically for starting a new phase in life.
-Nuance_JP: 「旅立つ」は、単に旅行に出かけるというよりも、新たな旅立ちや人生の節目を感じさせる、やや文語的・詩的な表現です。別れや期待のニュアンスを含むことが多いです。
+Meaning: to set off on a journey
+Nuance_EN: This verb conveys a sense of beginning a significant journey, often with emotional weight or anticipation, and is used in both literal and metaphorical contexts (e.g., starting a new chapter in life).
+Nuance_JP: 「旅立つ」は、単なる旅行の出発ではなく、新たな人生の段階や冒険への一歩を踏み出すニュアンスを含みます。やや文学的で、感慨深い場面で使われることが多いです。
 Nuance_CN: 
-Example1: 彼は新しい人生を求めて、故郷を旅立ちました。
-Example1_EN: He left his hometown in search of a new life.
-Example2: 卒業式の後、多くの学生がそれぞれの道へ旅立っていきました。
-Example2_EN: After the graduation ceremony, many students set out on their own paths.
-Example3: 春の訪れとともに、彼女は旅立つ準備を始めました。
-Example3_EN: With the arrival of spring, she began preparing for her departure.
+Example1: 彼女は明日、留学のためにアメリカへ旅立ちます。
+Example1_EN: She will set off for America tomorrow to study abroad.
+Example2: 卒業式の後、多くの学生が新たな人生へ旅立ちました。
+Example2_EN: After the graduation ceremony, many students set off on a new chapter in their lives.
+Example3: 春の訪れとともに、彼は故郷を旅立つ決心をしました。
+Example3_EN: With the arrival of spring, he decided to leave his hometown and set off on a journey.
