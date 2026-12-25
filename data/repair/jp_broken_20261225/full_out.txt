@@ -1,0 +1,59 @@
+===word: 暗号化===
+Meaning: encryption
+Nuance_EN: Refers to the process of converting data into a code to prevent unauthorized access. Common in technical and IT contexts.
+Nuance_JP: データを特定の方式で変換し、第三者に読めなくする技術的な処理を指します。ITやセキュリティの分野で頻繁に使われる専門用語です。
+Nuance_CN: 
+Example1: このアプリはエンドツーエンドの暗号化を採用しています。
+Example1_EN: This app employs end-to-end encryption.
+Example2: 暗号化されたファイルを復号するにはパスワードが必要です。
+Example2_EN: You need a password to decrypt the encrypted file.
+Example3: 銀行の取引データはすべて暗号化されています。
+Example3_EN: All bank transaction data is encrypted.
+
+===word: 散漫===
+Meaning: scattered, unfocused
+Nuance_EN: Describes a lack of concentration or organization, often used for thoughts, speech, or management. Can carry a mildly critical tone.
+Nuance_JP: 集中力やまとまりがない状態を表します。考えや話し方、仕事の進め方などに対して、やや否定的なニュアンスで使われます。
+Nuance_CN: 
+Example1: 彼の話はいつも散漫で、要点がわかりにくいです。
+Example1_EN: His speech is always unfocused, making it hard to grasp the main point.
+Example2: 散漫な生活態度では、試験に合格するのは難しいでしょう。
+Example2_EN: With a scattered lifestyle, it will be difficult to pass the exam.
+Example3: この文章は構成が散漫で、読み手に伝わりにくいです。
+Example3_EN: This text has a loose structure and is hard for readers to follow.
+
+===word: 降格圏===
+Meaning: relegation zone
+Nuance_EN: A sports term, especially in league competitions, referring to the bottom positions where teams are at risk of being moved to a lower division. Used in contexts like soccer.
+Nuance_JP: 主にサッカーなどのリーグ戦で、下位の順位に位置し、下のリーグに落ちる危険がある順位帯を指します。スポーツニュースでよく使われます。
+Nuance_CN: 
+Example1: そのチームは今シーズン、降格圏から脱出できませんでした。
+Example1_EN: That team was unable to escape the relegation zone this season.
+Example2: 降格圏にいるクラブは、残りの試合で全力を尽くす必要があります。
+Example2_EN: Clubs in the relegation zone need to give their all in the remaining matches.
+Example3: 彼のゴールで、チームは降格圏を脱出しました。
+Example3_EN: His goal helped the team escape the relegation zone.
+
+===word: 被曝===
+Meaning: radiation exposure
+Nuance_EN: Refers to being exposed to radiation, often from nuclear accidents or medical treatments. Carries serious and potentially negative connotations, especially in disaster contexts.
+Nuance_JP: 放射線を浴びることを意味し、特に原子力事故や医療被曝に関連して使われます。深刻な健康リスクを連想させるため、慎重な表現が求められる言葉です。
+Nuance_CN: 
+Example1: 原発事故後、多くの住民が被曝のリスクにさらされました。
+Example1_EN: After the nuclear accident, many residents were exposed to the risk of radiation.
+Example2: 医療現場では、患者の被曝量を最小限に抑える努力がされています。
+Example2_EN: In medical settings, efforts are made to minimize patients' radiation exposure.
+Example3: 彼は被曝の影響で健康を害しました。
+Example3_EN: He suffered health problems due to radiation exposure.
+
+===word: 口伝===
+Meaning: oral tradition
+Nuance_EN: Knowledge, skills, or stories passed down verbally from generation to generation, often in traditional arts, crafts, or folklore. Implies a personal, non-written transmission.
+Nuance_JP: 文字ではなく、口頭で伝えられる知識や技術、伝承を指します。特に伝統芸能や職人技、民話などで使われ、師匠から弟子へ直接伝えるニュアンスがあります。
+Nuance_CN: 
+Example1: この茶道の秘伝は、代々口伝で受け継がれてきました。
+Example1_EN: This secret of the tea ceremony has been passed down through oral tradition for generations.
+Example2: 口伝の技術を文字に記録するのは難しいです。
+Example2_EN: It is difficult to record orally transmitted techniques in writing.
+Example3: 村の昔話は口伝で今に伝わっています。
+Example3_EN: The village's folktales have been handed down to the present day through oral tradition.
